@@ -59,6 +59,9 @@
 .aj details[open]>summary{margin-bottom:var(--cds-gap-sm)}
 .aj .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:var(--cds-gap-lg)}
 /* posters */
+.aj .intro{display:flex;flex-direction:column;gap:var(--cds-gap-md);max-width:72ch}
+.aj .intro h2{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title);line-height:1.2}
+.aj .intro p{font-size:var(--cds-font-size-body);line-height:1.6}
 .aj .posters{display:flex;flex-direction:column;gap:var(--cds-gap-xl)}
 .aj .poster{display:grid;grid-template-columns:minmax(120px,220px) 1fr;gap:var(--cds-gap-lg);padding-top:var(--cds-pad-lg);border-top:1px solid var(--color-border-line)}
 .aj .poster figure{margin:0}
@@ -547,12 +550,12 @@
 
   <!-- ============ METHOD ============ -->
   <section id="method" role="tabpanel" hidden>
-    <p class="lede" data-read lang="en">Four sources, each answering a different question, and none of them a forecast of job losses.</p>
-    <div class="block" id="method-intro" data-read lang="en">
+    <div class="intro" id="method-intro" data-read lang="en">
       <h2>How this analysis works</h2>
-      <p class="note">The unit of analysis is the occupation. Exposure is measured at the level of tasks: the ILO index scores each task in the international occupation classification (ISCO-08) for how much of it current AI tools that write, read and summarise could perform, then summarises an occupation by the mean and spread of its task scores. That makes exposure a measure of technical potential, not of adoption or of job loss. It is set beside two other kinds of evidence: observed use (Microsoft's analysis of real chatbot conversations, matched to US occupations) and expected employment change (the World Economic Forum's employer survey to 2030). Where the three agree, the signal is strong; where they disagree, the reason is usually what each one measures.</p>
-      <p class="note">For Malaysia, the national study was used (TalentCorp's sector reports, which combine AI, digital tools and the green transition), alongside an independent workforce estimate: because Malaysia's occupation codes follow ISCO-08, the ILO's exposure levels were applied to DOSM and ILO employment counts by major occupation group. Employment is published only for the 9 major groups, so the estimate assumes workers are spread evenly across the occupations within a group; it should be read as an order of magnitude, not a count. Matching between classifications (ISCO, the US SOC codes, WEF's job titles, TalentCorp's role names and the posters' labels) was done by hand and is listed in full in the data folder. The four posters are treated as claims to test, not as sources.</p>
+      <p>The unit of analysis is the occupation. Exposure is measured at the level of tasks: the ILO index scores each task in the international occupation classification (ISCO-08) for how much of it current AI tools that write, read and summarise could perform, then summarises an occupation by the mean and spread of its task scores. That makes exposure a measure of technical potential, not of adoption or of job loss. It is set beside two other kinds of evidence: observed use (Microsoft's analysis of real chatbot conversations, matched to US occupations) and expected employment change (the World Economic Forum's employer survey to 2030). Where the three agree, the signal is strong; where they disagree, the reason is usually what each one measures.</p>
+      <p>For Malaysia, the national study was used (TalentCorp's sector reports, which combine AI, digital tools and the green transition), alongside an independent workforce estimate: because Malaysia's occupation codes follow ISCO-08, the ILO's exposure levels were applied to DOSM and ILO employment counts by major occupation group. Employment is published only for the 9 major groups, so the estimate assumes workers are spread evenly across the occupations within a group; it should be read as an order of magnitude, not a count. Matching between classifications (ISCO, the US SOC codes, WEF's job titles, TalentCorp's role names and the posters' labels) was done by hand and is listed in full in the data folder. The four posters are treated as claims to test, not as sources.</p>
     </div>
+    <p class="lede" data-read lang="en">Four posters, each measuring something different, and none of them measuring job losses.</p>
     <div class="posters" id="posters">
       <div class="block">
         <h2>The viral posters, checked against the data</h2>
@@ -716,7 +719,7 @@
 
   <!-- ============ SUPPORT ============ -->
   <section id="support" role="tabpanel" hidden>
-    <p class="lede" data-read lang="en">This dashboard was researched and built by one data scientist in Malaysia, using only public data, and it is free to use and share. If it helped you or your family think through a decision, a contribution helps keep the data and the analysis up to date.</p>
+    <p class="lede" data-read lang="en">This dashboard was researched using only public data, and it is free to use and share. If it helped you or your family think through a decision, a contribution helps keep the data and the analysis up to date.</p>
     <div class="block" id="give">
       <h2>Ways to contribute</h2>
       <div class="give">
