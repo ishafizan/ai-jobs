@@ -24,7 +24,8 @@ AJ.iiRows = () => {
 
 // ---------- generic 3-column sankey ----------
 // spec: {cols, links:[{c, s, t, v}], color(ci,name), linkColor(l), label(ci,name,value),
-//        onNode(ci,name), onLink(l), selNode(ci,name), selLink(l), hasSel}
+//        onNode(ci,name), onLink(l), hasSel,
+//        recs:[[name per column]], recSel(i)}  one entry per underlying row: hover and selection trace those rows across every column
 AJ.sankey = (el, spec, tipFn) => {
   el.replaceChildren();
   const W = Math.max(320, el.clientWidth);
@@ -59,28 +60,42 @@ AJ.sankey = (el, spec, tipFn) => {
     .sort((a, b) => a.S.y - b.S.y || a.T.y - b.T.y);
   links.forEach((l) => { const w = l.v * k; l.w = w; l.y0 = l.S.outY + w / 2; l.S.outY += w; });
   links.slice().sort((a, b) => a.T.y - b.T.y || a.S.y - b.S.y).forEach((l) => { l.y1 = l.T.inY + l.w / 2; l.T.inY += l.w; });
-  const on = spec.hasSel;
-  const lOp = (l) => !on ? 0.35 : (spec.selLink && spec.selLink(l)) ? 0.7 : 0.1;
-  const nOp = (n) => !on ? 1 : (spec.selNode && spec.selNode(n.ci, n.n)) ? 1 : 0.35;
   const tip = AJ.tip(el);
   const path = (l) => { const x0 = l.S.x + nodeW, x1 = l.T.x, xm = (x0 + x1) / 2; return `M${x0},${l.y0}C${xm},${l.y0} ${xm},${l.y1} ${x1},${l.y1}`; };
-  svg.append('g').attr('fill', 'none').selectAll('path').data(links).join('path').attr('class', 'clickable').attr('d', path).attr('stroke-width', (l) => Math.max(1, l.w))
-    .style('stroke', (l) => spec.linkColor ? spec.linkColor(l) : spec.color(l.c + 1, l.t)).style('stroke-opacity', lOp)
-    .on('mousemove', function (ev, l) { d3.select(this).style('stroke-opacity', 0.8); AJ.tipShow(el, tip, ev, tipFn ? tipFn(l) : [AJ.line('b', l.s + ' to ' + l.t), AJ.line('span', String(l.v))]); })
-    .on('mouseleave', function (ev, l) { d3.select(this).style('stroke-opacity', lOp(l)); tip.hidden = true; })
+  const stroke = (l) => spec.linkColor ? spec.linkColor(l) : spec.color(l.c + 1, l.t);
+  const base = svg.append('g').attr('fill', 'none').selectAll('path').data(links).join('path').attr('class', 'clickable').attr('d', path).attr('stroke-width', (l) => Math.max(1, l.w)).style('stroke', stroke);
+  const lit = svg.append('g').attr('class', 'lit').attr('fill', 'none').style('pointer-events', 'none');
+  let rects = null, texts = null;
+  // light up the given rows: each band shows only the part of its width that those rows make up
+  const trace = (recs) => {
+    const part = recs ? links.map((l) => ({ l, n: recs.filter((r) => r[l.c] === l.s && r[l.c + 1] === l.t).length })).filter((p) => p.n > 0) : [];
+    base.style('stroke-opacity', recs ? 0.1 : 0.35);
+    lit.selectAll('path').data(part).join('path').style('stroke', (p) => stroke(p.l)).style('stroke-opacity', 0.75).attr('stroke-width', (p) => Math.max(1, p.n * k))
+      .attr('d', (p) => { const up = (p.l.w - p.n * k) / 2; return path({ S: p.l.S, T: p.l.T, y0: p.l.y0 - up, y1: p.l.y1 - up }); });
+    const o = (n) => !recs || recs.some((r) => r[n.ci] === n.n) ? 1 : 0.35;
+    rects.style('opacity', o); texts.style('opacity', o);
+  };
+  const chosen = spec.hasSel ? spec.recs.filter((r, i) => spec.recSel(i)) : null;
+  const overNode = (n) => trace(spec.recs.filter((r) => r[n.ci] === n.n));
+  const rest = () => { trace(chosen); tip.hidden = true; };
+  base.on('mouseenter', (ev, l) => trace(spec.recs.filter((r) => r[l.c] === l.s && r[l.c + 1] === l.t)))
+    .on('mousemove', (ev, l) => AJ.tipShow(el, tip, ev, tipFn ? tipFn(l) : [AJ.line('b', l.s + ' to ' + l.t), AJ.line('span', String(l.v))]))
+    .on('mouseleave', rest)
     .on('click', (ev, l) => { if (spec.onLink) spec.onLink(l); });
   const click = (n) => { if (spec.onNode) spec.onNode(n.ci, n.n); };
-  svg.append('g').selectAll('rect').data([...nodes.values()]).join('rect').attr('class', 'clickable').attr('x', (n) => n.x).attr('y', (n) => n.y).attr('width', nodeW).attr('height', (n) => Math.max(1, n.h))
-    .style('fill', (n) => spec.color(n.ci, n.n)).style('opacity', nOp).on('click', (ev, n) => click(n));
+  rects = svg.append('g').selectAll('rect').data([...nodes.values()]).join('rect').attr('class', 'clickable').attr('x', (n) => n.x).attr('y', (n) => n.y).attr('width', nodeW).attr('height', (n) => Math.max(1, n.h))
+    .style('fill', (n) => spec.color(n.ci, n.n)).on('click', (ev, n) => click(n)).on('mouseenter', (ev, n) => overNode(n)).on('mouseleave', rest);
   const tl = svg.append('g');
   [...nodes.values()].forEach((n) => {
-    const t = tl.append('text').attr('class', 'halo clickable').attr('y', n.y + n.h / 2 + 4).style('opacity', nOp(n))
-      .style('font-weight', on && spec.selNode && spec.selNode(n.ci, n.n) ? 'var(--cds-font-weight-medium)' : null).text(lab(n.ci, n.n)).on('click', () => click(n));
+    const t = tl.append('text').datum(n).attr('class', 'halo clickable').attr('y', n.y + n.h / 2 + 4)
+      .style('font-weight', chosen && chosen.some((r) => r[n.ci] === n.n) ? 'var(--cds-font-weight-medium)' : null).text(lab(n.ci, n.n)).on('click', () => click(n)).on('mouseenter', () => overNode(n)).on('mouseleave', rest);
     if (maxN > 30 && n.ci === last) t.style('font-size', '11px');
     if (spec.labelClass && spec.labelClass(n.ci, n.n) === 'top') t.style('fill', 'var(--color-ok)').style('font-weight', 600);
     if (n.ci === 0) { t.attr('x', n.x - 6).attr('text-anchor', 'end'); AJ.fit(t, leftW - 8); }
     else { t.attr('x', n.x + nodeW + 6); AJ.fit(t, n.ci === last ? rightW - 8 : midLabelW); }
   });
+  texts = tl.selectAll('text');
+  trace(chosen);
 };
 
 // ---------- world views ----------
@@ -247,8 +262,7 @@ AJ.worldSankey = (el, rows) => {
     linkColor: (l) => l.c === 0 ? AJ.bandColor(l.t) : AJ.bandColor(l.s),
     label: (ci, n, v) => ci === 2 ? mk(n) + n + ' (' + d3.format('.2f')(byOcc.get(n).ilo_score) + ')' : n + ' (' + v + ')',
     hasSel: !!sel,
-    selNode: (ci, n) => ci === 0 ? rows.some((r) => r.group === n && hit(r)) : ci === 1 ? rows.some((r) => r.band === n && hit(r)) : hit(byOcc.get(n)),
-    selLink: (l) => rows.some((r) => hit(r) && (l.c === 0 ? (r.group === l.s && r.band === l.t) : (r.band === l.s && r.occupation === l.t))),
+    recs: rows.map((r) => [r.group, r.band, r.occupation]), recSel: (i) => hit(rows[i]),
     onNode: (ci, n) => AJ.selWorld(ci === 0 ? { group: n } : ci === 1 ? { band: n } : { occupation: n }),
     onLink: (l) => AJ.selWorld(l.c === 0 ? { group: l.s, band: l.t } : { occupation: l.t })
   }, (l) => [AJ.line('b', l.s + ' to ' + l.t), AJ.line('span', l.c === 0 ? l.v + (l.v === 1 ? ' job' : ' jobs') : 'Exposure score ' + d3.format('.2f')(byOcc.get(l.t).ilo_score)),
@@ -451,8 +465,7 @@ dash.draw('tcflow', (el) => {
     color: (ci, n) => ci === 2 ? c3(n) : ci === 0 ? 'var(--color-fg-muted)' : 'var(--color-fg)',
     linkColor: (l) => l.c === 1 ? c3(l.t) : 'var(--color-fg-muted)',
     hasSel: !!sel,
-    selNode: (ci, n) => rows.some((r) => r[key[ci]] === n && hit(r)),
-    selLink: (l) => rows.some((r) => hit(r) && r[key[l.c]] === l.s && r[key[l.c + 1]] === l.t),
+    recs: rows.map((r) => key.map((f) => r[f])), recSel: (i) => hit(rows[i]),
     onNode: (ci, n) => AJ.selMy({ [key[ci]]: n }),
     onLink: (l) => AJ.selMy({ [key[l.c]]: l.s, [key[l.c + 1]]: l.t })
   }, (l) => { const rs = rows.filter((r) => l.c === 0 ? (r.sector === l.s && r.family === l.t) : (r.family === l.s && r[third] === l.t)); const a = avg(rs);

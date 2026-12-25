@@ -220,6 +220,12 @@ AJ.val('t-myexp', 'my_sum', 'model_exposed_pct');
 AJ.val('t-myhi', 'my_sum', 'model_high_pct');
 [['i-hb', 'high_b50'], ['i-hn', 'high_n'], ['i-hb2', 'high_b50'], ['i-hn2', 'high_n'], ['i-clb', 'cler_b'], ['i-cla', 'cler_a'], ['i-n', 'n']].forEach(([n, f]) => AJ.val(n, 'ii_sum', f));
 [['t-rf', 'rf_pct'], ['t-low', 'roles_low'], ['t-lown', 'roles_n'], ['t-lowp', 'roles_low_pct'], ['t-en', 'energy_pct'], ['t-ae', 'aero_pct']].forEach(([n, f]) => AJ.val(n, 'tk_my', f));
+// key takeaways cards
+[['k-fin', 'fin_high'], ['k-finn', 'fin_n'], ['k-cl', 'cler_high'], ['k-cln', 'cler_n'], ['k-te', 'tech_high'], ['k-ten', 'tech_n'], ['k-hand', 'hands_n'], ['k-mycl', 'cler_share_pct'],
+ ['s-te', 'tech_high'], ['s-ten', 'tech_n'], ['s-hand', 'hands_n']].forEach(([n, f]) => AJ.val(n, 'tk', f));
+AJ.val('k-hb', 'ii_sum', 'high_b50'); AJ.val('k-hn', 'ii_sum', 'high_n');
+AJ.val('k-myhi', 'my_sum', 'model_high_pct'); AJ.val('k-whi', 'world_cmp', 'w_high');
+AJ.val('k-rf', 'tk_my', 'rf_pct'); AJ.val('k-low', 'tk_my', 'roles_low'); AJ.val('k-lown', 'tk_my', 'roles_n');
 dash.draw('iisel', (el) => {
   const d = dash.data('world_occ');
   const rows = d.status === 'ok' ? AJ.iiRows() : null;
@@ -252,6 +258,10 @@ dash.draw('iisel', (el) => {
     document.querySelectorAll('.aj [data-view]').forEach((x) => x.setAttribute('aria-pressed', x === b ? 'true' : 'false'));
     document.querySelectorAll('.aj [data-view-note]').forEach((n) => { n.hidden = n.dataset.viewNote !== AJ.state.view; });
     dash.draw('worldviz');
+  }));
+  document.querySelectorAll('.aj [data-place]').forEach((b) => b.addEventListener('click', () => {
+    document.querySelectorAll('.aj [data-place]').forEach((x) => x.setAttribute('aria-pressed', x === b ? 'true' : 'false'));
+    document.querySelectorAll('.aj [data-place-block]').forEach((n) => { n.hidden = n.dataset.placeBlock !== b.dataset.place; });
   }));
   document.querySelectorAll('.aj [data-base]').forEach((b) => b.addEventListener('click', () => {
     AJ.state.base = b.dataset.base;

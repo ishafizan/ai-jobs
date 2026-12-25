@@ -36,6 +36,7 @@ dash.calc('sg_work', {
 });
 ['high_pct', 'women_pct', 'men_pct', 'high_k', 'any_pct', 'broad_pct', 'x_k', 'prof_pct', 'cler_pct'].forEach((f) => AJ.val('sgw-' + f, 'sg_work', f, ['high_pct', 'women_pct', 'men_pct', 'any_pct', 'broad_pct'].includes(f) ? d3.format('.1f') : undefined));
 AJ.state.sgsex = AJ.state.sgsex || 'all';
+[['k-sgh', 'high_pct', '.1f'], ['k-sgk', 'high_k'], ['k-sgp', 'prof_pct'], ['k-sgc', 'cler_pct'], ['k-sgw', 'women_pct', '.1f'], ['k-sgm', 'men_pct', '.1f']].forEach(([n, f, m]) => AJ.val(n, 'sg_work', f, m ? d3.format(m) : undefined));
 document.querySelectorAll('.aj [data-sgsex]').forEach((b) => b.addEventListener('click', () => {
   AJ.state.sgsex = b.dataset.sgsex;
   document.querySelectorAll('.aj [data-sgsex]').forEach((x) => x.setAttribute('aria-pressed', x === b ? 'true' : 'false'));
@@ -84,6 +85,7 @@ const firm = (name, measure, field) => dash.draw(name, (el) => {
   const d = dash.data('sg_firms'); const r = d.status === 'ok' ? d.data.find((x) => x.measure === measure) : null;
   el.textContent = r ? d3.format('.1f')(r[field]) : '—';
 });
+firm('k-cut1', 'Reduced headcount', 'q1'); firm('k-cut3', 'Reduced headcount', 'q3'); firm('k-red3', 'Redesigned jobs', 'q3');
 firm('sg-cut1', 'Reduced headcount', 'q1'); firm('sg-cut3', 'Reduced headcount', 'q3'); firm('sg-use1', 'Firms using AI', 'q1'); firm('sg-use3', 'Firms using AI', 'q3');
 firm('sg-hire1', 'Reduced hiring', 'q1'); firm('sg-hire3', 'Reduced hiring', 'q3'); firm('sg-red3', 'Redesigned jobs', 'q3');
 [['sg-ad24', 'ftp24'], ['sg-ad25', 'ftp25']].forEach(([n, k]) => dash.draw(n, (el) => {
@@ -163,8 +165,7 @@ dash.draw('sgflow', (el) => {
   AJ.sankey(el, { cols: [IMPACT, fns, AJ.bands], links,
     color: (ci, n) => ci === 2 ? AJ.bandColor(n) : ci === 0 ? 'var(--color-fg-muted)' : 'var(--color-fg)',
     linkColor: (l) => l.c === 1 ? AJ.bandColor(l.t) : 'var(--color-fg-muted)',
-    hasSel: !!sel, selNode: (ci, n) => rows.some((r) => r[key[ci]] === n && hit(r)),
-    selLink: (l) => rows.some((r) => hit(r) && r[key[l.c]] === l.s && r[key[l.c + 1]] === l.t),
+    hasSel: !!sel, recs: rows.map((r) => key.map((f) => r[f])), recSel: (i) => hit(rows[i]),
     onNode: (ci, n) => AJ.selSg({ [key[ci]]: n }), onLink: (l) => AJ.selSg({ [key[l.c]]: l.s, [key[l.c + 1]]: l.t })
   }, (l) => { const rs = rows.filter((r) => r[key[l.c]] === l.s && r[key[l.c + 1]] === l.t);
     return [L('b', l.s + ' to ' + l.t), L('span', l.v + (l.v === 1 ? ' role' : ' roles')), L('span', rs.map((r) => r.role).join('; '))]; });

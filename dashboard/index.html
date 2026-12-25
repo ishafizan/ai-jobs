@@ -57,6 +57,14 @@
 .aj .up{color:var(--color-ok)}
 .aj details>summary{cursor:pointer;font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
 .aj details[open]>summary{margin-bottom:var(--cds-gap-sm)}
+.aj .headline{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title);line-height:1.25;max-width:44ch}
+.aj .three{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:var(--cds-gap-md);margin:var(--cds-gap-sm) 0}
+.aj .col{border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-lg)}
+.aj .col.data{background:var(--color-panel)}
+.aj .col.act{background:var(--color-fg);color:var(--color-bg);border-color:var(--color-fg)}
+.aj .col ul{list-style:none;margin:var(--cds-gap-sm) 0 0;padding:0;display:flex;flex-direction:column;gap:var(--cds-gap-sm);line-height:1.5}
+.aj .col b{font-weight:var(--cds-font-weight-medium);font-variant-numeric:tabular-nums}
+.aj .col h4{font-size:var(--cds-font-size-caption);font-weight:var(--cds-font-weight-medium);color:var(--color-fg-muted);margin:var(--cds-gap-md) 0 0}
 .aj .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:var(--cds-gap-lg)}
 /* posters */
 .aj .intro{display:flex;flex-direction:column;gap:var(--cds-gap-md);max-width:72ch}
@@ -95,6 +103,7 @@
 .aj h2.bulbh{display:flex;align-items:center;gap:8px}
 .aj h2 .bulb{flex:none;width:18px;height:18px;fill:#e0a526}
 .aj .csearch input{font:inherit;font-size:var(--cds-font-size-caption);padding:6px 10px;min-width:16rem;border:1px solid var(--color-border-line);border-radius:var(--cds-radius);background:var(--color-bg);color:var(--color-fg)}
+.aj .callout .bulb{flex:none;width:18px;height:18px;fill:#e0a526}
 .aj .callout{display:flex;gap:var(--cds-gap-sm);align-items:flex-start;padding:var(--cds-pad-md) var(--cds-pad-lg);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);max-width:70ch}
 .aj .national{display:flex;flex-direction:column;gap:var(--cds-gap-xl)}
 .aj .national>h2.nat-h{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title);padding-top:var(--cds-pad-lg);border-top:2px solid var(--color-fg)}
@@ -151,7 +160,7 @@
       </div>
       <p class="note" data-view-note="bars" hidden>Exposure score: the share of a job's tasks that AI tools that read, write and summarise could already do, from 0 (none) to 1 (all). ▲ and ▼ mark jobs that employers expect to grow or shrink by 2030. ◆ and ◇ mark the 10 jobs closest to AI engineering and to AI compliance work on the AI readiness index (II). Sources are listed in the Data sources tab.</p>
       <p class="note" data-view-note="scatter" hidden>Across: the task-based exposure score (what AI tools could do). Up: Microsoft's score from 200,000 Bing Copilot chats (what US workers already use it for). Jobs low on the chart are exposed on paper but not yet used much. Red rings are jobs employers expect to shrink, green rings jobs they expect to grow. Dot size is the job's higher AI readiness (II) score, so large dots are closest to AI work; dashed dots have no skill data. The 10 most exposed jobs are labelled; click any dot to show it in the table below.</p>
-      <p class="note" data-view-note="sankey">Exposure is the share of a job's tasks that AI tools that read, write and summarise could already do, from 0 (none) to 1 (all). Read left to right: each group splits into the exposure levels of its jobs, then into the jobs themselves, most exposed at the top. Band width is the number of jobs. Jobs in green with ◆ or ◇ are the top 10 for AI engineering or AI compliance on the AI readiness index. Click a group, level, job or band to show those rows in the table below. Sources are listed in the Data sources tab.</p>
+      <p class="note" data-view-note="sankey">Exposure is the share of a job's tasks that AI tools that read, write and summarise could already do, from 0 (none) to 1 (all). Read left to right: each group splits into the exposure levels of its jobs, then into the jobs themselves, most exposed at the top. Band width is the number of jobs. Jobs in green with ◆ or ◇ are the top 10 for AI engineering or AI compliance on the AI readiness index. Point at a group, level or job to trace it across the chart, and click to show those rows in the table below. Sources are listed in the Data sources tab.</p>
       <p class="note" data-view-note="pay" hidden>Salary says little about exposure: highly exposed jobs are found at most salary levels, though not among the very best paid. <span data-draw="pay-high_above" data-source="pay_sum" data-field="high_above" data-row="0">—</span> of the <span data-draw="pay-high_n" data-source="pay_sum" data-field="high_n" data-row="0">—</span> highly exposed jobs here pay more than the US median salary. Across: the exposure score. Up: median yearly salary in the United States, on a scale where each step up is a similar percentage rise. The lines mark the US median for all jobs and the middle exposure score in this list. Green rings are jobs employers expect to grow, red rings jobs they expect to shrink. Click a dot to show the job in the table below.</p>
       <p class="note" data-view-note="donut" hidden>How the jobs in this list split across the exposure levels. This counts jobs, not workers; the Countries tab counts workers. Click a slice to show those jobs in the table below.</p>
       <ul class="legend" id="band-legend">
@@ -445,6 +454,34 @@
   <section id="edu" role="tabpanel" hidden>
     <p class="lede" data-read lang="en">Choosing a course after secondary school is a bet on jobs that will look different by the time today's school leavers graduate. This tab links fields of study to the graduate jobs in this dashboard: how exposed those jobs are to AI tools, how close their skills are to AI work, and whether employers expect them to grow.</p>
 
+    <div class="block" id="edu-means">
+      <h2>In short</h2>
+      <div class="two" data-read lang="en">
+        <div class="col"><h3>What it means for students</h3>
+          <ul>
+            <li>A highly exposed field can still be a growing one: <span data-draw="s-te" data-source="tk" data-field="tech_high" data-row="0">—</span> of <span data-draw="s-ten" data-source="tk" data-field="tech_n" data-row="0">—</span> tech jobs are highly exposed, yet employers list several among their fastest-growing.</li>
+            <li>Clerical work is where AI tools reach furthest, so it is worth asking how those jobs are changing.</li>
+          </ul>
+          <h4>What to consider</h4>
+          <ul>
+            <li>Choose subjects that carry over, such as mathematics, statistics, computing, law or accounting.</li>
+            <li>Pair a business or accounting course with data skills.</li>
+            <li>Look for internships and projects that show judgement, not only finished documents.</li>
+          </ul></div>
+        <div class="col"><h3>What it means for parents</h3>
+          <ul>
+            <li>A desk job is not automatically the safer choice: none of the <span data-draw="s-hand" data-source="tk" data-field="hands_n" data-row="0">—</span> jobs in trades, food and personal service, and education and health is highly exposed.</li>
+            <li>Exposed means the tasks can change. It does not mean the job goes.</li>
+          </ul>
+          <h4>What to consider</h4>
+          <ul>
+            <li>Ask what a course teaches, not only which job title it leads to.</li>
+            <li>Compare graduate results over several years, not one.</li>
+          </ul></div>
+      </div>
+      <p class="note">These points are interpretation of the data on this dashboard, not tested advice.</p>
+    </div>
+
     <div class="block" id="edu-fields" data-embeddable>
       <div class="headrow"><h2>Fields of study and the jobs they lead to</h2><button class="btn clear" data-clear="edu" disabled><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13zm2.9 8.3-1.1 1.1L8 9.1l-1.8 1.8-1.1-1.1L6.9 8 5.1 6.2l1.1-1.1L8 6.9l1.8-1.8 1.1 1.1L9.1 8z"/></svg>Clear selection</button></div>
       <div class="controls">
@@ -509,8 +546,36 @@
   <!-- ============ TAKEAWAYS ============ -->
   <section id="takeaways" role="tabpanel" hidden>
     <p class="lede" data-read lang="en">What the data supports, so everyone reading this starts from the same page.</p>
-    <div class="block" id="tk-world">
-      <h2>World</h2>
+    <div class="controls">
+      <div class="seg" role="group" aria-label="Place">
+        <button data-place="world" aria-pressed="true">World</button>
+        <button data-place="malaysia" aria-pressed="false">Malaysia</button>
+        <button data-place="singapore" aria-pressed="false">Singapore</button>
+      </div>
+    </div>
+    <p class="note">The first column is data. The other two are interpretation.</p>
+    <div class="block tkp" id="tk-world" data-place-block="world">
+      <p class="note">World</p>
+      <h2 class="headline">Desk work built on documents is the most exposed to AI tools, and hands-on and care work the least</h2>
+      <div class="three" data-read lang="en">
+        <div class="col data"><h3>What the data shows</h3><ul>
+          <li><b><span data-draw="k-fin" data-source="tk" data-field="fin_high" data-row="0">—</span> of <span data-draw="k-finn" data-source="tk" data-field="fin_n" data-row="0">—</span></b> finance jobs and <b><span data-draw="k-cl" data-source="tk" data-field="cler_high" data-row="0">—</span> of <span data-draw="k-cln" data-source="tk" data-field="cler_n" data-row="0">—</span></b> clerical jobs are highly exposed.</li>
+          <li><b><span data-draw="k-te" data-source="tk" data-field="tech_high" data-row="0">—</span> of <span data-draw="k-ten" data-source="tk" data-field="tech_n" data-row="0">—</span></b> tech jobs are too, yet employers list several among their fastest-growing.</li>
+          <li>None of the <b><span data-draw="k-hand" data-source="tk" data-field="hands_n" data-row="0">—</span></b> jobs in trades, food and personal service, and education and health is highly exposed.</li>
+          <li><b><span data-draw="k-hb" data-source="ii_sum" data-field="high_b50" data-row="0">—</span> of the <span data-draw="k-hn" data-source="ii_sum" data-field="high_n" data-row="0">—</span></b> highly exposed jobs with skill ratings score halfway or more on readiness for AI engineering.</li>
+        </ul></div>
+        <div class="col"><h3>What it means</h3><ul>
+          <li><b>Workers:</b> exposed means the tasks can change. It does not mean the job goes.</li>
+          <li><b>Students:</b> a highly exposed field can still be a growing one.</li>
+          <li><b>Parents:</b> a desk job is not automatically the safer choice.</li>
+        </ul></div>
+        <div class="col act"><h3>What to consider</h3><ul>
+          <li><b>Workers:</b> list the tasks that turn one document into another. Those are likely to change first.</li>
+          <li><b>Students:</b> choose subjects that carry over, such as mathematics, statistics, computing, law or accounting.</li>
+          <li><b>Parents:</b> ask what a course teaches, not only which job title it leads to.</li>
+        </ul></div>
+      </div>
+      <details><summary>The evidence behind each point</summary>
       <ol class="takeaways" data-read lang="en">
       <li><h3>Finance and clerical work are the most exposed, slightly ahead of IT.</h3>
         <p class="note"><span data-draw="t-fin" data-source="tk" data-field="fin_high" data-row="0">—</span> of <span data-draw="t-finn" data-source="tk" data-field="fin_n" data-row="0">—</span> finance jobs and <span data-draw="t-cl" data-source="tk" data-field="cler_high" data-row="0">—</span> of <span data-draw="t-cln" data-source="tk" data-field="cler_n" data-row="0">—</span> clerical jobs sit in the High exposure level, against <span data-draw="t-te" data-source="tk" data-field="tech_high" data-row="0">—</span> of <span data-draw="t-ten" data-source="tk" data-field="tech_n" data-row="0">—</span> tech jobs. The common thread is work that turns one document into another.</p></li>
@@ -527,10 +592,31 @@
       <li><h3>Trust the posters' order, not their numbers.</h3>
         <p class="note">All four put desk work near the top and trades at the bottom, as the research does. But their numbers are invented, mislabelled or guessed by chatbots, and none of them measures job losses.</p></li>
       </ol>
+      </details>
+      <div class="callout"><svg class="ico bulb" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1a4.5 4.5 0 0 0-2.6 8.2c.4.3.6.7.6 1.2V11h4v-.6c0-.5.2-.9.6-1.2A4.5 4.5 0 0 0 8 1zM6 12.5h4V13a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1z"/></svg><p class="note"><b>Takeaways for your country.</b> Pick any of the <span data-draw="c-n3" data-source="world_cmp" data-field="n" data-row="0">—</span> countries on the Countries tab to see its own top five: how exposed its workers are against the world, how many people that means, which jobs carry the exposure, and how it compares with its neighbours.</p></div>
     </div>
-    <div class="callout"><svg class="ico bulb" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1a4.5 4.5 0 0 0-2.6 8.2c.4.3.6.7.6 1.2V11h4v-.6c0-.5.2-.9.6-1.2A4.5 4.5 0 0 0 8 1zM6 12.5h4V13a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1z"/></svg><p class="note"><b>Takeaways for your country.</b> Pick any of the <span data-draw="c-n3" data-source="world_cmp" data-field="n" data-row="0">—</span> countries on the Countries tab to see its own top five: how exposed its workers are against the world, how many people that means, which jobs carry the exposure, and how it compares with its neighbours.</p></div>
-    <div class="block" id="tk-malaysia">
-      <h2>Malaysia (national sources)</h2>
+    <div class="block tkp" id="tk-malaysia" data-place-block="malaysia" hidden>
+      <p class="note">Malaysia (national sources)</p>
+      <h2 class="headline">Exposure to AI tools in Malaysia sits mostly in clerical work, while many shop, food and warehouse roles face machines instead</h2>
+      <div class="three" data-read lang="en">
+        <div class="col data"><h3>What the data shows</h3><ul>
+          <li><b><span data-draw="k-myhi" data-source="my_sum" data-field="model_high_pct" data-row="0">—</span>%</b> of all workers are in highly exposed jobs; the world figure is <span data-draw="k-whi" data-source="world_cmp" data-field="w_high" data-row="0">—</span>%.</li>
+          <li><b><span data-draw="k-mycl" data-source="tk" data-field="cler_share_pct" data-row="0">—</span>%</b> of citizen employees in those jobs are clerical.</li>
+          <li><b><span data-draw="k-rf" data-source="tk_my" data-field="rf_pct" data-row="0">—</span>%</b> of the employees TalentCorp counts as highly impacted are in retail and food.</li>
+          <li><b><span data-draw="k-low" data-source="tk_my" data-field="roles_low" data-row="0">—</span> of TalentCorp's <span data-draw="k-lown" data-source="tk_my" data-field="roles_n" data-row="0">—</span></b> highly impacted roles have little or no exposure to AI tools.</li>
+        </ul></div>
+        <div class="col"><h3>What it means</h3><ul>
+          <li><b>Office workers:</b> invoices, billing and payroll are flagged by both TalentCorp and the exposure index.</li>
+          <li><b>Shop, food and warehouse workers:</b> change is more likely to come from automation and digital systems.</li>
+          <li><b>Students and parents:</b> clerical work is where AI tools reach furthest, so it is worth asking how those jobs are changing.</li>
+        </ul></div>
+        <div class="col act"><h3>What to consider</h3><ul>
+          <li><b>Office workers:</b> practise checking and correcting what AI tools produce.</li>
+          <li><b>Shop, food and warehouse workers:</b> look for training on the machines and systems used at work, not only on AI tools.</li>
+          <li><b>Students and parents:</b> pair a business or accounting course with data skills.</li>
+        </ul></div>
+      </div>
+      <details><summary>The evidence behind each point</summary>
       <ol class="takeaways" data-read lang="en">
       <li><h3>In Malaysia, clerical workers carry most of the exposure.</h3>
         <p class="note">Of the estimated <span data-draw="t-myh" data-source="my_sum" data-field="dosm_high_m" data-row="0">—</span> million citizen employees in highly exposed jobs, <span data-draw="t-mycl" data-source="tk" data-field="cler_share_pct" data-row="0">—</span>% are clerical support workers and most of the rest are professionals. Factory, farm, trade and elementary jobs contribute none.</p></li>
@@ -545,9 +631,30 @@
       <li><h3>Heavily regulated, safety-critical sectors are the least affected.</h3>
         <p class="note">Energy and power reports <span data-draw="t-en" data-source="tk_my" data-field="energy_pct" data-row="0">—</span>% of its workforce highly impacted and aerospace <span data-draw="t-ae" data-source="tk_my" data-field="aero_pct" data-row="0">—</span>%, the lowest of the 10 sectors. Both are heavily regulated, safety-critical industries, which is also where the compliance and assurance skills measured by II-Assure are already in daily use.</p></li>
       </ol>
+      </details>
     </div>
-    <div class="block" id="tk-singapore">
-      <h2>Singapore (national sources)</h2>
+    <div class="block tkp" id="tk-singapore" data-place-block="singapore" hidden>
+      <p class="note">Singapore (national sources)</p>
+      <h2 class="headline">About one in five Singapore residents in work is in a highly exposed job, and more of them are professionals than clerks</h2>
+      <div class="three" data-read lang="en">
+        <div class="col data"><h3>What the data shows</h3><ul>
+          <li><b><span data-draw="k-sgh" data-source="sg_work" data-field="high_pct" data-row="0">—</span>%</b> of employed residents, about <span data-draw="k-sgk" data-source="sg_work" data-field="high_k" data-row="0">—</span>,000 people, are in highly exposed jobs.</li>
+          <li><b><span data-draw="k-sgp" data-source="sg_work" data-field="prof_pct" data-row="0">—</span>%</b> of them are professionals and <b><span data-draw="k-sgc" data-source="sg_work" data-field="cler_pct" data-row="0">—</span>%</b> are clerical workers.</li>
+          <li><b><span data-draw="k-sgw" data-source="sg_work" data-field="women_pct" data-row="0">—</span>%</b> of employed women are in these jobs, against <span data-draw="k-sgm" data-source="sg_work" data-field="men_pct" data-row="0">—</span>% of men.</li>
+          <li><b><span data-draw="k-cut3" data-source="sg_firms" data-field="q3" data-where="measure=Reduced%20headcount">—</span>%</b> of firms using AI reported cutting headcount by the third quarter of 2026, up from <span data-draw="k-cut1" data-source="sg_firms" data-field="q1" data-where="measure=Reduced%20headcount">—</span>% in the first. <span data-draw="k-red3" data-source="sg_firms" data-field="q3" data-where="measure=Redesigned%20jobs">—</span>% reported redesigning jobs.</li>
+        </ul></div>
+        <div class="col"><h3>What it means</h3><ul>
+          <li><b>Workers:</b> a degree or a professional title does not lower exposure.</li>
+          <li><b>Workers:</b> firms still report redesigning jobs more often than cutting them.</li>
+          <li><b>Students and parents:</b> fewer 2025 graduates found full-time permanent work in every field. The survey does not say AI is the cause.</li>
+        </ul></div>
+        <div class="col act"><h3>What to consider</h3><ul>
+          <li><b>Workers:</b> ask how the role is being redesigned, and which new tasks come with it.</li>
+          <li><b>Students:</b> look for internships and projects that show judgement, not only finished documents.</li>
+          <li><b>Parents:</b> compare graduate results over several years, not one.</li>
+        </ul></div>
+      </div>
+      <details><summary>The evidence behind each point</summary>
       <ol class="takeaways" data-read lang="en">
       <li><h3>About one in five residents works in a highly exposed occupation.</h3>
         <p class="note">The Ministry of Manpower's detailed table puts <span data-draw="sgw-high_pct" data-source="sg_work" data-field="high_pct" data-row="0">—</span>% of employed residents, about <span data-draw="sgw-high_k" data-source="sg_work" data-field="high_k" data-row="0">—</span>,000 people, in highly exposed work. The broader method used to compare countries gives <span data-draw="sgw-broad_pct" data-source="sg_work" data-field="broad_pct" data-row="0">—</span>% for the same people, so use that one when setting Singapore beside other countries.</p></li>
@@ -562,6 +669,7 @@
       <li><h3>Fewer 2025 graduates found full-time permanent work, in every field.</h3>
         <p class="note">Arts, design and media fell the most, from <span data-draw="sg-ad24" data-source="sg_graduates" data-field="ftp24" data-where="cluster=Arts%2C%20design%20%26%20media">—</span>% to <span data-draw="sg-ad25" data-source="sg_graduates" data-field="ftp25" data-where="cluster=Arts%2C%20design%20%26%20media">—</span>%. The survey does not say why, so this should not be read as an effect of AI.</p></li>
       </ol>
+      </details>
     </div>
   </section>
 
