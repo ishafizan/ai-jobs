@@ -15,6 +15,7 @@ AJ.occTip = (r) => [L('b', r.occupation),
   L('span', 'Microsoft: ' + d3.format('.2f')(r.ms_score) + ' (' + r.soc_title + ')'),
   L('span', 'Employers 2025–30: ' + (r.wef || 'not on the top-15 lists')),
   L('span', 'Poster 1 "risk": ' + (r.poster1 == null ? 'not listed' : r.poster1)),
+  L('span', 'US median pay: ' + (AJ.has(r.us_median_pay) ? '$' + d3.format(',')(+r.us_median_pay) : 'no data')),
   L('span', 'AI readiness: ' + AJ.iiText(r))];
 AJ.iiRows = () => {
   const d = dash.data('world_occ');
@@ -88,10 +89,11 @@ dash.draw('worldviz', (el) => {
   if (d.status !== 'ok') { AJ.fail(el, d, 'the occupation data'); return; }
   const rows = AJ.worldRows();
   const v = AJ.state.view;
-  el.setAttribute('aria-label', { bars: 'Occupations ranked by exposure score', scatter: 'Exposure score against Microsoft AI applicability', sankey: 'Flow from occupation group to exposure level to employer outlook', donut: 'Share of occupations at each exposure level' }[v]);
+  el.setAttribute('aria-label', { bars: 'Occupations ranked by exposure score', scatter: 'Exposure score against Microsoft AI applicability', sankey: 'Flow from occupation group to exposure level to employer outlook', donut: 'Share of occupations at each exposure level', pay: 'Exposure score against US median pay' }[v]);
   if (v === 'scatter') return AJ.scatter(el, rows);
   if (v === 'sankey') return AJ.worldSankey(el, rows);
   if (v === 'donut') return AJ.donut(el, rows);
+  if (v === 'pay') return AJ.payScatter(el, rows);
   return AJ.bars(el, rows);
 });
 
@@ -168,6 +170,64 @@ AJ.scatter = (el, rows) => {
   });
 };
 
+dash.calc('pay_sum', {
+  title: 'US pay against exposure',
+  description: 'Rank correlation between exposure score and US median pay for the listed occupations, and how many High-level jobs pay more than the median for all US jobs.',
+  inputs: ['world_occ', 'us_pay_ref'],
+  fn: (occ, ref) => {
+    const p = occ.filter((r) => AJ.has(r.us_median_pay)), all = +ref[0].us_median_all, high = p.filter((r) => r.band === 'High');
+    const rho = AJ.corr(AJ.rank(p.map((r) => +r.ilo_score)), AJ.rank(p.map((r) => +r.us_median_pay)));
+    return [{ n: p.length, rho: Math.round(rho * 100) / 100, high_n: high.length, high_above: high.filter((r) => +r.us_median_pay > all).length, us_median: all, mid_exp: d3.median(p, (r) => +r.ilo_score) }];
+  }
+});
+['n', 'rho', 'high_n', 'high_above'].forEach((f) => AJ.val('pay-' + f, 'pay_sum', f));
+
+AJ.payScatter = (el, all) => {
+  const s = dash.data('pay_sum');
+  if (s.status !== 'ok') { AJ.fail(el, s, 'the pay data'); return; }
+  el.replaceChildren();
+  const rows = all.filter((r) => AJ.has(r.us_median_pay)), ref = s.data[0];
+  const W = Math.max(320, el.clientWidth), narrow = W < 560, H = narrow ? 460 : Math.min(620, Math.max(420, W * 0.6));
+  const m = { l: 50, r: 14, t: 22, b: 40 };
+  const svg = d3.select(el).append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('height', H);
+  const x = d3.scaleLinear().domain([0.05, 0.75]).range([m.l, W - m.r]), y = d3.scaleLog().domain([30000, 270000]).range([H - m.b, m.t]);
+  const yt = [30000, 40000, 60000, 90000, 130000, 200000];
+  svg.append('g').attr('class', 'grid').selectAll('line').data(yt).join('line').attr('x1', m.l).attr('x2', W - m.r).attr('y1', y).attr('y2', y);
+  svg.append('g').attr('class', 'axis').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).ticks(narrow ? 4 : 7).tickFormat(d3.format('.1f')));
+  svg.append('g').attr('class', 'axis').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).tickValues(yt).tickFormat((v) => '$' + v / 1000 + 'k'));
+  svg.append('text').attr('class', 'muted').attr('x', W - m.r).attr('y', H - 6).attr('text-anchor', 'end').text('Exposure: what AI tools could do');
+  svg.append('text').attr('class', 'muted').attr('x', m.l + 6).attr('y', 12).text('US median pay per year');
+  const ym = y(ref.us_median), xm = x(ref.mid_exp);
+  svg.append('line').attr('x1', m.l).attr('x2', W - m.r).attr('y1', ym).attr('y2', ym).style('stroke', 'var(--color-fg-muted)').style('stroke-dasharray', '4 3');
+  svg.append('line').attr('x1', xm).attr('x2', xm).attr('y1', m.t).attr('y2', H - m.b).style('stroke', 'var(--color-fg-muted)').style('stroke-dasharray', '4 3');
+  const placed = [], lg = svg.append('g');
+  const box = (x0, x1, y0, yb) => placed.push({ x0, x1, y0, yb });
+  const ml = lg.append('text').attr('class', 'muted halo').style('font-size', '11px').attr('x', m.l + 6).attr('y', ym - 5).text('US median, all jobs: $' + d3.format(',')(ref.us_median));
+  box(m.l + 6, m.l + 6 + ml.node().getComputedTextLength(), ym - 16, ym - 4);
+  const tip = AJ.tip(el), sel = AJ.state.wsel, R = 5.5;
+  rows.forEach((r) => box(x(+r.ilo_score) - R, x(+r.ilo_score) + R, y(+r.us_median_pay) - R, y(+r.us_median_pay) + R));
+  svg.insert('g', () => lg.node()).selectAll('circle').data(rows).join('circle').attr('class', 'clickable').attr('cx', (r) => x(+r.ilo_score)).attr('cy', (r) => y(+r.us_median_pay))
+    .attr('r', (r) => sel && AJ.match(r, sel) ? R + 3 : R).style('fill', (r) => AJ.bandColor(r.band))
+    .style('stroke', (r) => sel && AJ.match(r, sel) ? 'var(--color-fg)' : r.wef ? AJ.wefColor(r.wef) : 'var(--color-bg)').style('stroke-width', (r) => (sel && AJ.match(r, sel)) || r.wef ? 2.5 : 1)
+    .style('opacity', (r) => !sel || AJ.match(r, sel) ? 1 : 0.35)
+    .on('mousemove', (ev, r) => AJ.tipShow(el, tip, ev, AJ.occTip(r))).on('mouseleave', () => { tip.hidden = true; }).on('click', (ev, r) => AJ.selWorld({ occupation: r.occupation }));
+  // name jobs from the outside of the cloud inwards, skipping any name that would touch a dot or another name
+  const far = (r) => Math.hypot((x(+r.ilo_score) - xm) / W, (y(+r.us_median_pay) - ym) / H);
+  let left = narrow ? 14 : 40;
+  rows.slice().sort((a, b) => far(b) - far(a)).forEach((r) => {
+    if (left <= 0) return;
+    const cx = x(+r.ilo_score), cy = y(+r.us_median_pay), t = lg.append('text').attr('class', 'halo').style('font-size', '11px').style('pointer-events', 'none').text(r.occupation);
+    const w = t.node().getComputedTextLength(), o = R + 3;
+    for (const [dx, dy, an] of [[o, 4, 'start'], [-o, 4, 'end'], [0, -o, 'middle'], [0, o + 9, 'middle']]) {
+      const x0 = an === 'start' ? cx + dx : an === 'end' ? cx + dx - w : cx - w / 2, x1 = x0 + w, yb = cy + dy, y0 = yb - 10;
+      if (x0 < m.l || x1 > W - 2 || y0 < 14 || yb > H - m.b) continue;
+      if (placed.some((p) => !(x1 < p.x0 || x0 > p.x1 || yb < p.y0 || y0 > p.yb))) continue;
+      t.attr('x', cx + dx).attr('y', yb).attr('text-anchor', an); box(x0, x1, y0, yb); left--; return;
+    }
+    t.remove();
+  });
+};
+
 AJ.worldSankey = (el, rows) => {
   const groups = [...d3.rollup(rows, (v) => d3.mean(v, (r) => +r.ilo_score), (r) => r.group)].sort((a, b) => b[1] - a[1]).map((a) => a[0]);
   const occs = rows.slice().sort((a, b) => AJ.bands.indexOf(a.band) - AJ.bands.indexOf(b.band) || (+b.ilo_score) - (+a.ilo_score));
@@ -230,13 +290,14 @@ AJ.donut = (el, rows) => {
 dash.draw('wtable', (tb) => {
   const d = dash.data('world_occ');
   tb.replaceChildren();
-  if (d.status !== 'ok') { const td = tb.insertRow().insertCell(); td.colSpan = 9; td.textContent = d.status === 'error' ? 'Could not load the occupation data.' : '—'; return; }
+  if (d.status !== 'ok') { const td = tb.insertRow().insertCell(); td.colSpan = 10; td.textContent = d.status === 'error' ? 'Could not load the occupation data.' : '—'; return; }
   const all = d.data, tb10 = AJ.iiTop(all, 'ii_build'), ta10 = AJ.iiTop(all, 'ii_assure');
   AJ.worldRows().filter((r) => AJ.match(r, AJ.state.wsel)).forEach((r) => {
     const tr = tb.insertRow();
     const c = (v, cls) => { const td = tr.insertCell(); td.textContent = v; if (cls) td.className = cls; };
     c(String(r.rank), 'num'); c(r.occupation); c(r.group); c(d3.format('.2f')(r.ilo_score), 'num'); c(r.ilo_level); c(d3.format('.3f')(r.ms_score), 'num');
     c(r.wef === 'declining' ? '▼ declining' : r.wef === 'growing' ? '▲ growing' : '', r.wef === 'declining' ? 'down' : r.wef === 'growing' ? 'up' : '');
+    c(AJ.has(r.us_median_pay) ? d3.format(',')(+r.us_median_pay) : 'no data', 'num');
     c(AJ.has(r.ii_build) ? d3.format('.0f')(r.ii_build) : 'no data', 'num' + (tb10.has(r.occupation) ? ' top' : ''));
     c(AJ.has(r.ii_assure) ? d3.format('.0f')(r.ii_assure) : 'no data', 'num' + (ta10.has(r.occupation) ? ' top' : ''));
   });

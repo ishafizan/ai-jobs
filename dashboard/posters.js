@@ -55,4 +55,29 @@ dash.draw('p3range', (el) => {
       L('span', models.map((k) => k + ' ' + r[k]).join(', ')), L('span', 'Exposure score: ' + d3.format('.2f')(r.ilo_score) + ' (' + r.isco_title + ')')]))
     .on('mouseleave', () => { tip.hidden = true; });
 });
+
+['n', 'match', 'all_n', 'max', 'poster_over20_pct', 'all_over20_pct', 'lower_n', 'lower_above_median'].forEach((f) => AJ.val('p4-' + f, 'poster4_summary', f));
+dash.draw('p4hist', (el) => {
+  const d = dash.data('poster4_bins'), s = dash.data('poster4_summary');
+  if (d.status !== 'ok' || s.status !== 'ok') { AJ.fail(el, d.status !== 'ok' ? d : s, 'Poster 4\'s numbers'); return; }
+  el.replaceChildren();
+  const rows = d.data, W = Math.max(300, el.clientWidth), H = 260, m = { l: 34, r: 8, t: 34, b: 34 };
+  const svg = d3.select(el).append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('height', H);
+  const x = d3.scaleLinear().domain([0, 50]).range([m.l, W - m.r]), y = d3.scaleLinear().domain([0, d3.max(rows, (r) => +r.all_jobs)]).nice().range([H - m.b, m.t]);
+  svg.append('g').attr('class', 'grid').selectAll('line').data(y.ticks(4)).join('line').attr('x1', m.l).attr('x2', W - m.r).attr('y1', y).attr('y2', y);
+  svg.append('g').attr('class', 'axis').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).ticks(W < 420 ? 5 : 10));
+  svg.append('g').attr('class', 'axis').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(4));
+  const tip = AJ.tip(el);
+  svg.append('g').selectAll('rect').data(rows).join('rect').attr('x', (r) => x(+r.from) + 1).attr('width', x(5) - x(0) - 2).attr('y', (r) => y(+r.all_jobs)).attr('height', (r) => y(0) - y(+r.all_jobs))
+    .style('fill', 'var(--color-fg-muted)').style('opacity', 0.45);
+  svg.append('g').selectAll('text').data(rows).join('text').attr('x', (r) => x(+r.from + 2.5)).attr('y', (r) => y(+r.all_jobs) - 5).attr('text-anchor', 'middle').style('font-size', W < 420 ? '10px' : '12px').text((r) => r.all_jobs + ' (' + r.poster_jobs + ')');
+  const med = +s.data[0].median;
+  svg.append('line').attr('x1', x(20)).attr('x2', x(20)).attr('y1', 16).attr('y2', H - m.b).style('stroke', 'var(--cds-chart-status-critical)').style('stroke-width', 2);
+  svg.append('text').attr('x', x(20) + 5).attr('y', 14).text('Poster\'s line: 20');
+  svg.append('line').attr('x1', x(med)).attr('x2', x(med)).attr('y1', 16).attr('y2', H - m.b).style('stroke', 'var(--color-fg)').style('stroke-dasharray', '4 3');
+  svg.append('text').attr('x', x(med) - 5).attr('y', 14).attr('text-anchor', 'end').text('Middle job: ' + med);
+  svg.append('text').attr('class', 'muted').attr('x', W - m.r).attr('y', H - 3).attr('text-anchor', 'end').text('AI applicability score');
+  svg.append('g').selectAll('rect').data(rows).join('rect').attr('x', (r) => x(+r.from)).attr('width', x(5) - x(0)).attr('y', m.t).attr('height', H - m.t - m.b).style('fill', 'transparent')
+    .on('mousemove', (ev, r) => AJ.tipShow(el, tip, ev, [L('b', 'Score ' + r.from + ' to ' + r.to), L('span', r.all_jobs + ' jobs in the source, ' + r.poster_jobs + ' on the poster'), ...(r.poster_names ? [L('span', r.poster_names)] : [])])).on('mouseleave', () => { tip.hidden = true; });
+});
 })();

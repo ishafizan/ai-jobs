@@ -138,6 +138,7 @@
           <button data-view="scatter" aria-pressed="false">Scatterplot</button>
           <button data-view="sankey" aria-pressed="false">Sankey</button>
           <button data-view="donut" aria-pressed="false">Pie</button>
+          <button data-view="pay" aria-pressed="false">Pay</button>
         </div>
         <label class="ctl pick"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 3h12l-4.6 5.4V13l-2.8 1.5V8.4z"/></svg><span>Select group</span>
           <select class="dash-select" id="f-group" aria-label="Select group">
@@ -148,6 +149,7 @@
       <p class="note" data-view-note="bars">Exposure score: the share of a job's tasks that AI tools that read, write and summarise could already do, from 0 (none) to 1 (all). ▲ and ▼ mark jobs that employers expect to grow or shrink by 2030. ◆ and ◇ mark the 10 jobs closest to AI engineering and to AI compliance work on the AI readiness index (II). Sources are listed in the Data sources tab.</p>
       <p class="note" data-view-note="scatter" hidden>Across: the task-based exposure score (what AI tools could do). Up: Microsoft's score from 200,000 Bing Copilot chats (what US workers already use it for). Jobs low on the chart are exposed on paper but not yet used much. Red rings are jobs employers expect to shrink, green rings jobs they expect to grow. Dot size is the job's higher AI readiness (II) score, so large dots are closest to AI work; dashed dots have no skill data. The 10 most exposed jobs are labelled; click any dot to show it in the table below.</p>
       <p class="note" data-view-note="sankey" hidden>Read left to right: each group splits into the exposure levels of its jobs, then into the jobs themselves, most exposed at the top. Band width is the number of jobs. Jobs in green with ◆ or ◇ are the top 10 for AI engineering or AI compliance on the AI readiness index. Click a group, level, job or band to show those rows in the table below.</p>
+      <p class="note" data-view-note="pay" hidden>Pay says little about exposure: highly exposed jobs are found at most pay levels, though not among the very best paid. <span data-draw="pay-high_above" data-source="pay_sum" data-field="high_above" data-row="0">—</span> of the <span data-draw="pay-high_n" data-source="pay_sum" data-field="high_n" data-row="0">—</span> highly exposed jobs here pay more than the US median. Across: the exposure score. Up: median yearly pay in the United States, on a scale where each step up is a similar percentage rise. The lines mark the US median for all jobs and the middle exposure score in this list. Green rings are jobs employers expect to grow, red rings jobs they expect to shrink. Click a dot to show the job in the table below.</p>
       <p class="note" data-view-note="donut" hidden>How the jobs in this list split across the exposure levels. This counts jobs, not workers; the Countries tab counts workers. Click a slice to show those jobs in the table below.</p>
       <ul class="legend" id="band-legend">
         <li><span class="sw" data-band="High"></span>High (levels 3–4)</li>
@@ -165,6 +167,7 @@
         <p class="note" data-view-note="bars">Each bar is one job. Its length is the exposure score: the share of the job's tasks that today's AI tools could do, from 0 (none) to 1 (all). Colour gives the exposure level, from High (strong red) to Not exposed (grey). A green ▲ or red ▼ before the bar means the job is on a 2025 employer survey's lists of the 15 jobs employers expect to grow or shrink most by 2030; no mark means it is on neither list. A long bar with a ▲ is a job AI will change but employers still want more of. A ◆ or ◇ after the score means the job is among the 10 whose current skills are closest to AI engineering or to AI compliance and governance work (see the AI readiness tab). Click a bar to show that job in the table; Clear selection brings back every row.</p>
         <p class="note" data-view-note="scatter" hidden>Each dot is one job. Further right means AI could do more of its tasks. Higher up means people already use AI chatbots for more of its work (Microsoft, US). Dots in the lower right are exposed on paper but not yet using AI much: that gap is where adoption, and products, are still to come. Ring colour shows employers' outlook: green to grow, red to shrink. Dot size is the job's higher AI readiness score (II-Build or II-Assure): a large dot in the lower right is a job that is exposed, not yet using AI much, and already close to AI work. Click a dot to show it in the table.</p>
         <p class="note" data-view-note="sankey" hidden>Read from left to right. The left column is the job group, with its number of jobs in brackets. Each group splits by colour into the exposure levels, and each level then splits into the individual jobs on the right, with their exposure score in brackets, most exposed at the top. The wider a band, the more jobs flow through it. ◆ and ◇ before a job, in green, mark the 10 jobs closest to AI engineering (II-Build) and to AI compliance work (II-Assure). Click any group, level, job or band to show those rows in the table.</p>
+        <p class="note" data-view-note="pay" hidden>Each dot is one job. Top right: well paid and highly exposed, mostly technology, finance and analysis jobs. Bottom right: lower paid and highly exposed, mostly clerical and customer contact jobs. Top left: well paid and less exposed, mostly health care, engineering, skilled trades and management. Bottom left: lower paid and less exposed, mostly service and manual jobs. Across all <span data-draw="pay-n" data-source="pay_sum" data-field="n" data-row="0">—</span> jobs, the rank correlation between pay and exposure is <span data-draw="pay-rho" data-source="pay_sum" data-field="rho" data-row="0">—</span>, where 0 means no link and 1 a perfect one. Pay is a US figure for employees, before tax, and leaves out the self-employed; pay in other countries can rank jobs differently. It is shown beside exposure and is not part of the AI readiness index.</p>
         <p class="note" data-view-note="donut" hidden>Each slice is the share of the jobs in this list at one exposure level. It counts jobs, not workers, so a small job and a large one count the same. Click a slice to show its jobs in the table.</p>
       </details>
       <div class="tablebar"><p class="note">Table shows: <b data-draw="wsel">—</b>. II scores in <span class="top">green</span> are the 10 highest on that track.</p><button class="btn clear" data-clear="world" disabled><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13zm2.9 8.3-1.1 1.1L8 9.1l-1.8 1.8-1.1-1.1L6.9 8 5.1 6.2l1.1-1.1L8 6.9l1.8-1.8 1.1 1.1L9.1 8z"/></svg>Clear selection</button></div>
@@ -180,6 +183,7 @@
               <th data-field="ilo_level">Exposure level</th>
               <th class="num" data-field="ms_score">Microsoft score</th>
               <th data-field="wef">Employer outlook to 2030</th>
+              <th class="num" data-field="us_median_pay">US median pay ($)</th>
               <th class="num" data-field="ii_build">II-Build</th>
               <th class="num" data-field="ii_assure">II-Assure</th>
             </tr></thead>
@@ -360,7 +364,7 @@
 
   <!-- ============ POSTERS ============ -->
   <section id="posters" role="tabpanel" hidden>
-    <p class="lede" data-read lang="en">All three posters get the order roughly right: clerical work at the top, hands-on trades at the bottom. Where they go wrong is in what their numbers claim to measure.</p>
+    <p class="lede" data-read lang="en">All four posters get the order roughly right: desk work with words and records near the top, hands-on trades at the bottom. Where they go wrong is in what their numbers claim to measure.</p>
 
     <article class="poster" id="poster1">
       <figure>
@@ -421,7 +425,7 @@
       </figure>
       <div class="two" style="grid-template-columns:1fr">
         <h2>"7 AIs guess the chance AI replaces most of your job in 5 years"</h2>
-        <p class="verdict">The most honest of the three, and the closest to the exposure ranking (rank correlation <span data-draw="p3-rho" data-source="poster3_check" data-field="rho" data-row="0">—</span>). But a percentage chance of replacement is a number nobody can measure, and the answer depends on which AI you ask.</p>
+        <p class="verdict">The most open about being a guess, and the closest to the exposure ranking (rank correlation <span data-draw="p3-rho" data-source="poster3_check" data-field="rho" data-row="0">—</span>). But a percentage chance of replacement is a number nobody can measure, and the answer depends on which AI you ask.</p>
         <div class="pros">
           <div class="ok"><h3>Holds up</h3><ul>
             <li>Says on its face: "Each AI's own guess, not a study".</li>
@@ -440,12 +444,40 @@
       </div>
     </article>
 
+    <article class="poster" id="poster4">
+      <figure>
+        <img src="/_blob/2596dd207e16ca74b775fbafd035ebe8" alt="Poster titled How replaceable is your job by AI in 2027, plotting 40 jobs by US median pay against an AI applicability score, split into four quarters">
+        <figcaption>Poster 4, by betterwavefinance, Facebook</figcaption>
+        <button class="enlarge" aria-expanded="false">Full size on/off</button>
+      </figure>
+      <div class="two" style="grid-template-columns:1fr">
+        <h2>"How replaceable is your job by AI in 2027?"</h2>
+        <p class="verdict">The best sourced of the four, under the wrong title. All <span data-draw="p4-match" data-source="poster4_summary" data-field="match" data-row="0">—</span> of its scores match Microsoft's published dataset, but that dataset measures how people use a chatbot. Nothing in it is about replacement, or about 2027.</p>
+        <div class="pros">
+          <div class="ok"><h3>Holds up</h3><ul>
+            <li>Names both sources, and every score can be checked against the public file.</li>
+            <li>Its footer says the scores do not predict job loss, and the post repeats it.</li>
+            <li>Adds pay, which shows that well-paid work is found on both sides of the chart.</li>
+          </ul></div>
+          <div class="bad"><h3>Falls down</h3><ul>
+            <li>The title says "replaceable", the footer says the opposite. Most readers see only the title.</li>
+            <li>The "lower pay" half starts below $90,000, but the US median wage is about $51,000 a year. On the poster's own source, <span data-draw="p4-lower_above_median" data-source="poster4_summary" data-field="lower_above_median" data-row="0">—</span> of the <span data-draw="p4-lower_n" data-source="poster4_summary" data-field="lower_n" data-row="0">—</span> "lower pay" jobs earn more than the median, among them police officers, plumbers and accountants.</li>
+            <li>The dividing line at 20 is not explained, and the jobs were not picked evenly: <span data-draw="p4-poster_over20_pct" data-source="poster4_summary" data-field="poster_over20_pct" data-row="0">—</span>% of them score 20 or more, against <span data-draw="p4-all_over20_pct" data-source="poster4_summary" data-field="all_over20_pct" data-row="0">—</span>% of all <span data-draw="p4-all_n" data-source="poster4_summary" data-field="all_n" data-row="0">—</span> jobs in the source.</li>
+            <li>"0–100" reads like a percentage of the job, but the highest score of any job is <span data-draw="p4-max" data-source="poster4_summary" data-field="max" data-row="0">—</span>.</li>
+          </ul></div>
+        </div>
+        <div class="chart" data-draw="p4hist" data-source="poster4_bins poster4_summary" role="img" aria-label="All 785 jobs by AI applicability score, with the number of jobs the poster picked in each band" style="min-height:240px"></div>
+        <p class="note">Bars: all jobs in the source, by score. The number in brackets is how many of the poster's 40 jobs fall in that band; hover to see them. Solid line: the poster's cut-off. Dashed line: the middle job.</p>
+      </div>
+    </article>
+
     <div class="sources" id="poster-sources">
       <h3>Where these were shared</h3>
-      <p>Links as received; each link has not been matched to its poster.</p>
+      <p>Links as received. The last link is Poster 4; the first three have not been matched to their posters.</p>
       <p><a href="https://www.facebook.com/permalink.php?story_fbid=pfbid02BPXkD2zixAGVFVBSArhMmLtwuG9Mt6HgQghvSKhWqio56NKwuiVcf2YZ9PeR1msel&amp;id=1126245381" target="_blank" rel="noopener">facebook.com/permalink.php?story_fbid=pfbid02BPXkD2…&amp;id=1126245381</a><br>
       <a href="https://www.facebook.com/photo/?fbid=122130612747211504&amp;set=gm.1223771150163548&amp;idorvanity=944563854750947" target="_blank" rel="noopener">facebook.com/photo/?fbid=122130612747211504</a><br>
-      <a href="https://www.facebook.com/photo/?fbid=10164231449181859&amp;set=gm.1512914630218367&amp;idorvanity=793280128848491" target="_blank" rel="noopener">facebook.com/photo/?fbid=10164231449181859</a></p>
+      <a href="https://www.facebook.com/photo/?fbid=10164231449181859&amp;set=gm.1512914630218367&amp;idorvanity=793280128848491" target="_blank" rel="noopener">facebook.com/photo/?fbid=10164231449181859</a><br>
+      <a href="https://www.facebook.com/permalink.php?story_fbid=pfbid02TmmVzSwkhPZiJdDNGhTgQoKNF2CSaZ3JDBVmpCN65ziHpwzv6JZBZZso8Lxxh3pWl&amp;id=61586569418910" target="_blank" rel="noopener">facebook.com/permalink.php?story_fbid=pfbid02TmmVzSw…&amp;id=61586569418910</a></p>
     </div>
   </section>
 
@@ -594,7 +626,7 @@
       <li><h3>For students choosing what to study, the index points to subjects, not job titles.</h3>
         <p class="note">Most of II-Build's weight sits on mathematics, computing knowledge, data work and programming; most of II-Assure's sits on law and regulation, checking work against standards, and clear writing. Courses that build those foundations, such as mathematics, statistics, computer science and engineering, or law and accounting, lead to the jobs that score highest on either track, and those jobs combine more than one of them. The index measures today's jobs, so it shows which foundations transfer, not which job will be in demand in ten years.</p></li>
       <li><h3>Trust the posters' order, not their numbers.</h3>
-        <p class="note">All three put clerical work at the top and trades at the bottom, as the research does. But their percentages are invented, mislabelled or guessed by chatbots, and none of them measures job losses.</p></li>
+        <p class="note">All four put desk work near the top and trades at the bottom, as the research does. But their numbers are invented, mislabelled or guessed by chatbots, and none of them measures job losses.</p></li>
       </ol>
     </div>
     <div class="callout"><svg class="ico bulb" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1a4.5 4.5 0 0 0-2.6 8.2c.4.3.6.7.6 1.2V11h4v-.6c0-.5.2-.9.6-1.2A4.5 4.5 0 0 0 8 1zM6 12.5h4V13a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1z"/></svg><p class="note"><b>Takeaways for your country.</b> Pick any of the <span data-draw="c-n3" data-source="world_cmp" data-field="n" data-row="0">—</span> countries on the Countries tab to see its own top five: how exposed its workers are against the world, how many people that means, which jobs carry the exposure, and how it compares with its neighbours.</p></div>
@@ -623,7 +655,7 @@
     <div class="block" id="method-intro" data-read lang="en">
       <h2>How this analysis works</h2>
       <p class="note">The unit of analysis is the occupation. Exposure is measured at the level of tasks: the ILO index scores each task in the international occupation classification (ISCO-08) for how much of it current AI tools that write, read and summarise could perform, then summarises an occupation by the mean and spread of its task scores. That makes exposure a measure of technical potential, not of adoption or of job loss. It is set beside two other kinds of evidence: observed use (Microsoft's analysis of real chatbot conversations, matched to US occupations) and expected employment change (the World Economic Forum's employer survey to 2030). Where the three agree, the signal is strong; where they disagree, the reason is usually what each one measures.</p>
-      <p class="note">For Malaysia, the national study was used (TalentCorp's sector reports, which combine AI, digital tools and the green transition), alongside an independent workforce estimate: because Malaysia's occupation codes follow ISCO-08, the ILO's exposure levels were applied to DOSM and ILO employment counts by major occupation group. Employment is published only for the 9 major groups, so the estimate assumes workers are spread evenly across the occupations within a group; it should be read as an order of magnitude, not a count. Matching between classifications (ISCO, the US SOC codes, WEF's job titles, TalentCorp's role names and the posters' labels) was done by hand and is listed in full in the data folder. The three posters are treated as claims to test, not as sources.</p>
+      <p class="note">For Malaysia, the national study was used (TalentCorp's sector reports, which combine AI, digital tools and the green transition), alongside an independent workforce estimate: because Malaysia's occupation codes follow ISCO-08, the ILO's exposure levels were applied to DOSM and ILO employment counts by major occupation group. Employment is published only for the 9 major groups, so the estimate assumes workers are spread evenly across the occupations within a group; it should be read as an order of magnitude, not a count. Matching between classifications (ISCO, the US SOC codes, WEF's job titles, TalentCorp's role names and the posters' labels) was done by hand and is listed in full in the data folder. The four posters are treated as claims to test, not as sources.</p>
     </div>
     <div class="block" id="method-code">
       <h2>Code and data</h2>
@@ -634,6 +666,8 @@
         <p class="note">Gmyrek et al., ILO Working Paper 140, May 2025. Every task of 427 occupations (ISCO-08) scored from 0 to 1 for how much of it current AI tools could do, using worker surveys, expert review and two AI models. Occupations are grouped by mean and spread of task scores into gradients 4 (highest) to 1, minimal, and not exposed; gradients 3–4 are shown here as High and 1–2 as Moderate. It measures technical potential; the ILO expects most exposed jobs to change rather than vanish. Data: github.com/pgmyrek/2025_GenAI_scores_ISCO08 (CC BY 4.0).</p></details>
       <details><summary>Microsoft "Working with AI" (US)</summary>
         <p class="note">Tomlinson et al. 2025: about 200,000 Bing Copilot conversations matched to the work activities of 785 US occupations. Measures how much of a job's work people already do with a chatbot. It misses AI used through other tools and anything physical. Data: github.com/microsoft/working-with-ai.</p></details>
+      <details><summary>US pay by occupation (World tab, Pay view)</summary>
+        <p class="note">Bureau of Labor Statistics, Occupational Employment and Wage Statistics, May 2025: median annual wage for the US occupation matched to each job. Employees only, before tax; the self-employed are left out. For jobs paid by the hour, the yearly figure assumes full-time work all year. Loan officers and clerks combine two occupations, so their figure is an employment-weighted average of two medians. Source: bls.gov/oes.</p></details>
       <details><summary>WEF Future of Jobs Report 2025 (employer outlook on every tab)</summary>
         <p class="note">Survey of over 1,000 employers on expected growth and decline 2025–2030. An occupation is marked declining or growing only if its WEF category is in Figure 2.2 (15 fastest) or Figure 2.4 (15 largest). Some matches are approximate: insurance clerks use "Claims Adjusters", care assistants "Personal Care Aides", carpenters "Building Framers, Finishers".</p></details>
       <details><summary>TalentCorp Impact Study, Phase 1 (Malaysia)</summary>
@@ -654,6 +688,8 @@
         <p class="note">The 76 world occupations and the 84 TalentCorp roles were sorted into 15 job families, and each TalentCorp role was matched to its closest ILO occupation. Both are an independent classification.</p></details>
       <details><summary>Ministry of Higher Education graduate tracer study (students and parents tab)</summary>
         <p class="note">Statistik Pendidikan Tinggi 2024, chapter 7, table 7.4: Malaysian graduates by field of study and employment status, from the Graduate Tracer Study 2024 (231,841 graduates). Fields of study follow ISCED-F 2013. Graduate jobs in this dashboard were matched to fields by hand. Source: mohe.gov.my, statistics downloads.</p></details>
+      <details><summary>Poster 4's numbers</summary>
+        <p class="note">Scores typed from the image and compared with the "Working with AI" data at one decimal place. Pay was checked against the Bureau of Labor Statistics file for May 2025: every job sits on the correct side of the poster's $90,000 line. The US median for all jobs is $50,980.</p></details>
       <details><summary>Poster 3's numbers</summary>
         <p class="note">Typed from the image: seven models' guesses for 25 jobs. Each job was matched to an ILO occupation (Robotics engineer to "Engineering professionals n.e.c.", Product manager to "Policy and planning managers", Enterprise sales to "Technical and medical sales professionals"; these are approximate).</p></details>
     </div>
