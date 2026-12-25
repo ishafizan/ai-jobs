@@ -13,7 +13,7 @@ An open, source-checked analysis of which occupations are most exposed to AI too
 | World | How exposed 76 common occupations are to AI tools that read, write and summarise (ILO 2025), set beside actual chatbot use (Microsoft) and employers' outlook to 2030 (WEF). |
 | AI readiness (II) | How close each job's current skills are to AI engineering (**II-Build**) and to AI compliance and governance (**II-Assure**), from O*NET 31.1. |
 | For students and parents | Fields of study (ISCED-F 2013), the graduate jobs they lead to, and, where a national tracer study exists, graduate employment by field. |
-| Countries | 175 countries on one map (ILO exposure levels applied to ILO modelled employment by occupation group, 2025), a searchable country picker, and five automatic takeaways per country. Malaysia adds national sources: TalentCorp, DOSM and the Ministry of Higher Education. Singapore adds the Ministry of Manpower's survey of firms using AI, the finance jobs map for generative AI, and the joint graduate survey. |
+| Countries | 175 countries on one map (ILO exposure levels applied to ILO modelled employment by occupation group, 2025), a searchable country picker, and five automatic takeaways per country. Malaysia adds national sources: TalentCorp, DOSM and the Ministry of Higher Education. Singapore adds the Ministry of Manpower's detailed occupation table and its survey of firms using AI, the finance jobs map for generative AI, and the joint graduate survey. |
 | Key takeaways | What the data supports, for the world and for Malaysia. |
 | The viral posters | Three widely shared "AI will take your job" posters checked against the data. |
 
@@ -51,6 +51,10 @@ Band width is the number of jobs, and the number after each job is its exposure 
 
 ![TalentCorp roles Sankey](docs/img/malaysia-sankey.png)
 
+**Singapore: residents by detailed occupation and exposure** (41 occupation groups, a finer method than the country comparison)
+
+![Singapore residents by occupation group and AI exposure](docs/img/singapore-workers.png)
+
 **Singapore: 134 finance roles, by expected change, function and exposure**
 
 ![Singapore finance roles Sankey](docs/img/singapore-finance-sankey.png)
@@ -79,13 +83,14 @@ Poster screenshots and the donation QR codes are not part of this repository, so
 ### Rebuild the data
 
 ```bash
-pip install pandas numpy
+pip install pandas numpy openpyxl
 python3 scripts/ii_compute.py        # II for the 76 occupations -> data/ii/ii_scores.csv
 python3 scripts/ii_sensitivity.py    # weight sensitivity -> data/ii/ii_sensitivity.json
 python3 scripts/merge_ii.py          # adds II to data/processed/world_occupations.*
 python3 scripts/role_ii.py           # II for TalentCorp's 84 roles
 python3 scripts/country_exposure.py  # 175 countries + world
 python3 scripts/sg_national.py       # Singapore: firm survey, finance roles, graduates
+python3 scripts/sg_workers.py        # Singapore: residents by detailed occupation
 npm install && node scripts/map_paths.mjs   # world map shapes, map positions, nearest neighbours
 ```
 
@@ -114,6 +119,7 @@ data/processed/     the tables the dashboard reads
 data/ii/            O*NET extracts, averages, parameters, II scores, sensitivity results, method
 data/raw/microsoft/ Microsoft "Working with AI" applicability scores (CC BY 4.0)
 data/raw/ilostat/   ILOSTAT modelled employment by occupation, 2025, all countries
+data/raw/mom/       not included: download mrsd_69_Emp_Res_DetailedOcc_Sex.xlsx from stats.mom.gov.sg to rerun sg_workers.py
 ```
 
 Recompute II:
@@ -139,6 +145,7 @@ The dashboard page runs on Claude's artifact runtime (its `dash` API supplies da
 | TalentCorp, *Impact Study of AI, Digital and Green Economy on the Malaysian Workforce*, Phase 1 | Sector figures and flagged roles | Figures quoted with citation; the report is TalentCorp's |
 | DOSM, salaries and wages by occupation 2025 (open.dosm.gov.my) and ILOSTAT modelled estimates | Malaysian employment by occupation group | Per each publisher's open-data terms |
 | Ministry of Higher Education, *Statistik Pendidikan Tinggi 2024*, chapter 7, table 7.4 | Graduate employment by field of study | Figures quoted with citation |
+| Ministry of Manpower, Singapore, Comprehensive Labour Force Survey, *Number of Employed Residents by Detailed Occupation and Sex* (stats.mom.gov.sg) | Singapore residents by occupation group, 2025 | Per the publisher's terms; cite MRSD, MOM |
 | Ministry of Manpower, Singapore, *Labour Market Report Third Quarter 2026* press release | Changes reported by firms using AI | Figures quoted with citation |
 | MAS and IBF, *Generative AI Jobs Transformation Map* for financial services (2025) | Finance job titles and impact groups | Titles quoted with citation; functions and occupation matches are this project's |
 | *Joint Autonomous Universities Graduate Employment Survey 2025*, Singapore | Graduate employment and pay by course cluster | Figures quoted with citation |

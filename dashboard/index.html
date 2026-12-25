@@ -45,7 +45,7 @@
 .aj .chart .axis text{fill:var(--cds-text-secondary);font-size:11px}
 .aj .chart .axis line,.aj .chart .axis path{stroke:var(--cds-chart-axis)}
 .aj .chart .grid line{stroke:var(--cds-chart-grid)}
-.aj .tip{position:absolute;pointer-events:none;background:var(--cds-surface-popover);border:1px solid var(--cds-border);box-shadow:var(--cds-shadow-popover);border-radius:var(--cds-radius);padding:var(--cds-pad-sm) var(--cds-pad-md);font-size:var(--cds-font-size-caption);max-width:280px;z-index:2}
+.aj .tip{position:absolute;pointer-events:none;background:var(--cds-surface-popover);border:1px solid var(--cds-border);box-shadow:var(--cds-shadow-popover);border-radius:var(--cds-radius);padding:var(--cds-pad-sm) var(--cds-pad-md);font-size:var(--cds-font-size-caption);max-width:min(360px,90%);z-index:2}
 .aj .tip b{display:block;margin-bottom:2px}
 .aj .tip span{display:block;color:var(--cds-text-secondary)}
 .aj .tablewrap{overflow-x:auto}
@@ -291,11 +291,39 @@
 
       <p class="lede" data-read lang="en">Among Singapore firms using AI, <b data-draw="sg-cut3" data-source="sg_firms" data-field="q3" data-where="measure=Reduced%20headcount">—</b>% said they had reduced headcount in the third quarter of 2026, up from <b data-draw="sg-cut1" data-source="sg_firms" data-field="q1" data-where="measure=Reduced%20headcount">—</b>% in the first. Redesigning jobs is still the more common response.</p>
 
+      <div class="block" id="sg-workers" data-embeddable>
+      <h2>Professionals, not clerks, carry the largest share of the high exposure</h2>
+      <p class="note">About <span data-draw="sgw-high_pct" data-source="sg_work" data-field="high_pct" data-row="0">—</span>% of employed residents, or <span data-draw="sgw-high_k" data-source="sg_work" data-field="high_k" data-row="0">—</span>,000 people, work in highly exposed occupations, and <span data-draw="sgw-any_pct" data-source="sg_work" data-field="any_pct" data-row="0">—</span>% have some exposure. The share is higher for women (<span data-draw="sgw-women_pct" data-source="sg_work" data-field="women_pct" data-row="0">—</span>%) than for men (<span data-draw="sgw-men_pct" data-source="sg_work" data-field="men_pct" data-row="0">—</span>%), mostly because more women do clerical work. Taken together, professionals make up <span data-draw="sgw-prof_pct" data-source="sg_work" data-field="prof_pct" data-row="0">—</span>% of residents in highly exposed work and clerical workers <span data-draw="sgw-cler_pct" data-source="sg_work" data-field="cler_pct" data-row="0">—</span>%. The chart shows the groups with the most highly exposed workers, in thousands.</p>
+      <div class="controls">
+        <div class="seg" role="group" aria-label="Residents">
+          <button data-sgsex="all" aria-pressed="true">All residents</button>
+          <button data-sgsex="women" aria-pressed="false">Women</button>
+          <button data-sgsex="men" aria-pressed="false">Men</button>
+        </div>
+      </div>
+      <ul class="legend">
+        <li><span class="sw" data-band="High"></span>High</li>
+        <li><span class="sw" data-band="Moderate"></span>Moderate</li>
+        <li><span class="sw" data-band="Minimal"></span>Minimal</li>
+        <li><span class="sw" data-band="Not exposed"></span>Not exposed</li>
+      </ul>
+      <div class="chart" data-draw="sgwork" data-source="sg_workers" role="img" aria-label="Employed residents of Singapore by occupation group and AI exposure level, 2025"></div>
+      <details class="howto"><summary>Why this is higher than the estimate at the top of the tab</summary><p class="note">Singapore publishes employment for 41 occupation groups, so exposure can be matched far more closely than with the 8 broad groups used for every country. Applying the 8-group method to the same residents gives <span data-draw="sgw-broad_pct" data-source="sg_work" data-field="broad_pct" data-row="0">—</span>%, so the finer detail accounts for the difference. Use the figure at the top to compare countries and this one to describe Singapore; do not compare this one with other countries. Both assume that workers are spread evenly across the occupations within a group. This table covers citizens and permanent residents only, and leaves out <span data-draw="sgw-x_k" data-source="sg_work" data-field="x_k" data-row="0">—</span>,000 workers whose occupation is not classified.</p></details>
+      <details><summary>All occupation groups</summary>
+        <div class="tablewrap">
+          <table data-source="sg_workers" data-row-key="code" id="sg-workers-table">
+            <thead><tr><th data-field="name">Occupation group</th><th class="num" data-field="all">Residents ('000)</th><th class="num" data-field="women">Women ('000)</th><th class="num" data-field="men">Men ('000)</th><th class="num" data-field="share_High">Share rated high</th><th class="num" data-field="share_Moderate">Share rated moderate</th></tr></thead>
+            <tbody data-draw="sgwtable"></tbody>
+          </table>
+        </div>
+      </details>
+      </div>
+
       <div class="block" id="sg-firms" data-embeddable>
       <h2>What firms report after adopting AI</h2>
       <p class="note">Share of firms using AI that reported each change, from the Ministry of Manpower's quarterly survey. Red rows are cuts. The share of all firms using AI rose from <span data-draw="sg-use1" data-source="sg_firms" data-field="q1" data-where="measure=Firms%20using%20AI">—</span>% to <span data-draw="sg-use3" data-source="sg_firms" data-field="q3" data-where="measure=Firms%20using%20AI">—</span>% over the same period, so the group answering also changed.</p>
       <div class="chart" data-draw="sgfirms" data-source="sg_firms" role="img" aria-label="Share of AI-using firms in Singapore reporting each workforce change, first and third quarter of 2026"></div>
-      <p class="note">This is what employers say they did, not what AI tools could do, so it cannot be compared with the exposure shares above. It counts firms, not workers: a firm that cut one job counts the same as one that cut a hundred. No comparable survey is included for other countries yet.</p>
+      <p class="note">This is what employers say they did, not what AI tools could do, so it cannot be compared with the exposure shares on this page. It counts firms, not workers: a firm that cut one job counts the same as one that cut a hundred. No comparable survey is included for other countries yet.</p>
       </div>
 
       <div class="block" id="sg-flow" data-embeddable>
@@ -320,13 +348,13 @@
       <div class="chart" data-draw="sggrads" data-source="sg_graduates" role="img" aria-label="Full-time permanent employment rate of Singapore university graduates by field, 2024 and 2025"></div>
       <p class="note">The survey does not say why rates fell, so the drop should not be read as an effect of AI. Part of it may come from timing: one of the six universities moved its survey from March to November in 2025. The measure also differs from Malaysia's tracer study, so the two countries' rates should not be compared.</p>
       </div>
-      <p class="note" id="sg-caveat">These sources answer three different questions: what firms say they did, how finance roles may change, and how recent graduates are doing. Only the estimate at the top of this tab covers the whole workforce.</p>
+      <p class="note" id="sg-caveat">These sources answer different questions: how exposed residents' work is, what firms say they did, how finance roles may change, and how recent graduates are doing. Only the estimate at the top of this tab includes foreign workers.</p>
     </div>
 
     <div class="block" id="c-takeaways">
       <h2 class="bulbh"><svg class="ico bulb" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1a4.5 4.5 0 0 0-2.6 8.2c.4.3.6.7.6 1.2V11h4v-.6c0-.5.2-.9.6-1.2A4.5 4.5 0 0 0 8 1zM6 12.5h4V13a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1z"/></svg><span data-draw="tkc-h" data-source="country_exp">—</span></h2>
       <ol class="takeaways" data-read lang="en" data-draw="tkc" data-source="country_exp isco_shares"></ol>
-      <p class="note">Generated from the same data for every country, so they read alike from one country to the next. They describe exposure to AI tools that read, write and summarise; they are not forecasts of job losses.</p>
+      <p class="note">Generated from the same data for every country, so they read alike from one country to the next. They describe exposure to AI tools that read, write and summarise; they are not forecasts of job losses.<span data-country="SGP" hidden> For Singapore, the detailed national table above gives a higher share and puts professionals ahead of clerical workers; the takeaways keep the broader method so that countries can be compared.</span></p>
     </div>
   </section>
 
@@ -614,6 +642,8 @@
         <p class="note">DOSM Salaries &amp; Wages by Occupation, 2025: Malaysian-citizen employees by the 9 major occupation groups. ILO modelled estimates (ILOSTAT EMP_2EMP_SEX_OCU_NB_A), 2025: all employed people, with skilled agricultural and elementary workers combined. For each group, the share of its ILO-scored occupations at each level is applied to that group's workers.</p></details>
       <details><summary>Country estimates and the world map (Countries tab)</summary>
         <p class="note">ILO modelled estimates (ILOSTAT EMP_2EMP_SEX_OCU_NB_A), 2025: employment by 8 major occupation groups for 175 countries and the world, with skilled agricultural and elementary workers combined. For each group, the share of its ILO-scored occupations at each exposure level is applied to that group's workers. Because only broad groups are available, this gives lower shares than the ILO's own global figure of about one in four workers exposed, which uses detailed occupations; compare countries on this page with each other and with the world line, not with figures from other methods. Map outlines: Natural Earth 1:110m via world-atlas (public domain data); small states placed by approximate coordinates.</p></details>
+      <details><summary>Singapore: employed residents by detailed occupation (Ministry of Manpower)</summary>
+        <p class="note">Comprehensive Labour Force Survey, June 2025: employed citizens and permanent residents aged 15 and over in 41 groups of the Singapore Standard Occupational Classification 2024, plus workers not elsewhere classified, who are left out of the shares. The classification follows ISCO-08, so each group takes the share of its ILO-scored occupations at each exposure level. Five groups hold different occupations from the ISCO group with the same number and were matched by hand: teaching professionals; business and administration associates, which in Singapore exclude secretaries and securities dealers; teaching associates; other associates; and clerical supervisors. Taking those codes at face value would give 20.5% instead of 19.4%. Source: stats.mom.gov.sg.</p></details>
       <details><summary>Singapore: AI adoption among firms (Ministry of Manpower)</summary>
         <p class="note">Quarterly survey on AI, figures for the first and third quarters of 2026, from the Labour Market Report Third Quarter 2026 press release (21 December 2026). The release does not state the sample size or which firms are covered. Source: mom.gov.sg.</p></details>
       <details><summary>Singapore: Generative AI Jobs Transformation Map, financial services</summary>

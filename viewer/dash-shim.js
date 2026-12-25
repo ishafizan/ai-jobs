@@ -6,7 +6,7 @@
     tc_roles: '../data/processed/talentcorp_roles.json', poster3: '../data/processed/poster3.json',
     study_fields: '../data/processed/study_fields.json', country_exp: '../data/processed/country_exposure.json',
     world_paths: '../data/processed/world_paths.json', isco_shares: '../data/processed/isco_shares.json',
-    sg_firms: '../data/processed/sg_firms.json', sg_fin_roles: '../data/processed/sg_fin_roles.json', sg_graduates: '../data/processed/sg_graduates.json'
+    sg_workers: '../data/processed/sg_workers.json', sg_firms: '../data/processed/sg_firms.json', sg_fin_roles: '../data/processed/sg_fin_roles.json', sg_graduates: '../data/processed/sg_graduates.json'
   };
   const src = {}, calcs = {}, draws = {}, onData = [];
   const run = (n) => document.querySelectorAll('[data-draw="' + n + '"]').forEach((el) => { try { draws[n](el); } catch (e) { console.error('draw', n, e); } });

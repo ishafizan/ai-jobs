@@ -18,6 +18,68 @@ dash.calc('sg_sum', {
 });
 ['n', 'more_n', 'more_high', 'new_n', 'new_high', 'more_mgr', 'new_mgr', 'more_nm', 'more_nm_high', 'new_nm', 'new_nm_high'].forEach((f) => AJ.val('sg-' + f, 'sg_sum', f));
 
+// ---------- residents by detailed occupation ----------
+dash.calc('sg_work', {
+  title: 'Singapore: residents in exposed work',
+  description: 'Employed residents in each occupation group times the share of its occupations at each exposure level, as a share of classified workers. broad_pct applies the shares of the 8 broad groups to the same residents.',
+  inputs: ['sg_workers', 'isco_shares'],
+  fn: (rows, broad) => {
+    const c = rows.filter((r) => r.code !== 'X'), x = rows.find((r) => r.code === 'X');
+    const sum = (f) => c.reduce((a, r) => a + f(r), 0), r1 = (n) => Math.round(n * 10) / 10;
+    const high = (k) => sum((r) => +r[k] * +r.share_High), pct = (k) => r1(high(k) / sum((r) => +r[k]) * 100);
+    const one = (r) => { const b = broad.find((s) => String(s.group).includes(String(r.code)[0])); return b ? +b.share_High : 0; };
+    const grp = (g) => Math.round(c.filter((r) => String(r.code)[0] === g).reduce((a, r) => a + +r.all * +r.share_High, 0) / high('all') * 100);
+    return [{ high_pct: pct('all'), women_pct: pct('women'), men_pct: pct('men'), high_k: Math.round(high('all') / 10) * 10,
+      any_pct: r1(sum((r) => +r.all * (+r.share_High + +r.share_Moderate)) / sum((r) => +r.all) * 100),
+      broad_pct: r1(sum((r) => +r.all * one(r)) / sum((r) => +r.all) * 100), x_k: x ? Math.round(+x.all) : null, prof_pct: grp('2'), cler_pct: grp('4') }];
+  }
+});
+['high_pct', 'women_pct', 'men_pct', 'high_k', 'any_pct', 'broad_pct', 'x_k', 'prof_pct', 'cler_pct'].forEach((f) => AJ.val('sgw-' + f, 'sg_work', f, ['high_pct', 'women_pct', 'men_pct', 'any_pct', 'broad_pct'].includes(f) ? d3.format('.1f') : undefined));
+AJ.state.sgsex = AJ.state.sgsex || 'all';
+document.querySelectorAll('.aj [data-sgsex]').forEach((b) => b.addEventListener('click', () => {
+  AJ.state.sgsex = b.dataset.sgsex;
+  document.querySelectorAll('.aj [data-sgsex]').forEach((x) => x.setAttribute('aria-pressed', x === b ? 'true' : 'false'));
+  dash.draw('sgwork');
+}));
+dash.draw('sgwork', (el) => {
+  const d = dash.data('sg_workers');
+  if (d.status !== 'ok') { AJ.fail(el, d, 'the occupation table'); return; }
+  el.replaceChildren();
+  const k = AJ.state.sgsex, who = { all: 'residents', women: 'women', men: 'men' }[k];
+  const rows = d.data.filter((r) => r.code !== 'X').map((r) => ({ name: r.name, total: +r[k], vals: AJ.bands.map((b) => +r[k] * +r['share_' + b]) }))
+    .sort((a, b) => b.vals[0] - a.vals[0]).slice(0, 10);
+  const W = Math.max(320, el.clientWidth), rowH = 30, top = 22;
+  const svg = d3.select(el).append('svg');
+  const lw = Math.min(AJ.measure(svg, rows.map((r) => r.name)), W * 0.42), left = lw + 10, right = 74, H = top + rows.length * rowH;
+  svg.attr('viewBox', `0 0 ${W} ${H}`).attr('height', H);
+  const x = d3.scaleLinear().domain([0, d3.max(d.data.filter((r) => r.code !== 'X' && +r.share_High > 0), (r) => +r.all)]).nice().range([left, W - right]);
+  const ticks = x.ticks(W < 560 ? 3 : 6);
+  svg.append('g').attr('class', 'grid').selectAll('line').data(ticks).join('line').attr('x1', x).attr('x2', x).attr('y1', top - 4).attr('y2', H);
+  svg.append('g').attr('class', 'axis').selectAll('text').data(ticks).join('text').attr('x', x).attr('y', 12).attr('text-anchor', 'middle').text((v) => v + 'k');
+  const lab = svg.append('g').selectAll('text').data(rows).join('text').attr('x', lw).attr('y', (r, i) => top + i * rowH + 19).attr('text-anchor', 'end').text((r) => r.name);
+  AJ.fit(lab, lw);
+  const tip = AJ.tip(el), f = d3.format(',.0f');
+  rows.forEach((r, i) => {
+    let acc = 0;
+    r.vals.forEach((v, j) => {
+      if (v > 0) svg.append('rect').attr('x', x(acc)).attr('y', top + i * rowH + 5).attr('height', rowH - 10).attr('width', Math.max(0, x(acc + v) - x(acc)))
+        .style('fill', AJ.bandColor(AJ.bands[j])).style('stroke', 'var(--color-bg)').style('stroke-width', 1)
+        .on('mousemove', (ev) => AJ.tipShow(el, tip, ev, [L('b', r.name), L('span', AJ.bands[j] + ': about ' + f(v) + ',000 ' + who), L('span', 'Whole group: ' + f(r.total) + ',000')])).on('mouseleave', () => { tip.hidden = true; });
+      acc += v;
+    });
+    svg.append('text').attr('class', 'muted').attr('x', x(acc) + 4).attr('y', top + i * rowH + 19).text(f(r.vals[0]) + 'k high');
+  });
+});
+dash.draw('sgwtable', (tb) => {
+  tb.replaceChildren();
+  const pct = (v) => v === null || v === undefined ? '–' : d3.format('.0%')(+v);
+  (dash.data('sg_workers').data || []).slice().sort((a, b) => (+b.all * +b.share_High) - (+a.all * +a.share_High) || b.all - a.all).forEach((r) => {
+    const tr = document.createElement('tr'); tr.appendChild(L('td', r.name));
+    [d3.format(',.1f')(r.all), d3.format(',.1f')(r.women), d3.format(',.1f')(r.men), pct(r.share_High), pct(r.share_Moderate)].forEach((v) => { const td = L('td', v); td.className = 'num'; tr.appendChild(td); });
+    tb.appendChild(tr);
+  });
+});
+
 const firm = (name, measure, field) => dash.draw(name, (el) => {
   const d = dash.data('sg_firms'); const r = d.status === 'ok' ? d.data.find((x) => x.measure === measure) : null;
   el.textContent = r ? d3.format('.1f')(r[field]) : '—';
@@ -100,7 +162,7 @@ dash.draw('sgflow', (el) => {
     selLink: (l) => rows.some((r) => hit(r) && r[key[l.c]] === l.s && r[key[l.c + 1]] === l.t),
     onNode: (ci, n) => AJ.selSg({ [key[ci]]: n }), onLink: (l) => AJ.selSg({ [key[l.c]]: l.s, [key[l.c + 1]]: l.t })
   }, (l) => { const rs = rows.filter((r) => r[key[l.c]] === l.s && r[key[l.c + 1]] === l.t);
-    return [L('b', l.s + ' to ' + l.t), L('span', l.v + (l.v === 1 ? ' role' : ' roles')), L('span', rs.map((r) => r.role).slice(0, 6).join('; ') + (rs.length > 6 ? '…' : ''))]; });
+    return [L('b', l.s + ' to ' + l.t), L('span', l.v + (l.v === 1 ? ' role' : ' roles')), L('span', rs.map((r) => r.role).join('; '))]; });
 });
 dash.draw('sgsel', (el) => {
   const n = sgRows().filter((r) => AJ.match(r, AJ.state.gsel)).length;

@@ -192,7 +192,7 @@ AJ.worldSankey = (el, rows) => {
     onNode: (ci, n) => AJ.selWorld(ci === 0 ? { group: n } : ci === 1 ? { band: n } : { occupation: n }),
     onLink: (l) => AJ.selWorld(l.c === 0 ? { group: l.s, band: l.t } : { occupation: l.t })
   }, (l) => [AJ.line('b', l.s + ' to ' + l.t), AJ.line('span', l.c === 0 ? l.v + (l.v === 1 ? ' job' : ' jobs') : 'Exposure score ' + d3.format('.2f')(byOcc.get(l.t).ilo_score)),
-    AJ.line('span', l.c === 0 ? rows.filter((r) => r.group === l.s && r.band === l.t).map((r) => r.occupation).slice(0, 8).join(', ') : byOcc.get(l.t).group)]);
+    AJ.line('span', l.c === 0 ? rows.filter((r) => r.group === l.s && r.band === l.t).map((r) => r.occupation).join(', ') : byOcc.get(l.t).group)]);
 };
 
 AJ.donut = (el, rows) => {
@@ -397,7 +397,7 @@ dash.draw('tcflow', (el) => {
   }, (l) => { const rs = rows.filter((r) => l.c === 0 ? (r.sector === l.s && r.family === l.t) : (r.family === l.s && r[third] === l.t)); const a = avg(rs);
     return [L('b', l.s + ' to ' + l.t), L('span', l.v + (l.v === 1 ? ' role' : ' roles')),
       L('span', a ? 'Average AI readiness: II-Build ' + d3.format('.0f')(a[0]) + ', II-Assure ' + d3.format('.0f')(a[1]) : 'AI readiness: no O*NET data'),
-      L('span', rs.map((r) => r.role).slice(0, 8).join('; '))]; });
+      L('span', rs.map((r) => r.role).join('; '))]; });
 });
 
 dash.draw('tcroles', (tb) => {
