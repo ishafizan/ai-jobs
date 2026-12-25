@@ -26,7 +26,7 @@
 .aj .btn.clear:disabled{opacity:.45;cursor:default}
 .aj .mk{font-size:11px;width:12px;text-align:center}
 .aj .howto p{margin-top:var(--cds-gap-xs)}
-.aj ol.takeaways{margin:0;padding-left:1.4em;display:flex;flex-direction:column;gap:var(--cds-gap-lg);max-width:70ch}
+.aj ol.takeaways{list-style:decimal;margin:0;padding-left:1.4em;display:flex;flex-direction:column;gap:var(--cds-gap-lg);max-width:70ch}
 .aj ol.takeaways li::marker{font-family:var(--font-anthropic-serif);color:var(--color-fg-muted)}
 .aj ol.takeaways h3{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-heading);margin-bottom:var(--cds-gap-xs)}
 .aj .seg{display:inline-flex;border:1px solid var(--color-border-line);border-radius:var(--cds-radius);overflow:hidden}
@@ -88,7 +88,8 @@
 /* II */
 .aj [hidden]{display:none!important}
 .aj .tab .bulb{vertical-align:-2px;margin-right:4px;fill:#e0a526}
-.aj h2 .bulb{width:18px;height:18px;vertical-align:-2px;margin-right:6px;fill:#e0a526}
+.aj h2.bulbh{display:flex;align-items:center;gap:8px}
+.aj h2 .bulb{flex:none;width:18px;height:18px;fill:#e0a526}
 .aj .csearch input{font:inherit;font-size:var(--cds-font-size-caption);padding:6px 10px;min-width:16rem;border:1px solid var(--color-border-line);border-radius:var(--cds-radius);background:var(--color-bg);color:var(--color-fg)}
 .aj .callout{display:flex;gap:var(--cds-gap-sm);align-items:flex-start;padding:var(--cds-pad-md) var(--cds-pad-lg);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);max-width:70ch}
 .aj .national{display:flex;flex-direction:column;gap:var(--cds-gap-xl)}
@@ -127,7 +128,7 @@
 
   <!-- ============ WORLD ============ -->
   <section id="world" role="tabpanel">
-    <p class="lede" data-read lang="en">The jobs most exposed to AI are the ones that move information between documents: data entry, bookkeeping, payroll and claims processing top the ILO's index. Exposed is not the same as disappearing: <b data-draw="w-grow" data-source="world_sum" data-field="top2_growing" data-row="0">—</b> of the <b data-draw="w-top" data-source="world_sum" data-field="top2" data-row="0">—</b> most exposed occupations here are on employers' lists of jobs expected to grow.</p>
+    <p class="lede" data-read lang="en">The jobs most exposed to AI are the ones that move information between documents: data entry, bookkeeping, payroll and claims processing top the exposure index. Exposed is not the same as disappearing: <b data-draw="w-grow" data-source="world_sum" data-field="top2_growing" data-row="0">—</b> of the <b data-draw="w-top" data-source="world_sum" data-field="top2" data-row="0">—</b> most exposed occupations here are on employers' lists of jobs expected to grow.</p>
 
     <div class="block" id="world-chart" data-embeddable>
       <h2>How much of each job AI tools could do</h2>
@@ -144,27 +145,27 @@
             <option>Clerical</option><option>Finance</option><option>Customer service &amp; sales</option><option>Language &amp; media</option><option>Legal &amp; business</option><option>Logistics</option><option>Tech</option><option>Education &amp; health</option><option>Engineering &amp; management</option><option>Food &amp; personal service</option><option>Trades &amp; manual</option>
           </select></label>
       </div>
-      <p class="note" data-view-note="bars">ILO 2025 exposure score: the share of a job's tasks that AI tools that read, write and summarise could already do, from 0 (none) to 1 (all). ▲ and ▼ mark jobs that employers expect to grow or shrink by 2030. ◆ and ◇ mark the 10 jobs closest to AI engineering and to AI compliance work on the AI readiness index (II).</p>
-      <p class="note" data-view-note="scatter" hidden>Across: the ILO's task-based score (what AI tools could do). Up: Microsoft's score from 200,000 Bing Copilot chats (what US workers already use it for). Jobs low on the chart are exposed on paper but not yet used much. Red rings are on WEF's declining lists, green rings on its growing lists. Dot size is the job's higher AI readiness (II) score, so large dots are closest to AI work; dashed dots have no skill data. The 10 most exposed jobs are labelled; click any dot to show it in the table below.</p>
+      <p class="note" data-view-note="bars">Exposure score: the share of a job's tasks that AI tools that read, write and summarise could already do, from 0 (none) to 1 (all). ▲ and ▼ mark jobs that employers expect to grow or shrink by 2030. ◆ and ◇ mark the 10 jobs closest to AI engineering and to AI compliance work on the AI readiness index (II). Sources are listed in the Data sources tab.</p>
+      <p class="note" data-view-note="scatter" hidden>Across: the task-based exposure score (what AI tools could do). Up: Microsoft's score from 200,000 Bing Copilot chats (what US workers already use it for). Jobs low on the chart are exposed on paper but not yet used much. Red rings are jobs employers expect to shrink, green rings jobs they expect to grow. Dot size is the job's higher AI readiness (II) score, so large dots are closest to AI work; dashed dots have no skill data. The 10 most exposed jobs are labelled; click any dot to show it in the table below.</p>
       <p class="note" data-view-note="sankey" hidden>Read left to right: each group splits into the exposure levels of its jobs, then into the jobs themselves, most exposed at the top. Band width is the number of jobs. Jobs in green with ◆ or ◇ are the top 10 for AI engineering or AI compliance on the AI readiness index. Click a group, level, job or band to show those rows in the table below.</p>
-      <p class="note" data-view-note="donut" hidden>How the jobs in this list split across the ILO's exposure levels. This counts jobs, not workers; the Countries tab counts workers. Click a slice to show those jobs in the table below.</p>
+      <p class="note" data-view-note="donut" hidden>How the jobs in this list split across the exposure levels. This counts jobs, not workers; the Countries tab counts workers. Click a slice to show those jobs in the table below.</p>
       <ul class="legend" id="band-legend">
-        <li><span class="sw" data-band="High"></span>High (ILO levels 3–4)</li>
+        <li><span class="sw" data-band="High"></span>High (levels 3–4)</li>
         <li><span class="sw" data-band="Moderate"></span>Moderate (levels 1–2)</li>
         <li><span class="sw" data-band="Minimal"></span>Minimal</li>
         <li><span class="sw" data-band="Not exposed"></span>Not exposed</li>
-        <li><span class="mk up">▲</span>Employers expect it to grow (WEF)</li>
-        <li><span class="mk down">▼</span>Employers expect it to shrink (WEF)</li>
+        <li><span class="mk up">▲</span>Employers expect it to grow</li>
+        <li><span class="mk down">▼</span>Employers expect it to shrink</li>
         <li><span class="mk">◆</span>Top 10 for AI engineering (II-Build)</li>
         <li><span class="mk">◇</span>Top 10 for AI compliance (II-Assure)</li>
       </ul>
       <div class="chart" data-draw="worldviz" data-source="world_occ" role="img" aria-label="Chart of occupations by AI exposure"></div>
       <details class="howto" id="world-howto">
         <summary>How to read this chart</summary>
-        <p class="note" data-view-note="bars">Each bar is one job. Its length is the ILO's exposure score: the share of the job's tasks that today's AI tools could do, from 0 (none) to 1 (all). Colour gives the ILO's exposure level, from High (strong red) to Not exposed (grey). A green ▲ or red ▼ before the bar means the job is on the World Economic Forum's 2025 lists of the 15 jobs employers expect to grow or shrink most by 2030; no mark means it is on neither list. A long bar with a ▲ is a job AI will change but employers still want more of. A ◆ or ◇ after the score means the job is among the 10 whose current skills are closest to AI engineering or to AI compliance and governance work (see the AI readiness tab). Click a bar to show that job in the table; Clear selection brings back every row.</p>
-        <p class="note" data-view-note="scatter" hidden>Each dot is one job. Further right means AI could do more of its tasks (ILO). Higher up means people already use AI chatbots for more of its work (Microsoft, US). Dots in the lower right are exposed on paper but not yet using AI much: that gap is where adoption, and products, are still to come. Ring colour shows the World Economic Forum's outlook: green to grow, red to shrink. Dot size is the job's higher AI readiness score (II-Build or II-Assure): a large dot in the lower right is a job that is exposed, not yet using AI much, and already close to AI work. Click a dot to show it in the table.</p>
-        <p class="note" data-view-note="sankey" hidden>Read from left to right. The left column is the job group, with its number of jobs in brackets. Each group splits by colour into the ILO exposure levels, and each level then splits into the individual jobs on the right, with their ILO score in brackets, most exposed at the top. The wider a band, the more jobs flow through it. ◆ and ◇ before a job, in green, mark the 10 jobs closest to AI engineering (II-Build) and to AI compliance work (II-Assure). Click any group, level, job or band to show those rows in the table.</p>
-        <p class="note" data-view-note="donut" hidden>Each slice is the share of the jobs in this list at one ILO exposure level. It counts jobs, not workers, so a small job and a large one count the same. Click a slice to show its jobs in the table.</p>
+        <p class="note" data-view-note="bars">Each bar is one job. Its length is the exposure score: the share of the job's tasks that today's AI tools could do, from 0 (none) to 1 (all). Colour gives the exposure level, from High (strong red) to Not exposed (grey). A green ▲ or red ▼ before the bar means the job is on a 2025 employer survey's lists of the 15 jobs employers expect to grow or shrink most by 2030; no mark means it is on neither list. A long bar with a ▲ is a job AI will change but employers still want more of. A ◆ or ◇ after the score means the job is among the 10 whose current skills are closest to AI engineering or to AI compliance and governance work (see the AI readiness tab). Click a bar to show that job in the table; Clear selection brings back every row.</p>
+        <p class="note" data-view-note="scatter" hidden>Each dot is one job. Further right means AI could do more of its tasks. Higher up means people already use AI chatbots for more of its work (Microsoft, US). Dots in the lower right are exposed on paper but not yet using AI much: that gap is where adoption, and products, are still to come. Ring colour shows employers' outlook: green to grow, red to shrink. Dot size is the job's higher AI readiness score (II-Build or II-Assure): a large dot in the lower right is a job that is exposed, not yet using AI much, and already close to AI work. Click a dot to show it in the table.</p>
+        <p class="note" data-view-note="sankey" hidden>Read from left to right. The left column is the job group, with its number of jobs in brackets. Each group splits by colour into the exposure levels, and each level then splits into the individual jobs on the right, with their exposure score in brackets, most exposed at the top. The wider a band, the more jobs flow through it. ◆ and ◇ before a job, in green, mark the 10 jobs closest to AI engineering (II-Build) and to AI compliance work (II-Assure). Click any group, level, job or band to show those rows in the table.</p>
+        <p class="note" data-view-note="donut" hidden>Each slice is the share of the jobs in this list at one exposure level. It counts jobs, not workers, so a small job and a large one count the same. Click a slice to show its jobs in the table.</p>
       </details>
       <div class="tablebar"><p class="note">Table shows: <b data-draw="wsel">—</b>. II scores in <span class="top">green</span> are the 10 highest on that track.</p><button class="btn clear" data-clear="world" disabled><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13zm2.9 8.3-1.1 1.1L8 9.1l-1.8 1.8-1.1-1.1L6.9 8 5.1 6.2l1.1-1.1L8 6.9l1.8-1.8 1.1 1.1L9.1 8z"/></svg>Clear selection</button></div>
       <details id="world-table-wrap">
@@ -175,10 +176,10 @@
               <th class="num" data-field="rank">#</th>
               <th data-field="occupation">Occupation</th>
               <th data-field="group">Group</th>
-              <th class="num" data-field="ilo_score">ILO score</th>
-              <th data-field="ilo_level">ILO level</th>
+              <th class="num" data-field="ilo_score">Exposure score</th>
+              <th data-field="ilo_level">Exposure level</th>
               <th class="num" data-field="ms_score">Microsoft score</th>
-              <th data-field="wef">Employer outlook to 2030 (WEF)</th>
+              <th data-field="wef">Employer outlook to 2030</th>
               <th class="num" data-field="ii_build">II-Build</th>
               <th class="num" data-field="ii_assure">II-Assure</th>
             </tr></thead>
@@ -195,15 +196,15 @@
 
     <div class="block" id="c-map" data-embeddable>
       <div class="headrow"><h2>Share of workers in highly exposed jobs, by country</h2><div data-draw="cpick" data-source="country_exp"></div></div>
-      <p class="note">Each country is shaded by the share of its workers in occupations the ILO rates highly exposed to AI tools that read, write and summarise. Small island and city states are shown as dots. Click a country, or pick one from the list, to see its breakdown below.</p>
+      <p class="note">Each country is shaded by the share of its workers in occupations rated highly exposed to AI tools that read, write and summarise. Small island and city states are shown as dots. Click a country, or pick one from the list, to see its breakdown below.</p>
       <div class="chart" data-draw="cmap" data-source="world_paths country_exp" role="img" aria-label="World map of the share of workers in highly exposed occupations"></div>
-      <details class="howto"><summary>How to read this map</summary><p class="note">Darker red means a larger share of the country's workers are in occupations where AI tools could already do much of the work. Richer, office-heavy economies sit at the top; economies where most people farm or do manual work sit at the bottom, because those jobs are barely exposed. Grey countries have no ILO employment estimate for 2025. The figures are estimates: the ILO's exposure levels are applied to ILO modelled employment for 8 broad occupation groups, so read them as an order of magnitude and compare countries rather than quoting exact counts.</p></details>
+      <details class="howto"><summary>How to read this map</summary><p class="note">Darker red means a larger share of the country's workers are in occupations where AI tools could already do much of the work. Richer, office-heavy economies sit at the top; economies where most people farm or do manual work sit at the bottom, because those jobs are barely exposed. Grey countries have no employment estimate for 2025. The figures are estimates: occupation exposure levels are applied to modelled employment for 8 broad occupation groups, so read them as an order of magnitude and compare countries rather than quoting exact counts.</p></details>
       <p class="note" data-draw="cnat" data-source="country_exp">—</p>
     </div>
 
     <div class="block" id="c-groups" data-embeddable>
       <h2>Which occupation groups carry the exposure</h2>
-      <p class="note">Workers in 2025 by major occupation group, split by the share of each group's occupations at each ILO exposure level. Skilled agricultural and elementary workers are combined, as in the ILO's modelled estimates.</p>
+      <p class="note">Workers in 2025 by major occupation group, split by the share of each group's occupations at each exposure level. Skilled agricultural and elementary workers are combined, as in the modelled employment estimates.</p>
       <ul class="legend">
         <li><span class="sw" data-band="High"></span>High</li>
         <li><span class="sw" data-band="Moderate"></span>Moderate</li>
@@ -219,20 +220,14 @@
       <div class="chart" data-draw="crank" data-source="country_exp" role="img" aria-label="Countries by share of workers in highly exposed occupations"></div>
     </div>
 
-    <div class="block" id="c-takeaways">
-      <h2><svg class="ico bulb" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1a4.5 4.5 0 0 0-2.6 8.2c.4.3.6.7.6 1.2V11h4v-.6c0-.5.2-.9.6-1.2A4.5 4.5 0 0 0 8 1zM6 12.5h4V13a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1z"/></svg><span data-draw="tkc-h" data-source="country_exp">—</span></h2>
-      <ol class="takeaways" data-read lang="en" data-draw="tkc" data-source="country_exp isco_shares"></ol>
-      <p class="note">Generated from the same data for every country, so they read alike from one country to the next. They describe exposure to AI tools that read, write and summarise; they are not forecasts of job losses.</p>
-    </div>
-
     <div class="national" data-country="MYS">
       <h2 class="nat-h">Malaysia: national sources</h2>
 
-      <p class="lede" data-read lang="en">About <b data-draw="m-dosm" data-source="my_sum" data-field="dosm_high_pct" data-row="0">—</b>% of Malaysian-citizen employees work in occupations the ILO rates highly exposed to AI tools that read, write and summarise. TalentCorp, looking at 10 key sectors, expects about <b data-draw="m-tc" data-source="tc_sum" data-field="high_k" data-row="0">—</b>,000 workers to be displaced or merged into other roles within five years, most of them in retail, food and back-office services.</p>
+      <p class="lede" data-read lang="en">About <b data-draw="m-dosm" data-source="my_sum" data-field="dosm_high_pct" data-row="0">—</b>% of Malaysian-citizen employees work in occupations rated highly exposed to AI tools that read, write and summarise. TalentCorp, looking at 10 key sectors, expects about <b data-draw="m-tc" data-source="tc_sum" data-field="high_k" data-row="0">—</b>,000 workers to be displaced or merged into other roles within five years, most of them in retail, food and back-office services.</p>
 
       <div class="block" id="tc-flow" data-embeddable>
-      <div class="headrow"><h2>The 84 roles TalentCorp flagged, by sector, job family and ILO exposure</h2><button class="btn clear" data-clear="my" disabled><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13zm2.9 8.3-1.1 1.1L8 9.1l-1.8 1.8-1.1-1.1L6.9 8 5.1 6.2l1.1-1.1L8 6.9l1.8-1.8 1.1 1.1L9.1 8z"/></svg>Clear selection</button></div>
-      <p class="note">Each band is a number of roles. Each role was sorted into a job family and matched to the closest ILO occupation to get its exposure level, so the middle and right columns are an independent classification, not TalentCorp's. Roles flagged for physical automation (warehouse robots, self-service kiosks) land in the lower ILO levels: TalentCorp counts robots and digital tools, the ILO counts only AI tools that read, write and summarise. Click a sector, family, level or band to list those roles in the table at the bottom.</p>
+      <div class="headrow"><h2>The 84 roles TalentCorp flagged, by sector, job family and AI exposure</h2><button class="btn clear" data-clear="my" disabled><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13zm2.9 8.3-1.1 1.1L8 9.1l-1.8 1.8-1.1-1.1L6.9 8 5.1 6.2l1.1-1.1L8 6.9l1.8-1.8 1.1 1.1L9.1 8z"/></svg>Clear selection</button></div>
+      <p class="note">Each band is a number of roles. Each role was sorted into a job family and matched to the closest international occupation to get its exposure level, so the middle and right columns are an independent classification, not TalentCorp's. Roles flagged for physical automation (warehouse robots, self-service kiosks) land in the lower exposure levels: TalentCorp counts robots and digital tools, the exposure score counts only AI tools that read, write and summarise. Click a sector, family, level or band to list those roles in the table at the bottom.</p>
       <ul class="legend" data-mright-note="band">
         <li><span class="sw" data-band="High"></span>High</li>
         <li><span class="sw" data-band="Moderate"></span>Moderate</li>
@@ -253,8 +248,8 @@
         <li><span class="sw" data-quad="Under halfway on both"></span>Under halfway on both</li>
       </ul>
       <p class="note">The two numbers before each job family are its roles' average AI readiness: II-Build (closeness to AI engineering) / II-Assure (closeness to AI compliance work), each out of 100. Hover over a band for the same figures for that slice.</p>
-      <details class="howto"><summary>How to read this chart</summary><p class="note">Left: TalentCorp's sectors, with the number of highly impacted roles in brackets. Middle: the kind of work each role is (an independent grouping, not TalentCorp's). Right: how exposed the closest matching job is to AI tools that read, write and summarise, on the ILO's scale. Band width is the number of roles. A wide band into High means that kind of work is under pressure from both TalentCorp's view and the ILO's; roles that land in Minimal or Not exposed are mostly at risk from robots and self-service machines instead.</p></details>
-      <div class="chart" data-draw="tcflow" data-source="tc_roles" role="img" aria-label="Flow of TalentCorp highly impacted roles from sector to job family to ILO exposure level"></div>
+      <details class="howto"><summary>How to read this chart</summary><p class="note">Left: TalentCorp's sectors, with the number of highly impacted roles in brackets. Middle: the kind of work each role is (an independent grouping, not TalentCorp's). Right: how exposed the closest matching job is to AI tools that read, write and summarise. Band width is the number of roles. A wide band into High means that kind of work is under pressure on both TalentCorp's view and the exposure score; roles that land in Minimal or Not exposed are mostly at risk from robots and self-service machines instead.</p></details>
+      <div class="chart" data-draw="tcflow" data-source="tc_roles" role="img" aria-label="Flow of TalentCorp highly impacted roles from sector to job family to AI exposure level"></div>
       </div>
 
       <div class="block" id="tc-sector" data-embeddable>
@@ -265,15 +260,15 @@
 
       <div class="block" id="my-workers" data-embeddable>
       <h2>Clerical and professional workers carry most of Malaysia's exposure</h2>
-      <p class="note">Thousands of workers in 2025, by major occupation group, split by the share of each group's occupations at each ILO level. Malaysia publishes employment only for the 9 major groups, so this is an estimate that assumes workers are spread evenly across the occupations within a group.</p>
+      <p class="note">Thousands of workers in 2025, by major occupation group, split by the share of each group's occupations at each exposure level. Malaysia publishes employment only for the 9 major groups, so this is an estimate that assumes workers are spread evenly across the occupations within a group.</p>
       <div class="controls">
         <div class="seg" role="group" aria-label="Workforce">
           <button data-base="dosm" aria-pressed="true">Citizen employees (DOSM)</button>
-          <button data-base="model" aria-pressed="false">All workers (ILO estimate)</button>
+          <button data-base="model" aria-pressed="false">All workers (modelled estimate)</button>
         </div>
       </div>
       <div class="chart" data-draw="dosm" data-source="my_dosm my_ilomodel" role="img" aria-label="Malaysian workers by AI exposure level for each occupation group"></div>
-      <p class="note">On the all-workers count, which includes non-citizens and the self-employed, <span data-draw="m-model" data-source="my_sum" data-field="model_high_pct" data-row="0">—</span>% are in highly exposed occupations and <span data-draw="m-exp" data-source="my_sum" data-field="model_exposed_pct" data-row="0">—</span>% have some exposure; the ILO's global figure is about one in four.</p>
+      <p class="note">On the all-workers count, which includes non-citizens and the self-employed, <span data-draw="m-model" data-source="my_sum" data-field="model_high_pct" data-row="0">—</span>% are in highly exposed occupations and <span data-draw="m-exp" data-source="my_sum" data-field="model_exposed_pct" data-row="0">—</span>% have some exposure.</p>
       </div>
 
       <div class="block" id="tc-roles">
@@ -283,14 +278,56 @@
       <div class="tablewrap" id="tc-table-wrap">
         <div class="tablewrap">
           <table data-source="tc_roles" data-row-key="id" id="tc-roles-table">
-            <thead><tr><th data-field="sector">Sector</th><th data-field="cluster">Job cluster</th><th data-field="role">Role</th><th data-field="family">Job family</th><th data-field="isco_title">Closest ILO occupation</th><th data-field="band">ILO level</th><th class="num" data-field="ii_build">II-Build</th><th class="num" data-field="ii_assure">II-Assure</th></tr></thead>
+            <thead><tr><th data-field="sector">Sector</th><th data-field="cluster">Job cluster</th><th data-field="role">Role</th><th data-field="family">Job family</th><th data-field="isco_title">Closest international occupation</th><th data-field="band">Exposure level</th><th class="num" data-field="ii_build">II-Build</th><th class="num" data-field="ii_assure">II-Assure</th></tr></thead>
             <tbody data-draw="tcroles"></tbody>
           </table>
         </div>
       </div>
       </div>
-      <p class="note" id="my-caveat">TalentCorp counts AI, digital tools and the green transition together, and only the core skilled and semi-skilled workforce of 10 sectors (about 3.5 million people). The DOSM and ILO estimates cover the whole workforce but only AI tools that read, write and summarise. The two answer different questions.</p>
+      <p class="note" id="my-caveat">TalentCorp counts AI, digital tools and the green transition together, and only the core skilled and semi-skilled workforce of 10 sectors (about 3.5 million people). The DOSM and modelled estimates cover the whole workforce but only AI tools that read, write and summarise. The two answer different questions.</p>
       </div>
+    <div class="national" data-country="SGP" hidden>
+      <h2 class="nat-h">Singapore: national sources</h2>
+
+      <p class="lede" data-read lang="en">Among Singapore firms using AI, <b data-draw="sg-cut3" data-source="sg_firms" data-field="q3" data-where="measure=Reduced%20headcount">—</b>% said they had reduced headcount in the third quarter of 2026, up from <b data-draw="sg-cut1" data-source="sg_firms" data-field="q1" data-where="measure=Reduced%20headcount">—</b>% in the first. Redesigning jobs is still the more common response.</p>
+
+      <div class="block" id="sg-firms" data-embeddable>
+      <h2>What firms report after adopting AI</h2>
+      <p class="note">Share of firms using AI that reported each change, from the Ministry of Manpower's quarterly survey. Red rows are cuts. The share of all firms using AI rose from <span data-draw="sg-use1" data-source="sg_firms" data-field="q1" data-where="measure=Firms%20using%20AI">—</span>% to <span data-draw="sg-use3" data-source="sg_firms" data-field="q3" data-where="measure=Firms%20using%20AI">—</span>% over the same period, so the group answering also changed.</p>
+      <div class="chart" data-draw="sgfirms" data-source="sg_firms" role="img" aria-label="Share of AI-using firms in Singapore reporting each workforce change, first and third quarter of 2026"></div>
+      <p class="note">This is what employers say they did, not what AI tools could do, so it cannot be compared with the exposure shares above. It counts firms, not workers: a firm that cut one job counts the same as one that cut a hundred. No comparable survey is included for other countries yet.</p>
+      </div>
+
+      <div class="block" id="sg-flow" data-embeddable>
+      <div class="headrow"><h2>Finance: the roles expected to change most are also the most exposed</h2><button class="btn clear" data-clear="sg" disabled><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13zm2.9 8.3-1.1 1.1L8 9.1l-1.8 1.8-1.1-1.1L6.9 8 5.1 6.2l1.1-1.1L8 6.9l1.8-1.8 1.1 1.1L9.1 8z"/></svg>Clear selection</button></div>
+      <p class="note">Singapore's jobs map for generative AI in finance sorts <span data-draw="sg-n" data-source="sg_sum" data-field="n" data-row="0">—</span> job titles into two groups. "Do more": the tasks stay largely the same, done faster. "Do more and do new": more of the work can be automated, so the role takes on new tasks. <span data-draw="sg-new_high" data-source="sg_sum" data-field="new_high" data-row="0">—</span> of the <span data-draw="sg-new_n" data-source="sg_sum" data-field="new_n" data-row="0">—</span> titles in the second group match a highly exposed occupation, against <span data-draw="sg-more_high" data-source="sg_sum" data-field="more_high" data-row="0">—</span> of <span data-draw="sg-more_n" data-source="sg_sum" data-field="more_n" data-row="0">—</span> in the first. Click a group, function, level or band to list its roles.</p>
+      <div class="chart" data-draw="sgflow" data-source="sg_fin_roles" role="img" aria-label="Flow of finance roles in Singapore from expected change to function to AI exposure level"></div>
+      <details class="howto"><summary>How to read this chart</summary><p class="note">Left: how the jobs map expects the role to change. Middle: the kind of work, with the most exposed functions at the top. Right: how exposed the closest matching occupation is to AI tools that read, write and summarise. Band width is the number of job titles, not workers. The functions and occupation matches were made by hand for this dashboard and are not part of the jobs map. Seniority explains part of the gap: <span data-draw="sg-more_mgr" data-source="sg_sum" data-field="more_mgr" data-row="0">—</span> of the "Do more" titles are heads, directors or managers, whose occupations score lower, against <span data-draw="sg-new_mgr" data-source="sg_sum" data-field="new_mgr" data-row="0">—</span> in the other group. Leaving managers out, <span data-draw="sg-new_nm_high" data-source="sg_sum" data-field="new_nm_high" data-row="0">—</span> of <span data-draw="sg-new_nm" data-source="sg_sum" data-field="new_nm" data-row="0">—</span> "Do more and do new" titles are highly exposed, against <span data-draw="sg-more_nm_high" data-source="sg_sum" data-field="more_nm_high" data-row="0">—</span> of <span data-draw="sg-more_nm" data-source="sg_sum" data-field="more_nm" data-row="0">—</span>.</p></details>
+      <p class="note">Table shows: <b data-draw="sgsel">—</b>.</p>
+      <details id="sg-table-wrap"><summary>The roles behind the chart</summary>
+        <div class="tablewrap">
+          <table data-source="sg_fin_roles" data-row-key="id" id="sg-roles-table">
+            <thead><tr><th data-field="role">Role</th><th data-field="impact">Expected change</th><th data-field="function">Function</th><th data-field="isco_title">Closest international occupation</th><th data-field="band">Exposure level</th><th class="num" data-field="score">Exposure score</th></tr></thead>
+            <tbody data-draw="sgroles"></tbody>
+          </table>
+        </div>
+      </details>
+      </div>
+
+      <div class="block" id="sg-grads" data-embeddable>
+      <h2>Fewer 2025 graduates found full-time permanent work, in every field</h2>
+      <p class="note">Share of university graduates in the labour force who were in full-time permanent work about six months after their final exams, with median gross monthly pay for those in such work. Hover a row for the share in any kind of work.</p>
+      <div class="chart" data-draw="sggrads" data-source="sg_graduates" role="img" aria-label="Full-time permanent employment rate of Singapore university graduates by field, 2024 and 2025"></div>
+      <p class="note">The survey does not say why rates fell, so the drop should not be read as an effect of AI. Part of it may come from timing: one of the six universities moved its survey from March to November in 2025. The measure also differs from Malaysia's tracer study, so the two countries' rates should not be compared.</p>
+      </div>
+      <p class="note" id="sg-caveat">These sources answer three different questions: what firms say they did, how finance roles may change, and how recent graduates are doing. Only the estimate at the top of this tab covers the whole workforce.</p>
+    </div>
+
+    <div class="block" id="c-takeaways">
+      <h2 class="bulbh"><svg class="ico bulb" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1a4.5 4.5 0 0 0-2.6 8.2c.4.3.6.7.6 1.2V11h4v-.6c0-.5.2-.9.6-1.2A4.5 4.5 0 0 0 8 1zM6 12.5h4V13a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1z"/></svg><span data-draw="tkc-h" data-source="country_exp">—</span></h2>
+      <ol class="takeaways" data-read lang="en" data-draw="tkc" data-source="country_exp isco_shares"></ol>
+      <p class="note">Generated from the same data for every country, so they read alike from one country to the next. They describe exposure to AI tools that read, write and summarise; they are not forecasts of job losses.</p>
+    </div>
   </section>
 
   <!-- ============ POSTERS ============ -->
@@ -300,33 +337,33 @@
     <article class="poster" id="poster1">
       <figure>
         <img src="/_blob/a0f6b9ff0fc14f25f81d3a1d9b607654" alt="Poster titled AI and the Future of Jobs: Top 50 Workforce Reduction Risks 2027 to 2035, with risk scores from 98 for data entry down to 45 for education">
-        <figcaption>Poster 1, as shared on Facebook</figcaption>
+        <figcaption>Poster 1, shared on Facebook by Charles Bovard; the poster names no author</figcaption>
         <button class="enlarge" aria-expanded="false">Full size on/off</button>
       </figure>
       <div class="two" style="grid-template-columns:1fr">
         <h2>"Top 50 Workforce Reduction Risks, 2027–2035"</h2>
-        <p class="verdict">Right order, invented numbers. Its scores track the ILO's ranking (r = <span data-draw="p1-r" data-source="poster_check" data-field="r" data-row="0">—</span>) but were generated by an AI and are labelled as job-loss risk.</p>
+        <p class="verdict">Right order, invented numbers. Its scores track the exposure ranking used here (r = <span data-draw="p1-r" data-source="poster_check" data-field="r" data-row="0">—</span>) but were generated by an AI and are labelled as job-loss risk.</p>
         <div class="pros">
           <div class="ok"><h3>Holds up</h3><ul>
-            <li>Clerical and finance-processing jobs at the top, education and engineering at the bottom, as in the ILO and WEF data.</li>
+            <li>Clerical and finance-processing jobs at the top, education and engineering at the bottom, as in the exposure scores and the employer survey used here.</li>
             <li>The footer admits the scores are "illustrative" and not job-loss percentages.</li>
           </ul></div>
           <div class="bad"><h3>Falls down</h3><ul>
             <li>The title says "workforce reduction", the footer says the opposite. Most readers see only the title.</li>
-            <li>Every score sits between 45 and 98, so every job looks at risk; the ILO puts <span data-draw="p1-low" data-source="poster_check" data-field="below_moderate" data-row="0">—</span> of the matched jobs below moderate exposure.</li>
+            <li>Every score sits between 45 and 98, so every job looks at risk; the exposure index puts <span data-draw="p1-low" data-source="poster_check" data-field="below_moderate" data-row="0">—</span> of the matched jobs below moderate exposure.</li>
             <li>Mixes occupations with whole sectors ("Manufacturing", "Education", "Middleman businesses").</li>
-            <li>Its 2027–2035 horizon runs past every source it cites; WEF stops at 2030.</li>
+            <li>Its 2027–2035 horizon runs past every source it cites; the employer survey stops at 2030.</li>
           </ul></div>
         </div>
-        <div class="chart" data-draw="p1scatter" data-source="world_occ" role="img" aria-label="Poster 1 risk score against ILO exposure score" style="min-height:260px"></div>
-        <p class="note">Each dot is one of the poster's jobs that could be matched to an ILO occupation (<span data-draw="p1-n" data-source="poster_check" data-field="n" data-row="0">—</span> of 50).</p>
+        <div class="chart" data-draw="p1scatter" data-source="world_occ" role="img" aria-label="Poster 1 risk score against exposure score" style="min-height:260px"></div>
+        <p class="note">Each dot is one of the poster's jobs that could be matched to an occupation with an exposure score (<span data-draw="p1-n" data-source="poster_check" data-field="n" data-row="0">—</span> of 50).</p>
       </div>
     </article>
 
     <article class="poster" id="poster2">
       <figure>
         <img src="/_blob/3b727d6fcd665d4989271e1ad055337d" alt="Poster titled How cooked is your job by AI, showing 37 jobs on a curve from Raw to Burnt by Microsoft's AI applicability score">
-        <figcaption>Poster 2, @meherazmaruf</figcaption>
+        <figcaption>Poster 2, by Meheraz Maruf (@meherazmaruf), Facebook</figcaption>
         <button class="enlarge" aria-expanded="false">Full size on/off</button>
       </figure>
       <div class="two" style="grid-template-columns:1fr">
@@ -351,12 +388,12 @@
     <article class="poster" id="poster3">
       <figure>
         <img src="/_blob/a8cb3be461f05852a7a5c90273ad76b4" alt="Poster titled How cooked is your job, with seven AI chatbots' guesses of the chance AI replaces most of 25 jobs in 5 years">
-        <figcaption>Poster 3, facebook.com/khurramazizafani</figcaption>
+        <figcaption>Poster 3, by Khurram Aziz (facebook.com/khurramazizafani)</figcaption>
         <button class="enlarge" aria-expanded="false">Full size on/off</button>
       </figure>
       <div class="two" style="grid-template-columns:1fr">
         <h2>"7 AIs guess the chance AI replaces most of your job in 5 years"</h2>
-        <p class="verdict">The most honest of the three, and the closest to the ILO's order (rank correlation <span data-draw="p3-rho" data-source="poster3_check" data-field="rho" data-row="0">—</span>). But a percentage chance of replacement is a number nobody can measure, and the answer depends on which AI you ask.</p>
+        <p class="verdict">The most honest of the three, and the closest to the exposure ranking (rank correlation <span data-draw="p3-rho" data-source="poster3_check" data-field="rho" data-row="0">—</span>). But a percentage chance of replacement is a number nobody can measure, and the answer depends on which AI you ask.</p>
         <div class="pros">
           <div class="ok"><h3>Holds up</h3><ul>
             <li>Says on its face: "Each AI's own guess, not a study".</li>
@@ -390,7 +427,7 @@
 
     <div class="block" id="ii-quad" data-embeddable>
       <div class="headrow"><h2>Where each job stands on the two tracks</h2><button class="btn clear" data-clear="ii" disabled><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13zm2.9 8.3-1.1 1.1L8 9.1l-1.8 1.8-1.1-1.1L6.9 8 5.1 6.2l1.1-1.1L8 6.9l1.8-1.8 1.1 1.1L9.1 8z"/></svg>Clear selection</button></div>
-      <p class="note">Each dot is a job, scored from 0 to 100 on both tracks. Colour is its exposure to AI tools on the ILO's scale. Click a dot or a quarter of the chart to show those jobs in the table below.</p>
+      <p class="note">Each dot is a job, scored from 0 to 100 on both tracks. Colour is its exposure to AI tools. Click a dot or a quarter of the chart to show those jobs in the table below.</p>
       <ul class="legend">
         <li><span class="sw" data-band="High"></span>High exposure</li>
         <li><span class="sw" data-band="Moderate"></span>Moderate</li>
@@ -424,7 +461,7 @@
         <p class="note"><b>What it measures.</b> How close each occupation's current skill profile is to two kinds of AI work, measured on public data. It describes a starting point. It does not predict whether a person will succeed in a career move, and it says nothing about pay or demand.</p>
         <p class="note"><b>Target roles.</b> The US occupation database O*NET has no "AI engineer" or "AI governance" occupation, so each track uses the two closest existing ones. II-Build: Data Scientists (15-2051.00) and Computer and Information Research Scientists (15-1221.00), which covers AI research. II-Assure: Compliance Officers (13-1041.00) and Regulatory Affairs Specialists (13-1041.07). Their profiles are averaged.</p>
         <p class="note"><b>Criteria.</b> Each track has four skill criteria built from O*NET 31.1 skill, knowledge and work-activity ratings, plus two shared head-start signals. II-Build: programming and systems (programming, systems analysis, systems evaluation, technology design); quantitative foundation (mathematics, science, mathematics knowledge); computing knowledge (computers and electronics, engineering and technology); data work (analysing data, processing information, working with computers). II-Assure: rules and regulation (law and government knowledge); compliance checking (evaluating information against standards); judgement (judgement and decision making, critical thinking, complex problem solving); documentation (documenting and recording information, writing). Quality control analysis was tested for II-Assure and dropped, because the target roles need it less than the average job does.</p>
-        <p class="note"><b>Scoring.</b> For every element, a job's O*NET level (0 to 7) is placed on a line from the average of all 910 rated O*NET occupations (0) to the target roles' level (1), and kept within that range. A criterion's score is 10 times the average position of its elements. Measuring from the average job stops skills that nearly every job has, such as writing, from lifting every score. Domain exposure is the ILO 2025 score divided by the highest score in the full ILO index (0.70); AI already in use is the Microsoft score divided by the highest in its full dataset (0.49). Both are scaled to 0 to 10.</p>
+        <p class="note"><b>Scoring.</b> For every element, a job's O*NET level (0 to 7) is placed on a line from the average of all 910 rated O*NET occupations (0) to the target roles' level (1), and kept within that range. A criterion's score is 10 times the average position of its elements. Measuring from the average job stops skills that nearly every job has, such as writing, from lifting every score. Domain exposure is the exposure score divided by the highest score in the full index (0.70); AI already in use is the Microsoft score divided by the highest in its full dataset (0.49). Both are scaled to 0 to 10.</p>
         <p class="note"><b>Weights.</b> The four skill criteria share 80 points, split in proportion to how much more the target roles need each one than the average job does (O*NET importance ratings). That split comes from the data, not from judgement. The two head-start signals get a fixed 10 each, a judgement disclosed here: knowing the work AI is changing, or already using AI for it, helps, but is not a capability on its own. II is the weighted sum of the six criterion scores, from 0 to 100.</p>
         <table>
           <thead><tr><th>II-Build criterion</th><th class="num">Weight</th><th>II-Assure criterion</th><th class="num">Weight</th></tr></thead>
@@ -433,13 +470,13 @@
             <tr><td>Quantitative foundation</td><td class="num">21</td><td>Compliance checking</td><td class="num">23</td></tr>
             <tr><td>Computing knowledge</td><td class="num">22</td><td>Judgement</td><td class="num">8</td></tr>
             <tr><td>Data work</td><td class="num">20</td><td>Documentation</td><td class="num">15</td></tr>
-            <tr><td>Domain exposure (ILO)</td><td class="num">10</td><td>Domain exposure (ILO)</td><td class="num">10</td></tr>
+            <tr><td>Domain exposure</td><td class="num">10</td><td>Domain exposure</td><td class="num">10</td></tr>
             <tr><td>AI already in use (Microsoft)</td><td class="num">10</td><td>AI already in use (Microsoft)</td><td class="num">10</td></tr>
           </tbody>
         </table>
         <p class="note"><b>Checks.</b> II-Build ranks programmers, data scientists, database administrators, software testers and software developers highest, and kitchen, cleaning and farm work lowest. II-Assure ranks lawyers, accountants and auditors, and tax preparers near the top. In 2,000 runs with every weight moved at random by up to 25% either way, at least 9 of each track's top 10 stayed in the top 10 every time, and the rank correlation with the default order never fell below 0.98.</p>
         <p class="note"><b>Known limits.</b> O*NET describes US jobs, so for Malaysia it is a proxy. Programming carries slightly less weight than computing knowledge and maths, because the data says the target roles stand out from the average job a little more on those. Architects and civil engineers score high on II-Assure because their daily work involves building codes and regulatory checks. Data entry keyers carry an unusually high O*NET rating for law and government knowledge, which lifts data entry clerks' II-Assure to about 60; the rating is used as published. Financial analysts have no O*NET ratings and are left unscored rather than guessed. Of the <span data-draw="i-n" data-source="ii_sum" data-field="n" data-row="0">—</span> scored jobs, the index measures where each starts, not the effort or training a move would take.</p>
-        <p class="note"><b>Sources.</b> O*NET 31.1 Database, National Center for O*NET Development (CC BY 4.0); ILO Working Paper 140, 2025 (CC BY 4.0); Microsoft Research, Working with AI, 2025. The weights can be changed in a separate local workbook that is not published here.</p>
+        <p class="note"><b>Sources.</b> O*NET 31.1 Database, National Center for O*NET Development (CC BY 4.0); Microsoft Research, Working with AI, 2025; exposure scores as listed in the Data sources tab. The weights can be changed in a separate local workbook that is not published here.</p>
         </div>
       </details>
     </div>
@@ -457,21 +494,21 @@
           <button data-strack="assure" aria-pressed="false">AI compliance (II-Assure)</button>
         </div>
       </div>
-      <p class="note">Each dot is a graduate job that the field commonly leads to, placed by its AI readiness score (0 to 100). The black tick is the field's median. Dot colour is the job's exposure to AI tools; a green ring means employers expect it to grow by 2030, a red ring to shrink. <span data-country="MYS">On the right: the share of the field's 2024 Malaysian graduates in work, from the Ministry of Higher Education's tracer study. </span>Click a field to list its jobs below. Graduate employment rates are shown for countries with a national tracer study (Malaysia for now); pick the country on the Countries tab.</p>
+      <p class="note">Each dot is a graduate job that the field commonly leads to, placed by its AI readiness score (0 to 100). The black tick is the field's median. Dot colour is the job's exposure to AI tools; a green ring means employers expect it to grow by 2030, a red ring to shrink. <span data-country="MYS">On the right: the share of the field's 2024 Malaysian graduates in work, from the Ministry of Higher Education's tracer study. </span>Click a field to list its jobs below. Graduate employment rates are shown for countries with a national tracer study (Malaysia for now); pick the country on the Countries tab. Singapore's survey groups courses differently, so its results are on the Countries tab instead.</p>
       <ul class="legend">
         <li><span class="sw" data-band="High"></span>High exposure</li>
         <li><span class="sw" data-band="Moderate"></span>Moderate</li>
         <li><span class="sw" data-band="Minimal"></span>Minimal</li>
         <li><span class="sw" data-band="Not exposed"></span>Not exposed</li>
-        <li><span class="mk up">○</span>Expected to grow (WEF)</li>
-        <li><span class="mk down">○</span>Expected to shrink (WEF)</li>
+        <li><span class="mk up">○</span>Expected to grow</li>
+        <li><span class="mk down">○</span>Expected to shrink</li>
       </ul>
       <div class="chart" data-draw="fieldstrip" data-source="field_sum" role="img" aria-label="AI readiness of the jobs each field of study leads to"></div>
       <details class="howto"><summary>How to read this chart</summary><p class="note">Read each row as one field of study. Dots further right are jobs whose current skills are closer to AI engineering (or, with the other button, to AI compliance and governance work). A row with dots spread from left to right means the field opens doors to very different jobs; where a graduate ends up matters more than the field's average. Red dots are jobs that AI tools are already able to do much of; grey dots are jobs they barely touch. A red dot far to the right is a job AI is changing but whose skills carry over into AI work. The employment rate on the right varies little between fields, so it should not decide the choice on its own.</p></details>
       <div class="tablebar"><p class="note">Table shows: <b data-draw="fsel">—</b>. II scores in <span class="top">green</span> are in the top 10 of all jobs.</p></div>
       <div class="tablewrap">
         <table data-source="study_fields" data-row-key="occupation">
-          <thead><tr><th data-field="field">Field of study</th><th data-field="occupation">Job</th><th data-field="band">Exposure to AI tools</th><th class="num" data-field="ii_build">II-Build</th><th class="num" data-field="ii_assure">II-Assure</th><th data-field="wef">Employers to 2030 (WEF)</th></tr></thead>
+          <thead><tr><th data-field="field">Field of study</th><th data-field="occupation">Job</th><th data-field="band">Exposure to AI tools</th><th class="num" data-field="ii_build">II-Build</th><th class="num" data-field="ii_assure">II-Assure</th><th data-field="wef">Employers to 2030</th></tr></thead>
           <tbody data-draw="fieldtable"></tbody>
         </table>
       </div>
@@ -485,9 +522,9 @@
         <li><h3>Engineering and architecture score well on both tracks.</h3>
           <p class="note">Civil engineers and architects combine maths and technical design with codes, standards and documentation, so they sit high on AI engineering and AI compliance alike, while AI tools reach little of their work today.</p></li>
         <li><h3>Business, accounting and law lead to the jobs closest to AI compliance work, but many of them are highly exposed.</h3>
-          <p class="note">Lawyers, accountants and auditors, tax preparers and management consultants are among the 10 highest II-Assure scores. Half of the business, administration and law jobs here sit in the ILO's High exposure level, so routine work in these fields is the most likely to shrink; judgement, regulation and advice are the parts that carry over.</p></li>
+          <p class="note">Lawyers, accountants and auditors, tax preparers and management consultants are among the 10 highest II-Assure scores. Half of the business, administration and law jobs here sit in the High exposure level, so routine work in these fields is the most likely to shrink; judgement, regulation and advice are the parts that carry over.</p></li>
         <li><h3>Health careers are barely exposed and still growing, though far from AI work.</h3>
-          <p class="note">Doctors, dentists and nurses are not exposed on the ILO's scale, and employers expect nursing to grow. Their II-Assure scores are moderate because clinical work involves rules and documentation; their II-Build scores are low.</p></li>
+          <p class="note">Doctors, dentists and nurses are rated not exposed, and employers expect nursing to grow. Their II-Assure scores are moderate because clinical work involves rules and documentation; their II-Build scores are low.</p></li>
         <li data-country="MYS"><h3>In Malaysia, the field of study changes graduate employment rates only a little.</h3>
           <p class="note">In the Ministry of Higher Education's 2024 tracer study, the share of graduates in work ranged from <span data-draw="e-lo" data-source="edu_tk" data-field="ge_lo" data-row="0">—</span>% (<span data-draw="e-lof" data-source="edu_tk" data-field="ge_lo_f" data-row="0">—</span>) to <span data-draw="e-hi" data-source="edu_tk" data-field="ge_hi" data-row="0">—</span>% (<span data-draw="e-hif" data-source="edu_tk" data-field="ge_hi_f" data-row="0">—</span>). What a graduate can do, and how well, matters more than the name of the field.</p></li>
       </ol>
@@ -505,7 +542,7 @@
 
     <div class="block">
       <details><summary>Limits and sources for this tab</summary>
-        <p class="note">Fields follow the international ISCED-F 2013 broad fields that the Ministry of Higher Education uses. Each job in this dashboard was matched by hand to the field or fields that most commonly lead to it; real careers are more varied, and data scientists, for example, come from both computing and mathematics. Only graduate-level jobs are included, so some fields have few jobs here (mathematics and statistics has one scored job, and agriculture none), and their medians rest on very few points. AI readiness and exposure describe jobs as they are today, measured on US (O*NET) and international (ILO) data. The graduate employment rate is from the Ministry of Higher Education's Graduate Tracer Study 2024 (Statistik Pendidikan Tinggi 2024, chapter 7, table 7.4: 231,841 Malaysian graduates); it counts graduates in work around convocation and says nothing about pay or whether the job matches the degree. Employers' outlook is the World Economic Forum's global survey to 2030.</p>
+        <p class="note">Fields follow the international ISCED-F 2013 broad fields that the Ministry of Higher Education uses. Each job in this dashboard was matched by hand to the field or fields that most commonly lead to it; real careers are more varied, and data scientists, for example, come from both computing and mathematics. Only graduate-level jobs are included, so some fields have few jobs here (mathematics and statistics has one scored job, and agriculture none), and their medians rest on very few points. AI readiness and exposure describe jobs as they are today, measured on US (O*NET) and international data. The graduate employment rate is from the Ministry of Higher Education's Graduate Tracer Study 2024 (Statistik Pendidikan Tinggi 2024, chapter 7, table 7.4: 231,841 Malaysian graduates); it counts graduates in work around convocation and says nothing about pay or whether the job matches the degree. Employers' outlook is from a global employer survey to 2030.</p>
       </details>
     </div>
   </section>
@@ -517,13 +554,13 @@
       <h2>World</h2>
       <ol class="takeaways" data-read lang="en">
       <li><h3>Finance and clerical work are the most exposed, slightly ahead of IT.</h3>
-        <p class="note"><span data-draw="t-fin" data-source="tk" data-field="fin_high" data-row="0">—</span> of <span data-draw="t-finn" data-source="tk" data-field="fin_n" data-row="0">—</span> finance jobs and <span data-draw="t-cl" data-source="tk" data-field="cler_high" data-row="0">—</span> of <span data-draw="t-cln" data-source="tk" data-field="cler_n" data-row="0">—</span> clerical jobs sit in the ILO's High level, against <span data-draw="t-te" data-source="tk" data-field="tech_high" data-row="0">—</span> of <span data-draw="t-ten" data-source="tk" data-field="tech_n" data-row="0">—</span> tech jobs. The common thread is work that turns one document into another.</p></li>
+        <p class="note"><span data-draw="t-fin" data-source="tk" data-field="fin_high" data-row="0">—</span> of <span data-draw="t-finn" data-source="tk" data-field="fin_n" data-row="0">—</span> finance jobs and <span data-draw="t-cl" data-source="tk" data-field="cler_high" data-row="0">—</span> of <span data-draw="t-cln" data-source="tk" data-field="cler_n" data-row="0">—</span> clerical jobs sit in the High exposure level, against <span data-draw="t-te" data-source="tk" data-field="tech_high" data-row="0">—</span> of <span data-draw="t-ten" data-source="tk" data-field="tech_n" data-row="0">—</span> tech jobs. The common thread is work that turns one document into another.</p></li>
       <li><h3>Tech is highly exposed and still growing.</h3>
         <p class="note">Programmers, software developers and data scientists are all in the High level, yet employers put them on their lists of fastest-growing jobs. AI is changing how this work is done faster than it is removing it.</p></li>
       <li><h3>Hands-on and care work is barely touched.</h3>
         <p class="note">None of the <span data-draw="t-hand" data-source="tk" data-field="hands_n" data-row="0">—</span> jobs in trades, food and personal service, and education and health reaches the High level. Several, such as nurses, care assistants and farmworkers, are on employers' growth lists.</p></li>
       <li><h3>What AI could do runs well ahead of what people use it for.</h3>
-        <p class="note">Transcriptionists, billing clerks and paralegals score high on the ILO's task index but low on Microsoft's measure of actual chatbot use. That gap is where adoption, and new products, are still to come.</p></li>
+        <p class="note">Transcriptionists, billing clerks and paralegals score high on the task-based exposure index but low on Microsoft's measure of actual chatbot use. That gap is where adoption, and new products, are still to come.</p></li>
       <li><h3>Being exposed does not make a job ready for AI work.</h3>
         <p class="note">Only <span data-draw="i-hb2" data-source="ii_sum" data-field="high_b50" data-row="0">—</span> of the <span data-draw="i-hn2" data-source="ii_sum" data-field="high_n" data-row="0">—</span> highly exposed jobs are halfway or more to AI engineering on the AI readiness index, and all are already tech or analysis jobs. Clerical jobs, the most exposed group, average <span data-draw="i-clb" data-source="ii_sum" data-field="cler_b" data-row="0">—</span> out of 100 for AI engineering and <span data-draw="i-cla" data-source="ii_sum" data-field="cler_a" data-row="0">—</span> for AI compliance work: moving those workers into AI roles would mean substantial retraining.</p></li>
       <li><h3>For students choosing what to study, the index points to subjects, not job titles.</h3>
@@ -539,13 +576,13 @@
       <li><h3>In Malaysia, clerical workers carry most of the exposure.</h3>
         <p class="note">Of the estimated <span data-draw="t-myh" data-source="my_sum" data-field="dosm_high_m" data-row="0">—</span> million citizen employees in highly exposed jobs, <span data-draw="t-mycl" data-source="tk" data-field="cler_share_pct" data-row="0">—</span>% are clerical support workers and most of the rest are professionals. Factory, farm, trade and elementary jobs contribute none.</p></li>
       <li><h3>TalentCorp's warnings point at the same back office.</h3>
-        <p class="note">Global business services has the highest share of workers at risk (<span data-draw="t-gbs" data-source="tk" data-field="gbs_pct" data-row="0">—</span>%), and of the TalentCorp roles that are also highly exposed on the ILO's scale, <span data-draw="t-tcfin" data-source="tk" data-field="tc_fin_high" data-row="0">—</span> of <span data-draw="t-tch" data-source="tk" data-field="tc_high" data-row="0">—</span> are finance document processing: invoices, payables, receivables, billing, payroll.</p></li>
+        <p class="note">Global business services has the highest share of workers at risk (<span data-draw="t-gbs" data-source="tk" data-field="gbs_pct" data-row="0">—</span>%), and of the TalentCorp roles that are also highly exposed to AI tools, <span data-draw="t-tcfin" data-source="tk" data-field="tc_fin_high" data-row="0">—</span> of <span data-draw="t-tch" data-source="tk" data-field="tc_high" data-row="0">—</span> are finance document processing: invoices, payables, receivables, billing, payroll.</p></li>
       <li><h3>About one in four Malaysian workers is in an exposed occupation, well above the world average.</h3>
         <p class="note">Counting all workers, including non-citizens and the self-employed, <span data-draw="t-myexp" data-source="my_sum" data-field="model_exposed_pct" data-row="0">—</span>% are in occupations with some exposure and <span data-draw="t-myhi" data-source="my_sum" data-field="model_high_pct" data-row="0">—</span>% in highly exposed ones. Estimated the same way, the world figures are <span data-draw="w-exp" data-source="world_cmp" data-field="w_exp" data-row="0">—</span>% and <span data-draw="w-hi" data-source="world_cmp" data-field="w_high" data-row="0">—</span>%, and Malaysia ranks <span data-draw="mys-rank" data-source="world_cmp" data-field="mys_rank" data-row="0">—</span> of <span data-draw="c-n2" data-source="world_cmp" data-field="n" data-row="0">—</span> countries on the highly exposed share.</p></li>
       <li><h3>Two sectors hold most of the jobs TalentCorp flags.</h3>
         <p class="note">Wholesale and retail trade and food manufacturing and services account for <span data-draw="t-rf" data-source="tk_my" data-field="rf_pct" data-row="0">—</span>% of the highly impacted employees across the 10 sectors, even though global business services has the highest share of its own workforce at risk. Reskilling at scale is a retail and food question first.</p></li>
       <li><h3>Many flagged roles are threatened by machines, not by AI tools.</h3>
-        <p class="note"><span data-draw="t-low" data-source="tk_my" data-field="roles_low" data-row="0">—</span> of TalentCorp's <span data-draw="t-lown" data-source="tk_my" data-field="roles_n" data-row="0">—</span> highly impacted roles (<span data-draw="t-lowp" data-source="tk_my" data-field="roles_low_pct" data-row="0">—</span>%) are only minimally exposed or not exposed on the ILO's scale. Warehouse assistants, production and forklift operators and service crew are more likely affected by automation, robotics and digital systems than by AI tools that read and write, so training them in AI tools alone would miss most of the change. TalentCorp counts AI, digital tools and the green transition together.</p></li>
+        <p class="note"><span data-draw="t-low" data-source="tk_my" data-field="roles_low" data-row="0">—</span> of TalentCorp's <span data-draw="t-lown" data-source="tk_my" data-field="roles_n" data-row="0">—</span> highly impacted roles (<span data-draw="t-lowp" data-source="tk_my" data-field="roles_low_pct" data-row="0">—</span>%) are only minimally exposed or not exposed to AI tools. Warehouse assistants, production and forklift operators and service crew are more likely affected by automation, robotics and digital systems than by AI tools that read and write, so training them in AI tools alone would miss most of the change. TalentCorp counts AI, digital tools and the green transition together.</p></li>
       <li><h3>Heavily regulated, safety-critical sectors are the least affected.</h3>
         <p class="note">Energy and power reports <span data-draw="t-en" data-source="tk_my" data-field="energy_pct" data-row="0">—</span>% of its workforce highly impacted and aerospace <span data-draw="t-ae" data-source="tk_my" data-field="aero_pct" data-row="0">—</span>%, the lowest of the 10 sectors. Both are heavily regulated, safety-critical industries, which is also where the compliance and assurance skills measured by II-Assure are already in daily use.</p></li>
       </ol>
@@ -565,11 +602,11 @@
       <p class="note">All the processed data, scripts and the full AI readiness method are public at <a href="https://github.com/ishafizan/ai-jobs" target="_blank" rel="noopener">github.com/ishafizan/ai-jobs</a>, so every figure here can be checked and rerun. Corrections, and requests for other countries, are welcome as issues there.</p>
     </div>
     <div class="block" id="method-list">
-      <details open><summary>ILO 2025 AI exposure index (World ranking and Malaysia estimate)</summary>
+      <details open><summary>ILO 2025 AI exposure index (exposure score and level on every tab)</summary>
         <p class="note">Gmyrek et al., ILO Working Paper 140, May 2025. Every task of 427 occupations (ISCO-08) scored from 0 to 1 for how much of it current AI tools could do, using worker surveys, expert review and two AI models. Occupations are grouped by mean and spread of task scores into gradients 4 (highest) to 1, minimal, and not exposed; gradients 3–4 are shown here as High and 1–2 as Moderate. It measures technical potential; the ILO expects most exposed jobs to change rather than vanish. Data: github.com/pgmyrek/2025_GenAI_scores_ISCO08 (CC BY 4.0).</p></details>
       <details><summary>Microsoft "Working with AI" (US)</summary>
         <p class="note">Tomlinson et al. 2025: about 200,000 Bing Copilot conversations matched to the work activities of 785 US occupations. Measures how much of a job's work people already do with a chatbot. It misses AI used through other tools and anything physical. Data: github.com/microsoft/working-with-ai.</p></details>
-      <details><summary>WEF Future of Jobs Report 2025</summary>
+      <details><summary>WEF Future of Jobs Report 2025 (employer outlook on every tab)</summary>
         <p class="note">Survey of over 1,000 employers on expected growth and decline 2025–2030. An occupation is marked declining or growing only if its WEF category is in Figure 2.2 (15 fastest) or Figure 2.4 (15 largest). Some matches are approximate: insurance clerks use "Claims Adjusters", care assistants "Personal Care Aides", carpenters "Building Framers, Finishers".</p></details>
       <details><summary>TalentCorp Impact Study, Phase 1 (Malaysia)</summary>
         <p class="note">Impact Study of AI, Digital and Green Economy on the Malaysian Workforce: Volume 1 overview and 10 sector volumes (2024–25). Sector figures here are from Volume 1. Several sector volumes print figures that disagree with it (Aerospace 3,500 vs 397; Chemical 20% vs 12%; Food 11% vs 28%; Wholesale and Retail 24,500 vs 245,817), and Global Business Services' three bands add to 252,000 against a stated 276,000. Two ICT roles (Associate UI Designer, Cloud Administrator) appear only on its career-pathway pages. A later Phase 2 volume on communications and multimedia is not included.</p></details>
@@ -577,6 +614,12 @@
         <p class="note">DOSM Salaries &amp; Wages by Occupation, 2025: Malaysian-citizen employees by the 9 major occupation groups. ILO modelled estimates (ILOSTAT EMP_2EMP_SEX_OCU_NB_A), 2025: all employed people, with skilled agricultural and elementary workers combined. For each group, the share of its ILO-scored occupations at each level is applied to that group's workers.</p></details>
       <details><summary>Country estimates and the world map (Countries tab)</summary>
         <p class="note">ILO modelled estimates (ILOSTAT EMP_2EMP_SEX_OCU_NB_A), 2025: employment by 8 major occupation groups for 175 countries and the world, with skilled agricultural and elementary workers combined. For each group, the share of its ILO-scored occupations at each exposure level is applied to that group's workers. Because only broad groups are available, this gives lower shares than the ILO's own global figure of about one in four workers exposed, which uses detailed occupations; compare countries on this page with each other and with the world line, not with figures from other methods. Map outlines: Natural Earth 1:110m via world-atlas (public domain data); small states placed by approximate coordinates.</p></details>
+      <details><summary>Singapore: AI adoption among firms (Ministry of Manpower)</summary>
+        <p class="note">Quarterly survey on AI, figures for the first and third quarters of 2026, from the Labour Market Report Third Quarter 2026 press release (21 December 2026). The release does not state the sample size or which firms are covered. Source: mom.gov.sg.</p></details>
+      <details><summary>Singapore: Generative AI Jobs Transformation Map, financial services</summary>
+        <p class="note">Published in 2025 by the Monetary Authority of Singapore, the Institute of Banking and Finance and the workforce agency. The 134 job titles and their two impact groups are as listed on the agency's page; combined titles count once. It covers finance only and describes expected change, not job losses. The function and closest occupation for each title were chosen by hand for this dashboard, with heads, directors and managers matched to management occupations; both are listed in the data folder. Six emerging roles named by the map are left out. Source: swda.gov.sg.</p></details>
+      <details><summary>Singapore: Joint Autonomous Universities Graduate Employment Survey 2025</summary>
+        <p class="note">Fresh graduates of six universities by course cluster: 19,887 surveyed, 72.4% response. Full-time permanent work means at least 35 hours a week and not temporary, including contracts of a year or more. Rates are shares of graduates in the labour force. In 2025 all six universities surveyed in November; in 2024 one of them surveyed the following March. Source: moe.gov.sg.</p></details>
       <details><summary>Job families</summary>
         <p class="note">The 76 world occupations and the 84 TalentCorp roles were sorted into 15 job families, and each TalentCorp role was matched to its closest ILO occupation. Both are an independent classification.</p></details>
       <details><summary>Ministry of Higher Education graduate tracer study (students and parents tab)</summary>
@@ -609,3 +652,4 @@
 <script src="posters.js"></script>
 <script src="edu.js"></script>
 <script src="countries.js"></script>
+<script src="singapore.js"></script>

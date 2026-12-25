@@ -3,7 +3,7 @@
 const AJ = window.AJ;
 const L = (t, s) => AJ.line(t, s);
 AJ.state.country = AJ.state.country || 'MYS';
-const NATIONAL = { MYS: 'DOSM, TalentCorp and the Ministry of Higher Education' };
+const NATIONAL = { MYS: 'DOSM, TalentCorp and the Ministry of Higher Education', SGP: 'the Ministry of Manpower, the finance jobs map for generative AI and the joint graduate survey' };
 
 AJ.countryRows = () => (dash.data('country_exp').data || []).filter((r) => r.iso3 !== 'WLD');
 AJ.worldRow = () => (dash.data('country_exp').data || []).find((r) => r.iso3 === 'WLD');
@@ -21,9 +21,11 @@ AJ.applyCountry = () => {
 };
 AJ.selCountry = (iso) => {
   if (!iso) return;
-  AJ.state.country = iso; AJ.state.msel = null;
+  AJ.state.country = iso; AJ.state.msel = null; AJ.state.gsel = null;
   AJ.applyCountry();
   ['cmap', 'cpick', 'clede', 'cgroups', 'crank', 'tkc', 'fieldstrip', 'tkc-h', 'cnat', 'csel'].forEach((n) => dash.draw(n));
+  // charts in the country's own section were hidden until now: draw them at the right width
+  [...new Set([...document.querySelectorAll('.national[data-country="' + iso + '"] [data-draw]')].map((e) => e.dataset.draw))].forEach((n) => dash.draw(n));
 };
 
 dash.calc('world_cmp', {
@@ -62,7 +64,7 @@ dash.draw('clede', (el) => {
   el.replaceChildren();
   if (!r || !w) { el.textContent = '—'; return; }
   const b = (t) => { const e = document.createElement('b'); e.textContent = t; return e; };
-  el.append('In ', r.name, ', about ', b(d3.format('.1f')(r.high_pct) + '%'), ' of workers are in occupations the ILO rates highly exposed to AI tools that read, write and summarise, and ',
+  el.append('In ', r.name, ', about ', b(d3.format('.1f')(r.high_pct) + '%'), ' of workers are in occupations rated highly exposed to AI tools that read, write and summarise, and ',
     b(d3.format('.1f')(r.exposed_pct) + '%'), ' are in occupations with some exposure. Estimated the same way, the world figures are ',
     d3.format('.1f')(w.high_pct) + '% and ' + d3.format('.1f')(w.exposed_pct) + '%.');
 });
@@ -81,7 +83,7 @@ dash.draw('cmap', (el) => {
   const svg = d3.select(el).append('svg').attr('viewBox', `0 0 ${VW} ${VH + legH}`).style('max-height', '560px');
   const tip = AJ.tip(el);
   const sel = AJ.state.country;
-  const show = (ev, iso, name) => { const r = by.get(iso); AJ.tipShow(el, tip, ev, r ? [L('b', r.name), L('span', d3.format('.1f')(r.high_pct) + '% of workers in highly exposed jobs'), L('span', d3.format('.1f')(r.exposed_pct) + '% with some exposure'), L('span', d3.format(',.1f')(r.emp_k / 1000) + ' million workers')] : [L('b', name), L('span', 'No ILO estimate for 2025')]); };
+  const show = (ev, iso, name) => { const r = by.get(iso); AJ.tipShow(el, tip, ev, r ? [L('b', r.name), L('span', d3.format('.1f')(r.high_pct) + '% of workers in highly exposed jobs'), L('span', d3.format('.1f')(r.exposed_pct) + '% with some exposure'), L('span', d3.format(',.1f')(r.emp_k / 1000) + ' million workers')] : [L('b', name), L('span', 'No estimate for 2025')]); };
   const rows = g.data.filter((f) => f.iso3 !== '_SPHERE');
   const sph = g.data.find((f) => f.iso3 === '_SPHERE');
   if (sph) svg.append('path').attr('d', sph.d).style('fill', 'none').style('stroke', 'var(--color-border-line)');
@@ -108,7 +110,7 @@ dash.draw('cmap', (el) => {
   [0, 5, 10, 15, 20].forEach((v, i) => { lg.append('rect').attr('x', i * 44).attr('y', 0).attr('width', 44).attr('height', 10).style('fill', AJ.expColor(v + 2.5)); lg.append('text').attr('class', 'muted').attr('x', i * 44).attr('y', 26).style('font-size', '12px').text(v + '%'); });
   lg.append('text').attr('class', 'muted').attr('x', 5 * 44).attr('y', 26).style('font-size', '12px').text('20%+');
   lg.append('rect').attr('x', 6 * 44 + 24).attr('y', 0).attr('width', 14).attr('height', 10).style('fill', 'var(--color-border-line)');
-  lg.append('text').attr('class', 'muted').attr('x', 6 * 44 + 44).attr('y', 10).style('font-size', '12px').text('No ILO estimate');
+  lg.append('text').attr('class', 'muted').attr('x', 6 * 44 + 44).attr('y', 10).style('font-size', '12px').text('No estimate');
 });
 
 dash.draw('crank', (el) => {
@@ -202,7 +204,7 @@ dash.draw('tkc', (el) => {
       fp(r.high_pct) + ' of workers are in highly exposed occupations, ' + (ratio >= 1.05 ? 'about ' + d3.format('.1f')(ratio) + ' times' : ratio < 0.6 ? 'well below' : ratio <= 0.95 ? 'below' : 'about the same as') + ' the world figure of ' + fp(w.high_pct) + '. That ranks ' + r.name + ' ' + rank + ' of ' + n + ' countries.'],
     ['About ' + people(r.emp_High) + ' workers are in highly exposed jobs.',
       'Counting moderate exposure too, ' + fp(r.exposed_pct) + ' of the workforce (' + people(r.emp_High + r.emp_Moderate) + ' people) have work that AI tools could partly do.'],
-    [top.name + ' carry most of the high exposure.',
+    [top.name + (share > 50 ? ' carry most of the high exposure.' : ' carry the largest share of the high exposure.'),
       'They account for about ' + share + '% of the workers in highly exposed occupations, which makes them the group where retraining matters most.'],
     ['Among nearby countries, it ranks ' + pos + ' of ' + grp.length + '.',
       'Ranked with its nearest neighbours: ' + grp.map((x) => x.name + ' ' + fp(x.high_pct)).join(', ') + '. Click any of them on the map to compare.'],

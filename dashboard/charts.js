@@ -11,9 +11,9 @@ AJ.worldRows = () => {
   return rows;
 };
 AJ.occTip = (r) => [L('b', r.occupation),
-  L('span', 'ILO: ' + d3.format('.2f')(r.ilo_score) + ', ' + r.ilo_level + ' (' + r.isco_title + ')'),
+  L('span', 'Exposure score: ' + d3.format('.2f')(r.ilo_score) + ', ' + r.ilo_level + ' (' + r.isco_title + ')'),
   L('span', 'Microsoft: ' + d3.format('.2f')(r.ms_score) + ' (' + r.soc_title + ')'),
-  L('span', 'WEF 2025–30: ' + (r.wef || 'not on its top-15 lists')),
+  L('span', 'Employers 2025–30: ' + (r.wef || 'not on the top-15 lists')),
   L('span', 'Poster 1 "risk": ' + (r.poster1 == null ? 'not listed' : r.poster1)),
   L('span', 'AI readiness: ' + AJ.iiText(r))];
 AJ.iiRows = () => {
@@ -88,7 +88,7 @@ dash.draw('worldviz', (el) => {
   if (d.status !== 'ok') { AJ.fail(el, d, 'the occupation data'); return; }
   const rows = AJ.worldRows();
   const v = AJ.state.view;
-  el.setAttribute('aria-label', { bars: 'Occupations ranked by ILO exposure score', scatter: 'ILO exposure against Microsoft AI applicability', sankey: 'Flow from occupation group to ILO exposure level to WEF outlook', donut: 'Share of occupations at each ILO exposure level' }[v]);
+  el.setAttribute('aria-label', { bars: 'Occupations ranked by exposure score', scatter: 'Exposure score against Microsoft AI applicability', sankey: 'Flow from occupation group to exposure level to employer outlook', donut: 'Share of occupations at each exposure level' }[v]);
   if (v === 'scatter') return AJ.scatter(el, rows);
   if (v === 'sankey') return AJ.worldSankey(el, rows);
   if (v === 'donut') return AJ.donut(el, rows);
@@ -134,7 +134,7 @@ AJ.scatter = (el, rows) => {
   svg.append('g').attr('class', 'grid').selectAll('line').data(y.ticks(5)).join('line').attr('x1', m.l).attr('x2', W - m.r).attr('y1', y).attr('y2', y);
   svg.append('g').attr('class', 'axis').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).ticks(W < 480 ? 4 : 7).tickFormat(d3.format('.1f')));
   svg.append('g').attr('class', 'axis').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickFormat(d3.format('.1f')));
-  svg.append('text').attr('class', 'muted').attr('x', W - m.r).attr('y', H - 6).attr('text-anchor', 'end').text('ILO: what AI tools could do');
+  svg.append('text').attr('class', 'muted').attr('x', W - m.r).attr('y', H - 6).attr('text-anchor', 'end').text('Exposure: what AI tools could do');
   svg.append('text').attr('class', 'muted').attr('x', m.l + 6).attr('y', m.t + 4).text('Microsoft: what people already use it for');
   const tip = AJ.tip(el);
   const sel = AJ.state.wsel;
@@ -191,7 +191,7 @@ AJ.worldSankey = (el, rows) => {
     selLink: (l) => rows.some((r) => hit(r) && (l.c === 0 ? (r.group === l.s && r.band === l.t) : (r.band === l.s && r.occupation === l.t))),
     onNode: (ci, n) => AJ.selWorld(ci === 0 ? { group: n } : ci === 1 ? { band: n } : { occupation: n }),
     onLink: (l) => AJ.selWorld(l.c === 0 ? { group: l.s, band: l.t } : { occupation: l.t })
-  }, (l) => [AJ.line('b', l.s + ' to ' + l.t), AJ.line('span', l.c === 0 ? l.v + (l.v === 1 ? ' job' : ' jobs') : 'ILO score ' + d3.format('.2f')(byOcc.get(l.t).ilo_score)),
+  }, (l) => [AJ.line('b', l.s + ' to ' + l.t), AJ.line('span', l.c === 0 ? l.v + (l.v === 1 ? ' job' : ' jobs') : 'Exposure score ' + d3.format('.2f')(byOcc.get(l.t).ilo_score)),
     AJ.line('span', l.c === 0 ? rows.filter((r) => r.group === l.s && r.band === l.t).map((r) => r.occupation).slice(0, 8).join(', ') : byOcc.get(l.t).group)]);
 };
 
@@ -293,7 +293,7 @@ dash.draw('iiquad', (el) => {
     .attr('r', (r) => hit(r) ? 8 : 5.5).style('fill', (r) => AJ.bandColor(r.band))
     .style('stroke', (r) => hit(r) ? 'var(--color-fg)' : 'var(--color-bg)').style('stroke-width', (r) => hit(r) ? 2.5 : 1)
     .style('opacity', (r) => !sel || hit(r) ? 1 : 0.35)
-    .on('mousemove', (ev, r) => AJ.tipShow(el, tip, ev, [L('b', r.occupation), L('span', AJ.iiText(r)), L('span', 'Exposure to AI tools: ' + r.band + ' (ILO ' + d3.format('.2f')(r.ilo_score) + ')'), L('span', r.group)]))
+    .on('mousemove', (ev, r) => AJ.tipShow(el, tip, ev, [L('b', r.occupation), L('span', AJ.iiText(r)), L('span', 'Exposure to AI tools: ' + r.band + ' (score ' + d3.format('.2f')(r.ilo_score) + ')'), L('span', r.group)]))
     .on('mouseleave', () => { tip.hidden = true; })
     .on('click', (ev, r) => { ev.stopPropagation(); AJ.selIi({ occupation: r.occupation }); });
   const lab = new Map();

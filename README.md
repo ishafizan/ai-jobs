@@ -13,13 +13,17 @@ An open, source-checked analysis of which occupations are most exposed to AI too
 | World | How exposed 76 common occupations are to AI tools that read, write and summarise (ILO 2025), set beside actual chatbot use (Microsoft) and employers' outlook to 2030 (WEF). |
 | AI readiness (II) | How close each job's current skills are to AI engineering (**II-Build**) and to AI compliance and governance (**II-Assure**), from O*NET 31.1. |
 | For students and parents | Fields of study (ISCED-F 2013), the graduate jobs they lead to, and, where a national tracer study exists, graduate employment by field. |
-| Countries | 175 countries on one map (ILO exposure levels applied to ILO modelled employment by occupation group, 2025), a searchable country picker, and five automatic takeaways per country. Malaysia adds national sources: TalentCorp, DOSM and the Ministry of Higher Education. |
+| Countries | 175 countries on one map (ILO exposure levels applied to ILO modelled employment by occupation group, 2025), a searchable country picker, and five automatic takeaways per country. Malaysia adds national sources: TalentCorp, DOSM and the Ministry of Higher Education. Singapore adds the Ministry of Manpower's survey of firms using AI, the finance jobs map for generative AI, and the joint graduate survey. |
 | Key takeaways | What the data supports, for the world and for Malaysia. |
 | The viral posters | Three widely shared "AI will take your job" posters checked against the data. |
 
 ## A look inside
 
 **Most exposed jobs, ranked (ILO 2025)**, with employers' outlook (▲ ▼) and the top 10 for AI engineering (◆) and AI compliance (◇):
+
+![Sankey: job groups to AI exposure levels to 76 occupations](docs/img/world-sankey.png)
+
+Band width is the number of jobs, and the number after each job is its exposure score. The same jobs as a ranked list, with employers' outlook:
 
 ![Occupations ranked by ILO exposure score](docs/img/world-ranked.png)
 
@@ -47,6 +51,14 @@ An open, source-checked analysis of which occupations are most exposed to AI too
 
 ![TalentCorp roles Sankey](docs/img/malaysia-sankey.png)
 
+**Singapore: 134 finance roles, by expected change, function and exposure**
+
+![Singapore finance roles Sankey](docs/img/singapore-finance-sankey.png)
+
+**Singapore: what firms report after adopting AI** (first and third quarter of 2026)
+
+![Workforce changes reported by Singapore firms using AI](docs/img/singapore-firms.png)
+
 ## View the dashboard on your computer
 
 The published dashboard runs on Claude's artifact platform. The `viewer/` folder runs the same page and data locally, with no build step and no internet connection needed.
@@ -73,6 +85,7 @@ python3 scripts/ii_sensitivity.py    # weight sensitivity -> data/ii/ii_sensitiv
 python3 scripts/merge_ii.py          # adds II to data/processed/world_occupations.*
 python3 scripts/role_ii.py           # II for TalentCorp's 84 roles
 python3 scripts/country_exposure.py  # 175 countries + world
+python3 scripts/sg_national.py       # Singapore: firm survey, finance roles, graduates
 npm install && node scripts/map_paths.mjs   # world map shapes, map positions, nearest neighbours
 ```
 
@@ -126,6 +139,9 @@ The dashboard page runs on Claude's artifact runtime (its `dash` API supplies da
 | TalentCorp, *Impact Study of AI, Digital and Green Economy on the Malaysian Workforce*, Phase 1 | Sector figures and flagged roles | Figures quoted with citation; the report is TalentCorp's |
 | DOSM, salaries and wages by occupation 2025 (open.dosm.gov.my) and ILOSTAT modelled estimates | Malaysian employment by occupation group | Per each publisher's open-data terms |
 | Ministry of Higher Education, *Statistik Pendidikan Tinggi 2024*, chapter 7, table 7.4 | Graduate employment by field of study | Figures quoted with citation |
+| Ministry of Manpower, Singapore, *Labour Market Report Third Quarter 2026* press release | Changes reported by firms using AI | Figures quoted with citation |
+| MAS and IBF, *Generative AI Jobs Transformation Map* for financial services (2025) | Finance job titles and impact groups | Titles quoted with citation; functions and occupation matches are this project's |
+| *Joint Autonomous Universities Graduate Employment Survey 2025*, Singapore | Graduate employment and pay by course cluster | Figures quoted with citation |
 
 The posters are third-party content and are not included here; `data/processed/poster3.*` holds only the numbers typed from one of them, for checking.
 

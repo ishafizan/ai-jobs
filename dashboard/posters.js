@@ -16,12 +16,12 @@ dash.draw('p1scatter', (el) => {
   svg.append('g').attr('class', 'grid').selectAll('line').data(y.ticks(6)).join('line').attr('x1', m.l).attr('x2', W - m.r).attr('y1', y).attr('y2', y);
   svg.append('g').attr('class', 'axis').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).ticks(W < 480 ? 4 : 6).tickFormat(d3.format('.1f')));
   svg.append('g').attr('class', 'axis').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(6));
-  svg.append('text').attr('class', 'muted').attr('x', W - m.r).attr('y', H - 4).attr('text-anchor', 'end').text('ILO exposure score');
+  svg.append('text').attr('class', 'muted').attr('x', W - m.r).attr('y', H - 4).attr('text-anchor', 'end').text('Exposure score');
   svg.append('text').attr('class', 'muted').attr('x', m.l + 6).attr('y', m.t + 6).text('Poster 1 "risk"');
   const tip = AJ.tip(el);
   svg.append('g').selectAll('circle').data(rows).join('circle').attr('cx', (r) => x(+r.ilo_score)).attr('cy', (r) => y(+r.poster1)).attr('r', 5)
     .style('fill', (r) => AJ.bandColor(r.band)).style('stroke', 'var(--color-fg-muted)').style('stroke-width', 0.5)
-    .on('mousemove', (ev, r) => AJ.tipShow(el, tip, ev, [L('b', r.occupation), L('span', 'Poster 1: ' + r.poster1), L('span', 'ILO: ' + d3.format('.2f')(r.ilo_score) + ', ' + r.ilo_level)]))
+    .on('mousemove', (ev, r) => AJ.tipShow(el, tip, ev, [L('b', r.occupation), L('span', 'Poster 1: ' + r.poster1), L('span', 'Exposure score: ' + d3.format('.2f')(r.ilo_score) + ', ' + r.ilo_level)]))
     .on('mouseleave', () => { tip.hidden = true; });
 });
 
@@ -52,7 +52,7 @@ dash.draw('p3range', (el) => {
   const tip = AJ.tip(el);
   svg.append('g').selectAll('rect').data(rows).join('rect').attr('x', 0).attr('width', W).attr('y', (r, i) => top + i * rowH).attr('height', rowH).style('fill', 'transparent')
     .on('mousemove', (ev, r) => AJ.tipShow(el, tip, ev, [L('b', r.occupation + ': average ' + r.poster_avg + '%'),
-      L('span', models.map((k) => k + ' ' + r[k]).join(', ')), L('span', 'ILO: ' + d3.format('.2f')(r.ilo_score) + ' (' + r.isco_title + ')')]))
+      L('span', models.map((k) => k + ' ' + r[k]).join(', ')), L('span', 'Exposure score: ' + d3.format('.2f')(r.ilo_score) + ' (' + r.isco_title + ')')]))
     .on('mouseleave', () => { tip.hidden = true; });
 });
 })();

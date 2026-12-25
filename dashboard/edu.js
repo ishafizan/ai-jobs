@@ -91,8 +91,8 @@ dash.draw('fieldstrip', (el) => {
   svg.append('g').selectAll('circle').data(pts).join('circle').attr('class', 'clickable').attr('cx', (p) => x(+p.r[k])).attr('cy', (p) => y(p.i)).attr('r', 6)
     .style('fill', (p) => AJ.bandColor(p.r.band)).style('stroke', (p) => p.r.wef ? AJ.wefColor(p.r.wef) : 'var(--color-bg)').style('stroke-width', (p) => p.r.wef ? 2.5 : 1)
     .style('opacity', (p) => on(p.f.field) ? 0.95 : 0.3)
-    .on('mousemove', (ev, p) => AJ.tipShow(el, tip, ev, [L('b', p.r.occupation), L('span', AJ.iiText(p.r)), L('span', 'Exposure to AI tools: ' + p.r.band + ' (ILO ' + d3.format('.2f')(p.r.ilo_score) + ')'),
-      L('span', 'Employers to 2030 (WEF): ' + (p.r.wef || 'not on its top-15 lists'))]))
+    .on('mousemove', (ev, p) => AJ.tipShow(el, tip, ev, [L('b', p.r.occupation), L('span', AJ.iiText(p.r)), L('span', 'Exposure to AI tools: ' + p.r.band + ' (score ' + d3.format('.2f')(p.r.ilo_score) + ')'),
+      L('span', 'Employers to 2030: ' + (p.r.wef || 'not on the top-15 lists'))]))
     .on('mouseleave', () => { tip.hidden = true; })
     .on('click', (ev, p) => AJ.selField(p.f.field));
   if (ge) svg.append('g').selectAll('text').data(fields).join('text').attr('x', W).attr('y', (f, i) => y(i) + 4).attr('text-anchor', 'end').style('font-variant-numeric', 'tabular-nums')
