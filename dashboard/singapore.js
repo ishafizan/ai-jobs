@@ -85,6 +85,11 @@ const firm = (name, measure, field) => dash.draw(name, (el) => {
   el.textContent = r ? d3.format('.1f')(r[field]) : '—';
 });
 firm('sg-cut1', 'Reduced headcount', 'q1'); firm('sg-cut3', 'Reduced headcount', 'q3'); firm('sg-use1', 'Firms using AI', 'q1'); firm('sg-use3', 'Firms using AI', 'q3');
+firm('sg-hire1', 'Reduced hiring', 'q1'); firm('sg-hire3', 'Reduced hiring', 'q3'); firm('sg-red3', 'Redesigned jobs', 'q3');
+[['sg-ad24', 'ftp24'], ['sg-ad25', 'ftp25']].forEach(([n, k]) => dash.draw(n, (el) => {
+  const d = dash.data('sg_graduates'), r = d.status === 'ok' ? d.data.find((x) => x.cluster === 'Arts, design & media') : null;
+  el.textContent = r ? d3.format('.1f')(r[k]) : '—';
+}));
 
 // ---------- dumbbell: two values per row ----------
 const dumbbell = (el, rows, o) => {

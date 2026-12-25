@@ -1,7 +1,7 @@
 // core: shared state, helpers, calcs, tabs and controls
 window.AJ = window.AJ || {};
 const AJ = window.AJ;
-AJ.state = AJ.state || { view: 'bars', group: '', base: 'dosm', wsel: null, msel: null, track: 'build', isel: null, iall: false, mright: 'band' };
+AJ.state = AJ.state || { view: 'sankey', group: '', base: 'dosm', wsel: null, msel: null, track: 'build', isel: null, iall: false, mright: 'band' };
 AJ.bands = ['High', 'Moderate', 'Minimal', 'Not exposed'];
 AJ.bandColor = (b) => ({
   'High': 'var(--cds-chart-status-critical)',
