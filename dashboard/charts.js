@@ -15,7 +15,7 @@ AJ.occTip = (r) => [L('b', r.occupation),
   L('span', 'Microsoft: ' + d3.format('.2f')(r.ms_score) + ' (' + r.soc_title + ')'),
   L('span', 'Employers 2025–30: ' + (r.wef || 'not on the top-15 lists')),
   L('span', 'Poster 1 "risk": ' + (r.poster1 == null ? 'not listed' : r.poster1)),
-  L('span', 'US median pay: ' + (AJ.has(r.us_median_pay) ? '$' + d3.format(',')(+r.us_median_pay) : 'no data')),
+  L('span', 'US median salary: ' + (AJ.has(r.us_median_pay) ? '$' + d3.format(',')(+r.us_median_pay) : 'no data')),
   L('span', 'AI readiness: ' + AJ.iiText(r))];
 AJ.iiRows = () => {
   const d = dash.data('world_occ');
@@ -89,7 +89,7 @@ dash.draw('worldviz', (el) => {
   if (d.status !== 'ok') { AJ.fail(el, d, 'the occupation data'); return; }
   const rows = AJ.worldRows();
   const v = AJ.state.view;
-  el.setAttribute('aria-label', { bars: 'Occupations ranked by exposure score', scatter: 'Exposure score against Microsoft AI applicability', sankey: 'Flow from occupation group to exposure level to employer outlook', donut: 'Share of occupations at each exposure level', pay: 'Exposure score against US median pay' }[v]);
+  el.setAttribute('aria-label', { bars: 'Occupations ranked by exposure score', scatter: 'Exposure score against Microsoft AI applicability', sankey: 'Flow from occupation group to exposure level to employer outlook', donut: 'Share of occupations at each exposure level', pay: 'Exposure score against US median salary' }[v]);
   if (v === 'scatter') return AJ.scatter(el, rows);
   if (v === 'sankey') return AJ.worldSankey(el, rows);
   if (v === 'donut') return AJ.donut(el, rows);
@@ -171,8 +171,8 @@ AJ.scatter = (el, rows) => {
 };
 
 dash.calc('pay_sum', {
-  title: 'US pay against exposure',
-  description: 'Rank correlation between exposure score and US median pay for the listed occupations, and how many High-level jobs pay more than the median for all US jobs.',
+  title: 'US salary against exposure',
+  description: 'Rank correlation between exposure score and US median salary for the listed occupations, and how many High-level jobs pay more than the median for all US jobs.',
   inputs: ['world_occ', 'us_pay_ref'],
   fn: (occ, ref) => {
     const p = occ.filter((r) => AJ.has(r.us_median_pay)), all = +ref[0].us_median_all, high = p.filter((r) => r.band === 'High');
@@ -184,7 +184,7 @@ dash.calc('pay_sum', {
 
 AJ.payScatter = (el, all) => {
   const s = dash.data('pay_sum');
-  if (s.status !== 'ok') { AJ.fail(el, s, 'the pay data'); return; }
+  if (s.status !== 'ok') { AJ.fail(el, s, 'the salary data'); return; }
   el.replaceChildren();
   const rows = all.filter((r) => AJ.has(r.us_median_pay)), ref = s.data[0];
   const W = Math.max(320, el.clientWidth), narrow = W < 560, H = narrow ? 460 : Math.min(620, Math.max(420, W * 0.6));
@@ -196,7 +196,7 @@ AJ.payScatter = (el, all) => {
   svg.append('g').attr('class', 'axis').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).ticks(narrow ? 4 : 7).tickFormat(d3.format('.1f')));
   svg.append('g').attr('class', 'axis').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).tickValues(yt).tickFormat((v) => '$' + v / 1000 + 'k'));
   svg.append('text').attr('class', 'muted').attr('x', W - m.r).attr('y', H - 6).attr('text-anchor', 'end').text('Exposure: what AI tools could do');
-  svg.append('text').attr('class', 'muted').attr('x', m.l + 6).attr('y', 12).text('US median pay per year');
+  svg.append('text').attr('class', 'muted').attr('x', m.l + 6).attr('y', 12).text('US median salary per year');
   const ym = y(ref.us_median), xm = x(ref.mid_exp);
   svg.append('line').attr('x1', m.l).attr('x2', W - m.r).attr('y1', ym).attr('y2', ym).style('stroke', 'var(--color-fg-muted)').style('stroke-dasharray', '4 3');
   svg.append('line').attr('x1', xm).attr('x2', xm).attr('y1', m.t).attr('y2', H - m.b).style('stroke', 'var(--color-fg-muted)').style('stroke-dasharray', '4 3');

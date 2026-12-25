@@ -10,12 +10,12 @@ An open, source-checked analysis of which occupations are most exposed to AI too
 
 | Tab | What it answers |
 |---|---|
-| World | How exposed 76 common occupations are to AI tools that read, write and summarise (ILO 2025), set beside actual chatbot use (Microsoft) and employers' outlook to 2030 (WEF). |
+| World | How exposed 76 common occupations are to AI tools that read, write and summarise (ILO 2025), set beside actual chatbot use (Microsoft), employers' outlook to 2030 (WEF) and US median salary (BLS). |
 | AI readiness (II) | How close each job's current skills are to AI engineering (**II-Build**) and to AI compliance and governance (**II-Assure**), from O*NET 31.1. |
 | For students and parents | Fields of study (ISCED-F 2013), the graduate jobs they lead to, and, where a national tracer study exists, graduate employment by field. |
-| Countries | 175 countries on one map (ILO exposure levels applied to ILO modelled employment by occupation group, 2025), a searchable country picker, and five automatic takeaways per country. Malaysia adds national sources: TalentCorp, DOSM and the Ministry of Higher Education. Singapore adds the Ministry of Manpower's detailed occupation table and its survey of firms using AI, the finance jobs map for generative AI, and the joint graduate survey. |
+| Countries | 175 countries on one map (ILO exposure levels applied to ILO modelled employment by occupation group, 2025), a searchable country picker, and five automatic takeaways per country. ASEAN countries add a comparison from detailed occupation groups. Malaysia adds national sources: TalentCorp, DOSM and the Ministry of Higher Education. Singapore adds the Ministry of Manpower's detailed occupation table and its survey of firms using AI, the finance jobs map for generative AI, and the joint graduate survey. |
 | Key takeaways | What the data supports, for the world and for Malaysia. |
-| The viral posters | Four widely shared "AI will take your job" posters checked against the data. |
+| Data sources | How the analysis works, four widely shared "AI will take your job" posters checked against the data, and every source. |
 
 ## A look inside
 
@@ -31,9 +31,15 @@ Band width is the number of jobs, and the number after each job is its exposure 
 
 ![ILO exposure against Microsoft AI applicability](docs/img/world-scatter.png)
 
-**Pay against exposure**: US median pay says little about how exposed a job is (rank correlation 0.08 across 76 jobs):
+**Salary against exposure**: do better-paid jobs face more AI exposure? Hardly. Across 76 jobs, the rank correlation between US median salary and exposure is 0.08, where 0 means no link.
 
-![US median pay against ILO exposure score](docs/img/world-pay.png)
+- 22 of the 35 highly exposed jobs pay more than the US median of $50,980, mostly in technology, finance and analysis.
+- The other 13 are mostly clerical and customer contact jobs.
+- No highly exposed job in the list pays more than about $136,000. The best-paid jobs, such as doctors, pilots and chief executives, are less exposed.
+
+![US median salary against ILO exposure score](docs/img/world-salary.png)
+
+Salaries are US medians for employees (Bureau of Labor Statistics, May 2025). They are shown beside exposure and are not part of the AI readiness index.
 
 **AI readiness: where each job stands on the two tracks**
 
@@ -50,6 +56,10 @@ Band width is the number of jobs, and the number after each job is its exposure 
 **Top five takeaways, generated for every country**
 
 ![Country takeaways](docs/img/countries-takeaways.png)
+
+**ASEAN compared**, from about 40 detailed occupation groups per country (hollow circle: the broad 8-group estimate for the same survey):
+
+![Share of workers in highly exposed jobs in ASEAN countries](docs/img/asean.png)
 
 **Malaysia: the 84 roles TalentCorp flagged, by sector, job family and exposure**
 
@@ -91,9 +101,10 @@ pip install pandas numpy openpyxl
 python3 scripts/ii_compute.py        # II for the 76 occupations -> data/ii/ii_scores.csv
 python3 scripts/ii_sensitivity.py    # weight sensitivity -> data/ii/ii_sensitivity.json
 python3 scripts/merge_ii.py          # adds II to data/processed/world_occupations.*
-python3 scripts/merge_us_pay.py      # adds US median pay to data/processed/world_occupations.*
+python3 scripts/merge_us_pay.py      # adds US median salary to data/processed/world_occupations.*
 python3 scripts/role_ii.py           # II for TalentCorp's 84 roles
 python3 scripts/country_exposure.py  # 175 countries + world
+python3 scripts/asean_detailed.py    # ASEAN comparison from detailed occupations
 python3 scripts/sg_national.py       # Singapore: firm survey, finance roles, graduates
 python3 scripts/sg_workers.py        # Singapore: residents by detailed occupation
 python3 scripts/poster4.py           # Poster 4's scores against the source data
@@ -127,6 +138,7 @@ data/raw/microsoft/ Microsoft "Working with AI" applicability scores (CC BY 4.0)
 data/raw/ilostat/   ILOSTAT modelled employment by occupation, 2025, all countries
 data/raw/mom/       not included: download mrsd_69_Emp_Res_DetailedOcc_Sex.xlsx from stats.mom.gov.sg to rerun sg_workers.py
 data/raw/bls/       not included: download oesm25nat.zip (May 2025, National, XLSX) from bls.gov/oes/tables.htm to rerun merge_us_pay.py
+data/raw/ilo-explorer/ not included: export "Employment by sex and occupation - ISCO level 2 (thousands)", annual, South-Eastern Asia, from the ILOSTAT data explorer to rerun asean_detailed.py
 ```
 
 Recompute II:
@@ -149,7 +161,8 @@ The dashboard page runs on Claude's artifact runtime (its `dash` API supplies da
 | Microsoft Research, *Working with AI* (Tomlinson et al., 2025), github.com/microsoft/working-with-ai | AI applicability scores | CC BY 4.0 |
 | O*NET 31.1 Database, National Center for O*NET Development | Skill, knowledge and work-activity ratings | CC BY 4.0 |
 | World Economic Forum, *Future of Jobs Report 2025* | Fastest-growing and declining job lists (membership only) | Quoted with citation |
-| US Bureau of Labor Statistics, *Occupational Employment and Wage Statistics*, May 2025 | US median pay by occupation | Public domain, cited |
+| US Bureau of Labor Statistics, *Occupational Employment and Wage Statistics*, May 2025 | US median salary by occupation | Public domain, cited |
+| ILOSTAT, *Employment by sex and occupation, ISCO level 2* | ASEAN comparison | Per ILOSTAT terms, cited |
 | TalentCorp, *Impact Study of AI, Digital and Green Economy on the Malaysian Workforce*, Phase 1 | Sector figures and flagged roles | Figures quoted with citation; the report is TalentCorp's |
 | DOSM, salaries and wages by occupation 2025 (open.dosm.gov.my) and ILOSTAT modelled estimates | Malaysian employment by occupation group | Per each publisher's open-data terms |
 | Ministry of Higher Education, *Statistik Pendidikan Tinggi 2024*, chapter 7, table 7.4 | Graduate employment by field of study | Figures quoted with citation |
@@ -170,4 +183,12 @@ O*NET describes US jobs, so for Malaysia it is a proxy. Exposure measures what A
 
 ## Support this work
 
-If this analysis helped you, you can support it through GitHub Sponsors (the **Sponsor** button above, once enabled) or through the *Support this work* tab of the dashboard.
+If this analysis helped you, a contribution helps keep the data and the analysis up to date. Contributions are voluntary and do not buy access, features or influence over the analysis.
+
+**From Malaysia:** a DuitNow QR code for Malaysian banks and e-wallets is in the *Support this work* tab of the dashboard.
+
+**Bitcoin:**
+
+`3QuPvZkw342TD9JbQkei3m3H3z5HZPbi5K`
+
+Send BTC on the Bitcoin network only. Coins sent on another network, or any other coin, will be lost.

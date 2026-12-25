@@ -16,14 +16,14 @@ AJ.groupHigh = (r) => {
 };
 AJ.applyCountry = () => {
   const iso = AJ.state.country;
-  document.querySelectorAll('.aj [data-country]').forEach((e) => { e.hidden = e.dataset.country !== iso; });
+  document.querySelectorAll('.aj [data-country]').forEach((e) => { e.hidden = !e.dataset.country.split(',').includes(iso); });
   document.querySelectorAll('.aj [data-country-none]').forEach((e) => { e.hidden = !!NATIONAL[iso]; });
 };
 AJ.selCountry = (iso) => {
   if (!iso) return;
   AJ.state.country = iso; AJ.state.msel = null; AJ.state.gsel = null;
   AJ.applyCountry();
-  ['cmap', 'cpick', 'clede', 'cgroups', 'crank', 'tkc', 'fieldstrip', 'tkc-h', 'cnat', 'csel'].forEach((n) => dash.draw(n));
+  ['cmap', 'cpick', 'clede', 'cgroups', 'crank', 'tkc', 'fieldstrip', 'tkc-h', 'cnat', 'csel', 'asean', 'asean-h', 'aseang'].forEach((n) => dash.draw(n));
   // charts in the country's own section were hidden until now: draw them at the right width
   [...new Set([...document.querySelectorAll('.national[data-country="' + iso + '"] [data-draw]')].map((e) => e.dataset.draw))].forEach((n) => dash.draw(n));
 };

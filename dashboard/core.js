@@ -242,8 +242,9 @@ dash.draw('iisel', (el) => {
   };
   tabs.forEach((t) => t.addEventListener('click', () => show(t.dataset.tab)));
   const h = (location.hash || '').slice(1);
-  const hh = h === 'malaysia' ? 'countries' : h;
-  if (['world', 'countries', 'posters', 'ii', 'edu', 'takeaways', 'method', 'support'].includes(hh)) show(hh);
+  const hh = h === 'malaysia' ? 'countries' : h === 'posters' ? 'method' : h; // old links to tabs that have moved
+  if (['world', 'countries', 'ii', 'edu', 'takeaways', 'method', 'support'].includes(hh)) show(hh);
+  if (h === 'posters') document.querySelectorAll('#posters').forEach((e) => e.scrollIntoView());
   window.addEventListener('beforeprint', () => document.querySelectorAll('.aj section[role="tabpanel"]').forEach((s) => { s.hidden = false; }));
 
   document.querySelectorAll('.aj [data-view]').forEach((b) => b.addEventListener('click', () => {
