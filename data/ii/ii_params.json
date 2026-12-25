@@ -1,0 +1,153 @@
+{
+ "weights": {
+  "build": {
+   "B1": 17,
+   "B2": 21,
+   "B3": 22,
+   "B4": 20,
+   "B5": 10,
+   "B6": 10
+  },
+  "build_distinct": {
+   "B1": 0.955,
+   "B2": 1.145,
+   "B3": 1.194,
+   "B4": 1.099
+  },
+  "assure": {
+   "A1": 34,
+   "A2": 23,
+   "A3": 8,
+   "A4": 15,
+   "A5": 10,
+   "A6": 10
+  },
+  "assure_distinct": {
+   "A1": 1.51,
+   "A2": 1.026,
+   "A3": 0.38,
+   "A4": 0.655
+  }
+ },
+ "targets": {
+  "build": [
+   "15-2051.00",
+   "15-1221.00"
+  ],
+  "assure": [
+   "13-1041.00",
+   "13-1041.07"
+  ]
+ },
+ "target_lv": {
+  "build": {
+   "e:Critical Thinking": 4.44,
+   "e:Mathematics": 4.69,
+   "e:Science": 2.75,
+   "e:Writing": 4.12,
+   "k:Computers and Electronics": 5.98,
+   "k:Engineering and Technology": 4.18,
+   "k:Law and Government": 1.99,
+   "k:Mathematics": 5.56,
+   "t:Complex Problem Solving": 4.25,
+   "t:Judgment and Decision Making": 4.31,
+   "t:Programming": 4.19,
+   "t:Quality Control Analysis": 2.0,
+   "t:Systems Analysis": 3.63,
+   "t:Systems Evaluation": 3.94,
+   "t:Technology Design": 2.56,
+   "w:Analyzing Data or Information": 6.26,
+   "w:Documenting/Recording Information": 4.84,
+   "w:Evaluating Information to Determine Compliance with Standards": 3.7,
+   "w:Processing Information": 6.3,
+   "w:Working with Computers": 5.46
+  },
+  "assure": {
+   "e:Critical Thinking": 4.12,
+   "e:Mathematics": 2.44,
+   "e:Science": 0.19,
+   "e:Writing": 4.06,
+   "k:Computers and Electronics": 3.94,
+   "k:Engineering and Technology": 1.52,
+   "k:Law and Government": 4.04,
+   "k:Mathematics": 3.14,
+   "t:Complex Problem Solving": 3.44,
+   "t:Judgment and Decision Making": 3.75,
+   "t:Programming": 0.68,
+   "t:Quality Control Analysis": 1.62,
+   "t:Systems Analysis": 3.44,
+   "t:Systems Evaluation": 3.31,
+   "t:Technology Design": 0.44,
+   "w:Analyzing Data or Information": 4.49,
+   "w:Documenting/Recording Information": 4.19,
+   "w:Evaluating Information to Determine Compliance with Standards": 5.06,
+   "w:Processing Information": 5.12,
+   "w:Working with Computers": 3.56
+  }
+ },
+ "crit": {
+  "build": {
+   "B1": [
+    "Programming and systems",
+    [
+     "t:Programming",
+     "t:Systems Analysis",
+     "t:Systems Evaluation",
+     "t:Technology Design"
+    ]
+   ],
+   "B2": [
+    "Quantitative foundation",
+    [
+     "e:Mathematics",
+     "e:Science",
+     "k:Mathematics"
+    ]
+   ],
+   "B3": [
+    "Computing knowledge",
+    [
+     "k:Computers and Electronics",
+     "k:Engineering and Technology"
+    ]
+   ],
+   "B4": [
+    "Data work",
+    [
+     "w:Analyzing Data or Information",
+     "w:Processing Information",
+     "w:Working with Computers"
+    ]
+   ]
+  },
+  "assure": {
+   "A1": [
+    "Rules and regulation",
+    [
+     "k:Law and Government"
+    ]
+   ],
+   "A2": [
+    "Compliance checking",
+    [
+     "w:Evaluating Information to Determine Compliance with Standards"
+    ]
+   ],
+   "A3": [
+    "Judgement",
+    [
+     "t:Judgment and Decision Making",
+     "e:Critical Thinking",
+     "t:Complex Problem Solving"
+    ]
+   ],
+   "A4": [
+    "Documentation",
+    [
+     "w:Documenting/Recording Information",
+     "e:Writing"
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,77 @@
+rank,occupation,group,isco,isco_title,ilo_score,ilo_sd,ilo_level,soc,soc_title,ms_score,wef,poster1,poster2,ilo_pct,family,band
+1,Data entry clerks,Clerical,4132,Data Entry Clerks,0.7,0.03,Highest,43-9021,Data Entry Keyers,0.315,declining,98.0,,70,Data entry & records,High
+2,Typists & word processors,Clerical,4131,Typists and Word Processing Operators,0.65,0.05,Highest,43-9022,Word Processors and Typists,0.265,,,,65,Data entry & records,High
+3,Transcriptionists,Clerical,4131,Typists and Word Processing Operators,0.65,0.05,Highest,31-9094,Medical Transcriptionists,0.084,,96.0,,65,Data entry & records,High
+4,Insurance claims & policy clerks,Finance,4312,"Statistical, Finance and Insurance Clerks",0.64,0.02,Highest,43-9041,Insurance Claims and Policy Processing Clerks,0.307,declining,91.0,,64,Finance document processing,High
+5,Bookkeeping & accounting clerks,Finance,4311,Accounting and Bookkeeping Clerks,0.64,0.07,Highest,43-3031,"Bookkeeping, Accounting, and Auditing Clerks",0.244,declining,94.0,,64,Finance document processing,High
+6,Billing & posting clerks,Finance,4312,"Statistical, Finance and Insurance Clerks",0.64,0.02,Highest,43-3021,Billing and Posting Clerks,0.223,,92.0,,64,Finance document processing,High
+7,Securities & finance dealers,Finance,3311,Securities and Finance Dealers and Brokers,0.63,0.04,Highest,41-3031,"Securities, Commodities, and Financial Services Sales Agents",0.232,,,,63,"Sales, marketing & advisory",High
+8,Financial analysts,Finance,2413,Financial Analysts,0.62,0.06,Highest,13-2051,Financial and Investment Analysts,0.278,,77.0,,62,Analytics & research,High
+9,Telemarketers,Customer service & sales,5244,Contact Centre Salespersons,0.61,0.1,Highest,41-9041,Telemarketers,0.404,declining,97.0,0.4,61,Customer contact,High
+10,Payroll clerks,Finance,4313,Payroll Clerks,0.61,0.08,Highest,43-3051,Payroll and Timekeeping Clerks,0.218,declining,92.0,,61,Finance document processing,High
+11,Web developers,Tech,2513,Web and Multimedia Developers,0.6,0.08,Highest,15-1254,Web Developers,0.353,,83.0,0.35,60,Software development,High
+12,Loan officers & clerks,Finance,3312,Credit and Loans Officers,0.6,0.04,Highest,"13-2072, 43-4131",Loan Officers; Loan Interviewers and Clerks,0.265,,83.0,,60,Finance document processing,High
+13,General office clerks,Clerical,4110,General Office Clerks,0.6,0.1,Highest,43-9061,"Office Clerks, General",0.242,,,,60,Data entry & records,High
+14,Translators & interpreters,Language & media,2643,"Translators, Interpreters and Other Linguists",0.59,0.11,Significant,27-3091,Interpreters and Translators,0.492,,88.0,0.49,59,Content & language,High
+15,Customer service reps (contact centre),Customer service & sales,4222,Contact Centre Information Clerks,0.58,0.06,Significant,43-4051,Customer Service Representatives,0.408,declining,95.0,0.41,58,Customer contact,High
+16,Secretaries & admin assistants,Clerical,4120,Secretaries (general),0.58,0.1,Significant,43-6014,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",0.256,declining,93.0,0.26,58,Data entry & records,High
+17,Bank tellers,Finance,4211,Bank Tellers and Related Clerks,0.58,0.09,Significant,43-3071,Tellers,0.25,declining,88.0,,58,Customer contact,High
+18,Financial advisers,Finance,2412,Financial and Investment Advisers,0.57,0.11,Significant,13-2052,Personal Financial Advisors,0.355,,63.0,0.36,57,"Sales, marketing & advisory",High
+19,Programmers,Tech,2514,Applications Programmers,0.57,0.08,Significant,15-1251,Computer Programmers,0.31,growing,89.0,0.31,57,Software development,High
+20,Database administrators,Tech,2521,Database Designers and Administrators,0.57,0.08,Significant,15-1242,Database Administrators,0.297,,,,57,IT support & operations,High
+21,Receptionists,Clerical,4226,Receptionists (general),0.57,0.17,Significant,43-4171,Receptionists and Information Clerks,0.241,,,,57,Customer contact,High
+22,Data scientists & statisticians,Tech,2120,"Mathematicians, Actuaries and Statisticians",0.56,0.09,Significant,15-2051,Data Scientists,0.357,growing,,0.36,56,Analytics & research,High
+23,Travel agents,Customer service & sales,4221,Travel Consultants and Clerks,0.56,0.07,Significant,41-3041,Travel Agents,0.237,,87.0,,56,"Sales, marketing & advisory",High
+24,Writers & copywriters,Language & media,2641,Authors and Related Writers,0.55,0.09,Significant,27-3043,Writers and Authors,0.454,,91.0,0.45,55,Content & language,High
+25,Editors,Language & media,2641,Authors and Related Writers,0.55,0.09,Significant,27-3041,Editors,0.367,,,0.37,55,Content & language,High
+26,Market research & marketing,Legal & business,2431,Advertising and Marketing Professionals,0.55,0.09,Significant,13-1161,Market Research Analysts and Marketing Specialists,0.35,,82.0,,55,Analytics & research,High
+27,Economists,Legal & business,2631,Economists,0.55,0.08,Significant,19-3011,Economists,0.328,,,0.32,55,Analytics & research,High
+28,Software testers,Tech,2519,Software and Applications Developers and Analysts Not Elsewhere Classified,0.55,0.16,Significant,15-1253,Software Quality Assurance Analysts and Testers,0.328,,89.0,,55,Software development,High
+29,Journalists,Language & media,2642,Journalists,0.54,0.1,Significant,27-3023,"News Analysts, Reporters, and Journalists",0.383,,76.0,0.36,54,Content & language,High
+30,Software developers,Tech,2512,Software Developers,0.53,0.07,Significant,15-1252,Software Developers,0.278,growing,89.0,0.28,53,Software development,High
+31,Insurance agents,Finance,3321,Insurance Representatives,0.53,0.12,Significant,41-3021,Insurance Sales Agents,0.228,,72.0,,53,"Sales, marketing & advisory",High
+32,Proofreaders & coding clerks,Clerical,4413,"Coding, Proofreading and Related Clerks",0.51,0.2,Significant,43-9081,Proofreaders and Copy Markers,0.369,,87.0,,51,Data entry & records,High
+33,Medical records & coding,Clerical,4413,"Coding, Proofreading and Related Clerks",0.51,0.2,Significant,29-2072,Medical Records Specialists,0.264,,84.0,,51,Data entry & records,High
+34,Accountants & auditors,Finance,2411,Accountants,0.51,0.08,Significant,13-2011,Accountants and Auditors,0.195,declining,81.0,0.19,51,Finance document processing,High
+35,Logistics coordinators,Logistics,4323,Transport Clerks,0.5,0.1,Significant,13-1081,Logisticians,0.162,,75.0,,50,"Planning, purchasing & logistics",High
+36,Tax preparers,Finance,3313,Accounting Associate Professionals,0.49,0.13,Moderate,13-2082,Tax Preparers,0.312,,80.0,,49,Finance document processing,Moderate
+37,Sales representatives,Customer service & sales,3322,Commercial Sales Representatives,0.49,0.08,Moderate,41-4012,"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",0.305,,69.0,,49,"Sales, marketing & advisory",Moderate
+38,Graphic designers,Language & media,2166,Graphic and Multimedia Designers,0.49,0.09,Moderate,27-1024,Graphic Designers,0.228,declining,82.0,0.23,49,Content & language,Moderate
+39,Historians,Language & media,2633,"Philosophers, Historians and Political Scientists",0.47,0.06,Moderate,19-3093,Historians,0.462,,,0.46,47,Analytics & research,Moderate
+40,IT & technical support,Tech,3512,Information and Communications Technology User Support Technicians,0.47,0.19,Moderate,15-1232,Computer User Support Specialists,0.334,,90.0,,47,IT support & operations,Moderate
+41,Management consultants,Legal & business,2421,Management and Organization Analysts,0.46,0.1,Moderate,13-1111,Management Analysts,0.353,,67.0,,46,Analytics & research,Moderate
+42,HR & recruitment specialists,Legal & business,2423,Personnel and Careers Professionals,0.45,0.07,Moderate,13-1071,Human Resources Specialists,0.201,,78.0,,45,HR & people admin,Moderate
+43,Postal service clerks,Clerical,4412,Mail Carriers and Sorting Clerks,0.41,0.15,Moderate,43-5051,Postal Service Clerks,0.219,declining,,,41,"Planning, purchasing & logistics",Moderate
+44,Cashiers,Customer service & sales,5230,Cashiers and Ticket Clerks,0.39,0.14,Low,41-2011,Cashiers,0.298,declining,79.0,0.3,39,Customer contact,Moderate
+45,Purchasing agents & buyers,Logistics,3323,Buyers,0.39,0.08,Minimal,13-1020,Buyers and Purchasing Agents,0.203,,84.0,,39,"Planning, purchasing & logistics",Minimal
+46,Paralegals & legal assistants,Legal & business,3411,Legal and Related Associate Professionals,0.39,0.14,Low,23-2011,Paralegals and Legal Assistants,0.057,,80.0,,39,Legal,Moderate
+47,Shop salespersons,Customer service & sales,5223,Shop Sales Assistants,0.38,0.16,Low,41-2031,Retail Salespersons,0.299,growing,,,38,Customer contact,Moderate
+48,Chief executives,Engineering & management,1120,Managing Directors and Chief Executives,0.38,0.06,Minimal,11-1011,Chief Executives,0.156,,,0.16,38,Engineering & licensed professions,Minimal
+49,Stock & warehouse clerks,Logistics,4321,Stock Clerks,0.37,0.06,Minimal,43-5071,"Shipping, Receiving, and Inventory Clerks",0.184,declining,68.0,,37,Warehouse & production floor,Minimal
+50,Architects,Engineering & management,2161,Building Architects,0.37,0.08,Minimal,17-1011,"Architects, Except Landscape and Naval",0.175,,57.0,0.17,37,Engineering & licensed professions,Minimal
+51,Lawyers,Legal & business,2611,Lawyers,0.36,0.09,Minimal,23-1011,Lawyers,0.18,,61.0,0.18,36,Legal,Minimal
+52,Real estate agents,Customer service & sales,3334,Real Estate Agents and Property Managers,0.35,0.09,Minimal,41-9022,Real Estate Sales Agents,0.265,,66.0,0.26,35,"Sales, marketing & advisory",Minimal
+53,Video editors,Language & media,3521,Broadcasting and Audio-visual Technicians,0.35,0.11,Minimal,27-4032,Film and Video Editors,0.116,,74.0,,35,Content & language,Minimal
+54,Civil engineers,Engineering & management,2142,Civil Engineers,0.3,0.06,Not exposed,17-2051,Civil Engineers,0.205,,53.0,,30,Engineering & licensed professions,Not exposed
+55,Teachers (secondary),Education & health,2330,Secondary Education Teachers,0.3,0.07,Not exposed,25-2031,"Secondary School Teachers, Except Special and Career/Technical Education",0.176,growing,45.0,0.19,30,Engineering & licensed professions,Not exposed
+56,Doctors,Education & health,2211,Generalist Medical Practitioners,0.29,0.1,Not exposed,29-1215,Family Medicine Physicians,0.165,,,0.17,29,Engineering & licensed professions,Not exposed
+57,Waiters,Food & personal service,5131,Waiters,0.28,0.16,Minimal,35-3031,Waiters and Waitresses,0.261,growing,,0.26,28,Hands-on trades & services,Minimal
+58,Delivery drivers,Trades & manual,8322,"Car, Taxi and Van Drivers",0.28,0.23,Low,53-3033,Light Truck Drivers,0.119,growing,,,28,Hands-on trades & services,Moderate
+59,Assemblers & factory workers,Trades & manual,8212,Electrical and Electronic Equipment Assemblers,0.28,0.19,Minimal,51-2028,"Electrical, Electronic, and Electromechanical Assemblers, Except Coil Winders, Tapers, and Finishers",0.1,,65.0,,28,Warehouse & production floor,Minimal
+60,Pilots,Trades & manual,3153,Aircraft Pilots and Related Associate Professionals,0.27,0.05,Not exposed,53-2011,"Airline Pilots, Copilots, and Flight Engineers",0.099,,,0.1,27,Engineering & licensed professions,Not exposed
+61,Nurses,Education & health,2221,Nursing Professionals,0.25,0.13,Not exposed,29-1141,Registered Nurses,0.122,growing,,0.12,25,Engineering & licensed professions,Not exposed
+62,Truck drivers,Trades & manual,8332,Heavy Truck and Lorry Drivers,0.24,0.22,Minimal,53-3032,Heavy and Tractor-Trailer Truck Drivers,0.138,,64.0,0.14,24,Hands-on trades & services,Minimal
+63,Security guards,Food & personal service,5414,Security Guards,0.2,0.09,Not exposed,33-9032,Security Guards,0.139,declining,,,20,Hands-on trades & services,Not exposed
+64,Electricians,Trades & manual,7411,Building and Related Electricians,0.19,0.06,Not exposed,47-2111,Electricians,0.151,,,0.15,19,Hands-on trades & services,Not exposed
+65,Cooks,Food & personal service,5120,Cooks,0.18,0.06,Not exposed,35-2014,"Cooks, Restaurant",0.172,,,,18,Hands-on trades & services,Not exposed
+66,Mechanics,Trades & manual,7231,Motor Vehicle Mechanics and Repairers,0.18,0.04,Not exposed,49-3023,Automotive Service Technicians and Mechanics,0.124,,,0.12,18,Hands-on trades & services,Not exposed
+67,Plumbers,Trades & manual,7126,Plumbers and Pipe Fitters,0.18,0.1,Not exposed,47-2152,"Plumbers, Pipefitters, and Steamfitters",0.074,,,0.07,18,Hands-on trades & services,Not exposed
+68,Firefighters,Food & personal service,5411,Fire Fighters,0.18,0.1,Not exposed,33-2011,Firefighters,0.07,,,0.07,18,Hands-on trades & services,Not exposed
+69,Hairdressers,Food & personal service,5141,Hairdressers,0.17,0.18,Not exposed,39-5012,"Hairdressers, Hairstylists, and Cosmetologists",0.069,,,0.07,17,Hands-on trades & services,Not exposed
+70,Dentists,Education & health,2261,Dentists,0.15,0.06,Not exposed,29-1021,"Dentists, General",0.046,,,0.05,15,Engineering & licensed professions,Not exposed
+71,Nursing & care assistants,Education & health,5321,Health Care Assistants,0.14,0.06,Not exposed,31-1131,Nursing Assistants,0.029,growing,,0.03,14,Hands-on trades & services,Not exposed
+72,Carpenters,Trades & manual,7115,Carpenters and Joiners,0.13,0.02,Not exposed,47-2031,Carpenters,0.056,growing,,0.06,13,Hands-on trades & services,Not exposed
+73,Dishwashers & kitchen helpers,Food & personal service,9412,Kitchen Helpers,0.13,0.02,Not exposed,35-9021,Dishwashers,0.018,,,0.02,13,Hands-on trades & services,Not exposed
+74,Roofers,Trades & manual,7121,Roofers,0.13,0.08,Not exposed,47-2181,Roofers,0.009,,,0.01,13,Hands-on trades & services,Not exposed
+75,Cleaners,Food & personal service,9112,"Cleaners and Helpers in Offices, Hotels and Other Establishments",0.12,0.02,Not exposed,37-2011,"Janitors and Cleaners, Except Maids and Housekeeping Cleaners",0.108,declining,,,12,Hands-on trades & services,Not exposed
+76,Farmworkers,Trades & manual,9211,Crop Farm Labourers,0.09,0.02,Not exposed,45-2092,"Farmworkers and Laborers, Crop, Nursery, and Greenhouse",0.048,growing,,,9,Hands-on trades & services,Not exposed

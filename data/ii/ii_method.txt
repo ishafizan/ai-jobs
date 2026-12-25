@@ -1,0 +1,37 @@
+II: ISHAFIZAN'S INDEX OF AI READINESS - METHOD
+
+Question answered:
+How close is each occupation's current skill profile to two kinds of AI work, measured on public data? II-Build measures closeness to AI engineering. II-Assure measures closeness to AI compliance and governance. The index does not predict whether any person will succeed in a career move, and it says nothing about pay or demand.
+
+Unit and coverage:
+The unit is the occupation. 76 plain-language occupations are scored, each matched to US occupation codes (SOC 2018) and their O*NET profiles. Financial analysts have no O*NET ratings and are left unscored. Assemblers use the two O*NET occupations (51-2022, 51-2023) that SOC 2018 merged into 51-2028.
+
+Target roles:
+O*NET has no occupation called "AI engineer" or "AI governance officer", so each track uses the two existing occupations closest to that work. Build: Data Scientists (15-2051.00) and Computer and Information Research Scientists (15-1221.00), the occupation that covers AI research. Assure: Compliance Officers (13-1041.00) and Regulatory Affairs Specialists (13-1041.07), the role that handles product conformity rules. Their profiles are averaged.
+
+Criteria:
+Each track has six criteria. Four are skill criteria built from O*NET 31.1 elements; two are shared head-start signals.
+II-Build: B1 Programming and systems (Programming, Systems Analysis, Systems Evaluation, Technology Design); B2 Quantitative foundation (Mathematics skill, Science, Mathematics knowledge); B3 Computing knowledge (Computers and Electronics, Engineering and Technology); B4 Data work (Analyzing Data or Information, Processing Information, Working with Computers); B5 Domain exposure; B6 AI already in use.
+II-Assure: A1 Rules and regulation (Law and Government knowledge); A2 Compliance checking (Evaluating Information to Determine Compliance with Standards); A3 Judgement (Judgment and Decision Making, Critical Thinking, Complex Problem Solving); A4 Documentation (Documenting/Recording Information, Writing); A5 Domain exposure; A6 AI already in use.
+Quality Control Analysis was considered for A2 but removed, because the target roles need it less than the average job does.
+
+Scoring each skill criterion:
+For every element, an occupation's O*NET level (0-7) is placed on a line from the average of all 910 rated O*NET occupations (0) to the target roles' level (1), and clamped to that range: position = (occupation level - average level) / (target level - average level). Exceeding the target earns nothing extra, and being below average scores zero. A criterion's score is 10 times the average position of its elements. Measuring from the average job, rather than from zero, stops skills that nearly every job has, such as writing, from inflating every score.
+
+Scoring the head-start signals:
+Domain exposure is the ILO 2025 exposure score divided by the highest score in the full ILO index (0.70), times 10. AI already in use is the Microsoft AI applicability score divided by the highest score in the full Microsoft dataset (0.492), times 10. Both scales are fixed by the full datasets, so adding or removing occupations does not move them.
+
+Weights:
+The four skill criteria share 80 of the 100 points. The split comes from the data: each criterion's distinctiveness is the average, over its elements, of how much more important the element is for the target roles than for the average job (O*NET importance scale 1-5, floored at zero). The 80 points are shared in proportion to distinctiveness and rounded to whole numbers. Domain exposure and AI in use get a fixed 10 points each: a judgement, disclosed here, that they are head starts rather than capabilities and should not dominate.
+Default weights. II-Build: B1 17, B2 21, B3 22, B4 20, B5 10, B6 10. II-Assure: A1 34, A2 23, A3 8, A4 15, A5 10, A6 10.
+II = sum of (weight x criterion score) / 10, giving 0-100.
+
+Checks:
+Face validity: II-Build places programmers, data scientists, database administrators, software testers and software developers at the top, and kitchen, cleaning and farm work at the bottom. II-Assure places lawyers, accountants and auditors and tax preparers near the top. Both orders match what the tracks are meant to capture.
+Sensitivity: in 2,000 random weight sets, each weight moved by up to 25% either way, at least 9 of each track's top 10 stayed in the top 10 in every run, and the full ranking's rank correlation with the default never fell below 0.98.
+
+Known limits:
+O*NET describes US jobs; for Malaysia it is a proxy. Architects and civil engineers score high on II-Assure because their daily work involves building codes and regulatory checks; that is consistent with the measure but may surprise readers. Data entry keyers carry an unusually high O*NET rating for law and government knowledge (3.72 against an average of 2.28), which lifts their II-Assure score; the value is reported as published, not adjusted. The index measures the starting point, not the effort or training a move would take.
+
+Sources:
+O*NET 31.1 Database, National Center for O*NET Development, onetcenter.org, CC BY 4.0. ILO Working Paper 140 (Gmyrek et al., 2025), CC BY 4.0. Microsoft Research, Working with AI (Tomlinson et al., 2025), github.com/microsoft/working-with-ai.

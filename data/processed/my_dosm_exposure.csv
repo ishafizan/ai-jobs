@@ -1,0 +1,10 @@
+group,name,ilo_mean,n_occ,dosm_k,share_High,dosm_High,share_Moderate,dosm_Moderate,share_Minimal,dosm_Minimal,share_Not exposed,dosm_Not exposed
+1,Managers,0.361,30,330.5,0.0,0.0,0.2,66.1,0.6667,220.3,0.1333,44.1
+2,Professionals,0.386,92,1945.4,0.2174,422.9,0.2065,401.8,0.2826,549.8,0.2935,570.9
+3,Technicians & associate professionals,0.346,82,1527.9,0.122,186.3,0.2195,335.4,0.2439,372.7,0.4146,633.5
+4,Clerical support workers,0.536,29,1360.1,0.6897,938.0,0.2759,375.2,0.0345,46.9,0.0,0.0
+5,Service & sales workers,0.256,39,2305.7,0.0256,59.1,0.1538,354.7,0.2051,473.0,0.6154,1418.9
+6,Skilled agricultural workers,0.164,18,87.7,0.0,0.0,0.0,0.0,0.0,0.0,1.0,87.7
+7,Craft & trades workers,0.166,65,723.9,0.0,0.0,0.0154,11.1,0.0308,22.3,0.9538,690.5
+8,Plant & machine operators,0.198,39,1290.8,0.0,0.0,0.0256,33.1,0.1538,198.6,0.8205,1059.1
+9,Elementary occupations,0.149,33,809.7,0.0,0.0,0.0606,49.1,0.0303,24.5,0.9091,736.1

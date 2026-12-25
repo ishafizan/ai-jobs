@@ -1,0 +1,38 @@
+field,occupation,ge_pct,ge_employed,ge_total
+"Engineering, manufacturing & construction",Civil engineers,94.9,59300,62503
+"Engineering, manufacturing & construction",Architects,94.9,59300,62503
+Health & welfare,Doctors,92.6,12095,13067
+Health & welfare,Dentists,92.6,12095,13067
+Health & welfare,Nurses,92.6,12095,13067
+Education,Teachers (secondary),89.8,17961,20003
+Services,Pilots,89.9,12652,14080
+"Business, administration & law",Accountants & auditors,92.2,56633,61442
+"Business, administration & law",Tax preparers,92.2,56633,61442
+"Business, administration & law",Financial advisers,92.2,56633,61442
+"Business, administration & law",Securities & finance dealers,92.2,56633,61442
+"Business, administration & law",Loan officers & clerks,92.2,56633,61442
+"Business, administration & law",Management consultants,92.2,56633,61442
+"Business, administration & law",Market research & marketing,92.2,56633,61442
+"Business, administration & law",HR & recruitment specialists,92.2,56633,61442
+"Business, administration & law",Purchasing agents & buyers,92.2,56633,61442
+"Business, administration & law",Logistics coordinators,92.2,56633,61442
+"Business, administration & law",Lawyers,92.2,56633,61442
+"Business, administration & law",Paralegals & legal assistants,92.2,56633,61442
+"Agriculture, forestry, fisheries & veterinary",,90.0,3012,3348
+"Natural sciences, mathematics & statistics",Data scientists & statisticians,92.5,9299,10058
+"Natural sciences, mathematics & statistics",Financial analysts,92.5,9299,10058
+"Social sciences, journalism & information",Economists,90.8,11146,12280
+"Social sciences, journalism & information",Journalists,90.8,11146,12280
+Arts & humanities,Translators & interpreters,90.8,17263,19019
+Arts & humanities,Writers & copywriters,90.8,17263,19019
+Arts & humanities,Editors,90.8,17263,19019
+Arts & humanities,Historians,90.8,17263,19019
+Arts & humanities,Graphic designers,90.8,17263,19019
+Arts & humanities,Video editors,90.8,17263,19019
+Information & communication technologies,Programmers,93.7,14998,15998
+Information & communication technologies,Software developers,93.7,14998,15998
+Information & communication technologies,Web developers,93.7,14998,15998
+Information & communication technologies,Software testers,93.7,14998,15998
+Information & communication technologies,Database administrators,93.7,14998,15998
+Information & communication technologies,IT & technical support,93.7,14998,15998
+Information & communication technologies,Data scientists & statisticians,93.7,14998,15998
