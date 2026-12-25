@@ -63,16 +63,17 @@ dash.draw('fieldstrip', (el) => {
   const k = AJ.state.strack === 'build' ? 'ii_build' : 'ii_assure', mk = AJ.state.strack === 'build' ? 'med_build' : 'med_assure';
   const jobs = AJ.fieldJobs();
   const fields = d.data.slice().sort((a, b) => (b[mk] === null ? -1 : b[mk]) - (a[mk] === null ? -1 : a[mk]));
+  const ge = AJ.state.country === 'MYS';
   const W = Math.max(320, el.clientWidth), narrow = W < 560, rowH = 34, top = 22;
   const svg = d3.select(el).append('svg');
   const lw = Math.min(AJ.measure(svg, fields.map((f) => f.field)), W * (narrow ? 0.42 : 0.34));
-  const right = narrow ? 44 : 120, left = lw + 14, H = top + fields.length * rowH + 4;
+  const right = ge ? (narrow ? 44 : 120) : 16, left = lw + 14, H = top + fields.length * rowH + 4;
   svg.attr('viewBox', `0 0 ${W} ${H}`).attr('height', H);
   const x = d3.scaleLinear().domain([0, 100]).range([left, W - right]);
   const y = (i) => top + i * rowH + rowH / 2;
   svg.append('g').attr('class', 'grid').selectAll('line').data([0, 25, 50, 75, 100]).join('line').attr('x1', x).attr('x2', x).attr('y1', top - 4).attr('y2', H - 2);
   svg.append('g').attr('class', 'axis').selectAll('text').data([0, 25, 50, 75, 100]).join('text').attr('x', x).attr('y', 12).attr('text-anchor', 'middle').text((v) => v);
-  svg.append('text').attr('class', 'muted').attr('x', W).attr('y', 12).attr('text-anchor', 'end').style('font-size', '11px').text(narrow ? 'Employed' : 'Graduates employed');
+  if (ge) svg.append('text').attr('class', 'muted').attr('x', W).attr('y', 12).attr('text-anchor', 'end').style('font-size', '11px').text(narrow ? 'Employed' : 'Graduates employed');
   const sel = AJ.state.fsel;
   const on = (f) => !sel || sel === f;
   svg.append('g').selectAll('rect').data(fields).join('rect').attr('class', 'clickable').attr('x', 0).attr('width', W).attr('y', (f, i) => top + i * rowH).attr('height', rowH)
@@ -94,7 +95,7 @@ dash.draw('fieldstrip', (el) => {
       L('span', 'Employers to 2030 (WEF): ' + (p.r.wef || 'not on its top-15 lists'))]))
     .on('mouseleave', () => { tip.hidden = true; })
     .on('click', (ev, p) => AJ.selField(p.f.field));
-  svg.append('g').selectAll('text').data(fields).join('text').attr('x', W).attr('y', (f, i) => y(i) + 4).attr('text-anchor', 'end').style('font-variant-numeric', 'tabular-nums')
+  if (ge) svg.append('g').selectAll('text').data(fields).join('text').attr('x', W).attr('y', (f, i) => y(i) + 4).attr('text-anchor', 'end').style('font-variant-numeric', 'tabular-nums')
     .text((f) => d3.format('.1f')(f.ge_pct) + '%');
   svg.append('g').selectAll('text').data(fields.filter((f) => !f.jobs)).join('text').attr('class', 'muted').attr('x', x(0) + 4).attr('y', (f) => y(fields.indexOf(f)) + 4).style('font-size', '11px')
     .text('No graduate jobs from this field in the 76-job list');

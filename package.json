@@ -1,0 +1,8 @@
+{
+  "name": "ai-jobs",
+  "private": true,
+  "type": "module",
+  "description": "Map preparation for the ai-jobs dashboard",
+  "scripts": { "map": "node scripts/map_paths.mjs" },
+  "dependencies": { "d3-geo": "^3.1.0", "i18n-iso-countries": "^7.11.0", "topojson-client": "^3.1.0", "world-atlas": "^2.0.2" }
+}

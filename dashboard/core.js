@@ -236,10 +236,14 @@ dash.draw('iisel', (el) => {
     tabs.forEach((t) => t.setAttribute('aria-selected', t.dataset.tab === id ? 'true' : 'false'));
     document.querySelectorAll('.aj section[role="tabpanel"]').forEach((s) => { s.hidden = s.id !== id; });
     dash.setLink(id);
+    // charts drawn while their tab was hidden have no width: redraw the ones now on screen
+    const sec = document.getElementById(id);
+    if (sec) [...new Set([...sec.querySelectorAll('.chart[data-draw]')].map((e) => e.dataset.draw))].forEach((n) => dash.draw(n));
   };
   tabs.forEach((t) => t.addEventListener('click', () => show(t.dataset.tab)));
   const h = (location.hash || '').slice(1);
-  if (['world', 'malaysia', 'posters', 'ii', 'edu', 'takeaways', 'method', 'support'].includes(h)) show(h);
+  const hh = h === 'malaysia' ? 'countries' : h;
+  if (['world', 'countries', 'posters', 'ii', 'edu', 'takeaways', 'method', 'support'].includes(hh)) show(hh);
   window.addEventListener('beforeprint', () => document.querySelectorAll('.aj section[role="tabpanel"]').forEach((s) => { s.hidden = false; }));
 
   document.querySelectorAll('.aj [data-view]').forEach((b) => b.addEventListener('click', () => {

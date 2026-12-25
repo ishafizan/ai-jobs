@@ -4,3 +4,5 @@ __pycache__/
 *.xlsx
 data/raw/*
 !data/raw/microsoft/
+node_modules/
+!data/raw/ilostat/

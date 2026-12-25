@@ -1,18 +1,80 @@
 # ai-jobs: which jobs is AI really coming for?
 
-An open analysis of which occupations are most exposed to AI tools, what that means for a country's workforce (Malaysia first, with more countries planned), and which jobs are closest to two kinds of AI work, using **Ishafizan's Index of AI readiness (II)**. Everything here comes from public data.
+An open, source-checked analysis of which occupations are most exposed to AI tools, what that means for each country's workforce, and which jobs are closest to two kinds of AI work, using **Ishafizan's Index of AI readiness (II)**. Everything here comes from public data, and every figure can be rerun from this repository.
 
-**Live dashboard:** _add the public link here_
+**Live dashboard:** _add the public link here_ · **Run it locally:** see [View the dashboard on your computer](#view-the-dashboard-on-your-computer)
+
+![World map: share of workers in highly exposed jobs, 175 countries](docs/img/countries-map.png)
 
 ## What's inside
 
-| Part | What it answers |
+| Tab | What it answers |
 |---|---|
 | World | How exposed 76 common occupations are to AI tools that read, write and summarise (ILO 2025), set beside actual chatbot use (Microsoft) and employers' outlook to 2030 (WEF). |
-| Malaysia | How many Malaysian workers are in exposed occupations (ILO levels applied to DOSM and ILO employment counts), and the 84 roles TalentCorp's Impact Study flags as highly impacted. |
 | AI readiness (II) | How close each job's current skills are to AI engineering (**II-Build**) and to AI compliance and governance (**II-Assure**), from O*NET 31.1. |
-| Students and parents | Fields of study (ISCED-F 2013), the graduate jobs they lead to, and MOHE's 2024 graduate employment rate per field. |
+| For students and parents | Fields of study (ISCED-F 2013), the graduate jobs they lead to, and, where a national tracer study exists, graduate employment by field. |
+| Countries | 175 countries on one map (ILO exposure levels applied to ILO modelled employment by occupation group, 2025), a searchable country picker, and five automatic takeaways per country. Malaysia adds national sources: TalentCorp, DOSM and the Ministry of Higher Education. |
+| Key takeaways | What the data supports, for the world and for Malaysia. |
 | The viral posters | Three widely shared "AI will take your job" posters checked against the data. |
+
+## A look inside
+
+**Most exposed jobs, ranked (ILO 2025)**, with employers' outlook (▲ ▼) and the top 10 for AI engineering (◆) and AI compliance (◇):
+
+![Occupations ranked by ILO exposure score](docs/img/world-ranked.png)
+
+**What AI could do vs what people already use it for** (ILO against Microsoft; dot size is the job's AI readiness):
+
+![ILO exposure against Microsoft AI applicability](docs/img/world-scatter.png)
+
+**AI readiness: where each job stands on the two tracks**
+
+![II-Build against II-Assure](docs/img/ii-quadrant.png)
+
+**What drives each score** (criterion scores from red, at the average job, to green, at the target roles):
+
+![Criterion heat table](docs/img/ii-drivers.png)
+
+**For students and parents: fields of study and the jobs they lead to**
+
+![Fields of study by AI readiness of their graduate jobs](docs/img/students-fields.png)
+
+**Top five takeaways, generated for every country**
+
+![Country takeaways](docs/img/countries-takeaways.png)
+
+**Malaysia: the 84 roles TalentCorp flagged, by sector, job family and exposure**
+
+![TalentCorp roles Sankey](docs/img/malaysia-sankey.png)
+
+## View the dashboard on your computer
+
+The published dashboard runs on Claude's artifact platform. The `viewer/` folder runs the same page and data locally, with no build step and no internet connection needed.
+
+1. Get the code:
+   ```bash
+   git clone https://github.com/ishafizan/ai-jobs.git
+   cd ai-jobs
+   ```
+2. Start a local web server from the repository's main folder (Python 3 comes with one):
+   ```bash
+   python3 -m http.server 8000
+   ```
+3. Open <http://localhost:8000/viewer/> in your browser. Opening `viewer/index.html` directly as a file will not work, because browsers block file-to-file data loading.
+
+Poster screenshots and the donation QR codes are not part of this repository, so those images show as empty boxes in the local viewer.
+
+### Rebuild the data
+
+```bash
+pip install pandas numpy
+python3 scripts/ii_compute.py        # II for the 76 occupations -> data/ii/ii_scores.csv
+python3 scripts/ii_sensitivity.py    # weight sensitivity -> data/ii/ii_sensitivity.json
+python3 scripts/merge_ii.py          # adds II to data/processed/world_occupations.*
+python3 scripts/role_ii.py           # II for TalentCorp's 84 roles
+python3 scripts/country_exposure.py  # 175 countries + world
+npm install && node scripts/map_paths.mjs   # world map shapes, map positions, nearest neighbours
+```
 
 ## AI readiness index (II): method in brief
 
@@ -32,10 +94,13 @@ The world view and the AI readiness index are country-neutral. A country view ne
 
 ```
 dashboard/          page source (HTML + scripts) as published
-scripts/            data preparation and II computation (run from the repository root)
+viewer/             runs the dashboard locally (stand-in for the hosted runtime, bundled d3)
+docs/img/           chart snapshots used in this README
+scripts/            data preparation, II computation, country estimates, map (run from the repository root)
 data/processed/     the tables the dashboard reads
 data/ii/            O*NET extracts, averages, parameters, II scores, sensitivity results, method
 data/raw/microsoft/ Microsoft "Working with AI" applicability scores (CC BY 4.0)
+data/raw/ilostat/   ILOSTAT modelled employment by occupation, 2025, all countries
 ```
 
 Recompute II:

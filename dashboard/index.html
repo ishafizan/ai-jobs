@@ -86,6 +86,13 @@
 .aj .btn{font:inherit;font-size:var(--cds-font-size-caption);padding:6px 12px;border-radius:var(--cds-radius);border:1px solid var(--color-border-line);background:var(--color-bg);color:var(--color-fg);cursor:pointer}
 .aj .btn.primary{background:var(--color-fg);color:var(--color-bg);border-color:var(--color-fg)}
 /* II */
+.aj [hidden]{display:none!important}
+.aj .tab .bulb{vertical-align:-2px;margin-right:4px;fill:#e0a526}
+.aj h2 .bulb{width:18px;height:18px;vertical-align:-2px;margin-right:6px;fill:#e0a526}
+.aj .csearch input{font:inherit;font-size:var(--cds-font-size-caption);padding:6px 10px;min-width:16rem;border:1px solid var(--color-border-line);border-radius:var(--cds-radius);background:var(--color-bg);color:var(--color-fg)}
+.aj .callout{display:flex;gap:var(--cds-gap-sm);align-items:flex-start;padding:var(--cds-pad-md) var(--cds-pad-lg);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);max-width:70ch}
+.aj .national{display:flex;flex-direction:column;gap:var(--cds-gap-xl)}
+.aj .national>h2.nat-h{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title);padding-top:var(--cds-pad-lg);border-top:2px solid var(--color-fg)}
 .aj .give{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:var(--cds-gap-xl);max-width:46rem}
 .aj .give figure{margin:0;display:flex;flex-direction:column;gap:var(--cds-gap-sm)}
 .aj .give img{width:200px;height:200px;image-rendering:pixelated;background:#fff;padding:8px;border:1px solid var(--color-border-line);border-radius:4px}
@@ -109,10 +116,10 @@
 
   <nav class="tabs" role="tablist" aria-label="Views">
     <button class="tab" role="tab" data-tab="world" aria-selected="true">World</button>
-    <button class="tab" role="tab" data-tab="malaysia" aria-selected="false">Malaysia</button>
     <button class="tab" role="tab" data-tab="ii" aria-selected="false">AI readiness (II)</button>
     <button class="tab" role="tab" data-tab="edu" aria-selected="false">For students and parents</button>
-    <button class="tab" role="tab" data-tab="takeaways" aria-selected="false">Key takeaways</button>
+    <button class="tab" role="tab" data-tab="countries" aria-selected="false">Countries</button>
+    <button class="tab" role="tab" data-tab="takeaways" aria-selected="false"><svg class="ico bulb" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1a4.5 4.5 0 0 0-2.6 8.2c.4.3.6.7.6 1.2V11h4v-.6c0-.5.2-.9.6-1.2A4.5 4.5 0 0 0 8 1zM6 12.5h4V13a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1z"/></svg>Key takeaways</button>
     <button class="tab" role="tab" data-tab="posters" aria-selected="false">The viral posters</button>
     <button class="tab" role="tab" data-tab="method" aria-selected="false">Data sources</button>
     <button class="tab" role="tab" data-tab="support" aria-selected="false">Support this work</button>
@@ -140,7 +147,7 @@
       <p class="note" data-view-note="bars">ILO 2025 exposure score: the share of a job's tasks that AI tools that read, write and summarise could already do, from 0 (none) to 1 (all). ▲ and ▼ mark jobs that employers expect to grow or shrink by 2030. ◆ and ◇ mark the 10 jobs closest to AI engineering and to AI compliance work on the AI readiness index (II).</p>
       <p class="note" data-view-note="scatter" hidden>Across: the ILO's task-based score (what AI tools could do). Up: Microsoft's score from 200,000 Bing Copilot chats (what US workers already use it for). Jobs low on the chart are exposed on paper but not yet used much. Red rings are on WEF's declining lists, green rings on its growing lists. Dot size is the job's higher AI readiness (II) score, so large dots are closest to AI work; dashed dots have no skill data. The 10 most exposed jobs are labelled; click any dot to show it in the table below.</p>
       <p class="note" data-view-note="sankey" hidden>Read left to right: each group splits into the exposure levels of its jobs, then into the jobs themselves, most exposed at the top. Band width is the number of jobs. Jobs in green with ◆ or ◇ are the top 10 for AI engineering or AI compliance on the AI readiness index. Click a group, level, job or band to show those rows in the table below.</p>
-      <p class="note" data-view-note="donut" hidden>How the jobs in this list split across the ILO's exposure levels. This counts jobs, not workers; the Malaysia tab counts workers. Click a slice to show those jobs in the table below.</p>
+      <p class="note" data-view-note="donut" hidden>How the jobs in this list split across the ILO's exposure levels. This counts jobs, not workers; the Countries tab counts workers. Click a slice to show those jobs in the table below.</p>
       <ul class="legend" id="band-legend">
         <li><span class="sw" data-band="High"></span>High (ILO levels 3–4)</li>
         <li><span class="sw" data-band="Moderate"></span>Moderate (levels 1–2)</li>
@@ -182,11 +189,48 @@
     </div>
   </section>
 
-  <!-- ============ MALAYSIA ============ -->
-  <section id="malaysia" role="tabpanel" hidden>
-    <p class="lede" data-read lang="en">About <b data-draw="m-dosm" data-source="my_sum" data-field="dosm_high_pct" data-row="0">—</b>% of Malaysian-citizen employees work in occupations the ILO rates highly exposed to AI tools that read, write and summarise. TalentCorp, looking at 10 key sectors, expects about <b data-draw="m-tc" data-source="tc_sum" data-field="high_k" data-row="0">—</b>,000 workers to be displaced or merged into other roles within five years, most of them in retail, food and back-office services.</p>
+  <!-- ============ COUNTRIES ============ -->
+  <section id="countries" role="tabpanel" hidden>
+    <p class="lede" data-read lang="en" data-draw="clede" data-source="country_exp">—</p>
 
-    <div class="block" id="tc-flow" data-embeddable>
+    <div class="block" id="c-map" data-embeddable>
+      <div class="headrow"><h2>Share of workers in highly exposed jobs, by country</h2><div data-draw="cpick" data-source="country_exp"></div></div>
+      <p class="note">Each country is shaded by the share of its workers in occupations the ILO rates highly exposed to AI tools that read, write and summarise. Small island and city states are shown as dots. Click a country, or pick one from the list, to see its breakdown below.</p>
+      <div class="chart" data-draw="cmap" data-source="world_paths country_exp" role="img" aria-label="World map of the share of workers in highly exposed occupations"></div>
+      <details class="howto"><summary>How to read this map</summary><p class="note">Darker red means a larger share of the country's workers are in occupations where AI tools could already do much of the work. Richer, office-heavy economies sit at the top; economies where most people farm or do manual work sit at the bottom, because those jobs are barely exposed. Grey countries have no ILO employment estimate for 2025. The figures are estimates: the ILO's exposure levels are applied to ILO modelled employment for 8 broad occupation groups, so read them as an order of magnitude and compare countries rather than quoting exact counts.</p></details>
+      <p class="note" data-draw="cnat" data-source="country_exp">—</p>
+    </div>
+
+    <div class="block" id="c-groups" data-embeddable>
+      <h2>Which occupation groups carry the exposure</h2>
+      <p class="note">Workers in 2025 by major occupation group, split by the share of each group's occupations at each ILO exposure level. Skilled agricultural and elementary workers are combined, as in the ILO's modelled estimates.</p>
+      <ul class="legend">
+        <li><span class="sw" data-band="High"></span>High</li>
+        <li><span class="sw" data-band="Moderate"></span>Moderate</li>
+        <li><span class="sw" data-band="Minimal"></span>Minimal</li>
+        <li><span class="sw" data-band="Not exposed"></span>Not exposed</li>
+      </ul>
+      <div class="chart" data-draw="cgroups" data-source="country_exp isco_shares" role="img" aria-label="Workers by AI exposure level for each occupation group in the selected country"></div>
+    </div>
+
+    <div class="block" id="c-rank" data-embeddable>
+      <h2>Where it sits among <span data-draw="c-n" data-source="world_cmp" data-field="n" data-row="0">—</span> countries</h2>
+      <p class="note">Each dot is a country, stacked by its share of workers in highly exposed occupations (one column per percentage point). The dashed line is the world figure. Click a dot to switch country.</p>
+      <div class="chart" data-draw="crank" data-source="country_exp" role="img" aria-label="Countries by share of workers in highly exposed occupations"></div>
+    </div>
+
+    <div class="block" id="c-takeaways">
+      <h2><svg class="ico bulb" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1a4.5 4.5 0 0 0-2.6 8.2c.4.3.6.7.6 1.2V11h4v-.6c0-.5.2-.9.6-1.2A4.5 4.5 0 0 0 8 1zM6 12.5h4V13a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1z"/></svg><span data-draw="tkc-h" data-source="country_exp">—</span></h2>
+      <ol class="takeaways" data-read lang="en" data-draw="tkc" data-source="country_exp isco_shares"></ol>
+      <p class="note">Generated from the same data for every country, so they read alike from one country to the next. They describe exposure to AI tools that read, write and summarise; they are not forecasts of job losses.</p>
+    </div>
+
+    <div class="national" data-country="MYS">
+      <h2 class="nat-h">Malaysia: national sources</h2>
+
+      <p class="lede" data-read lang="en">About <b data-draw="m-dosm" data-source="my_sum" data-field="dosm_high_pct" data-row="0">—</b>% of Malaysian-citizen employees work in occupations the ILO rates highly exposed to AI tools that read, write and summarise. TalentCorp, looking at 10 key sectors, expects about <b data-draw="m-tc" data-source="tc_sum" data-field="high_k" data-row="0">—</b>,000 workers to be displaced or merged into other roles within five years, most of them in retail, food and back-office services.</p>
+
+      <div class="block" id="tc-flow" data-embeddable>
       <div class="headrow"><h2>The 84 roles TalentCorp flagged, by sector, job family and ILO exposure</h2><button class="btn clear" data-clear="my" disabled><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13zm2.9 8.3-1.1 1.1L8 9.1l-1.8 1.8-1.1-1.1L6.9 8 5.1 6.2l1.1-1.1L8 6.9l1.8-1.8 1.1 1.1L9.1 8z"/></svg>Clear selection</button></div>
       <p class="note">Each band is a number of roles. Each role was sorted into a job family and matched to the closest ILO occupation to get its exposure level, so the middle and right columns are an independent classification, not TalentCorp's. Roles flagged for physical automation (warehouse robots, self-service kiosks) land in the lower ILO levels: TalentCorp counts robots and digital tools, the ILO counts only AI tools that read, write and summarise. Click a sector, family, level or band to list those roles in the table at the bottom.</p>
       <ul class="legend" data-mright-note="band">
@@ -211,15 +255,15 @@
       <p class="note">The two numbers before each job family are its roles' average AI readiness: II-Build (closeness to AI engineering) / II-Assure (closeness to AI compliance work), each out of 100. Hover over a band for the same figures for that slice.</p>
       <details class="howto"><summary>How to read this chart</summary><p class="note">Left: TalentCorp's sectors, with the number of highly impacted roles in brackets. Middle: the kind of work each role is (an independent grouping, not TalentCorp's). Right: how exposed the closest matching job is to AI tools that read, write and summarise, on the ILO's scale. Band width is the number of roles. A wide band into High means that kind of work is under pressure from both TalentCorp's view and the ILO's; roles that land in Minimal or Not exposed are mostly at risk from robots and self-service machines instead.</p></details>
       <div class="chart" data-draw="tcflow" data-source="tc_roles" role="img" aria-label="Flow of TalentCorp highly impacted roles from sector to job family to ILO exposure level"></div>
-    </div>
+      </div>
 
-    <div class="block" id="tc-sector" data-embeddable>
+      <div class="block" id="tc-sector" data-embeddable>
       <div class="headrow"><h2>Global business services has the largest share of jobs at risk</h2><button class="btn clear" data-clear="my" disabled><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13zm2.9 8.3-1.1 1.1L8 9.1l-1.8 1.8-1.1-1.1L6.9 8 5.1 6.2l1.1-1.1L8 6.9l1.8-1.8 1.1 1.1L9.1 8z"/></svg>Clear selection</button></div>
       <p class="note">Share of each sector's skilled and semi-skilled workforce in roles TalentCorp rates "highly impacted" (at risk of displacement or convergence in 3–5 years), with the number of workers and roles. On the right, the average AI readiness of the sector's flagged roles (out of 100); green means halfway or more to the target roles. Click a bar to list that sector's roles in the table at the bottom.</p>
       <div class="chart" data-draw="tcsec" data-source="tc_sectors" role="img" aria-label="Share of highly impacted employees by sector"></div>
-    </div>
+      </div>
 
-    <div class="block" id="my-workers" data-embeddable>
+      <div class="block" id="my-workers" data-embeddable>
       <h2>Clerical and professional workers carry most of Malaysia's exposure</h2>
       <p class="note">Thousands of workers in 2025, by major occupation group, split by the share of each group's occupations at each ILO level. Malaysia publishes employment only for the 9 major groups, so this is an estimate that assumes workers are spread evenly across the occupations within a group.</p>
       <div class="controls">
@@ -230,9 +274,9 @@
       </div>
       <div class="chart" data-draw="dosm" data-source="my_dosm my_ilomodel" role="img" aria-label="Malaysian workers by AI exposure level for each occupation group"></div>
       <p class="note">On the all-workers count, which includes non-citizens and the self-employed, <span data-draw="m-model" data-source="my_sum" data-field="model_high_pct" data-row="0">—</span>% are in highly exposed occupations and <span data-draw="m-exp" data-source="my_sum" data-field="model_exposed_pct" data-row="0">—</span>% have some exposure; the ILO's global figure is about one in four.</p>
-    </div>
+      </div>
 
-    <div class="block" id="tc-roles">
+      <div class="block" id="tc-roles">
       <div class="headrow"><h2>The roles behind the charts</h2><button class="btn clear" data-clear="my" disabled><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13zm2.9 8.3-1.1 1.1L8 9.1l-1.8 1.8-1.1-1.1L6.9 8 5.1 6.2l1.1-1.1L8 6.9l1.8-1.8 1.1 1.1L9.1 8z"/></svg>Clear selection</button></div>
       <p class="note">Table shows: <b data-draw="msel">—</b>. Click either TalentCorp chart above to narrow it.</p>
       <p class="note">II scores in <span class="top">green</span> are the 10 highest among these roles (more when roles tie, because roles matched to the same occupation share its score). Roles are matched to US occupations by hand; the match is listed in the data folder.</p>
@@ -244,8 +288,9 @@
           </table>
         </div>
       </div>
-    </div>
-    <p class="note" id="my-caveat">TalentCorp counts AI, digital tools and the green transition together, and only the core skilled and semi-skilled workforce of 10 sectors (about 3.5 million people). The DOSM and ILO estimates cover the whole workforce but only AI tools that read, write and summarise. The two answer different questions.</p>
+      </div>
+      <p class="note" id="my-caveat">TalentCorp counts AI, digital tools and the green transition together, and only the core skilled and semi-skilled workforce of 10 sectors (about 3.5 million people). The DOSM and ILO estimates cover the whole workforce but only AI tools that read, write and summarise. The two answer different questions.</p>
+      </div>
   </section>
 
   <!-- ============ POSTERS ============ -->
@@ -402,7 +447,7 @@
 
   <!-- ============ STUDENTS AND PARENTS ============ -->
   <section id="edu" role="tabpanel" hidden>
-    <p class="lede" data-read lang="en">Choosing a course after SPM is a bet on jobs that will look different by the time today's school leavers graduate. This tab links fields of study to the graduate jobs in this dashboard: how exposed those jobs are to AI tools, how close their skills are to AI work, and whether employers expect them to grow.</p>
+    <p class="lede" data-read lang="en">Choosing a course after secondary school is a bet on jobs that will look different by the time today's school leavers graduate. This tab links fields of study to the graduate jobs in this dashboard: how exposed those jobs are to AI tools, how close their skills are to AI work, and whether employers expect them to grow.</p>
 
     <div class="block" id="edu-fields" data-embeddable>
       <div class="headrow"><h2>Fields of study and the jobs they lead to</h2><button class="btn clear" data-clear="edu" disabled><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13zm2.9 8.3-1.1 1.1L8 9.1l-1.8 1.8-1.1-1.1L6.9 8 5.1 6.2l1.1-1.1L8 6.9l1.8-1.8 1.1 1.1L9.1 8z"/></svg>Clear selection</button></div>
@@ -412,7 +457,7 @@
           <button data-strack="assure" aria-pressed="false">AI compliance (II-Assure)</button>
         </div>
       </div>
-      <p class="note">Each dot is a graduate job that the field commonly leads to, placed by its AI readiness score (0 to 100). The black tick is the field's median. Dot colour is the job's exposure to AI tools; a green ring means employers expect it to grow by 2030, a red ring to shrink. On the right: the share of the field's 2024 Malaysian graduates in work, from the Ministry of Higher Education's tracer study. Click a field to list its jobs below.</p>
+      <p class="note">Each dot is a graduate job that the field commonly leads to, placed by its AI readiness score (0 to 100). The black tick is the field's median. Dot colour is the job's exposure to AI tools; a green ring means employers expect it to grow by 2030, a red ring to shrink. <span data-country="MYS">On the right: the share of the field's 2024 Malaysian graduates in work, from the Ministry of Higher Education's tracer study. </span>Click a field to list its jobs below. Graduate employment rates are shown for countries with a national tracer study (Malaysia for now); pick the country on the Countries tab.</p>
       <ul class="legend">
         <li><span class="sw" data-band="High"></span>High exposure</li>
         <li><span class="sw" data-band="Moderate"></span>Moderate</li>
@@ -443,7 +488,7 @@
           <p class="note">Lawyers, accountants and auditors, tax preparers and management consultants are among the 10 highest II-Assure scores. Half of the business, administration and law jobs here sit in the ILO's High exposure level, so routine work in these fields is the most likely to shrink; judgement, regulation and advice are the parts that carry over.</p></li>
         <li><h3>Health careers are barely exposed and still growing, though far from AI work.</h3>
           <p class="note">Doctors, dentists and nurses are not exposed on the ILO's scale, and employers expect nursing to grow. Their II-Assure scores are moderate because clinical work involves rules and documentation; their II-Build scores are low.</p></li>
-        <li><h3>In Malaysia, the field of study changes graduate employment rates only a little.</h3>
+        <li data-country="MYS"><h3>In Malaysia, the field of study changes graduate employment rates only a little.</h3>
           <p class="note">In the Ministry of Higher Education's 2024 tracer study, the share of graduates in work ranged from <span data-draw="e-lo" data-source="edu_tk" data-field="ge_lo" data-row="0">—</span>% (<span data-draw="e-lof" data-source="edu_tk" data-field="ge_lo_f" data-row="0">—</span>) to <span data-draw="e-hi" data-source="edu_tk" data-field="ge_hi" data-row="0">—</span>% (<span data-draw="e-hif" data-source="edu_tk" data-field="ge_hi_f" data-row="0">—</span>). What a graduate can do, and how well, matters more than the name of the field.</p></li>
       </ol>
     </div>
@@ -487,15 +532,16 @@
         <p class="note">All three put clerical work at the top and trades at the bottom, as the research does. But their percentages are invented, mislabelled or guessed by chatbots, and none of them measures job losses.</p></li>
       </ol>
     </div>
+    <div class="callout"><svg class="ico bulb" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1a4.5 4.5 0 0 0-2.6 8.2c.4.3.6.7.6 1.2V11h4v-.6c0-.5.2-.9.6-1.2A4.5 4.5 0 0 0 8 1zM6 12.5h4V13a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1z"/></svg><p class="note"><b>Takeaways for your country.</b> Pick any of the <span data-draw="c-n3" data-source="world_cmp" data-field="n" data-row="0">—</span> countries on the Countries tab to see its own top five: how exposed its workers are against the world, how many people that means, which jobs carry the exposure, and how it compares with its neighbours.</p></div>
     <div class="block" id="tk-malaysia">
-      <h2>Malaysia</h2>
+      <h2>Malaysia (national sources)</h2>
       <ol class="takeaways" data-read lang="en">
       <li><h3>In Malaysia, clerical workers carry most of the exposure.</h3>
         <p class="note">Of the estimated <span data-draw="t-myh" data-source="my_sum" data-field="dosm_high_m" data-row="0">—</span> million citizen employees in highly exposed jobs, <span data-draw="t-mycl" data-source="tk" data-field="cler_share_pct" data-row="0">—</span>% are clerical support workers and most of the rest are professionals. Factory, farm, trade and elementary jobs contribute none.</p></li>
       <li><h3>TalentCorp's warnings point at the same back office.</h3>
         <p class="note">Global business services has the highest share of workers at risk (<span data-draw="t-gbs" data-source="tk" data-field="gbs_pct" data-row="0">—</span>%), and of the TalentCorp roles that are also highly exposed on the ILO's scale, <span data-draw="t-tcfin" data-source="tk" data-field="tc_fin_high" data-row="0">—</span> of <span data-draw="t-tch" data-source="tk" data-field="tc_high" data-row="0">—</span> are finance document processing: invoices, payables, receivables, billing, payroll.</p></li>
-      <li><h3>About one in four Malaysian workers is exposed, close to the global figure.</h3>
-        <p class="note">Counting all workers, including non-citizens and the self-employed, <span data-draw="t-myexp" data-source="my_sum" data-field="model_exposed_pct" data-row="0">—</span>% are in occupations with some exposure and <span data-draw="t-myhi" data-source="my_sum" data-field="model_high_pct" data-row="0">—</span>% in highly exposed ones. The ILO puts the global share at about one in four.</p></li>
+      <li><h3>About one in four Malaysian workers is in an exposed occupation, well above the world average.</h3>
+        <p class="note">Counting all workers, including non-citizens and the self-employed, <span data-draw="t-myexp" data-source="my_sum" data-field="model_exposed_pct" data-row="0">—</span>% are in occupations with some exposure and <span data-draw="t-myhi" data-source="my_sum" data-field="model_high_pct" data-row="0">—</span>% in highly exposed ones. Estimated the same way, the world figures are <span data-draw="w-exp" data-source="world_cmp" data-field="w_exp" data-row="0">—</span>% and <span data-draw="w-hi" data-source="world_cmp" data-field="w_high" data-row="0">—</span>%, and Malaysia ranks <span data-draw="mys-rank" data-source="world_cmp" data-field="mys_rank" data-row="0">—</span> of <span data-draw="c-n2" data-source="world_cmp" data-field="n" data-row="0">—</span> countries on the highly exposed share.</p></li>
       <li><h3>Two sectors hold most of the jobs TalentCorp flags.</h3>
         <p class="note">Wholesale and retail trade and food manufacturing and services account for <span data-draw="t-rf" data-source="tk_my" data-field="rf_pct" data-row="0">—</span>% of the highly impacted employees across the 10 sectors, even though global business services has the highest share of its own workforce at risk. Reskilling at scale is a retail and food question first.</p></li>
       <li><h3>Many flagged roles are threatened by machines, not by AI tools.</h3>
@@ -514,6 +560,10 @@
       <p class="note">The unit of analysis is the occupation. Exposure is measured at the level of tasks: the ILO index scores each task in the international occupation classification (ISCO-08) for how much of it current AI tools that write, read and summarise could perform, then summarises an occupation by the mean and spread of its task scores. That makes exposure a measure of technical potential, not of adoption or of job loss. It is set beside two other kinds of evidence: observed use (Microsoft's analysis of real chatbot conversations, matched to US occupations) and expected employment change (the World Economic Forum's employer survey to 2030). Where the three agree, the signal is strong; where they disagree, the reason is usually what each one measures.</p>
       <p class="note">For Malaysia, the national study was used (TalentCorp's sector reports, which combine AI, digital tools and the green transition), alongside an independent workforce estimate: because Malaysia's occupation codes follow ISCO-08, the ILO's exposure levels were applied to DOSM and ILO employment counts by major occupation group. Employment is published only for the 9 major groups, so the estimate assumes workers are spread evenly across the occupations within a group; it should be read as an order of magnitude, not a count. Matching between classifications (ISCO, the US SOC codes, WEF's job titles, TalentCorp's role names and the posters' labels) was done by hand and is listed in full in the data folder. The three posters are treated as claims to test, not as sources.</p>
     </div>
+    <div class="block" id="method-code">
+      <h2>Code and data</h2>
+      <p class="note">All the processed data, scripts and the full AI readiness method are public at <a href="https://github.com/ishafizan/ai-jobs" target="_blank" rel="noopener">github.com/ishafizan/ai-jobs</a>, so every figure here can be checked and rerun. Corrections, and requests for other countries, are welcome as issues there.</p>
+    </div>
     <div class="block" id="method-list">
       <details open><summary>ILO 2025 AI exposure index (World ranking and Malaysia estimate)</summary>
         <p class="note">Gmyrek et al., ILO Working Paper 140, May 2025. Every task of 427 occupations (ISCO-08) scored from 0 to 1 for how much of it current AI tools could do, using worker surveys, expert review and two AI models. Occupations are grouped by mean and spread of task scores into gradients 4 (highest) to 1, minimal, and not exposed; gradients 3–4 are shown here as High and 1–2 as Moderate. It measures technical potential; the ILO expects most exposed jobs to change rather than vanish. Data: github.com/pgmyrek/2025_GenAI_scores_ISCO08 (CC BY 4.0).</p></details>
@@ -525,6 +575,8 @@
         <p class="note">Impact Study of AI, Digital and Green Economy on the Malaysian Workforce: Volume 1 overview and 10 sector volumes (2024–25). Sector figures here are from Volume 1. Several sector volumes print figures that disagree with it (Aerospace 3,500 vs 397; Chemical 20% vs 12%; Food 11% vs 28%; Wholesale and Retail 24,500 vs 245,817), and Global Business Services' three bands add to 252,000 against a stated 276,000. Two ICT roles (Associate UI Designer, Cloud Administrator) appear only on its career-pathway pages. A later Phase 2 volume on communications and multimedia is not included.</p></details>
       <details><summary>DOSM and ILO employment (Malaysia estimate)</summary>
         <p class="note">DOSM Salaries &amp; Wages by Occupation, 2025: Malaysian-citizen employees by the 9 major occupation groups. ILO modelled estimates (ILOSTAT EMP_2EMP_SEX_OCU_NB_A), 2025: all employed people, with skilled agricultural and elementary workers combined. For each group, the share of its ILO-scored occupations at each level is applied to that group's workers.</p></details>
+      <details><summary>Country estimates and the world map (Countries tab)</summary>
+        <p class="note">ILO modelled estimates (ILOSTAT EMP_2EMP_SEX_OCU_NB_A), 2025: employment by 8 major occupation groups for 175 countries and the world, with skilled agricultural and elementary workers combined. For each group, the share of its ILO-scored occupations at each exposure level is applied to that group's workers. Because only broad groups are available, this gives lower shares than the ILO's own global figure of about one in four workers exposed, which uses detailed occupations; compare countries on this page with each other and with the world line, not with figures from other methods. Map outlines: Natural Earth 1:110m via world-atlas (public domain data); small states placed by approximate coordinates.</p></details>
       <details><summary>Job families</summary>
         <p class="note">The 76 world occupations and the 84 TalentCorp roles were sorted into 15 job families, and each TalentCorp role was matched to its closest ILO occupation. Both are an independent classification.</p></details>
       <details><summary>Ministry of Higher Education graduate tracer study (students and parents tab)</summary>
@@ -556,3 +608,4 @@
 <script src="charts.js"></script>
 <script src="posters.js"></script>
 <script src="edu.js"></script>
+<script src="countries.js"></script>

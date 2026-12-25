@@ -1,0 +1,36 @@
+// Minimal stand-in for the hosted dashboard runtime (window.dash), reading the repository's processed data.
+(function () {
+  const FILES = {
+    world_occ: '../data/processed/world_occupations.json', my_dosm: '../data/processed/my_dosm_exposure.json',
+    my_ilomodel: '../data/processed/my_ilomodel_exposure.json', tc_sectors: '../data/processed/talentcorp_sectors.csv',
+    tc_roles: '../data/processed/talentcorp_roles.json', poster3: '../data/processed/poster3.json',
+    study_fields: '../data/processed/study_fields.json', country_exp: '../data/processed/country_exposure.json',
+    world_paths: '../data/processed/world_paths.json', isco_shares: '../data/processed/isco_shares.json'
+  };
+  const src = {}, calcs = {}, draws = {}, onData = [];
+  const run = (n) => document.querySelectorAll('[data-draw="' + n + '"]').forEach((el) => { try { draws[n](el); } catch (e) { console.error('draw', n, e); } });
+  window.dash = {
+    calc: (id, c) => { calcs[id] = c; },
+    draw: (n, fn) => { if (fn) draws[n] = fn; else if (draws[n]) run(n); },
+    onData: (fn) => onData.push(fn), setLink: () => {},
+    data: (id) => {
+      if (src[id]) return { status: 'ok', data: src[id] };
+      if (calcs[id]) { const c = calcs[id]; const ins = c.inputs.map((i) => window.dash.data(i)); if (ins.some((d) => d.status !== 'ok')) return { status: 'loading', data: [] }; return { status: 'ok', data: c.fn(...ins.map((d) => d.data)) }; }
+      return { status: 'loading', data: [] };
+    }
+  };
+  window.dashBoot = async function () {
+    await Promise.all(Object.entries(FILES).map(async ([id, f]) => {
+      try { src[id] = f.endsWith('.csv') ? await d3.csv(f) : (await (await fetch(f)).json()).rows; } catch (e) { console.warn('missing', f); src[id] = []; }
+    }));
+    const html = await (await fetch('../dashboard/index.html')).text();
+    const root = document.getElementById('dash-root');
+    root.innerHTML = html.replace(/<script[^>]*><\/script>/g, '');
+    for (const f of ['core.js', 'charts.js', 'posters.js', 'edu.js', 'countries.js']) {
+      const code = await (await fetch('../dashboard/' + f)).text();
+      try { new Function(code)(); } catch (e) { console.error('load', f, e); }
+    }
+    onData.forEach((fn) => fn());
+    Object.keys(draws).forEach(run);
+  };
+})();
