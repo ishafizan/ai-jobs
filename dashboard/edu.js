@@ -30,16 +30,19 @@ dash.calc('field_sum', {
 });
 dash.calc('edu_tk', {
   title: 'Students and parents: headline figures',
-  description: 'Range of 2024 graduate employment rates across fields, and which fields have the highest median II-Build and II-Assure.',
+  description: 'Range of 2024 graduate employment rates across fields, highly exposed jobs in business, administration and law, and which fields have the highest median II-Build and II-Assure.',
   inputs: ['field_sum'],
   fn: (rows) => {
     const r = rows.filter((x) => x.ge_total > 100);
     const lo = d3.least(r, (x) => x.ge_pct), hi = d3.greatest(r, (x) => x.ge_pct);
     const sc = rows.filter((x) => x.med_build !== null);
-    return [{ ge_lo: lo ? lo.ge_pct : null, ge_hi: hi ? hi.ge_pct : null, ge_lo_f: lo ? lo.field : null, ge_hi_f: hi ? hi.field : null,
+    const biz = rows.find((x) => /^business/i.test(x.field));
+    return [{ biz_high: biz ? biz.high : null, biz_n: biz ? biz.jobs : null, ge_lo: lo ? lo.ge_pct : null, ge_hi: hi ? hi.ge_pct : null, ge_lo_f: lo ? lo.field : null, ge_hi_f: hi ? hi.field : null,
       top_build: sc.length ? d3.greatest(sc, (x) => x.med_build).field : null, top_assure: sc.length ? d3.greatest(sc, (x) => x.med_assure).field : null }];
   }
 });
+AJ.val('s-bh', 'edu_tk', 'biz_high'); AJ.val('s-bn', 'edu_tk', 'biz_n');
+AJ.val('s-lo', 'edu_tk', 'ge_lo', (v) => d3.format('.1f')(v)); AJ.val('s-hi', 'edu_tk', 'ge_hi', (v) => d3.format('.1f')(v));
 AJ.val('e-lo', 'edu_tk', 'ge_lo', (v) => d3.format('.1f')(v));
 AJ.val('e-hi', 'edu_tk', 'ge_hi', (v) => d3.format('.1f')(v));
 AJ.val('e-lof', 'edu_tk', 'ge_lo_f', (v) => v.toLowerCase());
@@ -118,6 +121,7 @@ dash.draw('fieldtable', (tb) => {
 });
 
 (function () {
+  document.querySelectorAll('.aj [data-goto]').forEach((b) => b.addEventListener('click', () => document.querySelectorAll('#' + b.dataset.goto).forEach((x) => x.scrollIntoView({ block: 'start' }))));
   document.querySelectorAll('.aj [data-strack]').forEach((b) => b.addEventListener('click', () => {
     AJ.state.strack = b.dataset.strack;
     document.querySelectorAll('.aj [data-strack]').forEach((x) => x.setAttribute('aria-pressed', x === b ? 'true' : 'false'));

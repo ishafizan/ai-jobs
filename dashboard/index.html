@@ -57,6 +57,7 @@
 .aj .up{color:var(--color-ok)}
 .aj details>summary{cursor:pointer;font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
 .aj details[open]>summary{margin-bottom:var(--cds-gap-sm)}
+.aj .lnk{background:none;border:0;padding:0;font:inherit;color:var(--color-fg);text-decoration:underline;cursor:pointer}
 .aj .headline{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title);line-height:1.25;max-width:44ch}
 .aj .three{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:var(--cds-gap-md);margin:var(--cds-gap-sm) 0}
 .aj .col{border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-lg)}
@@ -453,34 +454,7 @@
   <!-- ============ STUDENTS AND PARENTS ============ -->
   <section id="edu" role="tabpanel" hidden>
     <p class="lede" data-read lang="en">Choosing a course after secondary school is a bet on jobs that will look different by the time today's school leavers graduate. This tab links fields of study to the graduate jobs in this dashboard: how exposed those jobs are to AI tools, how close their skills are to AI work, and whether employers expect them to grow.</p>
-
-    <div class="block" id="edu-means">
-      <h2>In short</h2>
-      <div class="two" data-read lang="en">
-        <div class="col"><h3>What it means for students</h3>
-          <ul>
-            <li>A highly exposed field can still be a growing one: <span data-draw="s-te" data-source="tk" data-field="tech_high" data-row="0">—</span> of <span data-draw="s-ten" data-source="tk" data-field="tech_n" data-row="0">—</span> tech jobs are highly exposed, yet employers list several among their fastest-growing.</li>
-            <li>Clerical work is where AI tools reach furthest, so it is worth asking how those jobs are changing.</li>
-          </ul>
-          <h4>What to consider</h4>
-          <ul>
-            <li>Choose subjects that carry over, such as mathematics, statistics, computing, law or accounting.</li>
-            <li>Pair a business or accounting course with data skills.</li>
-            <li>Look for internships and projects that show judgement, not only finished documents.</li>
-          </ul></div>
-        <div class="col"><h3>What it means for parents</h3>
-          <ul>
-            <li>A desk job is not automatically the safer choice: none of the <span data-draw="s-hand" data-source="tk" data-field="hands_n" data-row="0">—</span> jobs in trades, food and personal service, and education and health is highly exposed.</li>
-            <li>Exposed means the tasks can change. It does not mean the job goes.</li>
-          </ul>
-          <h4>What to consider</h4>
-          <ul>
-            <li>Ask what a course teaches, not only which job title it leads to.</li>
-            <li>Compare graduate results over several years, not one.</li>
-          </ul></div>
-      </div>
-      <p class="note">These points are interpretation of the data on this dashboard, not tested advice.</p>
-    </div>
+    <p class="note">The key takeaways for students and parents are at the end of this page. <button class="lnk" data-goto="edu-means">Go to the key takeaways</button></p>
 
     <div class="block" id="edu-fields" data-embeddable>
       <div class="headrow"><h2>Fields of study and the jobs they lead to</h2><button class="btn clear" data-clear="edu" disabled><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13zm2.9 8.3-1.1 1.1L8 9.1l-1.8 1.8-1.1-1.1L6.9 8 5.1 6.2l1.1-1.1L8 6.9l1.8-1.8 1.1 1.1L9.1 8z"/></svg>Clear selection</button></div>
@@ -510,8 +484,44 @@
       </div>
     </div>
 
-    <div class="block" id="edu-findings">
-      <h2>What the data suggests</h2>
+    <div class="block" id="edu-questions">
+      <h2>Questions to talk through at home</h2>
+      <ol class="takeaways" data-read lang="en">
+        <li><h3>Which subjects does the student enjoy and do well in?</h3><p class="note">Interest carries a student through four years of study far better than a score on a chart. Use the index to compare options the student already likes, not to pick one they don't.</p></li>
+        <li><h3>Does the course build foundations that transfer?</h3><p class="note">Mathematics and statistics, programming, clear writing, and knowledge of law and regulation are what both tracks reward. A course that builds two of them leaves more doors open than one that builds none.</p></li>
+        <li><h3>Can the field be paired with AI skills?</h3><p class="note">Accounting with data analysis, law with technology regulation, engineering with programming, health with health informatics: the jobs that score highest on either track combine a field's knowledge with skills from another.</p></li>
+        <li><h3>What happened to recent graduates of that specific programme?</h3><p class="note">Universities publish their own tracer results for each programme, including the share working in their field. These say more about a programme than national averages by field.</p></li>
+      </ol>
+    </div>
+
+    <div class="block" id="edu-means">
+      <p class="note">Key takeaways for students and parents</p>
+      <h2 class="headline">The subjects behind a course matter more than the job title it leads to</h2>
+      <div class="three" data-read lang="en">
+        <div class="col data"><h3>What the data shows</h3><ul>
+          <li><b><span data-draw="s-te" data-source="tk" data-field="tech_high" data-row="0">—</span> of <span data-draw="s-ten" data-source="tk" data-field="tech_n" data-row="0">—</span></b> tech jobs are highly exposed, yet employers list several among their fastest-growing.</li>
+          <li><b><span data-draw="s-bh" data-source="edu_tk" data-field="biz_high" data-row="0">—</span> of <span data-draw="s-bn" data-source="edu_tk" data-field="biz_n" data-row="0">—</span></b> jobs that business, administration and law lead to are highly exposed.</li>
+          <li>None of the <b><span data-draw="s-hand" data-source="tk" data-field="hands_n" data-row="0">—</span></b> jobs in trades, food and personal service, and education and health is highly exposed.</li>
+          <li data-country="MYS">In Malaysia, graduates in work ranged from <b><span data-draw="s-lo" data-source="edu_tk" data-field="ge_lo" data-row="0">—</span>%</b> to <b><span data-draw="s-hi" data-source="edu_tk" data-field="ge_hi" data-row="0">—</span>%</b> across fields of study in 2024.</li>
+        </ul></div>
+        <div class="col"><h3>What it means for students</h3><ul>
+          <li>A highly exposed field can still be a growing one.</li>
+          <li>Clerical work is where AI tools reach furthest, so it is worth asking how those jobs are changing.</li>
+          </ul><h4>What to consider</h4><ul>
+          <li>Choose subjects that carry over, such as mathematics, statistics, computing, law or accounting.</li>
+          <li>Pair a business or accounting course with data skills.</li>
+          <li>Look for internships and projects that show judgement, not only finished documents.</li>
+        </ul></div>
+        <div class="col"><h3>What it means for parents</h3><ul>
+          <li>A desk job is not automatically the safer choice.</li>
+          <li>Exposed means the tasks can change. It does not mean the job goes.</li>
+          </ul><h4>What to consider</h4><ul>
+          <li>Ask what a course teaches, not only which job title it leads to.</li>
+          <li>Compare graduate results over several years, not one.</li>
+        </ul></div>
+      </div>
+      <p class="note">The first column is data. The other two are interpretation, not tested advice.</p>
+      <details><summary>The evidence behind each point</summary>
       <ol class="takeaways" data-read lang="en">
         <li><h3>Mathematics, statistics and computing lead to the jobs closest to building AI.</h3>
           <p class="note">Data scientists, programmers, database administrators and software developers have the highest II-Build scores of all 76 jobs, and three of them are on employers' lists of the jobs expected to grow most. They are also highly exposed to AI tools: the work is changing, not disappearing, and graduates will be expected to use AI daily.</p></li>
@@ -524,16 +534,7 @@
         <li data-country="MYS"><h3>In Malaysia, the field of study changes graduate employment rates only a little.</h3>
           <p class="note">In the Ministry of Higher Education's 2024 tracer study, the share of graduates in work ranged from <span data-draw="e-lo" data-source="edu_tk" data-field="ge_lo" data-row="0">—</span>% (<span data-draw="e-lof" data-source="edu_tk" data-field="ge_lo_f" data-row="0">—</span>) to <span data-draw="e-hi" data-source="edu_tk" data-field="ge_hi" data-row="0">—</span>% (<span data-draw="e-hif" data-source="edu_tk" data-field="ge_hi_f" data-row="0">—</span>). What a graduate can do, and how well, matters more than the name of the field.</p></li>
       </ol>
-    </div>
-
-    <div class="block" id="edu-questions">
-      <h2>Questions to talk through at home</h2>
-      <ol class="takeaways" data-read lang="en">
-        <li><h3>Which subjects does the student enjoy and do well in?</h3><p class="note">Interest carries a student through four years of study far better than a score on a chart. Use the index to compare options the student already likes, not to pick one they don't.</p></li>
-        <li><h3>Does the course build foundations that transfer?</h3><p class="note">Mathematics and statistics, programming, clear writing, and knowledge of law and regulation are what both tracks reward. A course that builds two of them leaves more doors open than one that builds none.</p></li>
-        <li><h3>Can the field be paired with AI skills?</h3><p class="note">Accounting with data analysis, law with technology regulation, engineering with programming, health with health informatics: the jobs that score highest on either track combine a field's knowledge with skills from another.</p></li>
-        <li><h3>What happened to recent graduates of that specific programme?</h3><p class="note">Universities publish their own tracer results for each programme, including the share working in their field. These say more about a programme than national averages by field.</p></li>
-      </ol>
+      </details>
     </div>
 
     <div class="block">
