@@ -1,0 +1,179 @@
+{
+  "model": "M365 Copilot based on GPT-6 reasoning model",
+  "knowledge_until": "April 2026",
+  "used_web": true,
+  "jobs": [
+    {
+      "title": "AI Decision Appeals Specialist",
+      "what": "Investigates complaints about automated decisions, examines evidence, interviews affected people, and recommends corrections or compensation.",
+      "grows_out_of": [
+        "Compliance Officers",
+        "Claims Adjusters, Examiners, and Investigators"
+      ],
+      "why_a_person": "People need accountable human judgment when automated decisions affect their livelihoods, rights, or access to essential services.",
+      "strongest_reason_against": "Organizations may assign appeals to existing compliance teams rather than create dedicated positions.",
+      "other_titles_that_count": [
+        "Algorithmic Appeals Officer",
+        "Automated Decision Review Specialist"
+      ],
+      "what_does_not_count": "A customer service representative occasionally forwarding complaints about AI decisions.",
+      "early_sign_to_watch": "Dedicated 2027 job advertisements requiring full-time investigation of contested automated decisions.",
+      "chance": 88
+    },
+    {
+      "title": "Household Robot Integration Technician",
+      "what": "Installs domestic robots, configures household environments, teaches residents safe operation, and resolves physical compatibility problems.",
+      "grows_out_of": [
+        "Home Appliance Repairers",
+        "Electro-Mechanical and Mechatronics Technologists and Technicians"
+      ],
+      "why_a_person": "Homes contain unpredictable physical obstacles, vulnerable occupants, and personal preferences requiring hands-on adjustments and reassurance.",
+      "strongest_reason_against": "Domestic robots may remain too expensive or unreliable to support a large installation workforce.",
+      "other_titles_that_count": [
+        "Residential Robotics Installer",
+        "Domestic Automation Technician"
+      ],
+      "what_does_not_count": "A technician repairing ordinary household appliances or installing a single robotic vacuum.",
+      "early_sign_to_watch": "Residential robotics companies advertising dedicated installation and household adaptation positions during 2027.",
+      "chance": 67
+    },
+    {
+      "title": "AI Evidence Provenance Investigator",
+      "what": "Investigates whether digital evidence was generated, altered, or misrepresented by AI and documents defensible findings for organizations.",
+      "grows_out_of": [
+        "Digital Forensics Analysts",
+        "Fraud Examiners, Investigators and Analysts"
+      ],
+      "why_a_person": "Disputed evidence requires contextual investigation, interviews, documented reasoning, and accountability beyond automated detection scores.",
+      "strongest_reason_against": "Reliable provenance standards and automated verification may reduce demand for specialized investigators.",
+      "other_titles_that_count": [
+        "Synthetic Evidence Investigator",
+        "AI Media Authenticity Examiner"
+      ],
+      "what_does_not_count": "A social media moderator occasionally checking whether an image was AI-generated.",
+      "early_sign_to_watch": "Full-time 2027 vacancies specializing in investigations of synthetic evidence rather than general cybersecurity.",
+      "chance": 91
+    },
+    {
+      "title": "Autonomous Fleet Street Liaison",
+      "what": "Visits neighborhoods, resolves recurring conflicts involving delivery robots, negotiates access arrangements, and coordinates with businesses and local authorities.",
+      "grows_out_of": [
+        "Community Relations Managers",
+        "Transportation Planners"
+      ],
+      "why_a_person": "Negotiating shared public space requires local relationships, cultural understanding, and legitimacy that software cannot independently establish.",
+      "strongest_reason_against": "Robot fleets may operate in restricted areas, eliminating most neighborhood conflicts.",
+      "other_titles_that_count": [
+        "Sidewalk Robotics Community Liaison",
+        "Autonomous Delivery Community Coordinator"
+      ],
+      "what_does_not_count": "A delivery dispatcher handling occasional complaints about robots.",
+      "early_sign_to_watch": "Delivery robotics operators hiring dedicated neighborhood relations staff in 2027.",
+      "chance": 43
+    },
+    {
+      "title": "AI Language Heritage Curator",
+      "what": "Works with communities to document endangered expressions, evaluate AI-generated language, and negotiate culturally appropriate uses of linguistic data.",
+      "grows_out_of": [
+        "Interpreters and Translators",
+        "Archivists"
+      ],
+      "why_a_person": "Communities must determine cultural meaning, consent, ownership, and acceptable uses of their linguistic heritage.",
+      "strongest_reason_against": "Limited funding and small language communities may prevent sustainable full-time employment.",
+      "other_titles_that_count": [
+        "Community AI Language Steward",
+        "Indigenous Language Model Curator"
+      ],
+      "what_does_not_count": "A freelance translator occasionally correcting AI-generated text.",
+      "early_sign_to_watch": "Universities, cultural organizations, or technology companies funding full-time community language stewardship positions in 2027.",
+      "chance": 39
+    },
+    {
+      "title": "Tropical Agricultural Robot Field Adaptation Specialist",
+      "what": "Adapts agricultural robots to muddy terrain, tropical rainfall, irregular plantations, and smallholder farming practices.",
+      "grows_out_of": [
+        "Agricultural Equipment Operators",
+        "Farm Equipment Mechanics and Service Technicians"
+      ],
+      "why_a_person": "Field conditions vary considerably, and practical adaptation requires physical troubleshooting and cooperation with farmers.",
+      "strongest_reason_against": "Agricultural robots may remain uneconomical for smaller farms and difficult tropical environments.",
+      "other_titles_that_count": [
+        "Tropical Farm Robotics Technician",
+        "Plantation Automation Field Specialist"
+      ],
+      "what_does_not_count": "A conventional tractor mechanic or agricultural worker using ordinary GPS guidance.",
+      "early_sign_to_watch": "Malaysian or Southeast Asian agricultural robotics companies recruiting dedicated tropical field adaptation specialists in 2027.",
+      "chance": 72
+    },
+    {
+      "title": "Personal AI Estate Executor",
+      "what": "Helps families manage deceased individuals' AI agents, digital memories, permissions, subscriptions, and authorized deletion or preservation decisions.",
+      "grows_out_of": [
+        "Personal Financial Advisors",
+        "Paralegals and Legal Assistants"
+      ],
+      "why_a_person": "Sensitive decisions involving grief, privacy, consent, and conflicting family wishes require accountable human mediation.",
+      "strongest_reason_against": "Existing estate professionals and digital platforms may absorb these responsibilities without creating a separate occupation.",
+      "other_titles_that_count": [
+        "Digital AI Legacy Administrator",
+        "Personal Agent Estate Coordinator"
+      ],
+      "what_does_not_count": "An executor occasionally closing an online account or canceling a subscription.",
+      "early_sign_to_watch": "Estate-planning firms offering dedicated AI-agent inheritance services with full-time specialist positions in 2027.",
+      "chance": 24
+    },
+    {
+      "title": "Robot Behavior Rehabilitation Specialist",
+      "what": "Investigates robots repeatedly behaving poorly in specific environments and coordinates retraining, environmental changes, and safe redeployment.",
+      "grows_out_of": [
+        "Robotics Technicians",
+        "Industrial Engineering Technologists and Technicians"
+      ],
+      "why_a_person": "Persistent failures often involve interactions between machines, people, physical surroundings, and workplace routines.",
+      "strongest_reason_against": "Remote software updates and conventional robotics maintenance may resolve most recurring behavioral problems.",
+      "other_titles_that_count": [
+        "Robotic Behavior Recovery Technician",
+        "Robot Adaptation Specialist"
+      ],
+      "what_does_not_count": "A programmer fixing an isolated software bug or a mechanic replacing broken components.",
+      "early_sign_to_watch": "Robotics companies advertising dedicated positions for persistent real-world robot behavior remediation in 2027.",
+      "chance": 58
+    },
+    {
+      "title": "AI-Assisted Bureaucracy Navigator",
+      "what": "Helps residents complete complicated public-service applications using AI while checking accuracy, resolving exceptions, and protecting sensitive information.",
+      "grows_out_of": [
+        "Community Health Workers",
+        "Eligibility Interviewers, Government Programs"
+      ],
+      "why_a_person": "Vulnerable applicants may need trusted assistance interpreting requirements, correcting mistakes, and navigating institutional disagreements.",
+      "strongest_reason_against": "Governments may simplify applications or incorporate AI assistance directly into existing service positions.",
+      "other_titles_that_count": [
+        "Public Benefits AI Navigator",
+        "Automated Services Access Advocate"
+      ],
+      "what_does_not_count": "A receptionist occasionally helping someone complete an online form.",
+      "early_sign_to_watch": "Nonprofits or public agencies advertising full-time AI-assisted application navigation positions during 2027.",
+      "chance": 81
+    },
+    {
+      "title": "Autonomous Machine Incident Reconstruction Specialist",
+      "what": "Reconstructs accidents and near misses involving autonomous machines using sensor records, physical evidence, witness accounts, and operational histories.",
+      "grows_out_of": [
+        "Occupational Health and Safety Specialists",
+        "Forensic Science Technicians"
+      ],
+      "why_a_person": "Incident investigations require independent judgment, physical evidence assessment, and explanations understandable to affected people.",
+      "strongest_reason_against": "Existing accident investigators may acquire AI expertise without establishing a distinct profession.",
+      "other_titles_that_count": [
+        "Autonomous Systems Accident Investigator",
+        "Robotic Incident Reconstruction Analyst"
+      ],
+      "what_does_not_count": "A safety officer reviewing routine equipment faults without reconstructing autonomous decisions.",
+      "early_sign_to_watch": "Insurers, manufacturers, or investigation firms advertising dedicated autonomous-machine incident reconstruction positions in 2027.",
+      "chance": 76
+    }
+  ],
+  "a_popular_future_job_you_left_out_and_why": "Prompt Engineer. Although prompting remains useful, it may become a routine skill within existing occupations rather than a distinct, durable full-time profession. Better AI interfaces could further reduce demand for dedicated prompting specialists.",
+  "the_kind_of_new_work_most_people_are_missing": "The overlooked opportunity is human responsibility for the consequences of automation. Rather than merely building AI, workers will increasingly need to resolve disputes, repair trust, adapt machines to messy physical environments, protect vulnerable people, and manage situations where automated systems fail. These jobs emerge from social and institutional friction, not simply technological capability."
+}

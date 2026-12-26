@@ -1,0 +1,118 @@
+{
+  "model": "gpt-6-luna",
+  "knowledge_until": "December 2026",
+  "used_web": false,
+  "jobs": [
+    {
+      "title": "Robot Fleet Recovery Specialist",
+      "what": "Responds to stalled delivery and warehouse robots, diagnoses failures onsite, swaps parts, and restores safe operation across a territory.",
+      "grows_out_of": ["Industrial machinery mechanics", "Telecommunications equipment installers and repairers"],
+      "why_a_person": "Unexpected failures happen in messy physical settings where safe diagnosis and hands-on repairs remain difficult to automate.",
+      "strongest_reason_against": "Robots may become reliable enough, or remote diagnostics and local contractors may cover incidents without a dedicated full-time role.",
+      "other_titles_that_count": ["Autonomous equipment field-recovery technician", "Mobile robot service specialist"],
+      "what_does_not_count": "A maintenance technician who occasionally services a robot among many other machines.",
+      "early_sign_to_watch": "In 2027, job postings explicitly devoted to recovering autonomous mobile robots across multiple customer sites.",
+      "chance": 72
+    },
+    {
+      "title": "AI Training Data Rights Negotiator",
+      "what": "Negotiates permissions, payment terms, and usage limits with creators and organizations whose material is licensed for AI training.",
+      "grows_out_of": ["Agents and business managers of artists, performers, and athletes", "Business operations specialists"],
+      "why_a_person": "Rights are fragmented and context-sensitive; parties need accountable negotiation and trust, not just automated contract matching.",
+      "strongest_reason_against": "Standard licenses, legislation, or collective agreements could make negotiations routine and too infrequent for full-time jobs.",
+      "other_titles_that_count": ["Synthetic-media licensing representative", "AI dataset rights manager"],
+      "what_does_not_count": "A lawyer or licensing employee who handles AI permissions only as one part of a broader job.",
+      "early_sign_to_watch": "In 2027, employers advertise dedicated roles negotiating training-data permissions with creators or rights holders.",
+      "chance": 47
+    },
+    {
+      "title": "Personal Robot Home-Fit Assessor",
+      "what": "Visits homes, tests access routes and household routines, then specifies safe placements and operating limits for domestic robots.",
+      "grows_out_of": ["Occupational therapy assistants", "Home health aides"],
+      "why_a_person": "Homes differ, and safe use depends on observing people, mobility, pets, clutter, and routines together.",
+      "strongest_reason_against": "Consumer robots may remain too limited or cheap to justify a paid assessment before purchase.",
+      "other_titles_that_count": ["Domestic automation safety assessor", "Home robotics accessibility planner"],
+      "what_does_not_count": "A general home installer who occasionally sets up a robot.",
+      "early_sign_to_watch": "In 2027, home-care or robotics companies pilot paid, standalone home assessments before robot installation.",
+      "chance": 38
+    },
+    {
+      "title": "AI-Generated Evidence Provenance Examiner",
+      "what": "Reconstructs how disputed digital evidence was created, edited, and handled, and prepares findings for courts or insurers.",
+      "grows_out_of": ["Forensic science technicians", "Information security analysts"],
+      "why_a_person": "High-stakes disputes require defensible judgment, clear explanations, and accountability for conclusions.",
+      "strongest_reason_against": "Courts may rely on existing forensic experts and standardized tools rather than support a distinct occupation.",
+      "other_titles_that_count": ["Synthetic-evidence examiner", "Digital media authenticity investigator"],
+      "what_does_not_count": "A general digital forensics analyst who sometimes examines AI-generated material.",
+      "early_sign_to_watch": "In 2027, courts, insurers, or labs create dedicated positions for evaluating synthetic-media provenance.",
+      "chance": 61
+    },
+    {
+      "title": "Robot Incident Scene Coordinator",
+      "what": "Coordinates people, machine logs, and site access after a serious robot-related injury or property incident.",
+      "grows_out_of": ["Occupational health and safety specialists", "Claims adjusters, examiners, and investigators"],
+      "why_a_person": "Scenes involve competing accounts, physical hazards, and decisions that require accountable coordination.",
+      "strongest_reason_against": "Incidents may be too rare, and existing safety or insurance staff can absorb the work.",
+      "other_titles_that_count": ["Autonomous systems incident investigator", "Robotics safety claims investigator"],
+      "what_does_not_count": "A safety officer who investigates a robot incident occasionally.",
+      "early_sign_to_watch": "In 2027, insurers or regulators recruit full-time staff specifically for autonomous-machine incident response.",
+      "chance": 24
+    },
+    {
+      "title": "Community AI Service Steward",
+      "what": "Runs a local, publicly funded AI help desk, checks consequential automated decisions, and helps residents navigate appeals.",
+      "grows_out_of": ["Social and human service assistants", "Community health workers"],
+      "why_a_person": "Residents need a trusted, accessible person who can understand local circumstances and help challenge errors.",
+      "strongest_reason_against": "Budgets may not support a new role, while agencies could fold help into existing services.",
+      "other_titles_that_count": ["Public algorithm ombudsworker", "Community automated-decision navigator"],
+      "what_does_not_count": "A librarian or benefits worker who occasionally helps someone use an AI tool.",
+      "early_sign_to_watch": "In 2027, a municipality funds a permanent position dedicated to helping residents contest automated decisions.",
+      "chance": 17
+    },
+    {
+      "title": "AI-Driven Building Retrofit Verifier",
+      "what": "Checks whether automated building upgrades match plans, function safely onsite, and deliver the promised energy and accessibility improvements.",
+      "grows_out_of": ["Construction and building inspectors", "Energy auditors"],
+      "why_a_person": "Physical conditions, workmanship, and occupant needs can diverge from models and require accountable inspection.",
+      "strongest_reason_against": "Existing inspectors may add these checks without enough demand for a distinct full-week occupation.",
+      "other_titles_that_count": ["Automated retrofit commissioning inspector", "Smart-building upgrade verifier"],
+      "what_does_not_count": "A building inspector who occasionally checks AI-designed renovation work.",
+      "early_sign_to_watch": "In 2027, retrofit firms or public agencies post dedicated jobs auditing AI-planned building upgrades.",
+      "chance": 53
+    },
+    {
+      "title": "Small-Farm Robot Route Operator",
+      "what": "Plans and supervises shared robots visiting small farms, adapts routes to crops and weather, and coordinates repairs and handoffs.",
+      "grows_out_of": ["Farm equipment operators", "Agricultural technicians"],
+      "why_a_person": "Small farms have variable terrain, crops, and schedules that benefit from flexible local coordination.",
+      "strongest_reason_against": "Seasonal demand and the cost of equipment may prevent a stable, full-time job in many regions.",
+      "early_sign_to_watch": "In 2027, a Southeast Asian farming cooperative or service company hires a year-round operator for shared farm robots.",
+      "other_titles_that_count": ["Shared agricultural robot coordinator", "Robotics service operator for small farms"],
+      "what_does_not_count": "A farmer who uses a robot for one task while doing ordinary farm work.",
+      "early_sign_to_watch": "In 2027, Malaysian or regional cooperatives advertise year-round work coordinating robots across multiple farms.",
+      "chance": 32
+    },
+    {
+      "title": "Robotic Harvest Service Dispatcher",
+      "what": "Schedules robot crews across farms, responds to crop and weather changes, and coordinates field teams and machine handoffs.",
+      "grows_out_of": ["Dispatchers, except police, fire, and ambulance", "Agricultural workers"],
+      "why_a_person": "Harvest timing, labor availability, weather, and field conditions require rapid coordination across people and machines.",
+      "strongest_reason_against": "Automated scheduling may handle most dispatch, and harvest work may remain too seasonal for a dedicated role.",
+      "early_sign_to_watch": "In 2027, Malaysian or Southeast Asian agricultural employers post dedicated, paid robot-harvest dispatcher roles before comparable US postings.",
+      "chance": 29
+    },
+    {
+      "title": "Robot-Safe Public Space Auditor",
+      "what": "Walks public routes with disabled residents, tests how delivery robots affect access, and documents barriers for operators and municipalities.",
+      "grows_out_of": ["Urban and regional planners", "Rehabilitation counselors"],
+      "why_a_person": "Access barriers depend on lived experience and street conditions that automated mapping can miss.",
+      "strongest_reason_against": "Few cities may deploy enough public robots to fund a separate, full-time auditing occupation.",
+      "other_titles_that_count": ["Autonomous sidewalk accessibility auditor", "Public-space robotics access assessor"],
+      "what_does_not_count": "An urban planner who includes robots in occasional accessibility surveys.",
+      "early_sign_to_watch": "In 2027, a city or delivery company funds a dedicated role auditing robot access impacts with disabled residents.",
+      "chance": 8
+    }
+  ],
+  "a_popular_future_job_you_left_out_and_why": "Prompt engineer: writing instructions is likely to become a routine skill folded into many jobs, rather than a stable occupation filling most of a person’s week.",
+  "the_kind_of_new_work_most_people_are_missing": "Local coordination and accountability around machines: assessing homes, resolving failures, checking impacts, and helping people contest automated decisions. These jobs may be less glamorous than building AI, but they connect systems to uneven, real-world conditions."
+}

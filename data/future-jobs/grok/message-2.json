@@ -1,0 +1,132 @@
+{
+  "set_a": {
+    "A1": 34,
+    "A2": 12,
+    "A3": 21,
+    "A4": 17,
+    "A5": 8,
+    "A6": 11,
+    "A7": 15,
+    "A8": 13,
+    "A9": 10,
+    "A10": 9,
+    "A11": 14,
+    "A12": 27
+  },
+  "set_b": [
+    {
+      "id": "B1",
+      "chance": 21,
+      "main_reason": "Grief work stays with lawyers and funeral homes, not a new SOC title.",
+      "closest_title_already_listed": "Funeral home managers"
+    },
+    {
+      "id": "B2",
+      "chance": 39,
+      "main_reason": "Care robots spread slowly; staff absorb robot minding into aide roles.",
+      "closest_title_already_listed": "Home health aides"
+    },
+    {
+      "id": "B3",
+      "chance": 51,
+      "main_reason": "Regulators and insurers will demand signed AI assurance reports this decade.",
+      "closest_title_already_listed": "Auditors"
+    },
+    {
+      "id": "B4",
+      "chance": 33,
+      "main_reason": "Help may stay inside legal aid and ombuds offices without a distinct title.",
+      "closest_title_already_listed": "Equal opportunity representatives and officers"
+    },
+    {
+      "id": "B5",
+      "chance": 44,
+      "main_reason": "Law-to-code work grows, but O*NET may still file it under lawyers or engineers.",
+      "closest_title_already_listed": "Lawyers"
+    },
+    {
+      "id": "B6",
+      "chance": 42,
+      "main_reason": "Localization and eval teams already exist; a public title is a shorter leap.",
+      "closest_title_already_listed": "Interpreters and translators"
+    },
+    {
+      "id": "B7",
+      "chance": 46,
+      "main_reason": "Construction robotics pilots need on-site managers before national title lists move.",
+      "closest_title_already_listed": "Construction managers"
+    },
+    {
+      "id": "B8",
+      "chance": 40,
+      "main_reason": "Serious AI harms will create investigators, often inside existing safety agencies.",
+      "closest_title_already_listed": "Occupational health and safety specialists"
+    },
+    {
+      "id": "B9",
+      "chance": 61,
+      "main_reason": "Multi-site robot and drone fleets already need traveling maintainers at scale.",
+      "closest_title_already_listed": "Robotics technicians"
+    },
+    {
+      "id": "B10",
+      "chance": 49,
+      "main_reason": "Firms will supervise agent teams, though title may stay operations or QA.",
+      "closest_title_already_listed": "First-line supervisors of office and administrative support workers"
+    },
+    {
+      "id": "B11",
+      "chance": 16,
+      "main_reason": "Certification markets stay niche; most buyers will not pay for human-made seals.",
+      "closest_title_already_listed": "Appraisers and assessors of real estate"
+    },
+    {
+      "id": "B12",
+      "chance": 57,
+      "main_reason": "Hospitals already invent clinical AI governance roles under safety pressure.",
+      "closest_title_already_listed": "Medical and health services managers"
+    },
+    {
+      "id": "B13",
+      "chance": 31,
+      "main_reason": "Companion safety may stay a vendor policy job, not a listed occupation.",
+      "closest_title_already_listed": "Mental health counselors"
+    },
+    {
+      "id": "B14",
+      "chance": 45,
+      "main_reason": "Schools will hire AI coaching help, often as instructional-tech specialist variants.",
+      "closest_title_already_listed": "Instructional coordinators"
+    },
+    {
+      "id": "B15",
+      "chance": 53,
+      "main_reason": "Courts, banks, and newsrooms need dedicated authenticity work as fakes scale.",
+      "closest_title_already_listed": "Forensic science technicians"
+    },
+    {
+      "id": "B16",
+      "chance": 64,
+      "main_reason": "OT cyber for buildings and grids is already hiring and maps cleanly to SOC.",
+      "closest_title_already_listed": "Information security analysts"
+    }
+  ],
+  "most_overrated_in_set_b": {
+    "id": "B11",
+    "why": "A beloved culture story, but weak employer demand and unclear who pays for the certificate."
+  },
+  "most_underrated_in_set_b": {
+    "id": "B16",
+    "why": "Unsexy facilities cyber work is already real and easier for O*NET to recognize than flashy AI titles."
+  },
+  "overlap_with_your_ten": [
+    {"your_title": "Digital remains steward", "id": "B1"},
+    {"your_title": "Eldercare AI companion coordinator", "id": "B2"},
+    {"your_title": "Deepfake incident responder", "id": "B15"},
+    {"your_title": "Domestic robot maintenance tech", "id": "B9"},
+    {"your_title": "Local-language preference interviewer", "id": "B6"},
+    {"your_title": "AI conversation continuity editor", "id": "B10"},
+    {"your_title": "Agent-written code release reviewer", "id": "B3"},
+    {"your_title": "Public robot zone marshal", "id": "B7"}
+  ]
+}

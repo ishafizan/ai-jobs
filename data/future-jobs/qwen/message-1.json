@@ -1,0 +1,179 @@
+{
+  "model": "Qwen3.7",
+  "knowledge_until": "December 2026",
+  "used_web": false,
+  "jobs": [
+    {
+      "title": "AI Halal Compliance Auditor",
+      "what": "Audits AI-driven supply chains and financial products to ensure strict adherence to Halal standards, resolving edge cases algorithms miss.",
+      "grows_out_of": [
+        "Compliance Officer",
+        "Food Scientist"
+      ],
+      "why_a_person": "Religious nuance and community trust require human judgment that algorithms cannot authentically replicate or certify.",
+      "strongest_reason_against": "Major halal certification bodies might fully automate rules, making human auditors redundant for routine checks.",
+      "other_titles_that_count": [
+        "Halal AI Ethics Officer",
+        "Sharia Compliance Analyst"
+      ],
+      "what_does_not_count": "Generic AI ethics consultant without specific religious compliance focus.",
+      "early_sign_to_watch": "Malaysia's JAKIM announces an AI-assisted halal certification pilot requiring human-in-the-loop by 2027.",
+      "chance": 65
+    },
+    {
+      "title": "Robot Behavior Coach",
+      "what": "Physically demonstrates and corrects service robots in homes or small shops, teaching them context-specific tasks through repetition.",
+      "grows_out_of": [
+        "Animal Trainer",
+        "Home Health Aide"
+      ],
+      "why_a_person": "Requires physical presence, situational adaptability, and patience that remote software updates cannot easily address.",
+      "strongest_reason_against": "Simulation environments and synthetic data generation might eliminate the need for physical, in-person robot training.",
+      "other_titles_that_count": [
+        "Robotics Demonstrator",
+        "AI Behavior Shaper"
+      ],
+      "what_does_not_count": "Robotics engineer or software developer programming the robot's core logic.",
+      "early_sign_to_watch": "Major service robot companies sell in-person training session packages for household robots in 2027.",
+      "chance": 72
+    },
+    {
+      "title": "Synthetic Media Authenticator",
+      "what": "Investigates and certifies the authenticity of local video or audio evidence for community disputes, small claims, or local journalism.",
+      "grows_out_of": [
+        "Private Detective",
+        "Fact-Checker"
+      ],
+      "why_a_person": "Local context, cultural cues, and community trust are required to spot sophisticated, context-aware deepfakes.",
+      "strongest_reason_against": "Cryptographic watermarking and blockchain verification might become universally mandatory, making human authentication obsolete.",
+      "other_titles_that_count": [
+        "Deepfake Investigator",
+        "Community Media Verifier"
+      ],
+      "what_does_not_count": "Corporate cybersecurity analyst working on algorithmic deepfake detection tools.",
+      "early_sign_to_watch": "Local courts formally accept testimony from certified synthetic media authenticators as valid evidence in 2027.",
+      "chance": 58
+    },
+    {
+      "title": "AI Grief Proxy Manager",
+      "what": "Curates and manages the ongoing AI-generated communications of deceased individuals, ensuring tone and boundaries respect the family.",
+      "grows_out_of": [
+        "Funeral Director",
+        "Social Media Manager"
+      ],
+      "why_a_person": "Families need empathetic human mediation to set boundaries and handle emotional complexities of digital resurrection.",
+      "strongest_reason_against": "Severe psychological backlash or legislation might ban post-mortem AI interaction entirely, destroying the market.",
+      "other_titles_that_count": [
+        "Digital Afterlife Curator",
+        "Post-Mortem AI Liaison"
+      ],
+      "what_does_not_count": "Software developer building the underlying generative AI models for avatars.",
+      "early_sign_to_watch": "A major funeral home chain offers AI legacy management as a standard premium package in 2027.",
+      "chance": 45
+    },
+    {
+      "title": "Algorithmic Bias Bounty Hunter",
+      "what": "Systematically probes public-facing corporate AI systems to discover and report discriminatory outputs for financial bug bounties.",
+      "grows_out_of": [
+        "Penetration Tester",
+        "Civil Rights Investigator"
+      ],
+      "why_a_person": "Requires creative, adversarial human intuition and understanding of subtle social biases that automated red-teaming misses.",
+      "strongest_reason_against": "Companies may shift to closed-source models with strict legal barriers, criminalizing or blocking external probing attempts.",
+      "other_titles_that_count": [
+        "AI Red Team Freelancer",
+        "Discrimination Penetration Tester"
+      ],
+      "what_does_not_count": "Internal corporate AI safety researcher employed full-time by the model developer.",
+      "early_sign_to_watch": "Top tech firms announce formal Bias Bounty programs with six-figure payouts for independent contractors in 2027.",
+      "chance": 81
+    },
+    {
+      "title": "AI Real Estate Staging Coordinator",
+      "what": "Oversees the physical preparation of homes so AI can perfectly scan and virtually stage them for maximum sale value.",
+      "grows_out_of": [
+        "Home Stager",
+        "Real Estate Photographer"
+      ],
+      "why_a_person": "Physical clutter removal, lighting adjustment, and minor repairs require hands-on human work before the AI scan.",
+      "strongest_reason_against": "Advanced AI might generate perfect virtual staging from messy, unprepared photos, eliminating physical coordination needs.",
+      "other_titles_that_count": [
+        "Virtual Staging Prep Specialist",
+        "AI Scan Readiness Technician"
+      ],
+      "what_does_not_count": "3D artist creating virtual furniture models in software.",
+      "early_sign_to_watch": "Leading real estate platforms mandate a scan-ready certification for listings to use AI staging tools in 2027.",
+      "chance": 68
+    },
+    {
+      "title": "Personal Data Union Negotiator",
+      "what": "Represents groups of individuals to collectively bargain with AI companies over the licensing and compensation of their personal data.",
+      "grows_out_of": [
+        "Labor Union Representative",
+        "Privacy Lawyer"
+      ],
+      "why_a_person": "Requires building human trust, collective organizing, and nuanced negotiation that automated agents cannot authentically perform.",
+      "strongest_reason_against": "AI companies might bypass individuals entirely, synthesizing all needed data from public or fully synthetic sources.",
+      "other_titles_that_count": [
+        "Data Cooperative Manager",
+        "Personal IP Collective Bargainer"
+      ],
+      "what_does_not_count": "Corporate data privacy officer ensuring company compliance with GDPR or CCPA.",
+      "early_sign_to_watch": "A recognized Data Workers Union secures its first major licensing deal with an AI lab in 2027.",
+      "chance": 52
+    },
+    {
+      "title": "AI Prompt-to-Physical-Product Craftsman",
+      "what": "Translates customer AI-generated designs into high-quality physical goods using 3D printing, CNC, or traditional craftsmanship.",
+      "grows_out_of": [
+        "CNC Machine Operator",
+        "Custom Furniture Maker"
+      ],
+      "why_a_person": "Physical material constraints, finishing, and quality control require tactile human skill and judgment.",
+      "strongest_reason_against": "Fully automated lights-out manufacturing and advanced robotics might handle end-to-end physical production without human intervention.",
+      "other_titles_that_count": [
+        "Digital Fabrication Finisher",
+        "AI Design Physicalizer"
+      ],
+      "what_does_not_count": "Industrial engineer designing the automated factory assembly line.",
+      "early_sign_to_watch": "Major craft platforms launch a verified AI-Designed, Human-Crafted category with high sales volume in 2027.",
+      "chance": 75
+    },
+    {
+      "title": "Elderly AI Companion Calibrator",
+      "what": "Visits seniors to configure, adjust, and monitor AI companion devices, ensuring they provide appropriate, safe, and comforting interactions.",
+      "grows_out_of": [
+        "Home Health Aide",
+        "IT Support Technician"
+      ],
+      "why_a_person": "Seniors need patient, in-person human reassurance and physical setup that remote IT support cannot adequately provide.",
+      "strongest_reason_against": "Plug-and-play AI companions with zero-configuration, self-adapting interfaces might eliminate the need for in-person calibration visits.",
+      "other_titles_that_count": [
+        "Senior Tech Wellness Visitor",
+        "AI Companion Setup Specialist"
+      ],
+      "what_does_not_count": "Software developer programming the AI companion's conversational models.",
+      "early_sign_to_watch": "Medicare or major insurance providers begin reimbursing in-home AI companion setup and calibration visits in 2027.",
+      "chance": 63
+    },
+    {
+      "title": "Automated System Failure Roleplayer",
+      "what": "Acts out realistic, chaotic human behaviors and edge cases to train and test autonomous systems in controlled environments.",
+      "grows_out_of": [
+        "Method Actor",
+        "Safety Inspector"
+      ],
+      "why_a_person": "Genuine human unpredictability, physical presence, and spontaneous reactions are impossible to perfectly simulate synthetically.",
+      "strongest_reason_against": "High-fidelity physics engines and generative AI behavior models might create sufficiently realistic synthetic humans for testing.",
+      "other_titles_that_count": [
+        "Autonomy Stress Tester",
+        "Human Behavior Simulation Actor"
+      ],
+      "what_does_not_count": "Software engineer writing automated test scripts for self-driving car simulations.",
+      "early_sign_to_watch": "Major autonomous vehicle or robotics firms hire full-time chaos actors for physical testing facilities in 2027.",
+      "chance": 41
+    }
+  ],
+  "a_popular_future_job_you_left_out_and_why": "Prompt Engineer is left out because it is already widely discussed and likely ephemeral, soon absorbed into general software literacy or fully automated by multimodal models understanding natural intent directly.",
+  "the_kind_of_new_work_most_people_are_missing": "People overlook bridge jobs that translate AI capabilities into physical, local, or highly regulated human contexts. We focus on digital creation but miss the tactile, emotional, and compliance-heavy roles required to safely embed AI into messy, real-world human environments and legacy systems."
+}

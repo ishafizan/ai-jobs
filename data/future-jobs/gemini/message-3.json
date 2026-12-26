@@ -1,0 +1,35 @@
+{
+ "my_ten": [
+  {"title": "AI Agent Fleet Supervisor", "before": 32, "after": 29},
+  {"title": "Autonomous Fleet Recovery Technician", "before": 28, "after": 22},
+  {"title": "AI Output Auditor", "before": 35, "after": 33},
+  {"title": "Synthetic Media Provenance Analyst", "before": 24, "after": 19},
+  {"title": "Cross-Border AI Compliance Specialist", "before": 26, "after": 22},
+  {"title": "Multilingual LLM Red-Team Evaluator", "before": 22, "after": 17},
+  {"title": "Halal AI Governance Officer", "before": 14, "after": 9},
+  {"title": "Robotics Cell Calibration Technician", "before": 30, "after": 25},
+  {"title": "AI Incident Reconstruction Specialist", "before": 18, "after": 15},
+  {"title": "Digital Twin Maintenance Engineer", "before": 21, "after": 16}
+ ],
+ "set_b": [
+  {"id": "B1", "before": 9, "after": 7},
+  {"id": "B2", "before": 16, "after": 14},
+  {"id": "B3", "before": 36, "after": 34},
+  {"id": "B4", "before": 12, "after": 10},
+  {"id": "B5", "before": 24, "after": 20},
+  {"id": "B6", "before": 21, "after": 17},
+  {"id": "B7", "before": 18, "after": 15},
+  {"id": "B8", "before": 19, "after": 16},
+  {"id": "B9", "before": 29, "after": 26},
+  {"id": "B10", "before": 33, "after": 31},
+  {"id": "B11", "before": 8, "after": 6},
+  {"id": "B12", "before": 27, "after": 24},
+  {"id": "B13", "before": 15, "after": 13},
+  {"id": "B14", "before": 17, "after": 14},
+  {"id": "B15", "before": 25, "after": 20},
+  {"id": "B16", "before": 28, "after": 24}
+ ],
+ "what_changed_your_mind_most": "The 14% and 32% empirical base rates pulled down speculative titles, while the 5-to-22 jump in AI titles kept governance and supervisory roles closer to their prior estimates.",
+ "where_the_past_is_a_bad_guide_and_why": "Small historical cohorts (n=37 and n=22) have wide sampling noise, and pre-2026 taxonomy inertia understates how fast regulatory mandates or agentic tooling can force new titles. Conversely, non-AI robotics and niche compliance roles still face O*NET's slow bureaucratic gatekeeping, so recent AI-title acceleration may not generalize evenly.",
+ "one_question_you_would_ask_before_trusting_these_forecasts": "How many of the 22 AI titles added by 2026 were newly coined occupations versus reclassifications of existing roles?"
+}

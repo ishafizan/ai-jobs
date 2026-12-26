@@ -8,6 +8,9 @@ Step 1, measured. How often did a job title that was missing from the O*NET list
   db_23_1_text.zip, db_27_1_text.zip and db_31_1_csv.zip in data/raw/onet/. Files that are missing are skipped, and the script says so.
 Step 2, a rule with judgement in it. A job starts at the measured rate that fits it: many adverts, growing fast (32%), some adverts (halfway, 23%)
   or none found (14%). Each point for or against multiplies or divides the odds by 1.5. The result is rounded to 5.
+Adverts were checked twice on 26 December 2026. The second check covered four jobs where other AI models (other_models.py) were far above
+these chances, so the models steered what was checked again. Only the adverts level could change, not the points for or against:
+fleet technician some -> many (25 -> 30), authenticity examiner none -> some (25 -> 40), building and grid cyber technician (30) and AI auditor (40) unchanged.
 Run this before new_jobs.py and converge.py, which take their chances from chances.json:  python scripts/chances.py
 """
 import collections, csv, json, os, re, zipfile
@@ -36,10 +39,10 @@ AI_TITLES = [('Nov 2018', 2), ('Nov 2020', 4), ('Nov 2021', 4), ('Nov 2022', 5),
 TEN, SIX = 'Future jobs', 'Where jobs converge'
 J = [  # name, view, adverts today, points for, points against
     ('AI agent supervisor', TEN, 'many', ['adverts grew more than tenfold in a year', 'several names would count', 'cybersecurity brought managers of its own'], ['"AI Orchestration Specialist" is already listed']),
-    ('Robot and drone fleet technician', TEN, 'some', ['cybersecurity brought a technician'], ['robotics technicians and fleet technicians are already listed']),
+    ('Robot and drone fleet technician', TEN, 'many', ['cybersecurity brought a technician'], ['robotics technicians and fleet technicians are already listed']),
     ('AI auditor', TEN, 'some', ['a law and a professional credential name the work', 'several names would count', 'cybersecurity brought an assessor'], ['information systems auditors are already listed']),
     ('Clinical AI safety officer', TEN, 'some', ['the main US hospital accreditor has guidance and a certification for it', 'several names would count'], ['clinical informatics and patient safety titles are already listed']),
-    ('Authenticity examiner', TEN, 'none', ['a US standards body has started work on how to do it', 'several names would count', 'cybersecurity brought forensic analysts'], ['document examiners and digital media analysts are already listed']),
+    ('Authenticity examiner', TEN, 'some', ['a US standards body has started work on how to do it', 'several names would count', 'cybersecurity brought forensic analysts'], ['document examiners and digital media analysts are already listed']),
     ('Language and culture tester for AI', TEN, 'some', ['several names would count', 'cybersecurity brought testers'], ['most adverts are for short freelance work']),
     ('AI accident investigator', TEN, 'none', ['laws in several places ask for reports of serious AI incidents', 'several names would count', 'cybersecurity brought incident responders'], []),
     ('AI learning coach in schools', TEN, 'some', ['several names would count', 'cybersecurity brought instructors'], ['instructional coaches are already listed']),

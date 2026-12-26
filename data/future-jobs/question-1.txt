@@ -1,0 +1,38 @@
+You are a careful labour-market forecaster. You will be scored on accuracy, not on imagination or politeness. Today is 27 December 2026. Do not search the web. Use only what you know.
+
+THE EVENT
+O*NET, run for the US Department of Labor, keeps a public list of about 54,000 job titles that people and employers really use. A forecast comes true if a title with that meaning is on the list by 31 December 2030. Matching is by meaning, not by exact words. The list is slow: a job can exist for years before it is added.
+
+ALREADY ON THE LIST (do not propose these or close copies)
+AI Engineer, AI Consultant, AI Specialist, AI Security Specialist, AI Product Manager, AI Operator, AI Workflow Operator, AI Reliability Operator, AI Capability Operator, AI Orchestration Specialist, AI Operations Lead, AI Integration Lead, AI Approval and Quality Lead, AI Collaboration Engineer, AI Program Operations Manager, Machine Learning Engineer, Machine Learning Scientist, Machine Learning Data Scientist, Machine Learning Research Scientist, Machine Learning Software Engineer.
+
+YOUR TASK
+Name ten jobs that are not on the list today and that could be added because of AI or robots.
+- A job must be paid work that fills most of a person's week, not a task inside another job.
+- At least two of the ten must be jobs you would not expect to see on other lists of future jobs.
+- At least two must not need a university degree.
+- One must be a job that you think would appear in Malaysia or Southeast Asia before the United States.
+- Give each a chance from 1 to 99. Use the whole range. If you say 30, about 3 in 10 such forecasts should come true.
+- For each, name the strongest reason it will NOT happen before you settle on the chance.
+
+Reply with one JSON object and nothing else:
+{
+ "model": "your name and version, or unknown",
+ "knowledge_until": "month and year",
+ "used_web": false,
+ "jobs": [
+  {
+   "title": "",
+   "what": "what the person does all day, 25 words at most",
+   "grows_out_of": ["existing US occupation", "existing US occupation"],
+   "why_a_person": "why this is not left to software, 20 words at most",
+   "strongest_reason_against": "20 words at most",
+   "other_titles_that_count": ["", ""],
+   "what_does_not_count": "",
+   "early_sign_to_watch": "something that can be checked in 2027",
+   "chance": 0
+  }
+ ],
+ "a_popular_future_job_you_left_out_and_why": "40 words at most",
+ "the_kind_of_new_work_most_people_are_missing": "60 words at most"
+}

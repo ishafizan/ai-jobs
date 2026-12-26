@@ -1,0 +1,164 @@
+{
+ "set_a": {
+  "A1": 45,
+  "A2": 35,
+  "A3": 40,
+  "A4": 50,
+  "A5": 15,
+  "A6": 30,
+  "A7": 15,
+  "A8": 20,
+  "A9": 35,
+  "A10": 15,
+  "A11": 25,
+  "A12": 60
+ },
+ "set_b": [
+  {
+   "id": "B1",
+   "chance": 10,
+   "main_reason": "Tasks usually absorbed by existing estate lawyers and general digital legacy services.",
+   "closest_title_already_listed": "Funeral Director"
+  },
+  {
+   "id": "B2",
+   "chance": 20,
+   "main_reason": "Duties typically absorbed by existing nursing leads, healthcare technicians, or hospital orderlies.",
+   "closest_title_already_listed": "Medical Equipment Preparers"
+  },
+  {
+   "id": "B3",
+   "chance": 40,
+   "main_reason": "High regulatory demand, but established accounting firms might absorb auditing into existing IT audits.",
+   "closest_title_already_listed": "AI Approval and Quality Lead"
+  },
+  {
+   "id": "B4",
+   "chance": 15,
+   "main_reason": "Work absorbed by existing legal aid attorneys, public ombudsmen, and civil rights advocates.",
+   "closest_title_already_listed": "Equal Opportunity Representatives"
+  },
+  {
+   "id": "B5",
+   "chance": 25,
+   "main_reason": "Task split between standard software developers and traditional legal counsel rather than dedicated role.",
+   "closest_title_already_listed": "Paralegals"
+  },
+  {
+   "id": "B6",
+   "chance": 30,
+   "main_reason": "Linguistic testing often handled via temporary crowdwork or broader automated localization pipelines.",
+   "closest_title_already_listed": "AI Specialist"
+  },
+  {
+   "id": "B7",
+   "chance": 20,
+   "main_reason": "General site managers absorb robot supervision directly into standard construction site management.",
+   "closest_title_already_listed": "Construction Managers"
+  },
+  {
+   "id": "B8",
+   "chance": 35,
+   "main_reason": "Critical for liability, but existing safety engineers and insurance adjusters could absorb investigations.",
+   "closest_title_already_listed": "AI Security Specialist"
+  },
+  {
+   "id": "B9",
+   "chance": 25,
+   "main_reason": "Multi-site field maintenance of physical autonomous fleets creates distinct, specialized technical labor demand.",
+   "closest_title_already_listed": "AI Reliability Operator"
+  },
+  {
+   "id": "B10",
+   "chance": 50,
+   "main_reason": "Enterprise agent deployment demands dedicated human supervisors to manage workflows and take accountability.",
+   "closest_title_already_listed": "AI Workflow Operator"
+  },
+  {
+   "id": "B11",
+   "chance": 10,
+   "main_reason": "Cryptographic origin tracking and digital provenance protocols render manual human certification redundant.",
+   "closest_title_already_listed": "Quality Control Inspectors"
+  },
+  {
+   "id": "B12",
+   "chance": 30,
+   "main_reason": "Healthcare liability requires credentialed clinical personnel to oversee medical AI safety and deployment.",
+   "closest_title_already_listed": "AI Approval and Quality Lead"
+  },
+  {
+   "id": "B13",
+   "chance": 20,
+   "main_reason": "Content moderation and trust/safety teams absorb companion chatbot escalation into existing protocols.",
+   "closest_title_already_listed": "AI Security Specialist"
+  },
+  {
+   "id": "B14",
+   "chance": 30,
+   "main_reason": "School district budgets are tight; traditional teachers absorb AI software facilitation instead.",
+   "closest_title_already_listed": "Instructional Coordinators"
+  },
+  {
+   "id": "B15",
+   "chance": 35,
+   "main_reason": "Courts, banks, and media require specialized expert forensic verification of synthetic media evidence.",
+   "closest_title_already_listed": "Forensic Science Technicians"
+  },
+  {
+   "id": "B16",
+   "chance": 30,
+   "main_reason": "Physical infrastructure security mandates hands-on technician presence to secure hardware, sensors, and power grid.",
+   "closest_title_already_listed": "AI Security Specialist"
+  }
+ ],
+ "most_overrated_in_set_b": {
+  "id": "B11",
+  "why": "Cryptographic provenance protocols and automated watermarks will handle media authentication far more reliably than manual human certifiers."
+ },
+ "most_underrated_in_set_b": {
+  "id": "B15",
+  "why": "Courts, banks, and news outlets face an immediate, critical crisis requiring human forensic experts to authenticate deepfakes and legal evidence."
+ },
+ "overlap_with_your_ten": [
+  {
+   "your_title": "AI agent supervisor",
+   "id": "B10"
+  },
+  {
+   "your_title": "Robot and drone fleet technician",
+   "id": "B9"
+  },
+  {
+   "your_title": "AI auditor",
+   "id": "B3"
+  },
+  {
+   "your_title": "Clinical AI safety officer",
+   "id": "B12"
+  },
+  {
+   "your_title": "Language and culture tester for AI",
+   "id": "B6"
+  },
+  {
+   "your_title": "AI accident investigator",
+   "id": "B8"
+  },
+  {
+   "your_title": "AI learning coach in schools",
+   "id": "B14"
+  },
+  {
+   "your_title": "\"Made by humans\" certifier",
+   "id": "B11"
+  },
+  {
+   "your_title": "Digital afterlife manager",
+   "id": "B1"
+  },
+  {
+   "your_title": "Building and grid cyber technician",
+   "id": "B16"
+  }
+ ]
+}

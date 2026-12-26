@@ -1,0 +1,140 @@
+{
+  "set_a": {
+    "A1": 85,
+    "A2": 60,
+    "A3": 70,
+    "A4": 75,
+    "A5": 40,
+    "A6": 65,
+    "A7": 30,
+    "A8": 45,
+    "A9": 55,
+    "A10": 35,
+    "A11": 50,
+    "A12": 25
+  },
+  "set_b": [
+    {
+      "id": "B1",
+      "chance": 30,
+      "main_reason": "Legal and ethical hurdles will severely restrict market size and adoption.",
+      "closest_title_already_listed": "Funeral Service Managers"
+    },
+    {
+      "id": "B2",
+      "chance": 65,
+      "main_reason": "Robots may become fully autonomous, needing no human coordinator.",
+      "closest_title_already_listed": "Medical and Health Services Managers"
+    },
+    {
+      "id": "B3",
+      "chance": 80,
+      "main_reason": "Automated auditing tools might replace human auditors entirely.",
+      "closest_title_already_listed": "Compliance Officers"
+    },
+    {
+      "id": "B4",
+      "chance": 45,
+      "main_reason": "Existing consumer protection agencies will absorb this function.",
+      "closest_title_already_listed": "Claims Adjusters, Examiners, and Investigators"
+    },
+    {
+      "id": "B5",
+      "chance": 70,
+      "main_reason": "Traditional lawyers will adapt and absorb this work themselves.",
+      "closest_title_already_listed": "Paralegals and Legal Assistants"
+    },
+    {
+      "id": "B6",
+      "chance": 55,
+      "main_reason": "AI will become natively multilingual and culturally adaptive automatically.",
+      "closest_title_already_listed": "Interpreters and Translators"
+    },
+    {
+      "id": "B7",
+      "chance": 60,
+      "main_reason": "Construction sites are too unstructured for robots to be widespread by 2030.",
+      "closest_title_already_listed": "Construction Managers"
+    },
+    {
+      "id": "B8",
+      "chance": 75,
+      "main_reason": "Liability will be strictly placed on manufacturers, not needing independent investigators.",
+      "closest_title_already_listed": "Occupational Health and Safety Specialists"
+    },
+    {
+      "id": "B9",
+      "chance": 85,
+      "main_reason": "Hardware will become modular and self-diagnosing, reducing technician need.",
+      "closest_title_already_listed": "Avionics Technicians"
+    },
+    {
+      "id": "B10",
+      "chance": 70,
+      "main_reason": "AI agents will become reliable enough to operate without human supervision.",
+      "closest_title_already_listed": "Computer and Information Systems Managers"
+    },
+    {
+      "id": "B11",
+      "chance": 40,
+      "main_reason": "Consumers will not care enough to pay a premium for human certification.",
+      "closest_title_already_listed": "Appraisers and Assessors of Real Estate"
+    },
+    {
+      "id": "B12",
+      "chance": 75,
+      "main_reason": "Hospital IT and existing safety officers will absorb this without new titles.",
+      "closest_title_already_listed": "Medical and Health Services Managers"
+    },
+    {
+      "id": "B13",
+      "chance": 50,
+      "main_reason": "Platforms will use automated content moderation instead of human reviewers.",
+      "closest_title_already_listed": "Mental Health Counselors"
+    },
+    {
+      "id": "B14",
+      "chance": 65,
+      "main_reason": "Teachers will simply absorb this duty without a new dedicated job title.",
+      "closest_title_already_listed": "Teacher Assistants"
+    },
+    {
+      "id": "B15",
+      "chance": 70,
+      "main_reason": "Cryptographic provenance will make human examination obsolete.",
+      "closest_title_already_listed": "Forensic Science Technicians"
+    },
+    {
+      "id": "B16",
+      "chance": 80,
+      "main_reason": "Automated security systems will handle most threats without human site visits.",
+      "closest_title_already_listed": "Information Security Analysts"
+    }
+  ],
+  "most_overrated_in_set_b": {
+    "id": "B11",
+    "why": "Consumers prioritize cost and convenience over authenticity, making this a niche luxury rather than a widespread O*NET job."
+  },
+  "most_underrated_in_set_b": {
+    "id": "B9",
+    "why": "Physical maintenance of distributed autonomous hardware is unavoidable and scales directly with robot adoption, guaranteeing strong demand."
+  },
+  "overlap_with_your_ten": [
+    {
+      "your_title": "AI Grief Proxy Manager",
+      "id": "B1"
+    },
+    {
+      "your_title": "Robot Behavior Coach",
+      "id": "B2"
+    },
+    {
+      "your_title": "Synthetic Media Authenticator",
+      "id": "B15"
+    },
+    {
+      "your_title": "Elderly AI Companion Calibrator",
+      "id": "B13"
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "set_a": {
+    "A1": 91,
+    "A2": 28,
+    "A3": 67,
+    "A4": 63,
+    "A5": 49,
+    "A6": 44,
+    "A7": 38,
+    "A8": 41,
+    "A9": 52,
+    "A10": 25,
+    "A11": 39,
+    "A12": 56
+  },
+  "set_b": [
+    {
+      "id": "B1",
+      "chance": 12,
+      "main_reason": "Estate planning and account closure may absorb the work without a distinct occupation.",
+      "closest_title_already_listed": "Personal financial advisors"
+    },
+    {
+      "id": "B2",
+      "chance": 31,
+      "main_reason": "Care settings may buy robot services, but staffing and budgets could keep coordination within existing roles.",
+      "closest_title_already_listed": "Medical and health services managers"
+    },
+    {
+      "id": "B3",
+      "chance": 68,
+      "main_reason": "Demand is growing, but standards and liability may keep audits within broader compliance or engineering jobs.",
+      "closest_title_already_listed": "Information security analysts"
+    },
+    {
+      "id": "B4",
+      "chance": 19,
+      "main_reason": "Appeals work is real, but organizations may assign it to existing advocates rather than create a new title.",
+      "closest_title_already_listed": "Social and human service assistants"
+    },
+    {
+      "id": "B5",
+      "chance": 27,
+      "main_reason": "The work may remain a specialty for lawyers and software developers, not a recognized standalone occupation.",
+      "closest_title_already_listed": "Computer systems analysts"
+    },
+    {
+      "id": "B6",
+      "chance": 47,
+      "main_reason": "Localization is established, but employers may treat AI evaluation as one more duty for language specialists.",
+      "closest_title_already_listed": "Interpreters and translators"
+    },
+    {
+      "id": "B7",
+      "chance": 24,
+      "main_reason": "Construction robots may remain limited or managed by existing site supervisors and equipment operators.",
+      "closest_title_already_listed": "Construction managers"
+    },
+    {
+      "id": "B8",
+      "chance": 33,
+      "main_reason": "Investigations may be too sporadic, with regulators and existing safety experts handling cases.",
+      "closest_title_already_listed": "Forensic science technicians"
+    },
+    {
+      "id": "B9",
+      "chance": 76,
+      "main_reason": "A distinct title could emerge, but employers may keep fleet upkeep under general field-service jobs.",
+      "closest_title_already_listed": "Electro-mechanical and mechatronics technologists and technicians"
+    },
+    {
+      "id": "B10",
+      "chance": 58,
+      "main_reason": "Agent oversight may spread across ordinary jobs before demand supports a separate occupation title.",
+      "closest_title_already_listed": "Computer and information systems managers"
+    },
+    {
+      "id": "B11",
+      "chance": 9,
+      "main_reason": "Certification demand may stay niche, and provenance can be difficult to establish conclusively.",
+      "closest_title_already_listed": "Quality control inspectors"
+    },
+    {
+      "id": "B12",
+      "chance": 45,
+      "main_reason": "Hospitals need oversight, but existing clinical safety and informatics leaders may retain the responsibility.",
+      "closest_title_already_listed": "Medical and health services managers"
+    },
+    {
+      "id": "B13",
+      "chance": 14,
+      "main_reason": "This may be handled by general product safety teams rather than a dedicated occupation.",
+      "closest_title_already_listed": "Compliance officers"
+    },
+    {
+      "id": "B14",
+      "chance": 22,
+      "main_reason": "Schools may add AI duties to teaching and technology-support roles instead of creating a full-time job.",
+      "closest_title_already_listed": "Instructional coordinators"
+    },
+    {
+      "id": "B15",
+      "chance": 63,
+      "main_reason": "Authenticity checks are increasingly relevant, but existing forensic and fraud roles may cover them.",
+      "closest_title_already_listed": "Digital forensic analysts"
+    },
+    {
+      "id": "B16",
+      "chance": 71,
+      "main_reason": "Physical infrastructure needs hands-on security, though the title may remain a specialty within existing technician jobs.",
+      "closest_title_already_listed": "Electrical and electronics engineering technicians"
+    }
+  ],
+  "most_overrated_in_set_b": {
+    "id": "B11",
+    "why": "A human-made label sounds marketable, but reliable certification and steady full-time demand are uncertain."
+  },
+  "most_underrated_in_set_b": {
+    "id": "B9",
+    "why": "Multi-site robot maintenance naturally creates recurring, hands-on work, even if the eventual title differs."
+  },
+  "overlap_with_your_ten": [
+    {
+      "your_title": "Robot Fleet Recovery Specialist",
+      "id": "B9"
+    },
+    {
+      "your_title": "AI-Generated Evidence Provenance Examiner",
+      "id": "B15"
+    },
+    {
+      "your_title": "Robot Incident Scene Coordinator",
+      "id": "B8"
+    }
+  ]
+}

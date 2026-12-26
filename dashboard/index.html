@@ -1482,7 +1482,7 @@
       <details class="howto"><summary>How to read this chart</summary><p class="note">Closeness compares 161 ratings of skills, knowledge, abilities and work activities, as in the Nearest jobs chart on the AI readiness tab. Jobs on the right need at most one more level of study. Management, supervisor and teaching jobs, and jobs with their own professional degree, are left out. A job on the left with no line has no cooler job that is close enough. On a small screen, only the closest match is drawn.</p></details>
     </div>
 
-    <div class="block" id="out-new" data-out-note="new" hidden><div data-draw="nj" data-source="new_jobs new_jobs_facts"></div><div data-draw="chance" data-source="chances chance_rates new_jobs_facts"></div><div data-draw="nj2" data-source="new_jobs_born new_jobs_facts"></div></div>
+    <div class="block" id="out-new" data-out-note="new" hidden><div data-draw="nj" data-source="new_jobs new_jobs_facts"></div><div data-draw="chance" data-source="chances chance_rates new_jobs_facts"></div><div data-draw="others" data-source="others others_ideas others_facts"></div><div data-draw="nj2" data-source="new_jobs_born new_jobs_facts"></div></div>
     <div class="block" id="out-join" data-out-note="join" hidden><div data-draw="cv" data-source="converge_links converge_pairs converge_next converge_facts"></div></div>
 
     <div class="block" id="out-score" data-out-note="score" data-embeddable hidden>
@@ -1786,7 +1786,7 @@
       <p class="note">All the processed data, scripts and the full AI readiness method are public at <a href="https://github.com/ishafizan/ai-jobs" target="_blank" rel="noopener">github.com/ishafizan/ai-jobs</a>, so every figure here can be checked and rerun. Corrections, and requests for other countries, are welcome as issues there.</p>
     </div>
     <div class="block" id="method-list">
-      <div data-draw="srcfirst"></div><div data-draw="srccn"></div><div data-draw="srcus"></div><div data-draw="srcnj"></div><div data-draw="srccv"></div><div data-draw="srcch"></div><div data-draw="srclast"></div>
+      <div data-draw="srcfirst"></div><div data-draw="srccn"></div><div data-draw="srcus"></div><div data-draw="srcnj"></div><div data-draw="srccv"></div><div data-draw="srcch"></div><div data-draw="srcom"></div><div data-draw="srclast"></div>
     </div>
   </section>
 
@@ -1847,4 +1847,4 @@
 <script src="china.js"></script>
 <script src="usa.js"></script>
 <script src="newjobs.js"></script>
-<script src="converge.js"></script><script src="chances.js"></script><script src="sources.js"></script>
+<script src="converge.js"></script><script src="chances.js"></script><script src="others.js"></script><script src="sources.js"></script>

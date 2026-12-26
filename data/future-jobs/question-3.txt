@@ -1,0 +1,16 @@
+Here is what happened in the past. Same list, same way of matching, four-year periods.
+- 37 jobs that experts imagined in 2017 and 2018: 5 had a similar title on the list four years later (14%).
+- 22 titles that were already growing fast in 2022 and 2023: 7 were added by December 2026 (32%).
+- Titles about AI or machine learning on the list: 5 in 2022, 11 in 2025, 22 in 2026.
+- "Prompt engineer" was never added.
+
+Look again at your own ten jobs and at set B. Change a chance only where this evidence gives you a reason. Keeping a chance is fine if you can defend it.
+
+Reply with one JSON object and nothing else:
+{
+ "my_ten": [{"title": "", "before": 0, "after": 0}],
+ "set_b": [{"id": "B1", "before": 0, "after": 0}],
+ "what_changed_your_mind_most": "40 words at most",
+ "where_the_past_is_a_bad_guide_and_why": "60 words at most",
+ "one_question_you_would_ask_before_trusting_these_forecasts": "30 words at most"
+}

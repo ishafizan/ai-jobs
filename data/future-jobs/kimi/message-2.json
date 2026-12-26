@@ -1,0 +1,136 @@
+{
+  "set_a": {
+    "A1": 18,
+    "A2": 8,
+    "A3": 14,
+    "A4": 22,
+    "A5": 28,
+    "A6": 7,
+    "A7": 5,
+    "A8": 11,
+    "A9": 6,
+    "A10": 13,
+    "A11": 17,
+    "A12": 7
+  },
+  "set_b": [
+    {
+      "id": "B1",
+      "chance": 22,
+      "main_reason": "Estates are fragmented, platforms resist liability, and probate moves slowly.",
+      "closest_title_already_listed": "Compliance Officers"
+    },
+    {
+      "id": "B2",
+      "chance": 62,
+      "main_reason": "Aging populations, staffing shortages, and hospital liability make supervision durable.",
+      "closest_title_already_listed": "Medical and Health Services Managers"
+    },
+    {
+      "id": "B3",
+      "chance": 70,
+      "main_reason": "Regulators, insurers, and buyers will demand signed accountable model evidence.",
+      "closest_title_already_listed": "Compliance Officers"
+    },
+    {
+      "id": "B4",
+      "chance": 55,
+      "main_reason": "Appeals need empathy, evidence rules, and someone outside the refusing system.",
+      "closest_title_already_listed": "Paralegals and Legal Assistants"
+    },
+    {
+      "id": "B5",
+      "chance": 45,
+      "main_reason": "Law is becoming executable, but accountable translation remains scarce.",
+      "closest_title_already_listed": "Paralegals and Legal Assistants"
+    },
+    {
+      "id": "B6",
+      "chance": 58,
+      "main_reason": "Global deployment exposes cultural failures that benchmarks miss.",
+      "closest_title_already_listed": "Interpreters and Translators"
+    },
+    {
+      "id": "B7",
+      "chance": 65,
+      "main_reason": "Construction liability keeps a named human on mixed human-machine sites.",
+      "closest_title_already_listed": "Construction Managers"
+    },
+    {
+      "id": "B8",
+      "chance": 68,
+      "main_reason": "Harm events require preserved evidence and human blame assignment.",
+      "closest_title_already_listed": "Claims Adjusters, Examiners, and Investigators"
+    },
+    {
+      "id": "B9",
+      "chance": 78,
+      "main_reason": "Fleets multiply failures across sites; uptime needs traveling physical repair.",
+      "closest_title_already_listed": "Electro-Mechanical and Mechatronics Technologists and Technicians"
+    },
+    {
+      "id": "B10",
+      "chance": 60,
+      "main_reason": "Sampling judgment may stay human even when task routing is automated.",
+      "closest_title_already_listed": "Computer and Information Systems Managers"
+    },
+    {
+      "id": "B11",
+      "chance": 40,
+      "main_reason": "Labels attract fraud unless law compels costly verified provenance inspections.",
+      "closest_title_already_listed": "Compliance Officers"
+    },
+    {
+      "id": "B12",
+      "chance": 75,
+      "main_reason": "Hospitals cannot outsource patient-safety kill authority to vendors.",
+      "closest_title_already_listed": "Medical and Health Services Managers"
+    },
+    {
+      "id": "B13",
+      "chance": 66,
+      "main_reason": "Confession, crisis, and manipulation risks create duties beyond chat logs.",
+      "closest_title_already_listed": "Substance Abuse, Behavioral Disorder, and Mental Health Counselors"
+    },
+    {
+      "id": "B14",
+      "chance": 57,
+      "main_reason": "Teachers adopt tutors faster than schools define accountable human oversight.",
+      "closest_title_already_listed": "Instructional Coordinators"
+    },
+    {
+      "id": "B15",
+      "chance": 72,
+      "main_reason": "Courts, banks, and newsrooms will pay for contested authenticity opinions.",
+      "closest_title_already_listed": "Forensic Science Technicians"
+    },
+    {
+      "id": "B16",
+      "chance": 74,
+      "main_reason": "Attackers target physical systems; insurers want on-site recovery skills.",
+      "closest_title_already_listed": "Information Security Analysts"
+    }
+  ],
+  "most_overrated_in_set_b": {
+    "id": "B11",
+    "why": "Certification sounds inevitable, but provenance standards, watermarking, legal duties, and buyer indifference may keep it a niche audit task."
+  },
+  "most_underrated_in_set_b": {
+    "id": "B16",
+    "why": "It is unglamorous OT cyber: hands-on, insured, hard to offshore, and expanding as meters, lifts, locks and grids connect."
+  },
+  "overlap_with_your_ten": [
+    {
+      "your_title": "AI-incident forensic investigator",
+      "id": "B8"
+    },
+    {
+      "your_title": "Autonomous-vehicle roadside recovery technician",
+      "id": "B9"
+    },
+    {
+      "your_title": "Human handoff escalation caller",
+      "id": "B13"
+    }
+  ]
+}

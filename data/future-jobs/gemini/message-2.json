@@ -1,0 +1,144 @@
+{
+ "set_a": {
+  "A1": 22,
+  "A2": 8,
+  "A3": 14,
+  "A4": 18,
+  "A5": 12,
+  "A6": 6,
+  "A7": 5,
+  "A8": 4,
+  "A9": 9,
+  "A10": 5,
+  "A11": 7,
+  "A12": 10
+ },
+ "set_b": [
+  {
+   "id": "B1",
+   "chance": 9,
+   "main_reason": "Too niche for US federal title lists; estate lawyers handle.",
+   "closest_title_already_listed": "Personal Financial Advisors"
+  },
+  {
+   "id": "B2",
+   "chance": 16,
+   "main_reason": "Clinical technicians and nursing aides absorb duties without new title.",
+   "closest_title_already_listed": "Electromechanical and Mechatronics Technologists and Technicians"
+  },
+  {
+   "id": "B3",
+   "chance": 36,
+   "main_reason": "Regulatory assurance demand is strong, though IT auditors may absorb.",
+   "closest_title_already_listed": "Information Security Analysts"
+  },
+  {
+   "id": "B4",
+   "chance": 12,
+   "main_reason": "Advocacy stays inside legal aid, social work, or consumer agencies.",
+   "closest_title_already_listed": "Social and Human Service Assistants"
+  },
+  {
+   "id": "B5",
+   "chance": 24,
+   "main_reason": "Growing legal-tech niche, but slow taxonomy updates may delay.",
+   "closest_title_already_listed": "Computer Systems Analysts"
+  },
+  {
+   "id": "B6",
+   "chance": 21,
+   "main_reason": "Often remains contract QA or localization inside existing roles.",
+   "closest_title_already_listed": "Quality Assurance Analysts and Testers"
+  },
+  {
+   "id": "B7",
+   "chance": 18,
+   "main_reason": "Construction superintendents already manage mixed crews without renaming.",
+   "closest_title_already_listed": "Construction Managers"
+  },
+  {
+   "id": "B8",
+   "chance": 19,
+   "main_reason": "Safety investigators and SREs cover incidents as a task.",
+   "closest_title_already_listed": "Health and Safety Engineers"
+  },
+  {
+   "id": "B9",
+   "chance": 29,
+   "main_reason": "Multi-site robotics and drone maintenance already forms hiring clusters.",
+   "closest_title_already_listed": "Industrial Machinery Mechanics"
+  },
+  {
+   "id": "B10",
+   "chance": 33,
+   "main_reason": "Agentic workflows create supervision demand, yet titles remain fragmented.",
+   "closest_title_already_listed": "First-Line Supervisors of Office and Administrative Support Workers"
+  },
+  {
+   "id": "B11",
+   "chance": 8,
+   "main_reason": "Voluntary labels lack statutory weight to anchor a standalone occupation.",
+   "closest_title_already_listed": "Quality Control Systems Managers"
+  },
+  {
+   "id": "B12",
+   "chance": 27,
+   "main_reason": "Hospital governance committees may keep authority under informatics leads.",
+   "closest_title_already_listed": "Medical and Health Services Managers"
+  },
+  {
+   "id": "B13",
+   "chance": 15,
+   "main_reason": "Trust-and-safety teams absorb duties without creating a standalone title.",
+   "closest_title_already_listed": "Compliance Officers"
+  },
+  {
+   "id": "B14",
+   "chance": 17,
+   "main_reason": "School districts fund instructional coaches inside existing teacher lines.",
+   "closest_title_already_listed": "Instructional Coordinators"
+  },
+  {
+   "id": "B15",
+   "chance": 25,
+   "main_reason": "Deepfake litigation pushes specialization, but forensics labs already exist.",
+   "closest_title_already_listed": "Digital Forensics Analysts"
+  },
+  {
+   "id": "B16",
+   "chance": 28,
+   "main_reason": "OT cybersecurity is urgent, yet electricians often absorb it.",
+   "closest_title_already_listed": "Information Security Analysts"
+  }
+ ],
+ "most_overrated_in_set_b": {
+  "id": "B11",
+  "why": "Novelty makes it memorable, but certification labels rarely become full-time O*NET occupations."
+ },
+ "most_underrated_in_set_b": {
+  "id": "B16",
+  "why": "Physical OT/grid attacks force real-world hiring across utilities and smart buildings."
+ },
+ "overlap_with_your_ten": [
+  {
+   "your_title": "AI Agent Fleet Supervisor",
+   "id": "B10"
+  },
+  {
+   "your_title": "AI Output Auditor",
+   "id": "B3"
+  },
+  {
+   "your_title": "Synthetic Media Provenance Analyst",
+   "id": "B15"
+  },
+  {
+   "your_title": "Multilingual LLM Red-Team Evaluator",
+   "id": "B6"
+  },
+  {
+   "your_title": "AI Incident Reconstruction Specialist",
+   "id": "B8"
+  }
+ ]
+}

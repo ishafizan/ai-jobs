@@ -1,0 +1,119 @@
+{
+  "model": "Grok Bot",
+  "knowledge_until": "December 2026",
+  "used_web": false,
+  "jobs": [
+    {
+      "title": "Plantation robotics supervisor",
+      "what": "Plans drone and robot crews for planting, pesting, and harvest across oil palm or rubber estates.",
+      "grows_out_of": ["Agricultural managers", "Agricultural equipment operators"],
+      "why_a_person": "Fields are messy, labor rules are local, and machines still need on-site judgment.",
+      "strongest_reason_against": "Cheap labor and weak rural connectivity keep estates manual longer than forecasts assume.",
+      "other_titles_that_count": ["Estate automation superintendent", "Agritech robot crew lead"],
+      "what_does_not_count": "A desk GIS analyst who never runs field robots",
+      "early_sign_to_watch": "Malaysian or Indonesian estates posting full-time robot-crew supervisor roles in 2027.",
+      "chance": 62
+    },
+    {
+      "title": "Public robot zone marshal",
+      "what": "Patrols malls, campuses, or sidewalks to unstick, reroute, and calm people around delivery and service robots.",
+      "grows_out_of": ["Security guards", "Parking enforcement workers"],
+      "why_a_person": "Crowds, blocked paths, and angry customers need a present human authority.",
+      "strongest_reason_against": "Operators may push all exception handling to remote call centers instead.",
+      "other_titles_that_count": ["Robot range attendant", "Sidewalk autonomy steward"],
+      "what_does_not_count": "A warehouse robot tech who never works in public space",
+      "early_sign_to_watch": "Cities or malls hiring dedicated robot-corridor staff in 2027 job ads.",
+      "chance": 41
+    },
+    {
+      "title": "Domestic robot maintenance tech",
+      "what": "Travels home to home fixing, cleaning, and recalibrating floor, kitchen, and yard robots.",
+      "grows_out_of": ["Appliance repairers", "Home appliance installation technicians"],
+      "why_a_person": "Homes differ, warranties need hands-on work, and owners want same-day fixes.",
+      "strongest_reason_against": "Robots stay rare and mostly swap-out disposable units, not repairable fleets.",
+      "other_titles_that_count": ["Home robot field tech", "Residential autonomy repairer"],
+      "what_does_not_count": "A call-center agent walking someone through an app reset",
+      "early_sign_to_watch": "Major robot brands listing certified in-home technician careers in 2027.",
+      "chance": 55
+    },
+    {
+      "title": "AI conversation continuity editor",
+      "what": "Keeps a brand’s long-running chat and voice agents consistent in memory, tone, and promises over years.",
+      "grows_out_of": ["Technical writers", "Customer experience managers"],
+      "why_a_person": "Brand voice, legal promises, and awkward history need editorial judgment, not only logs.",
+      "strongest_reason_against": "Vendors ship continuity as a product feature and fold the role into normal CX.",
+      "other_titles_that_count": ["Agent memory editor", "Dialogue continuity lead"],
+      "what_does_not_count": "A one-off prompt writer with no ongoing ownership",
+      "early_sign_to_watch": "Large brands posting full-time agent-memory or continuity editor roles in 2027.",
+      "chance": 28
+    },
+    {
+      "title": "AV remote intervention operator",
+      "what": "Takes remote control of stuck autonomous vehicles and clears edge cases across a city fleet.",
+      "grows_out_of": ["Dispatchers", "Heavy and tractor-trailer truck drivers"],
+      "why_a_person": "Odd street scenes and liability still need a licensed human in the loop.",
+      "strongest_reason_against": "Autonomy improves enough that remote ops shrink to tiny overnight teams.",
+      "other_titles_that_count": ["Remote vehicle pilot", "Autonomy teleoperator"],
+      "what_does_not_count": "An in-car safety driver riding along every trip",
+      "early_sign_to_watch": "Robotaxi firms advertising remote operator headcount growth for 2027.",
+      "chance": 71
+    },
+    {
+      "title": "Deepfake incident responder",
+      "what": "Triages fake audio, video, and faces for schools, SMEs, and local police, then documents evidence trails.",
+      "grows_out_of": ["Information security analysts", "Private detectives"],
+      "why_a_person": "Victims need interviews, chain of custody, and calm guidance software cannot give.",
+      "strongest_reason_against": "Platforms and police absorb this into existing cyber units, not a new job.",
+      "other_titles_that_count": ["Synthetic media incident specialist", "Local authenticity investigator"],
+      "what_does_not_count": "A general social-media manager who occasionally flags fakes",
+      "early_sign_to_watch": "Municipal or SME-security postings for deepfake response leads in 2027.",
+      "chance": 47
+    },
+    {
+      "title": "Agent-written code release reviewer",
+      "what": "Reviews, tests, and signs off changes produced by coding agents before they hit production systems.",
+      "grows_out_of": ["Software quality assurance analysts", "Information security analysts"],
+      "why_a_person": "Regulated systems need accountable humans who own blast radius and rollback.",
+      "strongest_reason_against": "Ordinary senior engineers absorb agent review into normal pull-request duty.",
+      "other_titles_that_count": ["Agentic change approver", "AI code gatekeeper"],
+      "what_does_not_count": "A developer who casually accepts AI suggestions in an IDE",
+      "early_sign_to_watch": "Banks or hospitals listing dedicated agent-code approver roles in 2027.",
+      "chance": 58
+    },
+    {
+      "title": "Eldercare AI companion coordinator",
+      "what": "Sets up, monitors, and escalates AI companions for residents, linking families, nurses, and alerts.",
+      "grows_out_of": ["Home health aides", "Recreation workers"],
+      "why_a_person": "Loneliness, consent, and medical escalation need human care judgment on site.",
+      "strongest_reason_against": "Facilities treat companions as gadgets nurses babysit, not a full-time role.",
+      "other_titles_that_count": ["Care-home companion steward", "Resident AI wellbeing lead"],
+      "what_does_not_count": "A remote chatbot vendor support agent",
+      "early_sign_to_watch": "Nursing homes advertising companion-coordinator posts in 2027 hiring boards.",
+      "chance": 36
+    },
+    {
+      "title": "Local-language preference interviewer",
+      "what": "Runs paid field interviews that collect preference and safety judgments to train models for local languages.",
+      "grows_out_of": ["Interviewers", "Interpreters and translators"],
+      "why_a_person": "Nuance, trust, and dialect need face-to-face or live conversation with locals.",
+      "strongest_reason_against": "Labs keep using cheap remote clickwork and skip true field interviewing.",
+      "other_titles_that_count": ["RLHF field interviewer", "AI preference enumerator"],
+      "what_does_not_count": "An office worker labeling text tickets from home",
+      "early_sign_to_watch": "SEA data vendors hiring full-time preference interviewers for Bahasa or Tamil in 2027.",
+      "chance": 44
+    },
+    {
+      "title": "Digital remains steward",
+      "what": "Helps families manage, restrict, or retire a dead person’s AI replicas, accounts, and generative likeness.",
+      "grows_out_of": ["Funeral directors", "Paralegals and legal assistants"],
+      "why_a_person": "Grief, inheritance fights, and consent need a trusted human intermediary.",
+      "strongest_reason_against": "Platforms bury this in settings and lawyers never create a distinct occupation.",
+      "other_titles_that_count": ["Posthumous identity steward", "AI estate custodian"],
+      "what_does_not_count": "A normal estate lawyer who only closes social accounts",
+      "early_sign_to_watch": "Funeral or legal firms advertising digital-remains packages with dedicated staff in 2027.",
+      "chance": 19
+    }
+  ],
+  "a_popular_future_job_you_left_out_and_why": "Prompt engineer. The skill is spreading into ordinary roles, so it rarely becomes paid full-time work with its own ladder, headcount, and title permanence.",
+  "the_kind_of_new_work_most_people_are_missing": "Not flashy AI creators, but exception handlers around physical robots and long-lived agents: people who unstick machines in messy places, keep brand and care promises coherent over years, and earn trust in local languages and laws—especially where labor, climate, and infrastructure differ from US defaults."
+}

@@ -1,0 +1,35 @@
+{
+  "my_ten": [
+    {"title": "Robot Fleet Recovery Specialist", "before": 72, "after": 55},
+    {"title": "AI Training Data Rights Negotiator", "before": 47, "after": 39},
+    {"title": "Personal Robot Home-Fit Assessor", "before": 38, "after": 30},
+    {"title": "AI-Generated Evidence Provenance Examiner", "before": 61, "after": 57},
+    {"title": "Robot Incident Scene Coordinator", "before": 24, "after": 20},
+    {"title": "Community AI Service Steward", "before": 17, "after": 14},
+    {"title": "AI-Driven Building Retrofit Verifier", "before": 53, "after": 45},
+    {"title": "Small-Farm Robot Route Operator", "before": 32, "after": 27},
+    {"title": "Robotic Harvest Service Dispatcher", "before": 29, "after": 24},
+    {"title": "Robot-Safe Public Space Auditor", "before": 8, "after": 7}
+  ],
+  "set_b": [
+    {"id": "B1", "before": 12, "after": 10},
+    {"id": "B2", "before": 31, "after": 29},
+    {"id": "B3", "before": 68, "after": 76},
+    {"id": "B4", "before": 19, "after": 17},
+    {"id": "B5", "before": 27, "after": 25},
+    {"id": "B6", "before": 47, "after": 51},
+    {"id": "B7", "before": 24, "after": 22},
+    {"id": "B8", "before": 33, "after": 37},
+    {"id": "B9", "before": 76, "after": 64},
+    {"id": "B10", "before": 58, "after": 65},
+    {"id": "B11", "before": 9, "after": 8},
+    {"id": "B12", "before": 45, "after": 53},
+    {"id": "B13", "before": 14, "after": 16},
+    {"id": "B14", "before": 22, "after": 20},
+    {"id": "B15", "before": 63, "after": 60},
+    {"id": "B16", "before": 71, "after": 63}
+  ],
+  "what_changed_your_mind_most": "The 14% result makes me less confident in highly novel, standalone job titles. The rapid growth of AI/ML titles pushes some AI-specific roles up, but “prompt engineer” cautions against assuming attention becomes an occupation.",
+  "where_the_past_is_a_bad_guide_and_why": "The examples may not be comparable: imagined jobs, already-fast-growing titles, and AI/ML titles have different starting conditions. Four-year title matches also depend on wording and list updates, not only whether paid work exists.",
+  "one_question_you_would_ask_before_trusting_these_forecasts": "How were the examples selected, and was “similar title” matching judged consistently without knowing which forecasts succeeded?"
+}

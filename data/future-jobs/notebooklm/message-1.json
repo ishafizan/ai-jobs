@@ -1,0 +1,180 @@
+
+{
+ "model": "Gemini Notebook",
+ "knowledge_until": "December 2026",
+ "used_web": false,
+ "jobs": [
+  {
+   "title": "AI agent supervisor",
+   "what": "Runs a team of AI agents in an office: hands out work, checks samples, and fixes agents that go wrong.",
+   "grows_out_of": [
+    "First-line supervisors of office and administrative support workers",
+    "Project management specialists"
+   ],
+   "why_a_person": "Someone must answer to the customer when an AI agent makes a mistake.",
+   "strongest_reason_against": "Every manager does this as a small part of their day, so no standalone body is hired.",
+   "other_titles_that_count": [
+    "AI Agent Manager",
+    "Agent Fleet Supervisor"
+   ],
+   "what_does_not_count": "Managing human workers using AI tools, or routine IT management.",
+   "early_sign_to_watch": "Job adverts for supervising AI agent teams grow more than tenfold in 2027.",
+   "chance": 50
+  },
+  {
+   "title": "Robot and drone fleet technician",
+   "what": "Keeps robots or drones working across several sites with repairs, battery swaps, updates, and route permits.",
+   "grows_out_of": [
+    "Electro-mechanical and mechatronics technologists and technicians",
+    "Industrial machinery mechanics"
+   ],
+   "why_a_person": "Machines break on site and require a human technician to travel there and repair them.",
+   "strongest_reason_against": "The work stays with existing machinery mechanics or individual drone operators.",
+   "other_titles_that_count": [
+    "Autonomous Fleet Maintenance Specialist",
+    "Robotic Systems Service Technician"
+   ],
+   "what_does_not_count": "Operating a single drone or repairing non-autonomous factory machinery.",
+   "early_sign_to_watch": "Self-driving logistics companies explicitly advertise for multi-site fleet technicians in 2027.",
+   "chance": 25
+  },
+  {
+   "title": "AI auditor",
+   "what": "Tests an AI system before and after deployment, signing compliance reports for regulators, insurers, or customers.",
+   "grows_out_of": [
+    "Accountants and auditors",
+    "Compliance officers"
+   ],
+   "why_a_person": "An audit report requires a legally accountable person or firm that can assume liability.",
+   "strongest_reason_against": "Checking AI systems becomes just one additional chapter inside standard financial or IT audits.",
+   "other_titles_that_count": [
+    "Algorithmic Auditor",
+    "AI Compliance Evaluator"
+   ],
+   "what_does_not_count": "Internal software quality assurance testing or standard IT system auditing.",
+   "early_sign_to_watch": "Accounting bodies launch formal standalone credentials for AI auditing in 2027.",
+   "chance": 40
+  },
+  {
+   "title": "Clinical AI safety officer",
+   "what": "Evaluates AI tools for hospital deployment, monitors patient outcomes, and disables malfunctioning medical systems.",
+   "grows_out_of": [
+    "Registered nurses",
+    "Computer systems analysts"
+   ],
+   "why_a_person": "Patient safety requires a named healthcare professional who holds clinical credentials and liability.",
+   "strongest_reason_against": "The task goes to existing hospital safety committees and clinical informatics staff.",
+   "other_titles_that_count": [
+    "Medical AI Governance Specialist",
+    "Hospital AI Safety Lead"
+   ],
+   "what_does_not_count": "General health IT technical support or academic medical AI research.",
+   "early_sign_to_watch": "Hospital accreditation bodies establish specific AI safety officer evaluation criteria in 2027.",
+   "chance": 30
+  },
+  {
+   "title": "Language and culture tester for AI",
+   "what": "Evaluates AI responses across local dialects, cultural nuances, and regional idioms to prevent offensive errors.",
+   "grows_out_of": [
+    "Interpreters and translators",
+    "Secondary school teachers"
+   ],
+   "why_a_person": "Nuanced cultural context and localized linguistic subtle meanings require human lived experience.",
+   "strongest_reason_against": "Advanced AI localization models automate cultural testing without requiring dedicated human reviewers.",
+   "other_titles_that_count": [
+    "AI Cultural Localization Evaluator",
+    "Linguistic AI Specialist"
+   ],
+   "what_does_not_count": "Standard document translation or basic data annotation.",
+   "early_sign_to_watch": "AI developers hire full-time Southeast Asian language culture testers in 2027.",
+   "chance": 30
+  },
+  {
+   "title": "AI accident investigator",
+   "what": "Reconstructs physical and algorithmic failures in autonomous systems to determine root cause and legal liability.",
+   "grows_out_of": [
+    "Fire investigators",
+    "Safety engineers"
+   ],
+   "why_a_person": "Investigating complex failures across hardware and software requires independent human forensic judgment.",
+   "strongest_reason_against": "Existing safety engineers and insurance adjusters absorb AI investigation into standard procedures.",
+   "other_titles_that_count": [
+    "Autonomous Systems Forensic Analyst",
+    "Algorithmic Failure Investigator"
+   ],
+   "what_does_not_count": "Routine IT log analysis or standard auto accident claims processing.",
+   "early_sign_to_watch": "Forensic engineering firms open dedicated autonomous systems accident investigation units in 2027.",
+   "chance": 35
+  },
+  {
+   "title": "AI learning coach in schools",
+   "what": "Guides students through personalized AI learning software, tailoring study paths and supporting classroom focus.",
+   "grows_out_of": [
+    "Elementary school teachers",
+    "Instructional coordinators"
+   ],
+   "why_a_person": "Children need human emotional encouragement, discipline, and empathy that software cannot supply.",
+   "strongest_reason_against": "Traditional teachers incorporate AI tutoring tools without creating a distinct learning coach position.",
+   "other_titles_that_count": [
+    "AI Classroom Facilitator",
+    "Personalized AI Learning Specialist"
+   ],
+   "what_does_not_count": "Teaching computer science or installing educational software.",
+   "early_sign_to_watch": "Public school districts create non-credentialed AI learning facilitator titles in 2027.",
+   "chance": 30
+  },
+  {
+   "title": "\"Made by humans\" certifier",
+   "what": "Inspects products, art, and content to verify and certify that work was authentically produced by humans.",
+   "grows_out_of": [
+    "Quality control inspectors",
+    "Museum technicians"
+   ],
+   "why_a_person": "Authenticity certification requires physical inspection, chain-of-custody verification, and human trust.",
+   "strongest_reason_against": "Cryptographic watermarks and automated digital origin tracking replace human inspectors.",
+   "other_titles_that_count": [
+    "Human Provenance Inspector",
+    "Human Craft Authenticator"
+   ],
+   "what_does_not_count": "Standard manufacturing inspection or digital rights licensing.",
+   "early_sign_to_watch": "Craft and content associations introduce certified 'Human Made' audit standards in 2027.",
+   "chance": 10
+  },
+  {
+   "title": "Digital afterlife manager",
+   "what": "Manages deceased individuals' digital assets, legacy AI replicas, social accounts, and posthumous privacy preferences.",
+   "grows_out_of": [
+    "Funeral directors",
+    "Lawyers"
+   ],
+   "why_a_person": "Handling sensitive estate directives and grieving relatives demands human empathy, ethics, and legal authorization.",
+   "strongest_reason_against": "Probate attorneys and traditional estate planners absorb digital legacy tasks into normal administration.",
+   "other_titles_that_count": [
+    "Digital Estate Executor",
+    "Posthumous AI Curator"
+   ],
+   "what_does_not_count": "Basic password management or simple social account deletion.",
+   "early_sign_to_watch": "Estate planning services introduce dedicated posthumous AI avatar management options in 2027.",
+   "chance": 10
+  },
+  {
+   "title": "Building and grid cyber technician",
+   "what": "Installs and secures physical IoT sensors, smart grid controllers, and building automation systems against cyberattacks.",
+   "grows_out_of": [
+    "Electricians",
+    "Security analysts"
+   ],
+   "why_a_person": "Physical wiring, hardware installation, and on-site security patches require physical hands-on technical presence.",
+   "strongest_reason_against": "Electricians do basic wiring while IT cybersecurity staff manage building protection remotely.",
+   "other_titles_that_count": [
+    "Smart Grid Security Specialist",
+    "Operational Technology Cybersecurity Technician"
+   ],
+   "what_does_not_count": "Pure software network engineering or standard electrical installation.",
+   "early_sign_to_watch": "Electrical trade unions introduce certified smart grid cybersecurity modules for apprentices in 2027.",
+   "chance": 30
+  }
+ ],
+ "a_popular_future_job_you_left_out_and_why": "Prompt Engineer was excluded because prompt engineering is rapidly becoming a standard skill across existing professional roles rather than a standalone, full-time occupation with its own distinct long-term job classification.",
+ "the_kind_of_new_work_most_people_are_missing": "Most people focus on high-level AI development roles, missing operational hybrid jobs that combine physical infrastructure, legal accountability, and compliance. The largest expansion will be physical maintenance of autonomous systems, operational oversight, and human sign-off roles where legal or safety liability mandates a named human."
+}

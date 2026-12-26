@@ -1,0 +1,179 @@
+{
+  "model": "Kimi, unknown",
+  "knowledge_until": "2024-06",
+  "used_web": false,
+  "jobs": [
+    {
+      "title": "AI-hallucination restitution coordinator",
+      "what": "Investigates plausible-but-false AI claims, locates harmed people, drafts corrections, negotiates takedowns, and logs settlement evidence.",
+      "grows_out_of": [
+        "claims adjuster",
+        "paralegal"
+      ],
+      "why_a_person": "Fault requires judgment, empathy, and legally usable proof beyond autocomplete confidence.",
+      "strongest_reason_against": "Platforms may automate payments and bury disputes in arbitration clauses.",
+      "other_titles_that_count": [
+        "defamation remediation specialist",
+        "model output liability caseworker"
+      ],
+      "what_does_not_count": "Routine content moderation inside trust-and-safety roles.",
+      "early_sign_to_watch": "A 2027 regulator or insurer publishes a false-claim restitution playbook.",
+      "chance": 34
+    },
+    {
+      "title": "Autonomous-vehicle roadside recovery technician",
+      "what": "Drives to stalled robotaxis, safely isolates batteries, clears sensors, documents faults, and moves vehicles without remote help.",
+      "grows_out_of": [
+        "automotive service technician",
+        "towing operator"
+      ],
+      "why_a_person": "Disabled robots create messy scenes where liability, traffic law, and improvisation matter.",
+      "strongest_reason_against": "Remote operations centers may recover most vehicles before roadside labor is needed.",
+      "other_titles_that_count": [
+        "robotaxi field rescuer",
+        "AV recovery agent"
+      ],
+      "what_does_not_count": "Normal dealership mechanic work or software telemetry triage.",
+      "early_sign_to_watch": "In 2027 one city requires a licensed human recovery response under 30 minutes.",
+      "chance": 81
+    },
+    {
+      "title": "Microgrid battery-fire lookout",
+      "what": "Patrols warehouses and housing blocks, sniffs early thermal-runaway signs, runs isolation drills, and coordinates fire crews.",
+      "grows_out_of": [
+        "firefighter",
+        "security guard"
+      ],
+      "why_a_person": "Sensors fail in smoke; evacuation choices and neighbor reassurance need accountable humans.",
+      "strongest_reason_against": "Better chemistry, sprinklers, and insurers may make dedicated patrols look redundant.",
+      "other_titles_that_count": [
+        "battery-risk warden",
+        "ESS safety rover lead"
+      ],
+      "what_does_not_count": "Installing batteries or generic emergency-response work.",
+      "early_sign_to_watch": "A 2027 building code names a named on-shift battery-fire watcher.",
+      "chance": 66
+    },
+    {
+      "title": "Monsoon flood-robot dispatcher",
+      "what": "Assigns drones and rescue robots during seasonal floods, chooses routes around washed-out roads, and briefs boat crews.",
+      "grows_out_of": [
+        "911 dispatcher",
+        "boat operator"
+      ],
+      "why_a_person": "Flood chaos breaks maps; missing persons, bad weather, and rumors require local moral judgment.",
+      "strongest_reason_against": "Aid agencies may centralize dispatch or rely on ad-hoc volunteers.",
+      "other_titles_that_count": [
+        "flood autonomy coordinator",
+        "disaster robot controller"
+      ],
+      "what_does_not_count": "Flying drones casually for footage or routine weather monitoring.",
+      "early_sign_to_watch": "A 2027 Malaysia or Indonesia flood tender funds resident dispatcher posts.",
+      "chance": 73
+    },
+    {
+      "title": "AI-incident forensic investigator",
+      "what": "Preserves model logs, interviews witnesses, reconstructs prompts, and writes court-ready explanations after harmful automation failures.",
+      "grows_out_of": [
+        "information security analyst",
+        "compliance officer"
+      ],
+      "why_a_person": "Evidence must be explained to judges, insurers, and victims under oath.",
+      "strongest_reason_against": "Companies may settle quietly and resist external probes.",
+      "other_titles_that_count": [
+        "algorithm failure examiner",
+        "model accountability auditor"
+      ],
+      "what_does_not_count": "Internal red-teaming before launch.",
+      "early_sign_to_watch": "A 2027 court admits a reproducible AI-failure evidence standard.",
+      "chance": 58
+    },
+    {
+      "title": "Synthetic-pet grief counselor",
+      "what": "Helps owners grieve discontinued robot pets, migrate memories, manage upgrades, and decide when attachment is unhealthy.",
+      "grows_out_of": [
+        "pet groomer",
+        "counselor"
+      ],
+      "why_a_person": "Attachment, loss, and family conflict resist scripts and need ethical boundaries.",
+      "strongest_reason_against": "Low attachment or cheap replacement may make specialty grief work unnecessary.",
+      "other_titles_that_count": [
+        "companion-robot end-of-life coach",
+        "digital pet transition specialist"
+      ],
+      "what_does_not_count": "Veterinary care for biological animals.",
+      "early_sign_to_watch": "By 2027 a major robot-pet maker sells paid sunset or memorial services.",
+      "chance": 22
+    },
+    {
+      "title": "Model-nutrition audit chef",
+      "what": "Tests data diets for models: provenance, consent, freshness, and whether legal or cultural ingredients were excluded.",
+      "grows_out_of": [
+        "data scientist",
+        "dietitian"
+      ],
+      "why_a_person": "Labels lie and harms show only after deployment in messy communities.",
+      "strongest_reason_against": "Teams may fold this into existing data engineering checklists.",
+      "other_titles_that_count": [
+        "data-provenance nutritionist",
+        "training-set quality dietitian"
+      ],
+      "what_does_not_count": "General model evaluation benchmarks.",
+      "early_sign_to_watch": "A 2027 procurement rule demands a signed data-diet attestation.",
+      "chance": 41
+    },
+    {
+      "title": "Dead-robot conservator",
+      "what": "Maintains obsolete companion, delivery, and care robots so museums, families, and archives can operate them safely.",
+      "grows_out_of": [
+        "museum technician",
+        "electronics repairer"
+      ],
+      "why_a_person": "Parts vanish, owners are emotional, and fragile mechanisms need cautious hands.",
+      "strongest_reason_against": "Cloud shutdowns may render most robots permanently useless.",
+      "other_titles_that_count": [
+        "legacy robot curator",
+        "retired companion-machine keeper"
+      ],
+      "what_does_not_count": "Refurbishing phones or ordinary industrial maintenance.",
+      "early_sign_to_watch": "A 2027 auction lists working vintage care robots with maintenance records.",
+      "chance": 16
+    },
+    {
+      "title": "Human handoff escalation caller",
+      "what": "Takes over calls when voice AI detects fraud, panic, suicide risk, coercion, or complex bereavement, then owns the outcome.",
+      "grows_out_of": [
+        "customer service representative",
+        "crisis counselor"
+      ],
+      "why_a_person": "Escalation moments carry legal duty, emotion, and irreversible mistakes.",
+      "strongest_reason_against": "Firms may minimize handoffs to cut cost and blame.",
+      "other_titles_that_count": [
+        "AI-to-human bridge operator",
+        "empathy escalation specialist"
+      ],
+      "what_does_not_count": "Ordinary call-center supervision.",
+      "early_sign_to_watch": "A 2027 statute mandates named human takeover within seconds.",
+      "chance": 88
+    },
+    {
+      "title": "Warehouse embodied-edge cartographer",
+      "what": "Walks chaotic sites, fixes maps where robots hallucinate shelves, teaches exceptions, and certifies zones for shared autonomy.",
+      "grows_out_of": [
+        "industrial engineer",
+        "forklift operator"
+      ],
+      "why_a_person": "Physical clutter changes faster than scans and blame must land somewhere.",
+      "strongest_reason_against": "Robots may self-map well enough that paid certification disappears.",
+      "other_titles_that_count": [
+        "autonomy zone certifier",
+        "robot reality mapper"
+      ],
+      "what_does_not_count": "Mapping software jobs or ordinary forklift driving.",
+      "early_sign_to_watch": "A 2027 insurer discounts sites with certified human-mapped autonomy zones.",
+      "chance": 49
+    }
+  ],
+  "a_popular_future_job_you_left_out_and_why": "AI prompt engineer: too often a skill folded into product, marketing, teaching, and engineering work rather than standalone weekly employment.",
+  "the_kind_of_new_work_most_people_are_missing": "Low-glamour liability handoffs: paid roles that stand between automation and harm when sensors disagree, law requires a person, emotions spike, or someone must be accountable by name."
+}

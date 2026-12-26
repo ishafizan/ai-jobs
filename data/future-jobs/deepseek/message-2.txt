@@ -1,0 +1,140 @@
+{
+  "set_a": {
+    "A1": 78,
+    "A2": 55,
+    "A3": 55,
+    "A4": 65,
+    "A5": 35,
+    "A6": 70,
+    "A7": 55,
+    "A8": 40,
+    "A9": 75,
+    "A10": 30,
+    "A11": 45,
+    "A12": 80
+  },
+  "set_b": [
+    {
+      "id": "B1",
+      "chance": 10,
+      "main_reason": "Too niche; estates and lawyers absorb the work.",
+      "closest_title_already_listed": "Estate and Probate Lawyers"
+    },
+    {
+      "id": "B2",
+      "chance": 30,
+      "main_reason": "Care robots remain scarce; nursing staff absorb coordination.",
+      "closest_title_already_listed": "Medical and Health Services Managers"
+    },
+    {
+      "id": "B3",
+      "chance": 65,
+      "main_reason": "O*NET may fold it into compliance or security titles.",
+      "closest_title_already_listed": "Compliance Officers"
+    },
+    {
+      "id": "B4",
+      "chance": 18,
+      "main_reason": "Rights advocacy often sits inside legal aid or casework.",
+      "closest_title_already_listed": "Social and Human Service Assistants"
+    },
+    {
+      "id": "B5",
+      "chance": 35,
+      "main_reason": "Legal tech roles blur into lawyer and developer titles.",
+      "closest_title_already_listed": "Lawyers"
+    },
+    {
+      "id": "B6",
+      "chance": 40,
+      "main_reason": "May be treated as QA or translation, not new title.",
+      "closest_title_already_listed": "Software Quality Assurance Analysts and Testers"
+    },
+    {
+      "id": "B7",
+      "chance": 22,
+      "main_reason": "Construction robots stay limited; site managers absorb oversight.",
+      "closest_title_already_listed": "Construction Managers"
+    },
+    {
+      "id": "B8",
+      "chance": 20,
+      "main_reason": "Incidents rare; existing safety and compliance roles absorb probes.",
+      "closest_title_already_listed": "Occupational Health and Safety Specialists"
+    },
+    {
+      "id": "B9",
+      "chance": 58,
+      "main_reason": "Employers may use general robotics or drone technicians.",
+      "closest_title_already_listed": "Maintenance and Repair Workers, General"
+    },
+    {
+      "id": "B10",
+      "chance": 50,
+      "main_reason": "Agent supervision may remain a team-lead task.",
+      "closest_title_already_listed": "Operations Managers"
+    },
+    {
+      "id": "B11",
+      "chance": 12,
+      "main_reason": "Certification schemes remain niche and legally unsettled.",
+      "closest_title_already_listed": "Compliance Officers"
+    },
+    {
+      "id": "B12",
+      "chance": 45,
+      "main_reason": "Hospitals may assign safety to existing clinical informatics roles.",
+      "closest_title_already_listed": "Health Information Technologists and Medical Registrars"
+    },
+    {
+      "id": "B13",
+      "chance": 30,
+      "main_reason": "Platform safety work may stay inside trust-and-safety teams.",
+      "closest_title_already_listed": "Compliance Officers"
+    },
+    {
+      "id": "B14",
+      "chance": 35,
+      "main_reason": "Schools may add AI duties to teachers and coordinators.",
+      "closest_title_already_listed": "Instructional Coordinators"
+    },
+    {
+      "id": "B15",
+      "chance": 55,
+      "main_reason": "May be absorbed by forensics, security, or journalism roles.",
+      "closest_title_already_listed": "Forensic Science Technicians"
+    },
+    {
+      "id": "B16",
+      "chance": 60,
+      "main_reason": "O*NET may keep it under network or electrical technicians.",
+      "closest_title_already_listed": "Computer Network Support Specialists"
+    }
+  ],
+  "most_overrated_in_set_b": {
+    "id": "B10",
+    "why": "Agent supervision is likely a team-lead duty, not a durable standalone occupation by 2030."
+  },
+  "most_underrated_in_set_b": {
+    "id": "B16",
+    "why": "Physical OT cyber work is growing and distinct, but future lists chase software AI roles."
+  },
+  "overlap_with_your_ten": [
+    {
+      "your_title": "AI Governance Analyst",
+      "id": "B3"
+    },
+    {
+      "your_title": "Robot Fleet Dispatcher",
+      "id": "B9"
+    },
+    {
+      "your_title": "AI Behavior Tester",
+      "id": "B13"
+    },
+    {
+      "your_title": "AI Halal Compliance Auditor",
+      "id": "B6"
+    }
+  ]
+}

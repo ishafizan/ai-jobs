@@ -1,0 +1,139 @@
+{
+  "my_ten": [
+    {
+      "title": "AI Decision Appeals Specialist",
+      "before": 88,
+      "after": 57
+    },
+    {
+      "title": "Household Robot Integration Technician",
+      "before": 67,
+      "after": 29
+    },
+    {
+      "title": "AI Evidence Provenance Investigator",
+      "before": 91,
+      "after": 68
+    },
+    {
+      "title": "Autonomous Fleet Street Liaison",
+      "before": 43,
+      "after": 12
+    },
+    {
+      "title": "AI Language Heritage Curator",
+      "before": 39,
+      "after": 14
+    },
+    {
+      "title": "Tropical Agricultural Robot Field Adaptation Specialist",
+      "before": 72,
+      "after": 30
+    },
+    {
+      "title": "Personal AI Estate Executor",
+      "before": 24,
+      "after": 9
+    },
+    {
+      "title": "Robot Behavior Rehabilitation Specialist",
+      "before": 58,
+      "after": 19
+    },
+    {
+      "title": "AI-Assisted Bureaucracy Navigator",
+      "before": 81,
+      "after": 38
+    },
+    {
+      "title": "Autonomous Machine Incident Reconstruction Specialist",
+      "before": 76,
+      "after": 46
+    }
+  ],
+  "set_b": [
+    {
+      "id": "B1",
+      "before": 37,
+      "after": 14
+    },
+    {
+      "id": "B2",
+      "before": 74,
+      "after": 38
+    },
+    {
+      "id": "B3",
+      "before": 91,
+      "after": 70
+    },
+    {
+      "id": "B4",
+      "before": 77,
+      "after": 43
+    },
+    {
+      "id": "B5",
+      "before": 69,
+      "after": 35
+    },
+    {
+      "id": "B6",
+      "before": 83,
+      "after": 51
+    },
+    {
+      "id": "B7",
+      "before": 48,
+      "after": 17
+    },
+    {
+      "id": "B8",
+      "before": 79,
+      "after": 48
+    },
+    {
+      "id": "B9",
+      "before": 88,
+      "after": 62
+    },
+    {
+      "id": "B10",
+      "before": 86,
+      "after": 56
+    },
+    {
+      "id": "B11",
+      "before": 26,
+      "after": 8
+    },
+    {
+      "id": "B12",
+      "before": 89,
+      "after": 66
+    },
+    {
+      "id": "B13",
+      "before": 72,
+      "after": 39
+    },
+    {
+      "id": "B14",
+      "before": 81,
+      "after": 45
+    },
+    {
+      "id": "B15",
+      "before": 94,
+      "after": 75
+    },
+    {
+      "id": "B16",
+      "before": 84,
+      "after": 55
+    }
+  ],
+  "what_changed_your_mind_most": "The 14% historical success rate for imagined jobs exposed my excessive confidence. Even rapidly growing existing titles achieved only 32%. AI-related title growth supports selective optimism, not uniformly high probabilities.",
+  "where_the_past_is_a_bad_guide_and_why": "AI-related titles increased from 5 in 2022 to 22 in 2026, suggesting faster recognition than earlier periods. However, this growth may reflect exceptional circumstances rather than a sustainable trend. Regulatory requirements, safety obligations, and widespread autonomous systems could accelerate particular occupations, while existing job categories may absorb much of the work.",
+  "one_question_you_would_ask_before_trusting_these_forecasts": "What proportion of genuinely new, full-time occupations entered O*NET within four years, using exactly the same title-matching rules and excluding renamed existing jobs?"
+}

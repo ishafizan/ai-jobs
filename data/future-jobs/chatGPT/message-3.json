@@ -1,0 +1,139 @@
+{\
+&#x20; "my_ten": [\
+&#x20;   {\
+&#x20;     "title": "AI Agent Liability Investigator",\
+&#x20;     "before": 76,\
+&#x20;     "after": 68\
+&#x20;   },\
+&#x20;   {\
+&#x20;     "title": "Personal AI Identity Custodian",\
+&#x20;     "before": 63,\
+&#x20;     "after": 48\
+&#x20;   },\
+&#x20;   {\
+&#x20;     "title": "Robot Fleet Recovery Specialist",\
+&#x20;     "before": 88,\
+&#x20;     "after": 78\
+&#x20;   },\
+&#x20;   {\
+&#x20;     "title": "AI-Generated Memory Authentication Specialist",\
+&#x20;     "before": 32,\
+&#x20;     "after": 25\
+&#x20;   },\
+&#x20;   {\
+&#x20;     "title": "Human-Robot Relationship Mediator",\
+&#x20;     "before": 18,\
+&#x20;     "after": 15\
+&#x20;   },\
+&#x20;   {\
+&#x20;     "title": "AI Workforce Transition Broker",\
+&#x20;     "before": 99,\
+&#x20;     "after": 90\
+&#x20;   },\
+&#x20;   {\
+&#x20;     "title": "Micro-Farm Robotics Service Operator",\
+&#x20;     "before": 47,\
+&#x20;     "after": 45\
+&#x20;   },\
+&#x20;   {\
+&#x20;     "title": "Synthetic Content Rights Negotiator",\
+&#x20;     "before": 76,\
+&#x20;     "after": 65\
+&#x20;   },\
+&#x20;   {\
+&#x20;     "title": "Robot Habitat Safety Designer",\
+&#x20;     "before": 9,\
+&#x20;     "after": 8\
+&#x20;   },\
+&#x20;   {\
+&#x20;     "title": "AI Cultural Context Interpreter",\
+&#x20;     "before": 1,\
+&#x20;     "after": 1\
+&#x20;   }\
+&#x20; ],\
+&#x20; "set_b": [\
+&#x20;   {\
+&#x20;     "id": "B1",\
+&#x20;     "before": 38,\
+&#x20;     "after": 30\
+&#x20;   },\
+&#x20;   {\
+&#x20;     "id": "B2",\
+&#x20;     "before": 82,\
+&#x20;     "after": 72\
+&#x20;   },\
+&#x20;   {\
+&#x20;     "id": "B3",\
+&#x20;     "before": 94,\
+&#x20;     "after": 85\
+&#x20;   },\
+&#x20;   {\
+&#x20;     "id": "B4",\
+&#x20;     "before": 76,\
+&#x20;     "after": 65\
+&#x20;   },\
+&#x20;   {\
+&#x20;     "id": "B5",\
+&#x20;     "before": 85,\
+&#x20;     "after": 78\
+&#x20;   },\
+&#x20;   {\
+&#x20;     "id": "B6",\
+&#x20;     "before": 88,\
+&#x20;     "after": 78\
+&#x20;   },\
+&#x20;   {\
+&#x20;     "id": "B7",\
+&#x20;     "before": 48,\
+&#x20;     "after": 42\
+&#x20;   },\
+&#x20;   {\
+&#x20;     "id": "B8",\
+&#x20;     "before": 80,\
+&#x20;     "after": 68\
+&#x20;   },\
+&#x20;   {\
+&#x20;     "id": "B9",\
+&#x20;     "before": 91,\
+&#x20;     "after": 82\
+&#x20;   },\
+&#x20;   {\
+&#x20;     "id": "B10",\
+&#x20;     "before": 96,\
+&#x20;     "after": 88\
+&#x20;   },\
+&#x20;   {\
+&#x20;     "id": "B11",\
+&#x20;     "before": 25,\
+&#x20;     "after": 20\
+&#x20;   },\
+&#x20;   {\
+&#x20;     "id": "B12",\
+&#x20;     "before": 85,\
+&#x20;     "after": 76\
+&#x20;   },\
+&#x20;   {\
+&#x20;     "id": "B13",\
+&#x20;     "before": 68,\
+&#x20;     "after": 58\
+&#x20;   },\
+&#x20;   {\
+&#x20;     "id": "B14",\
+&#x20;     "before": 78,\
+&#x20;     "after": 70\
+&#x20;   },\
+&#x20;   {\
+&#x20;     "id": "B15",\
+&#x20;     "before": 90,\
+&#x20;     "after": 80\
+&#x20;   },\
+&#x20;   {\
+&#x20;     "id": "B16",\
+&#x20;     "before": 86,\
+&#x20;     "after": 80\
+&#x20;   }\
+&#x20; ],\
+&#x20; "what_changed_your_mind_most": "The historical evidence shows that only 14% of speculative future-job titles appeared four years later, while even rapidly growing occupations achieved only 32%. This makes my previous high-confidence forecasts too optimistic, particularly for jobs requiring entirely new occupational categories.",\
+&#x20; "where_the_past_is_a_bad_guide_and_why": "AI-related occupational titles increased from 5 in 2022 to 22 in 2026. This suggests a structural acceleration unlike ordinary occupational change. Historical averages may underestimate opportunities created by regulatory intervention, rapid AI adoption and entirely new accountability requirements. However, the failure of prompt engineer demonstrates that technological importance does not guarantee occupational recognition.",\
+&#x20; "one_question_you_would_ask_before_trusting_these_forecasts": "Were the historical forecasts and additions matched using identical title and meaning criteria, independent verification, and the same O\*NET classification rules?"\
+}

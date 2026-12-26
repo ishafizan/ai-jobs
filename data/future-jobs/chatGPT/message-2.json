@@ -1,0 +1,164 @@
+{\
+&#x20; "set_a": {\
+&#x20;   "A1": 85,\
+&#x20;   "A2": 25,\
+&#x20;   "A3": 70,\
+&#x20;   "A4": 80,\
+&#x20;   "A5": 95,\
+&#x20;   "A6": 65,\
+&#x20;   "A7": 75,\
+&#x20;   "A8": 70,\
+&#x20;   "A9": 75,\
+&#x20;   "A10": 60,\
+&#x20;   "A11": 70,\
+&#x20;   "A12": 90\
+&#x20; },\
+&#x20; "set_b": [\
+&#x20;   {\
+&#x20;     "id": "B1",\
+&#x20;     "chance": 38,\
+&#x20;     "main_reason": "Estate administration and platform policies may absorb digital inheritance responsibilities into existing occupations.",\
+&#x20;     "closest_title_already_listed": "Estate Administrator"\
+&#x20;   },\
+&#x20;   {\
+&#x20;     "id": "B2",\
+&#x20;     "chance": 82,\
+&#x20;     "main_reason": "Care institutions need dedicated human oversight as physical assistance robots become operationally widespread.",\
+&#x20;     "closest_title_already_listed": "Medical Equipment Repairer"\
+&#x20;   },\
+&#x20;   {\
+&#x20;     "id": "B3",\
+&#x20;     "chance": 94,\
+&#x20;     "main_reason": "Regulatory pressure, insurance requirements and commercial accountability will create demand for independent AI assessment.",\
+&#x20;     "closest_title_already_listed": "Information Security Analyst"\
+&#x20;   },\
+&#x20;   {\
+&#x20;     "id": "B4",\
+&#x20;     "chance": 76,\
+&#x20;     "main_reason": "Automated eligibility decisions will generate appeals, but governments may assign these responsibilities to existing caseworkers.",\
+&#x20;     "closest_title_already_listed": "Social and Human Service Assistant"\
+&#x20;   },\
+&#x20;   {\
+&#x20;     "id": "B5",\
+&#x20;     "chance": 85,\
+&#x20;     "main_reason": "Legal automation creates demand for professionals combining software implementation, regulatory interpretation and legal accountability.",\
+&#x20;     "closest_title_already_listed": "Compliance Officer"\
+&#x20;   },\
+&#x20;   {\
+&#x20;     "id": "B6",\
+&#x20;     "chance": 88,\
+&#x20;     "main_reason": "Multilingual AI deployment requires regional cultural validation that general-purpose models cannot consistently guarantee.",\
+&#x20;     "closest_title_already_listed": "Interpreters and Translators"\
+&#x20;   },\
+&#x20;   {\
+&#x20;     "id": "B7",\
+&#x20;     "chance": 48,\
+&#x20;     "main_reason": "Construction automation may expand slowly because irregular sites and capital costs discourage specialised staffing.",\
+&#x20;     "closest_title_already_listed": "Construction Manager"\
+&#x20;   },\
+&#x20;   {\
+&#x20;     "id": "B8",\
+&#x20;     "chance": 80,\
+&#x20;     "main_reason": "AI-related accidents create insurance and legal investigation needs, although existing forensic occupations may absorb them.",\
+&#x20;     "closest_title_already_listed": "Forensic Science Technician"\
+&#x20;   },\
+&#x20;   {\
+&#x20;     "id": "B9",\
+&#x20;     "chance": 91,\
+&#x20;     "main_reason": "Distributed commercial robot fleets require continuous physical maintenance, troubleshooting and operational support.",\
+&#x20;     "closest_title_already_listed": "Industrial Machinery Mechanic"\
+&#x20;   },\
+&#x20;   {\
+&#x20;     "id": "B10",\
+&#x20;     "chance": 96,\
+&#x20;     "main_reason": "Organisations deploying multiple autonomous agents need dedicated human supervision, delegation and outcome accountability.",\
+&#x20;     "closest_title_already_listed": "Computer and Information Systems Manager"\
+&#x20;   },\
+&#x20;   {\
+&#x20;     "id": "B11",\
+&#x20;     "chance": 25,\
+&#x20;     "main_reason": "Consumer demand for human-made certification may remain a niche market without standardised verification requirements.",\
+&#x20;     "closest_title_already_listed": "Quality Control Inspector"\
+&#x20;   },\
+&#x20;   {\
+&#x20;     "id": "B12",\
+&#x20;     "chance": 85,\
+&#x20;     "main_reason": "Clinical risk, patient safety and regulatory obligations encourage hospitals to establish accountable AI oversight positions.",\
+&#x20;     "closest_title_already_listed": "Medical and Health Services Manager"\
+&#x20;   },\
+&#x20;   {\
+&#x20;     "id": "B13",\
+&#x20;     "chance": 68,\
+&#x20;     "main_reason": "Psychological risks will attract scrutiny, but responsibility may remain with existing clinical safety and trust teams.",\
+&#x20;     "closest_title_already_listed": "Clinical Psychologist"\
+&#x20;   },\
+&#x20;   {\
+&#x20;     "id": "B14",\
+&#x20;     "chance": 78,\
+&#x20;     "main_reason": "Schools need human supervision of AI tutoring, although budget constraints may prevent dedicated full-time positions.",\
+&#x20;     "closest_title_already_listed": "Instructional Coordinator"\
+&#x20;   },\
+&#x20;   {\
+&#x20;     "id": "B15",\
+&#x20;     "chance": 90,\
+&#x20;     "main_reason": "Synthetic media fraud and evidentiary disputes will increase demand for specialist authentication and forensic examination.",\
+&#x20;     "closest_title_already_listed": "Digital Forensics Analyst"\
+&#x20;   },\
+&#x20;   {\
+&#x20;     "id": "B16",\
+&#x20;     "chance": 86,\
+&#x20;     "main_reason": "Connected infrastructure expands attack surfaces and creates demand for technicians combining cybersecurity and physical maintenance.",\
+&#x20;     "closest_title_already_listed": "Electrical Power-Line Installer and Repairer"\
+&#x20;   }\
+&#x20; ],\
+&#x20; "most_overrated_in_set_b": {\
+&#x20;   "id": "B11",\
+&#x20;   "why": "Human-made certification sounds attractive but lacks an obvious recurring revenue model and may remain a voluntary niche."\
+&#x20; },\
+&#x20; "most_underrated_in_set_b": {\
+&#x20;   "id": "B4",\
+&#x20;   "why": "Automated decisions can deny essential opportunities at scale. Independent human advocacy could become a significant new occupation."\
+&#x20; },\
+&#x20; "overlap_with_your_ten": [\
+&#x20;   {\
+&#x20;     "your_title": "AI Agent Liability Investigator",\
+&#x20;     "id": "B8"\
+&#x20;   },\
+&#x20;   {\
+&#x20;     "your_title": "Personal AI Identity Custodian",\
+&#x20;     "id": "B1"\
+&#x20;   },\
+&#x20;   {\
+&#x20;     "your_title": "Robot Fleet Recovery Specialist",\
+&#x20;     "id": "B9"\
+&#x20;   },\
+&#x20;   {\
+&#x20;     "your_title": "AI-Generated Memory Authentication Specialist",\
+&#x20;     "id": "B15"\
+&#x20;   },\
+&#x20;   {\
+&#x20;     "your_title": "Human-Robot Relationship Mediator",\
+&#x20;     "id": "B2"\
+&#x20;   },\
+&#x20;   {\
+&#x20;     "your_title": "AI Workforce Transition Broker",\
+&#x20;     "id": "B4"\
+&#x20;   },\
+&#x20;   {\
+&#x20;     "your_title": "Micro-Farm Robotics Service Operator",\
+&#x20;     "id": "B9"\
+&#x20;   },\
+&#x20;   {\
+&#x20;     "your_title": "Synthetic Content Rights Negotiator",\
+&#x20;     "id": "B1"\
+&#x20;   },\
+&#x20;   {\
+&#x20;     "your_title": "Robot Habitat Safety Designer",\
+&#x20;     "id": "B7"\
+&#x20;   },\
+&#x20;   {\
+&#x20;     "your_title": "AI Cultural Context Interpreter",\
+&#x20;     "id": "B6"\
+&#x20;   }\
+&#x20; ]\
+}

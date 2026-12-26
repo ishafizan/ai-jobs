@@ -1,0 +1,119 @@
+{
+  "model": "unknown",
+  "knowledge_until": "June 2024",
+  "used_web": false,
+  "jobs": [
+    {
+      "title": "Robot Fleet Dispatcher",
+      "what": "Monitors autonomous robots and vehicles, reroutes them around blockages, and calls technicians when a unit fails.",
+      "grows_out_of": ["Dispatchers, Except Police, Fire, and Ambulance", "Transportation Managers"],
+      "why_a_person": "Exceptions, liability calls, and physical recovery still need an accountable human dispatcher.",
+      "strongest_reason_against": "Fleet software may absorb dispatch, leaving only a task inside logistics jobs.",
+      "other_titles_that_count": ["Autonomous Fleet Dispatcher", "Robot Operations Dispatcher"],
+      "what_does_not_count": "A software dashboard or a delivery driver's side task.",
+      "early_sign_to_watch": "2027 job postings use 'robot fleet dispatcher' as a full-time title in two US metros.",
+      "chance": 58
+    },
+    {
+      "title": "AI Data Center Technician",
+      "what": "Installs, cools, and repairs GPU racks and cabling; diagnoses power and network faults in AI data centers.",
+      "grows_out_of": ["Computer Network Support Specialists", "Facilities Managers"],
+      "why_a_person": "Hands-on rack, cooling, and power repair cannot be done remotely by software.",
+      "strongest_reason_against": "Employers may call these workers data center technicians; O*NET may not add AI label.",
+      "other_titles_that_count": ["GPU Data Center Technician", "AI Infrastructure Technician"],
+      "what_does_not_count": "A cloud engineer or a software developer.",
+      "early_sign_to_watch": "2027 US job ads for 'AI data center technician' exceed 1,000 and appear in O*NET partner surveys.",
+      "chance": 72
+    },
+    {
+      "title": "AI Governance Analyst",
+      "what": "Classifies AI uses, documents risks, monitors compliance, and prepares audit evidence for responsible-AI policies.",
+      "grows_out_of": ["Compliance Officers", "Management Analysts"],
+      "why_a_person": "Regulatory judgment, audit interviews, and accountability require a named human owner.",
+      "strongest_reason_against": "O*NET may fold this into compliance officer alternate titles, not a new title.",
+      "other_titles_that_count": ["AI Compliance Analyst", "Responsible AI Analyst"],
+      "what_does_not_count": "A software engineer or a policy lobbyist.",
+      "early_sign_to_watch": "2027 state AI laws and corporate filings list 'AI governance analyst' as a staff role.",
+      "chance": 50
+    },
+    {
+      "title": "Human-Robot Teaming Coordinator",
+      "what": "Schedules workers and robots on shared floors, sets safety zones, and resolves handoff delays.",
+      "grows_out_of": ["Industrial Production Managers", "Production, Planning, and Expediting Clerks"],
+      "why_a_person": "Shop-floor negotiation and safety accountability need a person between machines and crews.",
+      "strongest_reason_against": "May remain a supervisor duty rather than a standalone occupation.",
+      "other_titles_that_count": ["Robot Integration Coordinator", "Cobot Floor Coordinator"],
+      "what_does_not_count": "A robot programmer or a shift supervisor's occasional task.",
+      "early_sign_to_watch": "2027 factory job ads in Michigan and Tennessee advertise full-time human-robot teaming coordinators.",
+      "chance": 36
+    },
+    {
+      "title": "Synthetic Data Technician",
+      "what": "Generates, labels, and checks synthetic images, text, and sensor data for AI training and privacy testing.",
+      "grows_out_of": ["Data Entry Keyers", "Software Quality Assurance Analysts and Testers"],
+      "why_a_person": "Judgment about edge cases and privacy leakage still needs human review.",
+      "strongest_reason_against": "Automated generation tools may shrink this into a task for data annotators.",
+      "other_titles_that_count": ["Synthetic Data Specialist", "AI Training Data Technician"],
+      "what_does_not_count": "A data scientist or a prompt writer.",
+      "early_sign_to_watch": "2027 job ads for 'synthetic data technician' appear in AI vendor and insurer hiring.",
+      "chance": 30
+    },
+    {
+      "title": "Drone Delivery Supervisor",
+      "what": "Coordinates drone delivery routes, weather holds, landing sites, and incident response for local delivery networks.",
+      "grows_out_of": ["Couriers and Messengers", "Dispatchers, Except Police, Fire, and Ambulance"],
+      "why_a_person": "Weather, property access, and accident response need local human judgment.",
+      "strongest_reason_against": "FAA rules and slow US drone rollout may delay dedicated supervisor roles.",
+      "other_titles_that_count": ["Drone Fleet Supervisor", "Uncrewed Delivery Coordinator"],
+      "what_does_not_count": "A drone pilot or a package handler.",
+      "early_sign_to_watch": "2027 FAA waivers list named drone delivery supervisors in two US suburbs.",
+      "chance": 43
+    },
+    {
+      "title": "AI Behavior Tester",
+      "what": "Runs scenario tests on AI assistants, records harmful or wrong outputs, and writes reproducible bug reports.",
+      "grows_out_of": ["Software Quality Assurance Analysts and Testers", "Customer Service Representatives"],
+      "why_a_person": "Adversarial creativity and contextual judgment about harm are still human tasks.",
+      "strongest_reason_against": "O*NET may treat this as QA testing, not a distinct occupation.",
+      "other_titles_that_count": ["AI Red Team Tester", "Model Behavior QA Analyst"],
+      "what_does_not_count": "A security penetration tester or a chatbot user.",
+      "early_sign_to_watch": "2027 hiring pages list 'AI behavior tester' as a full-time QA role.",
+      "chance": 34
+    },
+    {
+      "title": "Robot Appearance Technician",
+      "what": "Repairs and cleans robot shells, screens, clothing, and cosmetic panels so service robots stay safe and presentable.",
+      "grows_out_of": ["Electrical and Electronic Equipment Assemblers", "Maintenance and Repair Workers, General"],
+      "why_a_person": "Physical cleaning, cosmetic repair, and site safety need hands on site.",
+      "strongest_reason_against": "Too niche; robot owners may use general repair workers instead.",
+      "other_titles_that_count": ["Robot Cosmetic Technician", "Service Robot Appearance Repairer"],
+      "what_does_not_count": "A robot software debugger or a janitor.",
+      "early_sign_to_watch": "2027 service-robot operators in hotels and malls post 'robot appearance technician' roles.",
+      "chance": 12
+    },
+    {
+      "title": "AI Halal Compliance Auditor",
+      "what": "Audits AI systems and data pipelines for halal supply-chain claims, Islamic finance rules, and local certification.",
+      "grows_out_of": ["Compliance Officers", "Management Analysts"],
+      "why_a_person": "Certification bodies need human auditors to inspect evidence and sign findings.",
+      "strongest_reason_against": "US O*NET unlikely to add a Malaysia-first religious compliance title by 2030.",
+      "other_titles_that_count": ["Halal AI Auditor", "Islamic AI Compliance Reviewer"],
+      "what_does_not_count": "A halal butcher or a generic AI consultant.",
+      "early_sign_to_watch": "2027 Malaysian halal certification bodies publish AI audit checklists and auditor job ads.",
+      "chance": 8
+    },
+    {
+      "title": "Data Center Power Coordinator",
+      "what": "Balances AI data-center electricity demand, backup generation, cooling loads, and utility curtailment requests.",
+      "grows_out_of": ["Power Distributors and Dispatchers", "Facilities Managers"],
+      "why_a_person": "Grid emergencies and contractual curtailment decisions need accountable human coordination.",
+      "strongest_reason_against": "May be absorbed by facilities managers or utility dispatchers.",
+      "other_titles_that_count": ["AI Data Center Energy Coordinator", "Data Center Load Dispatcher"],
+      "what_does_not_count": "An electrician or a sustainability report writer.",
+      "early_sign_to_watch": "2027 utility filings and data-center job ads name 'data center power coordinator'.",
+      "chance": 26
+    }
+  ],
+  "a_popular_future_job_you_left_out_and_why": "Prompt Engineer: too close to existing AI titles, and the work is dissolving into product, QA, and operations roles rather than a durable O*NET occupation.",
+  "the_kind_of_new_work_most_people_are_missing": "Exception handling around autonomous systems: dispatchers, technicians, auditors, and site coordinators who recover robots, reconcile AI outputs, and document accountability. Most lists chase model-building titles and miss the paid human repair, compliance, and physical-service work that keeps automation running."
+}

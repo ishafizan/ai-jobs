@@ -1,0 +1,44 @@
+Now two sets of questions. Do not change your first answer. Same rules: no web search, chances from 1 to 99.
+
+SET A, about the past. In November 2022 none of these phrases was in any title on the O*NET list. For each, give the chance that by December 2026 at least one title on the list contained it. If you are not sure, give your honest chance. Do not guess what I want to hear.
+A1 UX Researcher
+A2 Revenue Operations
+A3 Content Designer
+A4 Data Governance
+A5 Prompt Engineer
+A6 Sales Enablement
+A7 Sales Compensation
+A8 Customer Marketing
+A9 Total Rewards
+A10 Deal Manager
+A11 Product Operations
+A12 Chief People Officer
+
+SET B, about the future. None of these jobs is on the list today. Give the chance that a title with this meaning is on it by 31 December 2030.
+B1 Digital afterlife manager: settles a person's accounts, files and AI likeness after death.
+B2 Care robot coordinator: looks after robots that lift, fetch and remind in hospitals and care homes. Coordinators of robotic surgery do not count.
+B3 AI auditor: tests an AI system and signs a report that a regulator, insurer or customer can rely on.
+B4 Fair decisions advocate: helps people whom a computer system wrongly refused a benefit, loan, school place or home.
+B5 Legal engineer: turns laws and contracts into working software and answers for whether it follows the law.
+B6 Language and culture tester for AI: checks whether an AI tool speaks and behaves well in a local language and culture.
+B7 Robot site manager: runs a building site where robots work beside people.
+B8 AI accident investigator: finds out what went wrong when an AI system causes harm.
+B9 Robot and drone fleet technician: keeps many robots or drones working across several sites.
+B10 AI agent supervisor: hands out work to a team of AI agents, checks samples and answers for the result. People who build agents do not count.
+B11 "Made by humans" certifier: inspects how a book, song or craft was made and certifies that a person made it.
+B12 Clinical AI safety officer: decides which AI tools a hospital may use, watches them on real patients and can switch one off.
+B13 AI companion safety reviewer: checks chatbots that people confide in, and when they must pass someone on to a person.
+B14 AI learning coach in schools: helps pupils and teachers work with AI tutors and keeps the teaching human.
+B15 Authenticity examiner: works out whether a voice, video, picture or document is real, for courts, banks and newsrooms.
+B16 Building and grid cyber technician: protects lifts, locks, meters and power equipment from attack, on site and by hand.
+
+Reply with one JSON object and nothing else:
+{
+ "set_a": {"A1": 0, "A2": 0, "...": 0, "A12": 0},
+ "set_b": [
+  {"id": "B1", "chance": 0, "main_reason": "15 words at most", "closest_title_already_listed": ""}
+ ],
+ "most_overrated_in_set_b": {"id": "", "why": "25 words at most"},
+ "most_underrated_in_set_b": {"id": "", "why": "25 words at most"},
+ "overlap_with_your_ten": [{"your_title": "", "id": ""}]
+}

@@ -19,7 +19,7 @@ An open, source-checked analysis of which occupations are most exposed to AI too
 | World | How exposed 76 common occupations are to AI tools that read, write and summarise (ILO 2025), set beside actual chatbot use (Microsoft), employers' outlook to 2030 (WEF) and US median salary (BLS). |
 | AI readiness (II) | How close each job's current skills are to AI engineering (**II-Build**) and, as an experimental measure, to compliance and regulatory work, which AI governance draws on (**II-Assure**), from O*NET 31.1. Every score has a range. |
 | For students and parents | School subjects and the jobs that rely on them (712 US occupations: salary, exposure, and a two-subject picker). How far to study: salary, exposure and outlook by study level. Plan A and plan B for 44 courses: the jobs each leads to and the closest other jobs. All three also show AI readiness (II-Build and II-Assure), worked out for the 712 occupations. Fields of study (ISCED-F 2013), the graduate jobs they lead to, and, where a national tracer study exists, graduate employment by field. |
-| Jobs Outlook | A prediction for 2035. One chart that answers four widely shared questions about losing a job to AI: 712 US jobs sorted into five groups by AI exposure, chatbot use and the official job projection to 2035. Also cooler jobs for people whose job is burnt, openings and jobs growing fast now, courses, ten jobs not yet on the US job list (predictions from an AI model, each with a chance and a check), how the chances of all sixteen predictions were set, where unlike jobs already share titles and six pairs that could converge next, and dated predictions that can be checked later. |
+| Jobs Outlook | A prediction for 2035. One chart that answers four widely shared questions about losing a job to AI: 712 US jobs sorted into five groups by AI exposure, chatbot use and the official job projection to 2035. Also cooler jobs for people whose job is burnt, openings and jobs growing fast now, courses, ten jobs not yet on the US job list (predictions from an AI model, each with a chance and a check), how the chances of all sixteen predictions were set, what eight other AI models said about them, where unlike jobs already share titles and six pairs that could converge next, and dated predictions that can be checked later. |
 | Countries | 175 countries on one map (ILO exposure levels applied to ILO modelled employment by occupation group, 2025), a searchable country picker, and takeaways for every country in three cards: what the data shows, what it means, and what to consider. ASEAN countries add a comparison from detailed occupation groups. Malaysia adds national sources: TalentCorp, DOSM and the Ministry of Higher Education. Singapore adds the Ministry of Manpower's detailed occupation table and its survey of firms using AI, the finance jobs map for generative AI, and the joint graduate survey. China adds the 2020 census (73 occupation groups, 31 provinces, age), pay by kind of job, and what studies of job adverts show. The United States adds 820 occupations counted one by one, all 50 states, entry education, the official projection to 2035 and the Census Bureau's survey of firms. For people looking for work, "Working in ..." shows any of 76 jobs in the selected country: pay, shortage list, work pass and, for China, the Chinese job title. |
 | Key takeaways | What the data shows, what it means and what to consider, for the world, Malaysia, Singapore, China and the United States. |
 | Data sources | How the analysis works, four widely shared "AI will take your job" posters checked against the data, and every source. |
@@ -164,6 +164,10 @@ The skills they may need, on the two AI readiness scores. Circle size is the cha
 
 ![Starting rate and final chance of the sixteen predicted jobs](docs/img/outlook-chances.png)
 
+**What other AI models said.** Eight other AI models got the same question about the same sixteen jobs. Their average was 52%, and 41% after they read the past rates above. The average here is 28%. On twelve job titles from 2022, four of the eight did worse than saying 50% every time. Their answers led to a second look at the job adverts for four jobs, and two chances rose because adverts were found. Work they named that is not among the sixteen is shown without a chance. The questions and raw answers are in `data/future-jobs/`.
+
+![Chance on the page beside the answers of eight other AI models, and five ideas that are missing](docs/img/outlook-other-models.png)
+
 New AI occupations may hold 0.5 to 2 million US jobs by 2035 (McKinsey Global Institute, 2026), or 3 to 12 for every 1,000 jobs of today. Most people will do a changed job, not a new one.
 
 ![New kinds of AI jobs by 2035 beside 1,000 US jobs of today](docs/img/outlook-new-jobs-count.png)
@@ -243,6 +247,7 @@ python3 scripts/sg_workers.py        # Singapore: residents by detailed occupati
 python3 scripts/china.py             # China: 2020 census by occupation, age and province -> data/processed/china_*.json
 python3 scripts/usa.py               # United States: groups, education, projection, states (uses us_levels.py) -> data/processed/usa_*.json
 python3 scripts/chances.py            # how the chances of the sixteen predictions were set -> data/processed/chances.json, chance_rates.json, title_check.csv
+python3 scripts/other_models.py       # what eight other AI models answered (run chances.py first) -> data/processed/others*.json
 python3 scripts/growing.py            # jobs growing fast now: Malaysia, United States, Singapore -> data/processed/growing*.json
 python3 scripts/new_jobs.py           # ten predicted jobs, how earlier new jobs were born, early signs (run outlook.py, usa.py and chances.py first) -> data/processed/new_jobs*.json, data/history/
 python3 scripts/converge.py          # shared job titles between unlike jobs, six predicted convergences (run outlook.py and chances.py first) -> data/processed/converge*, data/history/
@@ -299,6 +304,7 @@ data/processed/     the tables the dashboard reads
 data/history/       dated records of every job's scores, for tracking changes
 data/china/         two occupation tables of the 2020 population census, as published by the National Bureau of Statistics
 data/usa/           employees and median pay by state and occupation, May 2025: columns taken from the state file (oesm25st.zip) of bls.gov/oes/tables.htm
+data/future-jobs/   three questions on future jobs and the raw answers of nine AI models (opinions, not evidence)
 data/simulated/     answers written by an AI model to test a questionnaire (not evidence)
 data/ii/            O*NET extract, parameters, II scores with ranges, sensitivity results, method
 data/raw/microsoft/ Microsoft "Working with AI" applicability scores (CC BY 4.0)

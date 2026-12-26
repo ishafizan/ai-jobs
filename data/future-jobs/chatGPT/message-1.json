@@ -1,0 +1,103 @@
+{\
+&#x20; "model": "GPT-6",\
+&#x20; "knowledge_until": "December 2026",\
+&#x20; "used_web": false,\
+&#x20; "jobs": [\
+&#x20;   {\
+&#x20;     "title": "AI Agent Liability Investigator",\
+&#x20;     "what": "Investigates financial losses, accidents and contractual disputes caused by autonomous AI agents, reconstructing decisions and assigning responsibility.",\
+&#x20;     "grows_out_of": ["Insurance Claims Adjuster", "Private Investigator"],\
+&#x20;     "why_a_person": "Disputes require independent judgment, interviewing witnesses, interpreting ambiguous evidence and defending conclusions before courts.",\
+&#x20;     "strongest_reason_against": "Courts may develop standardised liability frameworks that make automated auditing sufficiently reliable and inexpensive.",\
+&#x20;     "other_titles_that_count": ["Autonomous Systems Claims Investigator", "AI Incident Forensic Examiner"],\
+&#x20;     "what_does_not_count": "Software that automatically records AI decisions or flags unusual transactions without a dedicated human investigator.",\
+&#x20;     "early_sign_to_watch": "In 2027, insurers advertise full-time positions specifically investigating losses caused by autonomous AI agents.",\
+&#x20;     "chance": 76\
+&#x20;   },\
+&#x20;   {\
+&#x20;     "title": "Personal AI Identity Custodian",\
+&#x20;     "what": "Manages, authenticates and protects a person's digital identity, voice, likeness and authorised AI-generated representations across platforms and institutions.",\
+&#x20;     "grows_out_of": ["Identity Management Specialist", "Personal Financial Advisor"],\
+&#x20;     "why_a_person": "Identity decisions involve consent, family relationships, reputation, conflicting interests and personal values that require human accountability.",\
+&#x20;     "strongest_reason_against": "Existing identity verification companies could incorporate these responsibilities into automated subscription services.",\
+&#x20;     "other_titles_that_count": ["Digital Persona Guardian", "Personal Identity Rights Manager"],\
+&#x20;     "what_does_not_count": "An app that automatically detects deepfakes or a cybersecurity employee handling identity theft among other duties.",\
+&#x20;     "early_sign_to_watch": "In 2027, a company offers dedicated paid human custodianship subscriptions covering an individual's AI-generated identity.",\
+&#x20;     "chance": 63\
+&#x20;   },\
+&#x20;   {\
+&#x20;     "title": "Robot Fleet Recovery Specialist",\
+&#x20;     "what": "Travels between businesses to diagnose, recover, physically repair and safely return malfunctioning autonomous robots to productive operation.",\
+&#x20;     "grows_out_of": ["Industrial Machinery Mechanic", "Field Service Technician"],\
+&#x20;     "why_a_person": "Physical failures, unpredictable environments and dangerous recovery situations require dexterity, improvisation and safety judgment.",\
+&#x20;     "strongest_reason_against": "Robot manufacturers could standardise self-diagnostics, modular replacement and remote recovery, reducing dedicated field personnel.",\
+&#x20;     "early_sign_to_watch": "In 2027, Malaysian logistics companies recruit permanent technicians exclusively responsible for recovering commercial robot fleets.",\
+&#x20;     "chance": 88\
+&#x20;   },\
+&#x20;   {\
+&#x20;     "title": "AI-Generated Memory Authentication Specialist",\
+&#x20;     "what": "Authenticates disputed photographs, recordings, family messages and reconstructed digital memories before they become accepted personal or historical evidence.",\
+&#x20;     "grows_out_of": ["Digital Forensics Examiner", "Archivist"],\
+&#x20;     "why_a_person": "Authenticating emotionally significant evidence requires contextual judgment, interviews, provenance assessment and sensitivity to human consequences.",\
+&#x20;     "strongest_reason_against": "Cryptographic provenance standards and automatic authentication could make human verification unnecessary for most digital records.",\
+&#x20;     "early_sign_to_watch": "In 2027, legal practices or estate services hire specialists to authenticate AI-generated family recordings and reconstructed memories.",\
+&#x20;     "chance": 32\
+&#x20;   },\
+&#x20;   {\
+&#x20;     "title": "Human-Robot Relationship Mediator",\
+&#x20;     "what": "Resolves recurring conflicts between people and domestic or workplace robots, investigating inappropriate behaviour, expectations and failures of human-robot interaction.",\
+&#x20;     "grows_out_of": ["Family Mediator", "Human Resources Specialist"],\
+&#x20;     "why_a_person": "Trust, dignity, cultural expectations and interpersonal conflict cannot always be resolved through technical troubleshooting.",\
+&#x20;     "strongest_reason_against": "Better conversational interfaces and behavioural programming may prevent most conflicts before professional mediation becomes necessary.",\
+&#x20;     "early_sign_to_watch": "In 2027, eldercare operators or robot manufacturers employ dedicated mediators to investigate repeated human-robot complaints.",\
+&#x20;     "chance": 18\
+&#x20;   },\
+&#x20;   {\
+&#x20;     "title": "AI Workforce Transition Broker",\
+&#x20;     "what": "Negotiates employment transitions between displaced workers and organisations, arranging retraining, income bridges and placements in emerging human-machine industries.",\
+&#x20;     "grows_out_of": ["Employment Counselor", "Labour Relations Specialist"],\
+&#x20;     "why_a_person": "Workers need trusted advocates who understand financial pressure, family obligations, transferable skills and employer negotiations.",\
+&#x20;     "strongest_reason_against": "Governments and recruitment platforms could automate career matching and provide transition services through existing employment programmes.",\
+&#x20;     "early_sign_to_watch": "In 2027, large employers establish dedicated full-time transition-broker positions following documented AI-related workforce restructuring.",\
+&#x20;     "chance": 99\
+&#x20;   },\
+&#x20;   {\
+&#x20;     "title": "Micro-Farm Robotics Service Operator",\
+&#x20;     "what": "Operates and maintains shared agricultural robot fleets for small farms, coordinating field deployment, crop monitoring, repairs and harvesting services.",\
+&#x20;     "grows_out_of": ["Agricultural Equipment Operator", "Farm Manager"],\
+&#x20;     "why_a_person": "Small farms need affordable local operators who understand terrain, weather, crop conditions and relationships with farmers.",\
+&#x20;     "strongest_reason_against": "Smallholders may lack sufficient purchasing power to sustain specialised robotics service businesses or full-time employment.",\
+&#x20;     "early_sign_to_watch": "In 2027, Malaysian or Southeast Asian agricultural cooperatives recruit permanent employees to manage shared autonomous farming equipment.",\
+&#x20;     "chance": 47\
+&#x20;   },\
+&#x20;   {\
+&#x20;     "title": "Synthetic Content Rights Negotiator",\
+&#x20;     "what": "Negotiates licensing, compensation and usage restrictions for human voices, appearances, creative styles and other assets used to train or generate AI content.",\
+&#x20;     "grows_out_of": ["Talent Agent", "Copyright Licensing Specialist"],\
+&#x20;     "why_a_person": "Creative ownership disputes require negotiation, cultural understanding, relationship management and judgment about acceptable representation.",\
+&#x20;     "strongest_reason_against": "Standardised licensing marketplaces and collective rights organisations could handle most negotiations without dedicated specialists.",\
+&#x20;     "early_sign_to_watch": "In 2027, entertainment agencies recruit full-time negotiators specialising exclusively in AI-generated performances and likeness licensing.",\
+&#x20;     "chance": 76\
+&#x20;   },\
+&#x20;   {\
+&#x20;     "title": "Robot Habitat Safety Designer",\
+&#x20;     "what": "Redesigns homes, shops and public buildings so humans, autonomous machines and service robots can operate together without dangerous physical interactions.",\
+&#x20;     "grows_out_of": ["Occupational Health and Safety Specialist", "Architectural Designer"],\
+&#x20;     "why_a_person": "Safety depends on unpredictable human behaviour, accessibility, cultural practices and physical environments that require on-site judgment.",\
+&#x20;     "strongest_reason_against": "Building codes and standardised robot navigation systems may eliminate the need for a separate professional occupation.",\
+&#x20;     "early_sign_to_watch": "In 2027, commercial property developers advertise permanent positions dedicated to human-robot environmental safety.",\
+&#x20;     "chance": 9\
+&#x20;   },\
+&#x20;   {\
+&#x20;     "title": "AI Cultural Context Interpreter",\
+&#x20;     "what": "Trains and supervises AI systems to navigate local customs, indirect communication, social etiquette and cultural sensitivities in multilingual communities.",\
+&#x20;     "grows_out_of": ["Cultural Consultant", "Interpreter and Translator"],\
+&#x20;     "why_a_person": "Cultural meaning depends on lived experience, relationships, humour, local sensitivities and context that cannot reliably be reduced to translation.",\
+&#x20;     "strongest_reason_against": "Large multilingual models could absorb sufficient regional data to perform culturally appropriate communication without dedicated human supervisors.",\
+&#x20;     "early_sign_to_watch": "In 2027, Malaysian companies recruit full-time local cultural supervisors for customer-facing AI agents serving Malay, Chinese and Indian communities.",\
+&#x20;     "chance": 1\
+&#x20;   }\
+&#x20; ],\
+&#x20; "a_popular_future_job_you_left_out_and_why": "Prompt Engineer. It is already emerging as a recognised occupation, but its responsibilities are likely to become embedded in ordinary professional work as AI interfaces improve. It is more likely to evolve than remain a distinct long-term profession.",\
+&#x20; "the_kind_of_new_work_most_people_are_missing": "The biggest overlooked category is human accountability infrastructure. As AI and robots become autonomous, society will need people who establish trust, resolve disputes, authenticate evidence, negotiate rights, manage physical failures and translate technology into local social realities. The surprising future may be less about inventing new machines and more about creating entirely new human professions around their consequences."\
+}

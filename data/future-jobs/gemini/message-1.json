@@ -1,0 +1,179 @@
+{
+ "model": "Gemini",
+ "knowledge_until": "March 2026",
+ "used_web": false,
+ "jobs": [
+  {
+   "title": "AI Agent Fleet Supervisor",
+   "what": "Monitors autonomous software agents, resolves escalations, reviews exception queues, and enforces workflow limits across enterprise operations.",
+   "grows_out_of": [
+    "First-Line Supervisors of Office and Administrative Support Workers",
+    "Computer Systems Analysts"
+   ],
+   "why_a_person": "Customers and regulators require accountable human sign-off when multi-step agents fail or trigger financial disputes.",
+   "strongest_reason_against": "Enterprises may fold supervision into existing IT operations or product roles without coining a distinct title.",
+   "other_titles_that_count": [
+    "Agentic Operations Manager",
+    "Autonomous Workflow Supervisor"
+   ],
+   "what_does_not_count": "Prompt engineering tasks inside a software developer job or generic IT helpdesk tickets.",
+   "early_sign_to_watch": "Dedicated LinkedIn and corporate job postings requiring multi-agent monitoring experience in 2027.",
+   "chance": 32
+  },
+  {
+   "title": "Autonomous Fleet Recovery Technician",
+   "what": "Drives to stalled delivery bots or robotaxis, diagnoses sensor faults, clears obstructions, and restores safe transit.",
+   "grows_out_of": [
+    "Automotive Service Technicians and Mechanics",
+    "Tow Truck Drivers"
+   ],
+   "why_a_person": "Physical edge cases, damaged hardware, and live street traffic still demand on-site mechanical intervention.",
+   "strongest_reason_against": "Remote teleoperation may resolve most stalls, keeping field recovery inside existing roadside assistance titles.",
+   "other_titles_that_count": [
+    "Robot Field Recovery Specialist",
+    "AV Roadside Technician"
+   ],
+   "what_does_not_count": "Factory-floor maintenance technicians who never handle public-road or sidewalk deployments.",
+   "early_sign_to_watch": "Municipal permits and hiring ads for field-recovery crews in US and Asian robotaxi cities.",
+   "chance": 28
+  },
+  {
+   "title": "AI Output Auditor",
+   "what": "Samples model-generated filings, code, and decisions, tests for bias or hallucinations, and documents audit trails.",
+   "grows_out_of": [
+    "Accountants and Auditors",
+    "Information Security Analysts"
+   ],
+   "why_a_person": "Statutory liability and insurer underwriting require independent human attestation that automated checks cannot legally supply.",
+   "strongest_reason_against": "Existing financial and IT auditors may absorb model checks as a minor line item.",
+   "other_titles_that_count": [
+    "Algorithmic Auditor",
+    "Model Assurance Auditor"
+   ],
+   "what_does_not_count": "Internal QA testers writing unit tests for a single company's product.",
+   "early_sign_to_watch": "Big-four and regulatory-body standards publishing standalone auditor credentials or hiring tracks in 2027.",
+   "chance": 35
+  },
+  {
+   "title": "Synthetic Media Provenance Analyst",
+   "what": "Investigates suspected deepfakes, verifies cryptographic media signatures, traces generation lineages, and prepares evidentiary reports for courts.",
+   "grows_out_of": [
+    "Digital Forensics Analysts",
+    "Intelligence Analysts"
+   ],
+   "why_a_person": "Adversarial evasion and high-stakes legal or journalistic disputes require contextual judgment beyond automated detectors.",
+   "strongest_reason_against": "Media verification may remain a niche duty inside newsrooms, compliance teams, or police cyber units.",
+   "other_titles_that_count": [
+    "Deepfake Forensics Specialist",
+    "Media Authenticity Analyst"
+   ],
+   "what_does_not_count": "Social media moderators removing spam or routine copyright claims.",
+   "early_sign_to_watch": "Court-admissible provenance standards and insurer verification desks hiring full-time analysts in 2027.",
+   "chance": 24
+  },
+  {
+   "title": "Cross-Border AI Compliance Specialist",
+   "what": "Maps deployed models against overlapping regional AI laws, maintains localization dossiers, and coordinates data-residency clearances.",
+   "grows_out_of": [
+    "Compliance Officers",
+    "Regulatory Affairs Specialists"
+   ],
+   "why_a_person": "Conflicting statutes and diplomatic negotiations require human legal interpretation rather than static rule engines.",
+   "strongest_reason_against": "Firms may keep this work under data-privacy officers or outside counsel without establishing a standalone title.",
+   "other_titles_that_count": [
+    "AI Regulatory Affairs Manager",
+    "Global AI Policy Specialist"
+   ],
+   "what_does_not_count": "General privacy lawyers whose work rarely touches automated decision systems.",
+   "early_sign_to_watch": "Multinational hiring for dedicated EU/ASEAN/US AI Act compliance leads during 2027.",
+   "chance": 26
+  },
+  {
+   "title": "Multilingual LLM Red-Team Evaluator",
+   "what": "Designs adversarial prompts, tests dialectal safety failures, logs cultural harms, and benchmarks models across low-resource languages.",
+   "grows_out_of": [
+    "Quality Assurance Analysts and Testers",
+    "Interpreters and Translators"
+   ],
+   "why_a_person": "Idioms, sarcasm, and local taboos shift constantly, defeating English-centric benchmarks and automated graders.",
+   "strongest_reason_against": "Much of the work is gig-contracted or crowdsourced, delaying formalization into standard occupational titles.",
+   "other_titles_that_count": [
+    "AI Safety Red-Teamer",
+    "Multilingual Evaluation Specialist"
+   ],
+   "what_does_not_count": "Casual RLHF crowd workers doing occasional labeling alongside unrelated jobs.",
+   "early_sign_to_watch": "Permanent full-time safety-evaluation teams in frontier labs and regional telecoms during 2027.",
+   "chance": 22
+  },
+  {
+   "title": "Halal AI Governance Officer",
+   "what": "Audits supply-chain, fintech, and recommendation models for shariah compliance, data ethics, and certification alignment.",
+   "grows_out_of": [
+    "Compliance Officers",
+    "Management Analysts"
+   ],
+   "why_a_person": "Religious rulings and certification bodies require accredited human scholars and auditors to interpret novel edge cases.",
+   "strongest_reason_against": "O*NET tracks US labor demand first, so niche Islamic-market titles often stall outside US classifications.",
+   "other_titles_that_count": [
+    "Shariah AI Compliance Officer",
+    "Halal Digital Assurance Lead"
+   ],
+   "what_does_not_count": "Generic halal certifiers reviewing physical ingredients without algorithmic or data governance.",
+   "early_sign_to_watch": "JAKIM, Bank Negara Malaysia, or GCC fintech advisories publishing AI governance guidelines in 2027.",
+   "chance": 14
+  },
+  {
+   "title": "Robotics Cell Calibration Technician",
+   "what": "Aligns industrial arms, re-teaches force-torque sensors, validates safety light curtains, and recalibrates vision cameras after shifts.",
+   "grows_out_of": [
+    "Electromechanical and Mechatronics Technologists and Technicians",
+    "Industrial Machinery Mechanics"
+   ],
+   "why_a_person": "Thermal drift, tooling wear, and physical fixtures require hands-on metrology and tactile verification on the line.",
+   "strongest_reason_against": "Auto-calibration routines may reduce intervention frequency, leaving it folded into existing controls technicians.",
+   "other_titles_that_count": [
+    "Workcell Calibration Specialist",
+    "Robotic Metrology Technician"
+   ],
+   "what_does_not_count": "CAD designers simulating cells offline without shop-floor commissioning.",
+   "early_sign_to_watch": "Contract-manufacturing and electronics-assembly postings in Penang, Johor, or the US Midwest in 2027.",
+   "chance": 30
+  },
+  {
+   "title": "AI Incident Reconstruction Specialist",
+   "what": "Rebuilds timelines of autonomous outages from logs, weights, and sensor traces to assign root causes and remediation.",
+   "grows_out_of": [
+    "Computer Network Support Specialists",
+    "Quality Control Systems Managers"
+   ],
+   "why_a_person": "Cross-system blame analysis and stakeholder reporting demand adversarial reasoning that automated observability tools cannot replace.",
+   "strongest_reason_against": "Site reliability engineers and post-mortem leads may absorb these investigations without a new label.",
+   "other_titles_that_count": [
+    "Autonomous Systems Forensics Engineer",
+    "AI Postmortem Analyst"
+   ],
+   "what_does_not_count": "Standard APM alert responders restarting crashed microservices.",
+   "early_sign_to_watch": "Aviation, rail, or cloud-provider incident-review teams advertising dedicated AI-trace investigators in 2027.",
+   "chance": 18
+  },
+  {
+   "title": "Digital Twin Maintenance Engineer",
+   "what": "Reconciles live telemetry with physics simulations, retrains facility twins after retrofits, and validates predictive-maintenance drift.",
+   "grows_out_of": [
+    "Industrial Engineers",
+    "Simulation and Modeling Engineers"
+   ],
+   "why_a_person": "Asset changes, unrecorded repairs, and sensor degradation require engineering judgment to keep models tethered to reality.",
+   "strongest_reason_against": "Many twins remain pilot dashboards, so maintenance stays split among plant engineers and data analysts.",
+   "other_titles_that_count": [
+    "Twin Operations Engineer",
+    "Cyber-Physical Model Engineer"
+   ],
+   "what_does_not_count": "One-off architectural visualization artists building static 3D renderings.",
+   "early_sign_to_watch": "Data-centre, port, and utility operators recruiting ongoing twin-synchronisation engineers in 2027.",
+   "chance": 21
+  }
+ ],
+ "a_popular_future_job_you_left_out_and_why": "Prompt Engineer: too narrow and unstable as a standalone career; most organizations treat prompting as baseline literacy inside existing roles rather than a durable O*NET occupation.",
+ "the_kind_of_new_work_most_people_are_missing": "Reconciliation and liability work at the seam between probabilistic models and physical or legal reality—catching silent drift, verifying provenance, and absorbing blame when automated systems fail."
+}

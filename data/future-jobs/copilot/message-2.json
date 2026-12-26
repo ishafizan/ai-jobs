@@ -1,0 +1,152 @@
+{
+  "set_a": {
+    "A1": 94,
+    "A2": 72,
+    "A3": 88,
+    "A4": 91,
+    "A5": 96,
+    "A6": 83,
+    "A7": 76,
+    "A8": 69,
+    "A9": 92,
+    "A10": 64,
+    "A11": 78,
+    "A12": 87
+  },
+  "set_b": [
+    {
+      "id": "B1",
+      "chance": 37,
+      "main_reason": "Digital estates are growing, but existing estate professionals may absorb the work.",
+      "closest_title_already_listed": "Personal Financial Advisors"
+    },
+    {
+      "id": "B2",
+      "chance": 74,
+      "main_reason": "Care facilities need reliable robots, but adoption costs and existing maintenance teams limit specialization.",
+      "closest_title_already_listed": "Robotics Technicians"
+    },
+    {
+      "id": "B3",
+      "chance": 91,
+      "main_reason": "Independent AI assurance creates demand, although existing auditors may acquire the necessary expertise.",
+      "closest_title_already_listed": "Information Technology Auditors"
+    },
+    {
+      "id": "B4",
+      "chance": 77,
+      "main_reason": "Automated decisions create disputes, but established legal aid and advocacy occupations may handle them.",
+      "closest_title_already_listed": "Eligibility Interviewers, Government Programs"
+    },
+    {
+      "id": "B5",
+      "chance": 69,
+      "main_reason": "Machine-readable compliance is valuable, but lawyers and software developers may retain separate responsibilities.",
+      "closest_title_already_listed": "Computer Systems Analysts"
+    },
+    {
+      "id": "B6",
+      "chance": 83,
+      "main_reason": "Local language evaluation requires cultural expertise, although localization teams may incorporate these duties.",
+      "closest_title_already_listed": "Software Quality Assurance Analysts and Testers"
+    },
+    {
+      "id": "B7",
+      "chance": 48,
+      "main_reason": "Construction robotics may expand too slowly to establish a separate management occupation.",
+      "closest_title_already_listed": "Construction Managers"
+    },
+    {
+      "id": "B8",
+      "chance": 79,
+      "main_reason": "AI incidents require investigation, but existing safety and forensic specialists may perform the work.",
+      "closest_title_already_listed": "Occupational Health and Safety Specialists"
+    },
+    {
+      "id": "B9",
+      "chance": 88,
+      "main_reason": "Distributed robotic fleets need maintenance, although existing technicians may retain conventional job titles.",
+      "closest_title_already_listed": "Robotics Technicians"
+    },
+    {
+      "id": "B10",
+      "chance": 86,
+      "main_reason": "Organizations need accountable oversight of AI agents, but supervision may become routine management work.",
+      "closest_title_already_listed": "First-Line Supervisors of Office and Administrative Support Workers"
+    },
+    {
+      "id": "B11",
+      "chance": 26,
+      "main_reason": "Demand for human-authenticity certification may remain too limited to sustain a distinct occupation.",
+      "closest_title_already_listed": "Quality Control Inspectors"
+    },
+    {
+      "id": "B12",
+      "chance": 89,
+      "main_reason": "Hospitals need accountable clinical AI oversight, but existing patient safety officers may absorb responsibilities.",
+      "closest_title_already_listed": "Health Information Technologists and Medical Registrars"
+    },
+    {
+      "id": "B13",
+      "chance": 72,
+      "main_reason": "Companion AI creates safety concerns, but automated monitoring and existing trust teams may dominate.",
+      "closest_title_already_listed": "Compliance Officers"
+    },
+    {
+      "id": "B14",
+      "chance": 81,
+      "main_reason": "Schools need human guidance around AI tutors, but teachers may assume these responsibilities.",
+      "closest_title_already_listed": "Instructional Coordinators"
+    },
+    {
+      "id": "B15",
+      "chance": 94,
+      "main_reason": "Synthetic media increases authentication needs, although digital forensic analysts may retain existing titles.",
+      "closest_title_already_listed": "Digital Forensics Analysts"
+    },
+    {
+      "id": "B16",
+      "chance": 84,
+      "main_reason": "Connected infrastructure creates physical cybersecurity needs, but existing technical occupations may absorb them.",
+      "closest_title_already_listed": "Information Security Analysts"
+    }
+  ],
+  "most_overrated_in_set_b": {
+    "id": "B10",
+    "why": "AI agent supervision could become widespread without becoming a separate occupation. Existing managers may simply supervise digital workers alongside people."
+  },
+  "most_underrated_in_set_b": {
+    "id": "B6",
+    "why": "AI evaluation across underserved languages requires cultural judgment and contextual expertise. Global deployment could create substantial demand beyond conventional translation."
+  },
+  "overlap_with_your_ten": [
+    {
+      "your_title": "Personal AI Estate Executor",
+      "id": "B1"
+    },
+    {
+      "your_title": "Household Robot Integration Technician",
+      "id": "B2"
+    },
+    {
+      "your_title": "AI Decision Appeals Specialist",
+      "id": "B4"
+    },
+    {
+      "your_title": "AI Language Heritage Curator",
+      "id": "B6"
+    },
+    {
+      "your_title": "Autonomous Machine Incident Reconstruction Specialist",
+      "id": "B8"
+    },
+    {
+      "your_title": "Robot Behavior Rehabilitation Specialist",
+      "id": "B9"
+    },
+    {
+      "your_title": "AI Evidence Provenance Investigator",
+      "id": "B15"
+    }
+  ]
+}

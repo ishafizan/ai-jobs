@@ -1,0 +1,139 @@
+{
+  "my_ten": [
+    {
+      "title": "AI Halal Compliance Auditor",
+      "before": 65,
+      "after": 60
+    },
+    {
+      "title": "Robot Behavior Coach",
+      "before": 72,
+      "after": 70
+    },
+    {
+      "title": "Synthetic Media Authenticator",
+      "before": 58,
+      "after": 55
+    },
+    {
+      "title": "AI Grief Proxy Manager",
+      "before": 45,
+      "after": 35
+    },
+    {
+      "title": "Algorithmic Bias Bounty Hunter",
+      "before": 81,
+      "after": 75
+    },
+    {
+      "title": "AI Real Estate Staging Coordinator",
+      "before": 68,
+      "after": 65
+    },
+    {
+      "title": "Personal Data Union Negotiator",
+      "before": 52,
+      "after": 45
+    },
+    {
+      "title": "AI Prompt-to-Physical-Product Craftsman",
+      "before": 75,
+      "after": 75
+    },
+    {
+      "title": "Elderly AI Companion Calibrator",
+      "before": 63,
+      "after": 60
+    },
+    {
+      "title": "Automated System Failure Roleplayer",
+      "before": 41,
+      "after": 35
+    }
+  ],
+  "set_b": [
+    {
+      "id": "B1",
+      "before": 30,
+      "after": 25
+    },
+    {
+      "id": "B2",
+      "before": 65,
+      "after": 65
+    },
+    {
+      "id": "B3",
+      "before": 80,
+      "after": 80
+    },
+    {
+      "id": "B4",
+      "before": 45,
+      "after": 40
+    },
+    {
+      "id": "B5",
+      "before": 70,
+      "after": 65
+    },
+    {
+      "id": "B6",
+      "before": 55,
+      "after": 50
+    },
+    {
+      "id": "B7",
+      "before": 60,
+      "after": 55
+    },
+    {
+      "id": "B8",
+      "before": 75,
+      "after": 75
+    },
+    {
+      "id": "B9",
+      "before": 85,
+      "after": 85
+    },
+    {
+      "id": "B10",
+      "before": 70,
+      "after": 50
+    },
+    {
+      "id": "B11",
+      "before": 40,
+      "after": 30
+    },
+    {
+      "id": "B12",
+      "before": 75,
+      "after": 75
+    },
+    {
+      "id": "B13",
+      "before": 50,
+      "after": 40
+    },
+    {
+      "id": "B14",
+      "before": 65,
+      "after": 45
+    },
+    {
+      "id": "B15",
+      "before": 70,
+      "after": 65
+    },
+    {
+      "id": "B16",
+      "before": 80,
+      "after": 80
+    }
+  ],
+  "what_changed_your_mind_most": "The 14% success rate for purely imagined jobs versus 32% for already-growing trends, plus the explicit failure of 'Prompt Engineer' to gain a formal title, showing absorption is more likely than new niche titles.",
+  "where_the_past_is_a_bad_guide_and_why": "Past O*NET updates move slowly, but AI/ML titles quadrupled from 2022 to 2026. This acceleration suggests regulatory and physical-bridge roles will formalize faster than the historical baseline for speculative tech jobs.",
+  "one_question_you_would_ask_before_trusting_these_forecasts": "What specific regulatory mandate or union agreement would force employers to use these exact new titles instead of absorbing the duties into existing roles?"
+}

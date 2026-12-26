@@ -1,0 +1,139 @@
+{
+  "my_ten": [
+    {
+      "title": "AI-hallucination restitution coordinator",
+      "before": 34,
+      "after": 18
+    },
+    {
+      "title": "Autonomous-vehicle roadside recovery technician",
+      "before": 81,
+      "after": 68
+    },
+    {
+      "title": "Microgrid battery-fire lookout",
+      "before": 66,
+      "after": 55
+    },
+    {
+      "title": "Monsoon flood-robot dispatcher",
+      "before": 73,
+      "after": 45
+    },
+    {
+      "title": "AI-incident forensic investigator",
+      "before": 58,
+      "after": 62
+    },
+    {
+      "title": "Synthetic-pet grief counselor",
+      "before": 22,
+      "after": 10
+    },
+    {
+      "title": "Model-nutrition audit chef",
+      "before": 41,
+      "after": 24
+    },
+    {
+      "title": "Dead-robot conservator",
+      "before": 16,
+      "after": 7
+    },
+    {
+      "title": "Human handoff escalation caller",
+      "before": 88,
+      "after": 70
+    },
+    {
+      "title": "Warehouse embodied-edge cartographer",
+      "before": 49,
+      "after": 30
+    }
+  ],
+  "set_b": [
+    {
+      "id": "B1",
+      "before": 22,
+      "after": 12
+    },
+    {
+      "id": "B2",
+      "before": 62,
+      "after": 48
+    },
+    {
+      "id": "B3",
+      "before": 70,
+      "after": 72
+    },
+    {
+      "id": "B4",
+      "before": 55,
+      "after": 38
+    },
+    {
+      "id": "B5",
+      "before": 45,
+      "after": 30
+    },
+    {
+      "id": "B6",
+      "before": 58,
+      "after": 46
+    },
+    {
+      "id": "B7",
+      "before": 65,
+      "after": 50
+    },
+    {
+      "id": "B8",
+      "before": 68,
+      "after": 66
+    },
+    {
+      "id": "B9",
+      "before": 78,
+      "after": 74
+    },
+    {
+      "id": "B10",
+      "before": 60,
+      "after": 34
+    },
+    {
+      "id": "B11",
+      "before": 40,
+      "after": 18
+    },
+    {
+      "id": "B12",
+      "before": 75,
+      "after": 76
+    },
+    {
+      "id": "B13",
+      "before": 66,
+      "after": 58
+    },
+    {
+      "id": "B14",
+      "before": 57,
+      "after": 44
+    },
+    {
+      "id": "B15",
+      "before": 72,
+      "after": 70
+    },
+    {
+      "id": "B16",
+      "before": 74,
+      "after": 72
+    }
+  ],
+  "what_changed_your_mind_most": "Prompt engineer never being added mattered most: hot AI labels fail when narrow, task-like, or absorbed into larger roles. Fast-growing titles reached only 32%, so I cut niche names and kept assurance, safety, physical-fleet work.",
+  "where_the_past_is_a_bad_guide_and_why": "2017-2018 imagination preceded the 2022 AI surge, so its 14% base rate understates assurance, clinical safety, and OT-security roles, while overestimating gimmick consumer niches that need social adoption, not just technical possibility.",
+  "one_question_you_would_ask_before_trusting_these_forecasts": "Which titles were counted as added: exact O*NET occupation titles only, or also alternate and emerging titles reported by employers?"
+}
