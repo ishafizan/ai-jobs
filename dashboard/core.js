@@ -1,7 +1,7 @@
 // core: shared state, helpers, calcs, tabs and controls
 window.AJ = window.AJ || {};
 const AJ = window.AJ;
-AJ.state = AJ.state || { view: 'sankey', group: '', base: 'dosm', wsel: null, msel: null, track: 'build', isel: null, iall: false, mright: 'band' };
+AJ.state = AJ.state || { view: 'sankey', group: '', base: 'dosm', wsel: null, msel: null, track: 'build', iiview: 'scatter', isel: null, iall: false, mright: 'band' };
 AJ.bands = ['High', 'Moderate', 'Minimal', 'Not exposed'];
 AJ.bandColor = (b) => ({
   'High': 'var(--cds-chart-status-critical)',
@@ -72,7 +72,7 @@ AJ.selMy = (sel) => {
 AJ.selIi = (sel) => {
   AJ.state.isel = sel;
   document.querySelectorAll('[data-clear="ii"]').forEach((b) => { b.disabled = !sel; });
-  ['iisel', 'iiquad', 'iiheat'].forEach((n) => dash.draw(n));
+  ['iisel', 'iiquad', 'iiheat', 'nearpick', 'neartab'].forEach((n) => dash.draw(n));
 };
 AJ.match = (row, sel) => !sel || Object.keys(sel).every((k) => row[k] === sel[k]);
 AJ.selText = (sel) => !sel ? '' : Object.values(sel).join(', ');
@@ -166,6 +166,48 @@ dash.calc('ii_sum', {
       cler_b: Math.round(d3.mean(cl, (r) => +r.ii_build)), cler_a: Math.round(d3.mean(cl, (r) => +r.ii_assure)) }];
   }
 });
+dash.calc('world_tk', {
+  title: 'World tab: key takeaways for each chart',
+  description: 'Counts, ranks and extremes behind the takeaways: job groups by exposure level, the 10 most exposed jobs, exposure against chatbot use, and the split across levels.',
+  inputs: ['world_occ'],
+  fn: (occ) => {
+    const num = (a, f) => a.filter(f).length, hi = (r) => r.band === 'High';
+    const trio = occ.filter((r) => ['Finance', 'Clerical', 'Tech'].includes(r.group)), cs = occ.filter((r) => r.group === 'Customer service & sales');
+    const tb = AJ.iiTop(occ, 'ii_build'), ta = AJ.iiTop(occ, 'ii_assure');
+    const ten = occ.slice().sort((a, b) => (+b.ilo_score) - (+a.ilo_score)).slice(0, 10);
+    const max = d3.greatest(occ, (r) => +r.ilo_score), min = d3.least(occ, (r) => +r.ilo_score), use = d3.greatest(occ, (r) => +r.ms_score);
+    const med = d3.median(occ, (r) => +r.ms_score);
+    const place = (name) => { const j = occ.find((r) => r.occupation === name); return j ? 1 + num(occ, (r) => +r.ms_score > +j.ms_score) : null; };
+    return [{ n: occ.length, high: num(occ, hi), mod: num(occ, (r) => r.band === 'Moderate'), mini: num(occ, (r) => r.band === 'Minimal'), none: num(occ, (r) => r.band === 'Not exposed'),
+      high_pct: Math.round(num(occ, hi) / occ.length * 100), none_pct: Math.round(num(occ, (r) => r.band === 'Not exposed') / occ.length * 100),
+      trio_n: trio.length, trio_high: num(trio, hi), cs_high: num(cs, hi), cs_mod: num(cs, (r) => r.band === 'Moderate'), cs_min: num(cs, (r) => r.band === 'Minimal'),
+      build_high: num(occ, (r) => tb.has(r.occupation) && hi(r)), assure_high: num(occ, (r) => ta.has(r.occupation) && hi(r)),
+      max: +max.ilo_score, max_job: max.occupation, min: +min.ilo_score, min_job: min.occupation,
+      ten_paper: num(ten, (r) => r.group === 'Clerical' || r.group === 'Finance'), ten_dec: num(ten, (r) => r.wef === 'declining'),
+      dec: num(occ, (r) => hi(r) && r.wef === 'declining'), gro: num(occ, (r) => hi(r) && r.wef === 'growing'), none_dec: num(occ, (r) => r.band === 'Not exposed' && r.wef === 'declining'),
+      rho: Math.round(AJ.corr(AJ.rank(occ.map((r) => +r.ilo_score)), AJ.rank(occ.map((r) => +r.ms_score))) * 100) / 100,
+      low_use: num(occ, (r) => hi(r) && +r.ms_score < med), use_job: use.occupation, use_max: +use.ms_score,
+      trans_use: place('Transcriptionists'), entry_use: place('Data entry clerks') }];
+  }
+});
+dash.calc('ii_tk', {
+  title: 'AI readiness: key takeaways for each chart and track',
+  description: 'Jobs at 50 or more on II-Build and on II-Assure, how many of them are highly exposed or on employers\' lists, the leaders, their lowest US median salary, and the clerical average.',
+  inputs: ['world_occ'],
+  fn: (occ) => {
+    const s = occ.filter((r) => AJ.has(r.ii_build)), num = (a, f) => a.filter(f).length;
+    const B = s.filter((r) => +r.ii_build >= 50), A = s.filter((r) => +r.ii_assure >= 50), hi = (r) => r.band === 'High';
+    const tb = d3.greatest(s, (r) => +r.ii_build), ta = d3.greatest(s, (r) => +r.ii_assure), lp = d3.least(B, (r) => +r.us_median_pay), cl = s.filter((r) => r.group === 'Clerical');
+    const j = (n, f) => { const r = s.find((x) => x.occupation === n); return r ? Math.round(+r[f]) : null; };
+    const under = (r) => +r.ii_build < 50 && +r.ii_assure < 50, H = s.filter(hi), D = s.filter((r) => r.wef === 'declining'), of = (n) => s.filter((r) => r.group === n);
+    return [{ h_n: H.length, h_under: num(H, under), h_near: num(H, (r) => !under(r)), h_b: num(H, (r) => AJ.quad(r) === 'Closer to building'), h_a: num(H, (r) => AJ.quad(r) === 'Closer to assurance'), h_both: num(H, (r) => AJ.quad(r) === 'Halfway or more on both'),
+      d_n: D.length, d_under: num(D, under), te_n: of('Tech').length, te_near: num(of('Tech'), (r) => !under(r)), la_n: of('Language & media').length, fi_n: of('Finance').length, fi_a: num(of('Finance'), (r) => +r.ii_assure >= 50),
+      under: num(s, under), n: s.length, b_n: B.length, a_n: A.length, both: num(B, (r) => +r.ii_assure >= 50), b_high: num(B, hi), a_high: num(A, hi),
+      b_gro: num(B, (r) => r.wef === 'growing'), a_dec: num(A, (r) => r.wef === 'declining'), b_top: tb.occupation, b_max: Math.round(+tb.ii_build), a_top: ta.occupation, a_max: Math.round(+ta.ii_assure),
+      pay_job: lp.occupation, pay: +lp.us_median_pay, cl_b: Math.round(d3.mean(cl, (r) => +r.ii_build)), cl_a: Math.round(d3.mean(cl, (r) => +r.ii_assure)),
+      civil: j('Civil engineers', 'ii_build'), arch: j('Architects', 'ii_build'), entry: j('Data entry clerks', 'ii_assure'), acct: j('Accountants & auditors', 'ii_assure') }];
+  }
+});
 dash.calc('tk_my', {
   title: 'Malaysia takeaways: concentration and low-exposure roles',
   description: 'Retail and food\'s share of TalentCorp\'s highly impacted employees, flagged roles that are Minimal or Not exposed on the ILO scale, and the shares in Energy and Aerospace.',
@@ -220,6 +262,23 @@ AJ.val('t-myexp', 'my_sum', 'model_exposed_pct');
 AJ.val('t-myhi', 'my_sum', 'model_high_pct');
 [['i-hb', 'high_b50'], ['i-hn', 'high_n'], ['i-hb2', 'high_b50'], ['i-hn2', 'high_n'], ['i-clb', 'cler_b'], ['i-cla', 'cler_a'], ['i-n', 'n']].forEach(([n, f]) => AJ.val(n, 'ii_sum', f));
 [['t-rf', 'rf_pct'], ['t-low', 'roles_low'], ['t-lown', 'roles_n'], ['t-lowp', 'roles_low_pct'], ['t-en', 'energy_pct'], ['t-ae', 'aero_pct']].forEach(([n, f]) => AJ.val(n, 'tk_my', f));
+// World tab: key takeaways for each chart
+[['ks-fin_high', 'tk', 'fin_high'], ['ks-fin_n', 'tk', 'fin_n'], ['ks-cler_high', 'tk', 'cler_high'], ['ks-cler_n', 'tk', 'cler_n'],
+ ['ks-tech_high', 'tk', 'tech_high'], ['ks-tech_n', 'tk', 'tech_n'], ['ks-trio_high', 'world_tk', 'trio_high'], ['ks-high', 'world_tk', 'high'],
+ ['ks-hands_n', 'tk', 'hands_n'], ['ks-cs_high', 'world_tk', 'cs_high'], ['ks-cs_mod', 'world_tk', 'cs_mod'], ['ks-cs_min', 'world_tk', 'cs_min'],
+ ['ks-build_high', 'world_tk', 'build_high'], ['ks-assure_high', 'world_tk', 'assure_high'], ['kb-max', 'world_tk', 'max', d3.format('.2f')], ['kb-max_job', 'world_tk', 'max_job', (v) => v.toLowerCase()],
+ ['kb-min', 'world_tk', 'min', d3.format('.2f')], ['kb-min_job', 'world_tk', 'min_job', (v) => v.toLowerCase()], ['kb-ten_paper', 'world_tk', 'ten_paper'], ['kb-ten_dec', 'world_tk', 'ten_dec'],
+ ['kb-high', 'world_tk', 'high'], ['kb-dec', 'world_tk', 'dec'], ['kb-gro', 'world_tk', 'gro'], ['kb-none_dec', 'world_tk', 'none_dec'],
+ ['kc-rho', 'world_tk', 'rho'], ['kc-low_use', 'world_tk', 'low_use'], ['kc-high', 'world_tk', 'high'], ['kc-trans_use', 'world_tk', 'trans_use'],
+ ['kc-n', 'world_tk', 'n'], ['kc-use_job', 'world_tk', 'use_job'], ['kc-use_max', 'world_tk', 'use_max', d3.format('.2f')], ['kc-entry_use', 'world_tk', 'entry_use'],
+ ['kp-high', 'world_tk', 'high'], ['kp-n', 'world_tk', 'n'], ['kp-high_pct', 'world_tk', 'high_pct'], ['kp-mod', 'world_tk', 'mod'],
+ ['kp-mini', 'world_tk', 'mini'], ['kp-none', 'world_tk', 'none'], ['kp-none_pct', 'world_tk', 'none_pct'], ['kp-w_high', 'world_cmp', 'w_high'],
+ ['kp-trio_n', 'world_tk', 'trio_n'], ['kp-n2', 'world_tk', 'n']].forEach(([n, s, f, m]) => AJ.val(n, s, f, m));
+// AI readiness tab: key takeaways for the scatterplot, by track
+[['qb-b_n', 'b_n'], ['qb-n', 'n'], ['qb-b_top', 'b_top'], ['qb-b_max', 'b_max'], ['qb-b_high', 'b_high'], ['qb-b_n2', 'b_n'],
+ ['qb-b_gro', 'b_gro'], ['qb-pay_job', 'pay_job', (v) => v.toLowerCase()], ['qb-pay', 'pay', (v) => '$' + d3.format(',')(v)], ['qb-cl_b', 'cl_b'], ['qb-civil', 'civil'], ['qb-arch', 'arch'],
+ ['qa-a_n', 'a_n'], ['qa-n', 'n'], ['qa-b_n', 'b_n'], ['qa-a_top', 'a_top'], ['qa-a_max', 'a_max'], ['qa-both', 'both'],
+ ['qa-a_high', 'a_high'], ['qa-a_n2', 'a_n'], ['qa-a_dec', 'a_dec'], ['qa-entry', 'entry'], ['qa-acct', 'acct']].forEach(([n, f, m]) => AJ.val(n, 'ii_tk', f, m));
 // key takeaways cards
 [['k-fin', 'fin_high'], ['k-finn', 'fin_n'], ['k-cl', 'cler_high'], ['k-cln', 'cler_n'], ['k-te', 'tech_high'], ['k-ten', 'tech_n'], ['k-hand', 'hands_n'], ['k-mycl', 'cler_share_pct'],
  ['s-te', 'tech_high'], ['s-ten', 'tech_n'], ['s-hand', 'hands_n']].forEach(([n, f]) => AJ.val(n, 'tk', f));
@@ -255,6 +314,10 @@ dash.draw('iisel', (el) => {
 
   document.querySelectorAll('.aj [data-view]').forEach((b) => b.addEventListener('click', () => {
     AJ.state.view = b.dataset.view;
+    // the takeaways above the chart change length: keep the button where the reader clicked it
+    const y0 = b.getBoundingClientRect().top;
+    document.querySelectorAll('.aj [data-kt]').forEach((n) => { n.hidden = n.dataset.kt !== AJ.state.view; });
+    window.scrollBy(0, b.getBoundingClientRect().top - y0);
     document.querySelectorAll('.aj [data-view]').forEach((x) => x.setAttribute('aria-pressed', x === b ? 'true' : 'false'));
     document.querySelectorAll('.aj [data-view-note]').forEach((n) => { n.hidden = n.dataset.viewNote !== AJ.state.view; });
     dash.draw('worldviz');
@@ -280,10 +343,21 @@ dash.draw('iisel', (el) => {
   }));
   document.querySelectorAll('[data-clear="ii"]').forEach((b) => b.addEventListener('click', () => AJ.selIi(null)));
   document.querySelectorAll('.aj [data-track]').forEach((b) => b.addEventListener('click', () => {
-    AJ.state.track = b.dataset.track;
-    document.querySelectorAll('.aj [data-track]').forEach((x) => x.setAttribute('aria-pressed', x === b ? 'true' : 'false'));
+    AJ.state.track = b.dataset.track; // the takeaways and the table below always show the same track
+    const y0 = b.getBoundingClientRect().top;
+    document.querySelectorAll('.aj [data-track]').forEach((x) => x.setAttribute('aria-pressed', x.dataset.track === b.dataset.track ? 'true' : 'false'));
     document.querySelectorAll('.aj [data-track-note]').forEach((n) => { n.hidden = n.dataset.trackNote !== AJ.state.track; });
+    window.scrollBy(0, b.getBoundingClientRect().top - y0);
+    if (AJ.state.iiview === 'ranges' || AJ.state.iiview === 'near') { dash.draw('iiquad'); dash.draw('neartab'); }
     dash.draw('iiheat');
+  }));
+  document.querySelectorAll('.aj [data-iiview]').forEach((b) => b.addEventListener('click', () => {
+    AJ.state.iiview = b.dataset.iiview;
+    const y0 = b.getBoundingClientRect().top;
+    document.querySelectorAll('.aj [data-iiview]').forEach((x) => x.setAttribute('aria-pressed', x === b ? 'true' : 'false'));
+    document.querySelectorAll('.aj [data-iiview-note]').forEach((n) => { n.hidden = !n.dataset.iiviewNote.split(' ').includes(AJ.state.iiview); });
+    window.scrollBy(0, b.getBoundingClientRect().top - y0);
+    dash.draw('iiquad');
   }));
   document.querySelectorAll('#ii-all').forEach((c) => c.addEventListener('change', () => { AJ.state.iall = c.checked; dash.draw('iisel'); dash.draw('iiheat'); }));
   document.querySelectorAll('.aj .enlarge').forEach((b) => b.addEventListener('click', () => {

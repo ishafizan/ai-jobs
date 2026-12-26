@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use or adapt this work, please credit it as below."
+title: "Which jobs is AI really coming for?"
+type: dataset
+authors:
+  - given-names: Ishafizan
+    family-names: Ishak
+date-released: 2026-12-26
+url: "https://github.com/ishafizan/ai-jobs"
+repository-code: "https://github.com/ishafizan/ai-jobs"

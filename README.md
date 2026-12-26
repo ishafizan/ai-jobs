@@ -41,9 +41,33 @@ Band width is the number of jobs, and the number after each job is its exposure 
 
 Salaries are US medians for employees (Bureau of Labor Statistics, May 2025). They are shown beside exposure and are not part of the AI readiness index.
 
+**Use against exposure**: which jobs use chatbots more, or less, than their exposure suggests.
+
+![Chatbot use above or below what exposure suggests](docs/img/world-use-gap.png)
+
 **AI readiness: where each job stands on the two tracks**
 
 ![II-Build against II-Assure](docs/img/ii-quadrant.png)
+
+**From exposure to readiness**: 22 of the 34 highly exposed jobs with skill ratings are under halfway on both tracks.
+
+![Sankey: job groups to exposure levels to AI readiness](docs/img/ii-sankey.png)
+
+**How firm is each score?** Every job scored 2,000 times with the weights moved by up to 25%. Green stays above halfway, amber is too close to call:
+
+![Score ranges on II-Build](docs/img/ii-ranges.png)
+
+**Skills map** (principal component analysis of the eight skill criteria): jobs that need similar AI-related skills sit close together.
+
+![Skills map](docs/img/ii-skills-map.png)
+
+**3D landscape**: where jobs crowd together on the two tracks. The surface is smoothed, so it shows shape, not exact scores.
+
+![3D landscape of the two tracks](docs/img/ii-landscape.png)
+
+**Nearest jobs by skill**: jobs joined when their 161 ratings of skills, knowledge, abilities and work activities are alike. For 30 of the 34 highly exposed jobs, the closest match is highly exposed too.
+
+![Network of jobs with similar skills](docs/img/ii-nearest.png)
 
 **What drives each score** (criterion scores from red, at the average job, to green, at the target roles):
 
@@ -100,8 +124,10 @@ Poster screenshots and the donation QR codes are not part of this repository, so
 pip install pandas numpy openpyxl
 python3 scripts/ii_compute.py        # II for the 76 occupations -> data/ii/ii_scores.csv
 python3 scripts/ii_sensitivity.py    # weight sensitivity -> data/ii/ii_sensitivity.json
+python3 scripts/ii_ranges.py         # score ranges and skills map -> data/processed/ii_ranges.json, ii_axes.json
 python3 scripts/merge_ii.py          # adds II to data/processed/world_occupations.*
 python3 scripts/merge_us_pay.py      # adds US median salary to data/processed/world_occupations.*
+python3 scripts/nearest_jobs.py      # nearest jobs by skill -> data/processed/nearest_jobs.json
 python3 scripts/role_ii.py           # II for TalentCorp's 84 roles
 python3 scripts/country_exposure.py  # 175 countries + world
 python3 scripts/asean_detailed.py    # ASEAN comparison from detailed occupations
@@ -109,6 +135,7 @@ python3 scripts/sg_national.py       # Singapore: firm survey, finance roles, gr
 python3 scripts/sg_workers.py        # Singapore: residents by detailed occupation
 python3 scripts/poster4.py           # Poster 4's scores against the source data
 npm install && node scripts/map_paths.mjs   # world map shapes, map positions, nearest neighbours
+python3 scripts/snapshot.py save     # dated record of every job's scores -> data/history/
 ```
 
 ## AI readiness index (II): method in brief
@@ -120,6 +147,17 @@ npm install && node scripts/map_paths.mjs   # world map shapes, map positions, n
 - **Checks.** In 2,000 random weight sets (each weight ±25%), at least 9 of each track's top 10 stay in the top 10, and the rank correlation never falls below 0.98.
 
 The full method, with known limits, is in [`data/ii/ii_method.txt`](data/ii/ii_method.txt).
+
+## Tracking changes over time
+
+`data/history/` keeps a dated record of all 76 jobs: exposure, chatbot use, employers' outlook, US salary, and both AI readiness scores and ranks. The first record is 26 December 2026. After a data update, save a new record and compare the two:
+
+```bash
+python3 scripts/snapshot.py save
+python3 scripts/snapshot.py compare 2026-12-26 <new date>
+```
+
+Scores move only when a source publishes new data or the method changes, so each record also stores its sources and weights.
 
 ## Adding a country
 
@@ -133,9 +171,11 @@ viewer/             runs the dashboard locally (stand-in for the hosted runtime,
 docs/img/           chart snapshots used in this README
 scripts/            data preparation, II computation, country estimates, map (run from the repository root)
 data/processed/     the tables the dashboard reads
+data/history/       dated records of every job's scores, for tracking changes
 data/ii/            O*NET extracts, averages, parameters, II scores, sensitivity results, method
 data/raw/microsoft/ Microsoft "Working with AI" applicability scores (CC BY 4.0)
 data/raw/ilostat/   ILOSTAT modelled employment by occupation, 2025, all countries
+data/raw/onet/      not included: download the O*NET 31.1 database (CSV, all files) from onetcenter.org/database.html as db_31_1_csv.zip to rerun nearest_jobs.py
 data/raw/mom/       not included: download mrsd_69_Emp_Res_DetailedOcc_Sex.xlsx from stats.mom.gov.sg to rerun sg_workers.py
 data/raw/bls/       not included: download oesm25nat.zip (May 2025, National, XLSX) from bls.gov/oes/tables.htm to rerun merge_us_pay.py
 data/raw/ilo-explorer/ not included: export "Employment by sex and occupation - ISCO level 2 (thousands)", annual, South-Eastern Asia, from the ILOSTAT data explorer to rerun asean_detailed.py
@@ -175,7 +215,7 @@ The posters are third-party content and are not included here; `data/processed/p
 
 This repository includes information from the O*NET 31.1 Database by the U.S. Department of Labor, Employment and Training Administration (USDOL/ETA), used under the CC BY 4.0 licence. O*NET® is a trademark of USDOL/ETA. USDOL/ETA has not approved, endorsed or tested these modifications.
 
-**Code** in this repository is released under the MIT licence (see `LICENSE`). **Derived data** produced here (job families, hand matches, II scores) is released under CC BY 4.0: please credit "Ishafizan Ishak, Which jobs is AI really coming for?". Third-party data stays under its original terms.
+**Code** in this repository is released under the MIT licence (see `LICENSE`). The **text, charts and derived data** produced here (job families, hand matches, II scores) are released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): please credit "Ishafizan Ishak, Which jobs is AI really coming for?", link to this repository and the licence, and say what you changed. Third-party data stays under its original terms.
 
 ## Limits
 

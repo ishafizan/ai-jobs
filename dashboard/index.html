@@ -1,14 +1,15 @@
 <meta name="dash-one-writer">
 <meta name="dash-form" content="freeform">
 <style>
-.aj{display:flex;flex-direction:column;gap:var(--cds-gap-xl);max-width:72rem}
-.aj h1{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title);line-height:1.15;margin:0;max-width:24ch}
-.aj h2{font-size:var(--cds-font-size-heading);font-weight:var(--cds-font-weight-medium);margin:0;max-width:60ch}
+/* --tw: text width, set to end level with the last menu item */
+.aj{--tw:52.6rem;display:flex;flex-direction:column;gap:var(--cds-gap-xl);max-width:72rem}
+.aj h1{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title);line-height:1.15;margin:0;max-width:var(--tw)}
+.aj h2{font-size:var(--cds-font-size-heading);font-weight:var(--cds-font-weight-medium);margin:0;max-width:var(--tw)}
 .aj h3{font-size:var(--cds-font-size-body);font-weight:var(--cds-font-weight-medium);margin:0}
 .aj p{margin:0}
-.aj .lede{font-family:var(--font-anthropic-serif);font-size:var(--cds-font-size-heading);line-height:1.45;max-width:60ch}
+.aj .lede{font-family:var(--font-anthropic-serif);font-size:var(--cds-font-size-heading);line-height:1.45;max-width:var(--tw)}
 .aj .lede b{font-weight:400;font-variant-numeric:tabular-nums;border-bottom:2px solid var(--cds-chart-status-critical)}
-.aj .note{color:var(--color-fg-muted);font-size:var(--cds-font-size-caption);line-height:1.5;max-width:70ch}
+.aj .note{color:var(--color-fg-muted);font-size:var(--cds-font-size-caption);line-height:1.5;max-width:var(--tw)}
 .aj .tabs{display:flex;gap:var(--cds-gap-lg);flex-wrap:wrap;border-bottom:1px solid var(--color-border-line)}
 .aj .tab{background:none;border:0;border-bottom:2px solid transparent;padding:var(--cds-pad-sm) 0;font:inherit;color:var(--color-fg-muted);cursor:pointer}
 .aj .tab[aria-selected="true"]{color:var(--color-fg);border-bottom-color:var(--color-fg)}
@@ -26,7 +27,7 @@
 .aj .btn.clear:disabled{opacity:.45;cursor:default}
 .aj .mk{font-size:11px;width:12px;text-align:center}
 .aj .howto p{margin-top:var(--cds-gap-xs)}
-.aj ol.takeaways{list-style:decimal;margin:0;padding-left:1.4em;display:flex;flex-direction:column;gap:var(--cds-gap-lg);max-width:70ch}
+.aj ol.takeaways{list-style:decimal;margin:0;padding-left:1.4em;display:flex;flex-direction:column;gap:var(--cds-gap-lg);max-width:var(--tw)}
 .aj ol.takeaways li::marker{font-family:var(--font-anthropic-serif);color:var(--color-fg-muted)}
 .aj ol.takeaways h3{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-heading);margin-bottom:var(--cds-gap-xs)}
 .aj .seg{display:inline-flex;border:1px solid var(--color-border-line);border-radius:var(--cds-radius);overflow:hidden}
@@ -38,6 +39,9 @@
 .aj .legend li{display:flex;align-items:center;gap:6px}
 .aj .sw{display:inline-block;width:12px;height:12px;border-radius:2px}
 .aj .chart{position:relative;min-height:240px}
+.aj .chart::after{content:"© 2026 Ishafizan Ishak · github.com/ishafizan/ai-jobs · CC BY 4.0";display:block;text-align:right;font-size:11px;line-height:1.4;color:var(--color-fg-muted);padding-top:6px}
+.aj footer.credit{border-top:1px solid var(--color-border-line);padding-top:var(--cds-pad-lg)}
+.aj footer.credit a{color:var(--color-fg)}
 .aj .chart svg{display:block;width:100%;height:auto;overflow:visible}
 .aj .chart text{font-size:12px;fill:var(--color-fg)}
 .aj .chart .muted{fill:var(--cds-text-secondary)}
@@ -58,7 +62,15 @@
 .aj details>summary{cursor:pointer;font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
 .aj details[open]>summary{margin-bottom:var(--cds-gap-sm)}
 .aj .lnk{background:none;border:0;padding:0;font:inherit;color:var(--color-fg);text-decoration:underline;cursor:pointer}
-.aj .headline{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title);line-height:1.25;max-width:44ch}
+.aj details.kt>summary{font-size:var(--cds-font-size-heading);font-weight:var(--cds-font-weight-medium);color:var(--color-fg)}
+.aj details.kt>summary .bulb{display:inline-block;width:18px;height:18px;fill:#e0a526;vertical-align:-3px;margin:0 6px 0 4px}
+.aj details.kt .seg{margin:var(--cds-gap-xs) 0 0}
+.aj .controls .seg,.aj .kt .seg{flex-wrap:wrap}
+.aj td.sub{font-weight:var(--cds-font-weight-medium);color:var(--color-fg-muted);padding-top:14px}
+.aj #ii-rot{width:min(320px,60vw)}
+.aj .ktv{font-size:var(--cds-font-size-caption);font-weight:400;color:var(--color-fg-muted);margin-left:8px}
+.aj details.kt .headline{margin-top:var(--cds-gap-md)}
+.aj .headline{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title);line-height:1.25;max-width:var(--tw)}
 .aj .three{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:var(--cds-gap-md);margin:var(--cds-gap-sm) 0}
 .aj .col{border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-lg)}
 .aj .col.data{background:var(--color-panel)}
@@ -68,7 +80,7 @@
 .aj .col h4{font-size:var(--cds-font-size-caption);font-weight:var(--cds-font-weight-medium);color:var(--color-fg-muted);margin:var(--cds-gap-md) 0 0}
 .aj .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:var(--cds-gap-lg)}
 /* posters */
-.aj .intro{display:flex;flex-direction:column;gap:var(--cds-gap-md);max-width:72ch}
+.aj .intro{display:flex;flex-direction:column;gap:var(--cds-gap-md);max-width:var(--tw)}
 .aj .intro h2{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title);line-height:1.2}
 .aj .intro p{font-size:var(--cds-font-size-body);line-height:1.6}
 .aj .posters{display:flex;flex-direction:column;gap:var(--cds-gap-xl)}
@@ -104,8 +116,9 @@
 .aj h2.bulbh{display:flex;align-items:center;gap:8px}
 .aj h2 .bulb{flex:none;width:18px;height:18px;fill:#e0a526}
 .aj .csearch input{font:inherit;font-size:var(--cds-font-size-caption);padding:6px 10px;min-width:16rem;border:1px solid var(--color-border-line);border-radius:var(--cds-radius);background:var(--color-bg);color:var(--color-fg)}
+.aj .callout,.aj ol.takeaways{box-sizing:border-box}
 .aj .callout .bulb{flex:none;width:18px;height:18px;fill:#e0a526}
-.aj .callout{display:flex;gap:var(--cds-gap-sm);align-items:flex-start;padding:var(--cds-pad-md) var(--cds-pad-lg);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);max-width:70ch}
+.aj .callout{display:flex;gap:var(--cds-gap-sm);align-items:flex-start;padding:var(--cds-pad-md) var(--cds-pad-lg);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);max-width:var(--tw)}
 .aj .national{display:flex;flex-direction:column;gap:var(--cds-gap-xl)}
 .aj .national>h2.nat-h{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title);padding-top:var(--cds-pad-lg);border-top:2px solid var(--color-fg)}
 .aj .give{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:var(--cds-gap-xl);max-width:46rem}
@@ -143,8 +156,170 @@
   <section id="world" role="tabpanel">
     <p class="lede" data-read lang="en">The jobs most exposed to AI are the ones that move information between documents: data entry, bookkeeping, payroll and claims processing top the exposure index. Exposed is not the same as disappearing: <b data-draw="w-grow" data-source="world_sum" data-field="top2_growing" data-row="0">—</b> of the <b data-draw="w-top" data-source="world_sum" data-field="top2" data-row="0">—</b> most exposed occupations here are on employers' lists of jobs expected to grow.</p>
 
+    <div class="block" id="world-means">
+      <details class="kt" open><summary><svg class="ico bulb" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1a4.5 4.5 0 0 0-2.6 8.2c.4.3.6.7.6 1.2V11h4v-.6c0-.5.2-.9.6-1.2A4.5 4.5 0 0 0 8 1zM6 12.5h4V13a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1z"/></svg>Key takeaways <span class="ktv" data-kt="sankey">Sankey</span><span class="ktv" data-kt="bars" hidden>Bar chart</span><span class="ktv" data-kt="scatter" hidden>Scatterplot</span><span class="ktv" data-kt="donut" hidden>Pie</span><span class="ktv" data-kt="pay" hidden>Salary</span><span class="ktv" data-kt="gap" hidden>Use gap</span></summary>
+      <div data-kt="sankey">
+      <h2 class="headline">Most finance, clerical and tech jobs are highly exposed. No hands-on or care job is</h2>
+      <div class="three" data-read lang="en">
+        <div class="col data"><h3>What the data shows</h3><ul>
+          <li><b><span data-draw="ks-fin_high" data-source="tk" data-field="fin_high" data-row="0">—</span> of <span data-draw="ks-fin_n" data-source="tk" data-field="fin_n" data-row="0">—</span></b> finance jobs, <b><span data-draw="ks-cler_high" data-source="tk" data-field="cler_high" data-row="0">—</span> of <span data-draw="ks-cler_n" data-source="tk" data-field="cler_n" data-row="0">—</span></b> clerical jobs and <b><span data-draw="ks-tech_high" data-source="tk" data-field="tech_high" data-row="0">—</span> of <span data-draw="ks-tech_n" data-source="tk" data-field="tech_n" data-row="0">—</span></b> tech jobs flow into High.</li>
+          <li>Those three groups supply <b><span data-draw="ks-trio_high" data-source="world_tk" data-field="trio_high" data-row="0">—</span> of the <span data-draw="ks-high" data-source="world_tk" data-field="high" data-row="0">—</span></b> highly exposed jobs.</li>
+          <li>None of the <b><span data-draw="ks-hands_n" data-source="tk" data-field="hands_n" data-row="0">—</span></b> jobs in trades, food and personal service, and education and health reaches High.</li>
+          <li>Some groups split. Customer service and sales has <span data-draw="ks-cs_high" data-source="world_tk" data-field="cs_high" data-row="0">—</span> jobs in High, <span data-draw="ks-cs_mod" data-source="world_tk" data-field="cs_mod" data-row="0">—</span> in Moderate and <span data-draw="ks-cs_min" data-source="world_tk" data-field="cs_min" data-row="0">—</span> in Minimal.</li>
+          <li><b><span data-draw="ks-build_high" data-source="world_tk" data-field="build_high" data-row="0">—</span> of the 10</b> jobs closest to AI engineering are highly exposed, against <span data-draw="ks-assure_high" data-source="world_tk" data-field="assure_high" data-row="0">—</span> of the 10 closest to AI compliance work.</li>
+        </ul></div>
+        <div class="col"><h3>What it means for you</h3><ul>
+          <li>Work built on documents and data is where AI tools reach furthest.</li>
+          <li>Your job group is a first clue, not the answer. Jobs in the same group can land at different levels.</li>
+          <li>A High rating means many of the job's tasks could change. It does not mean the job goes.</li>
+          <li>Being exposed to AI and being close to building it often go together.</li>
+          <li>Low exposure is about AI tools that read and write. Robots and other machines are a separate question.</li>
+        </ul></div>
+        <div class="col act"><h3>What to consider</h3><ul>
+          <li>Point at your job group to see where its jobs land.</li>
+          <li>Look for jobs in your group at a lower level, and ask what they do differently.</li>
+          <li>List the tasks that turn one document into another. Those are likely to change first.</li>
+          <li>Look for ◆ and ◇ beside a job. They mark skills already close to AI engineering or AI compliance work.</li>
+          <li>Click your job to show its scores, employers' outlook and salary in the table.</li>
+        </ul></div>
+      </div>
+      </div>
+      <div data-kt="bars" hidden>
+      <h2 class="headline">Paperwork tops the list. Farm, building and kitchen work sits at the bottom</h2>
+      <div class="three" data-read lang="en">
+        <div class="col data"><h3>What the data shows</h3><ul>
+          <li>Scores run from <b><span data-draw="kb-max" data-source="world_tk" data-field="max" data-row="0">—</span></b> for <span data-draw="kb-max_job" data-source="world_tk" data-field="max_job" data-row="0">—</span> down to <b><span data-draw="kb-min" data-source="world_tk" data-field="min" data-row="0">—</span></b> for <span data-draw="kb-min_job" data-source="world_tk" data-field="min_job" data-row="0">—</span>. A score of 1 would mean every task.</li>
+          <li><b><span data-draw="kb-ten_paper" data-source="world_tk" data-field="ten_paper" data-row="0">—</span> of the 10</b> highest scores belong to clerical and finance jobs.</li>
+          <li>Employers expect <b><span data-draw="kb-ten_dec" data-source="world_tk" data-field="ten_dec" data-row="0">—</span></b> of those 10 to shrink by 2030, and none to grow.</li>
+          <li>Across all <span data-draw="kb-high" data-source="world_tk" data-field="high" data-row="0">—</span> highly exposed jobs, <b><span data-draw="kb-dec" data-source="world_tk" data-field="dec" data-row="0">—</span></b> are expected to shrink and <b><span data-draw="kb-gro" data-source="world_tk" data-field="gro" data-row="0">—</span></b> to grow. The rest are on neither list.</li>
+          <li>A low score is no guarantee: <b><span data-draw="kb-none_dec" data-source="world_tk" data-field="none_dec" data-row="0">—</span></b> of the jobs rated Not exposed, security guards and cleaners, are also expected to shrink.</li>
+        </ul></div>
+        <div class="col"><h3>What it means for you</h3><ul>
+          <li>The bar shows how much of a job AI tools could do, not how likely the job is to disappear.</li>
+          <li>Even the most exposed job here still has tasks that AI tools could not do.</li>
+          <li>A long bar with a green ▲ is a job that AI will change but employers still want more of, such as software developers.</li>
+          <li>A short bar means AI tools reach little of the work. It does not promise that the job is safe.</li>
+          <li>Small gaps mean little. A job at 0.64 is not meaningfully more exposed than one at 0.63.</li>
+        </ul></div>
+        <div class="col act"><h3>What to consider</h3><ul>
+          <li>Find your job, then read the length of the bar and the arrow together.</li>
+          <li>Compare it with jobs you could realistically move to, not only with the top of the list.</li>
+          <li>If your job has a long bar and a red ▼, look into training early rather than late.</li>
+          <li>Practise checking and correcting what AI tools produce.</li>
+          <li>If your job is not listed, look for the one with the most similar tasks, not the most similar title.</li>
+        </ul></div>
+      </div>
+      </div>
+      <div data-kt="scatter" hidden>
+      <h2 class="headline">What AI could do is one thing. What people use it for is another</h2>
+      <div class="three" data-read lang="en">
+        <div class="col data"><h3>What the data shows</h3><ul>
+          <li>The two measures broadly agree: the rank correlation is <b><span data-draw="kc-rho" data-source="world_tk" data-field="rho" data-row="0">—</span></b>, where 1 would be a perfect match.</li>
+          <li>Still, <b><span data-draw="kc-low_use" data-source="world_tk" data-field="low_use" data-row="0">—</span> of the <span data-draw="kc-high" data-source="world_tk" data-field="high" data-row="0">—</span></b> highly exposed jobs are in the lower half of the list for actual chatbot use.</li>
+          <li>Transcriptionists show the widest gap: near the top for exposure, but number <b><span data-draw="kc-trans_use" data-source="world_tk" data-field="trans_use" data-row="0">—</span></b> of <span data-draw="kc-n" data-source="world_tk" data-field="n" data-row="0">—</span> for use.</li>
+          <li><span data-draw="kc-use_job" data-source="world_tk" data-field="use_job" data-row="0">—</span> have the highest use score, <b><span data-draw="kc-use_max" data-source="world_tk" data-field="use_max" data-row="0">—</span></b>, and are highly exposed too.</li>
+          <li>Data entry clerks rank first for exposure but number <b><span data-draw="kc-entry_use" data-source="world_tk" data-field="entry_use" data-row="0">—</span></b> for use.</li>
+        </ul></div>
+        <div class="col"><h3>What it means for you</h3><ul>
+          <li>Exposure shows what is possible. The use score shows what people already do.</li>
+          <li>If your job is in the lower right, much of the change may still be ahead.</li>
+          <li>If your job is in the upper right, people already use chatbots for a lot of this kind of work.</li>
+          <li>Low use does not say why. Cost, rules, trust or habit could all play a part, and the data does not separate them.</li>
+          <li>The use score comes from US chats with one company's chatbot, so your workplace may look different.</li>
+        </ul></div>
+        <div class="col act"><h3>What to consider</h3><ul>
+          <li>Find your dot and note which corner it sits in.</li>
+          <li>In the lower right, try an AI tool on one routine task, if your employer allows it, and check the result carefully.</li>
+          <li>In the upper right, work on what the tools do less well: checking, judgement and dealing with people.</li>
+          <li>Look at the size of the dot. A large one means the job's skills are already close to AI work.</li>
+          <li>Check the ring as well: green means employers expect the job to grow, red to shrink.</li>
+        </ul></div>
+      </div>
+      </div>
+      <div data-kt="donut" hidden>
+      <h2 class="headline">Nearly half the jobs on this list are highly exposed. That is not half of all workers</h2>
+      <div class="three" data-read lang="en">
+        <div class="col data"><h3>What the data shows</h3><ul>
+          <li><b><span data-draw="kp-high" data-source="world_tk" data-field="high" data-row="0">—</span> of <span data-draw="kp-n" data-source="world_tk" data-field="n" data-row="0">—</span></b> jobs, or <span data-draw="kp-high_pct" data-source="world_tk" data-field="high_pct" data-row="0">—</span>%, are rated High.</li>
+          <li><span data-draw="kp-mod" data-source="world_tk" data-field="mod" data-row="0">—</span> are Moderate and <span data-draw="kp-mini" data-source="world_tk" data-field="mini" data-row="0">—</span> are Minimal.</li>
+          <li><b><span data-draw="kp-none" data-source="world_tk" data-field="none" data-row="0">—</span></b> jobs, or <span data-draw="kp-none_pct" data-source="world_tk" data-field="none_pct" data-row="0">—</span>%, are rated Not exposed.</li>
+          <li>Counted by workers, the picture changes: an estimated <b><span data-draw="kp-w_high" data-source="world_cmp" data-field="w_high" data-row="0">—</span>%</b> of the world's workers are in highly exposed jobs.</li>
+          <li>This is a chosen list, not every occupation. Finance, clerical and tech make up <span data-draw="kp-trio_n" data-source="world_tk" data-field="trio_n" data-row="0">—</span> of the <span data-draw="kp-n2" data-source="world_tk" data-field="n" data-row="0">—</span> jobs.</li>
+        </ul></div>
+        <div class="col"><h3>What it means for you</h3><ul>
+          <li>Each slice counts jobs, not people. A small job and a very common one weigh the same.</li>
+          <li>A different list of jobs would give a different pie.</li>
+          <li>More than half of the jobs here are not rated High.</li>
+          <li>Moderate means AI tools could do some of the tasks, while others stay out of reach.</li>
+          <li>A High rating means many of the job's tasks could change. It does not mean the job goes.</li>
+        </ul></div>
+        <div class="col act"><h3>What to consider</h3><ul>
+          <li>Click a slice to see which jobs are in it.</li>
+          <li>Use the Countries tab to see the share of workers in highly exposed jobs, country by country.</li>
+          <li>When a headline says a percentage of jobs is at risk, ask: jobs or workers? Exposed or lost?</li>
+          <li>Use the pie for the overall picture, and the bar chart or Sankey to find your own job.</li>
+          <li>Look at the Moderate slice too. AI tools can already reach part of the work in those jobs.</li>
+        </ul></div>
+      </div>
+      </div>
+      <div data-kt="pay" hidden>
+      <h2 class="headline">Salary says little about exposure, but among highly exposed jobs the lower-paid ones are more often expected to shrink</h2>
+      <div class="three" data-read lang="en">
+        <div class="col data"><h3>What the data shows</h3><ul>
+          <li><b><span data-draw="sal-high_above" data-source="pay_sum" data-field="high_above" data-row="0">—</span> of <span data-draw="sal-high_n" data-source="pay_sum" data-field="high_n" data-row="0">—</span></b> highly exposed jobs pay more than the US median salary of <span data-draw="sal-us_median" data-source="pay_sum" data-field="us_median" data-row="0">—</span>.</li>
+          <li>Salary and exposure are almost unrelated: the rank correlation is <b><span data-draw="sal-rho" data-source="pay_sum" data-field="rho" data-row="0">—</span></b>, where 0 means no link and 1 a perfect one.</li>
+          <li><b><span data-draw="sal-dec_below" data-source="pay_sum" data-field="dec_below" data-row="0">—</span> of the <span data-draw="sal-dec_n" data-source="pay_sum" data-field="dec_n" data-row="0">—</span></b> highly exposed jobs that employers expect to shrink pay less than the US median. All <span data-draw="sal-gro_n" data-source="pay_sum" data-field="gro_n" data-row="0">—</span> expected to grow pay more.</li>
+          <li>Highly exposed jobs run from <span data-draw="sal-lo_job" data-source="pay_sum" data-field="lo_job" data-row="0">—</span> (<span data-draw="sal-lo_pay" data-source="pay_sum" data-field="lo_pay" data-row="0">—</span>) to <span data-draw="sal-hi_job" data-source="pay_sum" data-field="hi_job" data-row="0">—</span> (<span data-draw="sal-hi_pay" data-source="pay_sum" data-field="hi_pay" data-row="0">—</span>).</li>
+          <li>None of the five best-paid jobs here is highly exposed: doctors, pilots, chief executives, dentists and lawyers.</li>
+        </ul></div>
+        <div class="col"><h3>What it means for you</h3><ul>
+          <li>Your salary alone does not tell you how exposed your job is.</li>
+          <li>A well-paid finance or tech job can be as exposed as a clerical one.</li>
+          <li>Two highly exposed jobs can have very different prospects. The lower-paid ones are more often expected to shrink.</li>
+          <li>Low exposure does not have to mean low pay: plumbers and electricians earn more than the US median.</li>
+          <li>These are US salaries. The same jobs can rank differently in your country.</li>
+        </ul></div>
+        <div class="col act"><h3>What to consider</h3><ul>
+          <li>Find your job in the chart. Further right is more exposed, higher up is better paid.</li>
+          <li>Check the ring around the dot: green means employers expect the job to grow, red to shrink.</li>
+          <li>When comparing careers, look at salary, exposure and employers' outlook together, not one alone.</li>
+          <li>If your job is highly exposed and lower paid, look into training early rather than late.</li>
+          <li>Look up salaries for your own country before making a decision.</li>
+        </ul></div>
+      </div>
+      </div>
+      <div data-kt="gap" hidden>
+      <h2 class="headline">Some jobs use AI far more, or far less, than their exposure suggests</h2>
+      <div class="three" data-read lang="en">
+        <div class="col data"><h3>What the data shows</h3><ul>
+          <li>Exposure explains about <b><span data-draw="kg-r2" data-source="gap_tk" data-field="r2" data-row="0">—</span>%</b> of the differences in chatbot use between jobs. The rest comes from something else.</li>
+          <li>Historians, translators and interpreters, and writers are furthest above the line.</li>
+          <li>Transcriptionists are furthest below it, followed by paralegals.</li>
+          <li><b><span data-draw="kg-high_below" data-source="gap_tk" data-field="high_below" data-row="0">—</span> of the <span data-draw="kg-high" data-source="gap_tk" data-field="high" data-row="0">—</span></b> highly exposed jobs are used less than their exposure suggests.</li>
+          <li>Jobs close in exposure can differ: contact centre staff are well above the line, billing and payroll clerks well below.</li>
+        </ul></div>
+        <div class="col"><h3>What it means for you</h3><ul>
+          <li>Chatbots are already used most where the work is reading, writing and explaining.</li>
+          <li>Below the line, AI tools could do more than people ask of them. The chart cannot say why.</li>
+          <li>Above the line, people have found uses that task scores alone do not predict.</li>
+          <li>A low bar is not proof that AI is absent. Transcription, for example, may use speech tools that chatbot data misses.</li>
+          <li>If your job is not far from the line, its use is about what its exposure suggests.</li>
+        </ul></div>
+        <div class="col act"><h3>What to consider</h3><ul>
+          <li>Find your job and note which side it is on and how far out.</li>
+          <li>If it is below the line, ask what holds use back: rules, tools, trust or habit.</li>
+          <li>If it is above the line, agree at work how AI output is checked, because use is already common.</li>
+          <li>Do not read more use as better, or less use as worse. The bar shows a gap, not a grade.</li>
+          <li>Expect jobs to move. This is the chart to revisit when new usage data is published.</li>
+        </ul></div>
+      </div>
+      </div>
+      <p class="note">The first column is data. The other two are interpretation, not tested advice.</p>
+      </details>
+    </div>
+
     <div class="block" id="world-chart" data-embeddable>
-      <h2>How much of each job AI tools could do</h2>
+      <h2>How far does AI reach into your job?</h2>
       <div class="controls spread">
         <div class="seg" role="group" aria-label="Chart type">
           <button data-view="sankey" aria-pressed="true">Sankey</button>
@@ -152,6 +327,7 @@
           <button data-view="scatter" aria-pressed="false">Scatterplot</button>
           <button data-view="donut" aria-pressed="false">Pie</button>
           <button data-view="pay" aria-pressed="false">Salary</button>
+          <button data-view="gap" aria-pressed="false">Use gap</button>
         </div>
         <label class="ctl pick"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 3h12l-4.6 5.4V13l-2.8 1.5V8.4z"/></svg><span>Select group</span>
           <select class="dash-select" id="f-group" aria-label="Select group">
@@ -160,8 +336,9 @@
           </select></label>
       </div>
       <p class="note" data-view-note="bars" hidden>Exposure score: the share of a job's tasks that AI tools that read, write and summarise could already do, from 0 (none) to 1 (all). ▲ and ▼ mark jobs that employers expect to grow or shrink by 2030. ◆ and ◇ mark the 10 jobs closest to AI engineering and to AI compliance work on the AI readiness index (II). Sources are listed in the Data sources tab.</p>
-      <p class="note" data-view-note="scatter" hidden>Across: the task-based exposure score (what AI tools could do). Up: Microsoft's score from 200,000 Bing Copilot chats (what US workers already use it for). Jobs low on the chart are exposed on paper but not yet used much. Red rings are jobs employers expect to shrink, green rings jobs they expect to grow. Dot size is the job's higher AI readiness (II) score, so large dots are closest to AI work; dashed dots have no skill data. The 10 most exposed jobs are labelled; click any dot to show it in the table below.</p>
+      <p class="note" data-view-note="scatter" hidden>Across: the task-based exposure score (what AI tools could do). Up: Microsoft's score from 200,000 Bing Copilot chats (what US workers already use it for). Jobs low on the chart are exposed on paper but not yet used much. Red rings are jobs employers expect to shrink, green rings jobs they expect to grow. Dot size is the job's higher AI readiness (II) score, so large dots are closest to AI work; dashed dots have no skill data. Named are the 10 most exposed jobs, the 15 where chatbots are used most, and some of the Not exposed ones; click any dot to show it in the table below.</p>
       <p class="note" data-view-note="sankey">Exposure is the share of a job's tasks that AI tools that read, write and summarise could already do, from 0 (none) to 1 (all). Read left to right: each group splits into the exposure levels of its jobs, then into the jobs themselves, most exposed at the top. Band width is the number of jobs. Jobs in green with ◆ or ◇ are the top 10 for AI engineering or AI compliance on the AI readiness index. Point at a group, level or job to trace it across the chart, and click to show those rows in the table below. Sources are listed in the Data sources tab.</p>
+      <p class="note" data-view-note="gap" hidden>How much more or less people use a chatbot for each job's work than its exposure score suggests. The middle line is what a job with that exposure would typically show in this list. The 12 jobs furthest on each side are listed; pick a group to see all of its jobs. Colour is the exposure level. Click a bar to show the job in the table below.</p>
       <p class="note" data-view-note="pay" hidden>Salary says little about exposure: highly exposed jobs are found at most salary levels, though not among the very best paid. <span data-draw="pay-high_above" data-source="pay_sum" data-field="high_above" data-row="0">—</span> of the <span data-draw="pay-high_n" data-source="pay_sum" data-field="high_n" data-row="0">—</span> highly exposed jobs here pay more than the US median salary. Across: the exposure score. Up: median yearly salary in the United States, on a scale where each step up is a similar percentage rise. The lines mark the US median for all jobs and the middle exposure score in this list. Green rings are jobs employers expect to grow, red rings jobs they expect to shrink. Click a dot to show the job in the table below.</p>
       <p class="note" data-view-note="donut" hidden>How the jobs in this list split across the exposure levels. This counts jobs, not workers; the Countries tab counts workers. Click a slice to show those jobs in the table below.</p>
       <ul class="legend" id="band-legend">
@@ -180,6 +357,7 @@
         <p class="note" data-view-note="bars" hidden>Each bar is one job. Its length is the exposure score: the share of the job's tasks that today's AI tools could do, from 0 (none) to 1 (all). Colour gives the exposure level, from High (strong red) to Not exposed (grey). A green ▲ or red ▼ before the bar means the job is on a 2025 employer survey's lists of the 15 jobs employers expect to grow or shrink most by 2030; no mark means it is on neither list. A long bar with a ▲ is a job AI will change but employers still want more of. A ◆ or ◇ after the score means the job is among the 10 whose current skills are closest to AI engineering or to AI compliance and governance work (see the AI readiness tab). Click a bar to show that job in the table; Clear selection brings back every row.</p>
         <p class="note" data-view-note="scatter" hidden>Each dot is one job. Further right means AI could do more of its tasks. Higher up means people already use AI chatbots for more of its work (Microsoft, US). Dots in the lower right are exposed on paper but not yet using AI much: that gap is where adoption, and products, are still to come. Ring colour shows employers' outlook: green to grow, red to shrink. Dot size is the job's higher AI readiness score (II-Build or II-Assure): a large dot in the lower right is a job that is exposed, not yet using AI much, and already close to AI work. Click a dot to show it in the table.</p>
         <p class="note" data-view-note="sankey">Read from left to right. The left column is the job group, with its number of jobs in brackets. Each group splits by colour into the exposure levels, and each level then splits into the individual jobs on the right, with their exposure score in brackets, most exposed at the top. The wider a band, the more jobs flow through it. ◆ and ◇ before a job, in green, mark the 10 jobs closest to AI engineering (II-Build) and to AI compliance work (II-Assure). Click any group, level, job or band to show those rows in the table.</p>
+        <p class="note" data-view-note="gap" hidden>A straight line was fitted through the scatterplot, with exposure across and Microsoft's use score up. Each bar is a job's distance from that line: right means it is used more than its exposure suggests, left means less. The line comes from the 76 jobs listed here, so a different list would move it a little. The use score comes from US chats with one company's chatbot and counts work activities, not the workers themselves.</p>
         <p class="note" data-view-note="pay" hidden>Each dot is one job. Top right: well paid and highly exposed, mostly technology, finance and analysis jobs. Bottom right: lower paid and highly exposed, mostly clerical and customer contact jobs. Top left: well paid and less exposed, mostly health care, engineering, skilled trades and management. Bottom left: lower paid and less exposed, mostly service and manual jobs. Across all <span data-draw="pay-n" data-source="pay_sum" data-field="n" data-row="0">—</span> jobs, the rank correlation between salary and exposure is <span data-draw="pay-rho" data-source="pay_sum" data-field="rho" data-row="0">—</span>, where 0 means no link and 1 a perfect one. Salaries are US figures for employees, before tax, and leave out the self-employed; salaries in other countries can rank jobs differently. Salary is shown beside exposure and is not part of the AI readiness index.</p>
         <p class="note" data-view-note="donut" hidden>Each slice is the share of the jobs in this list at one exposure level. It counts jobs, not workers, so a small job and a large one count the same. Click a slice to show its jobs in the table.</p>
       </details>
@@ -394,17 +572,387 @@
   <section id="ii" role="tabpanel" hidden>
     <p class="lede" data-read lang="en">Exposure shows which jobs AI will change. Ishafizan's Index of AI readiness (II) asks a different question: whose current skills are already closest to working on AI itself, either building it or checking that it follows the rules. Being exposed does not make a job ready: only <b data-draw="i-hb" data-source="ii_sum" data-field="high_b50" data-row="0">—</b> of the <b data-draw="i-hn" data-source="ii_sum" data-field="high_n" data-row="0">—</b> highly exposed jobs are halfway or more to AI engineering, and all of them are already tech or analysis jobs.</p>
 
+    <div class="block" id="ii-means">
+      <details class="kt" open><summary><svg class="ico bulb" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1a4.5 4.5 0 0 0-2.6 8.2c.4.3.6.7.6 1.2V11h4v-.6c0-.5.2-.9.6-1.2A4.5 4.5 0 0 0 8 1zM6 12.5h4V13a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1z"/></svg>Key takeaways <span class="ktv" data-iiview-note="scatter">Scatterplot</span><span class="ktv" data-iiview-note="sankey" hidden>Sankey</span><span class="ktv" data-iiview-note="ranges" hidden>Score ranges</span><span class="ktv" data-iiview-note="map" hidden>Skills map</span><span class="ktv" data-iiview-note="land" hidden>3D landscape</span><span class="ktv" data-iiview-note="near" hidden>Nearest jobs</span></summary>
+      <div class="seg" role="group" aria-label="Track for the key takeaways">
+        <button data-track="build" aria-pressed="true">AI engineering (II-Build)</button>
+        <button data-track="assure" aria-pressed="false">AI compliance (II-Assure)</button>
+      </div>
+      <div data-iiview-note="scatter">
+      <div data-track-note="build">
+      <h2 class="headline">The jobs closest to building AI are mostly the ones AI is already changing</h2>
+      <div class="three" data-read lang="en">
+        <div class="col data"><h3>What the data shows</h3><ul>
+          <li><b><span data-draw="qb-b_n" data-source="ii_tk" data-field="b_n" data-row="0">—</span> of <span data-draw="qb-n" data-source="ii_tk" data-field="n" data-row="0">—</span></b> scored jobs are halfway or more to AI engineering. <span data-draw="qb-b_top" data-source="ii_tk" data-field="b_top" data-row="0">—</span> lead with <b><span data-draw="qb-b_max" data-source="ii_tk" data-field="b_max" data-row="0">—</span></b> out of 100.</li>
+          <li><b><span data-draw="qb-b_high" data-source="ii_tk" data-field="b_high" data-row="0">—</span> of those <span data-draw="qb-b_n2" data-source="ii_tk" data-field="b_n" data-row="0">—</span></b> are also highly exposed to AI tools.</li>
+          <li><b><span data-draw="qb-b_gro" data-source="ii_tk" data-field="b_gro" data-row="0">—</span></b> of them are on employers' lists of jobs expected to grow, and none on the lists expected to shrink.</li>
+          <li>All of them pay well above the US median salary. The lowest is <span data-draw="qb-pay_job" data-source="ii_tk" data-field="pay_job" data-row="0">—</span>, at <span data-draw="qb-pay" data-source="ii_tk" data-field="pay" data-row="0">—</span>.</li>
+          <li>Clerical jobs, among the most exposed, average <b><span data-draw="qb-cl_b" data-source="ii_tk" data-field="cl_b" data-row="0">—</span></b> out of 100.</li>
+        </ul></div>
+        <div class="col"><h3>What it means for you</h3><ul>
+          <li>The score shows how close a job's skills are today. It does not predict whether a person will succeed in a move.</li>
+          <li>In tech, being exposed and being ready often go together: the people whose work AI is changing already have much of what building it needs.</li>
+          <li>You do not have to work in tech to be close. Civil engineers score <span data-draw="qb-civil" data-source="ii_tk" data-field="civil" data-row="0">—</span> and architects <span data-draw="qb-arch" data-source="ii_tk" data-field="arch" data-row="0">—</span>.</li>
+          <li>Maths, computing, programming and data work carry 80 of the 100 points. Job titles carry none.</li>
+          <li>A low score means more to learn, not a closed door.</li>
+        </ul></div>
+        <div class="col act"><h3>What to consider</h3><ul>
+          <li>Find your job in the chart. Further right is closer to AI engineering.</li>
+          <li>Open your job in the table under "What drives each score", and look at its weakest criterion first.</li>
+          <li>If you are just under halfway, as IT support and management consultants are, one or two criteria may make the difference.</li>
+          <li>If you are starting out, build maths, programming and data skills before specific AI tools.</li>
+          <li>Check the job's exposure, employers' outlook and salary on the World tab before deciding on a move.</li>
+        </ul></div>
+      </div>
+      </div>
+      <div data-track-note="assure" hidden>
+      <h2 class="headline">More jobs are close to checking AI than to building it</h2>
+      <div class="three" data-read lang="en">
+        <div class="col data"><h3>What the data shows</h3><ul>
+          <li><b><span data-draw="qa-a_n" data-source="ii_tk" data-field="a_n" data-row="0">—</span> of <span data-draw="qa-n" data-source="ii_tk" data-field="n" data-row="0">—</span></b> scored jobs are halfway or more to AI compliance work, against <span data-draw="qa-b_n" data-source="ii_tk" data-field="b_n" data-row="0">—</span> for AI engineering. <span data-draw="qa-a_top" data-source="ii_tk" data-field="a_top" data-row="0">—</span> lead with <b><span data-draw="qa-a_max" data-source="ii_tk" data-field="a_max" data-row="0">—</span></b> out of 100.</li>
+          <li>Only <b><span data-draw="qa-both" data-source="ii_tk" data-field="both" data-row="0">—</span></b> are halfway or more on both tracks: architects, civil engineers, economists and database administrators.</li>
+          <li><b><span data-draw="qa-a_high" data-source="ii_tk" data-field="a_high" data-row="0">—</span> of the <span data-draw="qa-a_n2" data-source="ii_tk" data-field="a_n" data-row="0">—</span></b> are highly exposed to AI tools.</li>
+          <li><b><span data-draw="qa-a_dec" data-source="ii_tk" data-field="a_dec" data-row="0">—</span></b> of them, accountants and auditors and data entry clerks, are on employers' lists of jobs expected to shrink.</li>
+          <li>Data entry clerks score <span data-draw="qa-entry" data-source="ii_tk" data-field="entry" data-row="0">—</span> because of an unusually high published rating for law and government knowledge. Read that one with care.</li>
+        </ul></div>
+        <div class="col"><h3>What it means for you</h3><ul>
+          <li>You do not need to write code to work on AI. This track has no programming criterion.</li>
+          <li>Knowing rules, checking work against standards and writing things down properly are the skills that count most.</li>
+          <li>A job expected to shrink can still hold skills that carry over. Accountants and auditors score <span data-draw="qa-acct" data-source="ii_tk" data-field="acct" data-row="0">—</span>.</li>
+          <li>Law, finance, engineering and health all have jobs here, because each works under strict rules.</li>
+          <li>The score shows closeness, not demand. It does not say how many AI compliance jobs there are.</li>
+        </ul></div>
+        <div class="col act"><h3>What to consider</h3><ul>
+          <li>Find your job in the chart. Higher up is closer to AI compliance work.</li>
+          <li>Start with the rules you already know, and find out how they apply when AI is used in your field.</li>
+          <li>Learn enough about AI to ask good questions: what data was used, how it was tested, and who is responsible.</li>
+          <li>Open your job in the table under "What drives each score", and look at its weakest criterion first.</li>
+          <li>If your job is in the upper right, compare both tracks. Those skills point either way.</li>
+        </ul></div>
+      </div>
+      </div>
+      </div>
+      <div data-iiview-note="sankey" hidden>
+      <div data-track-note="build">
+      <h2 class="headline">The way from exposure to building AI runs almost entirely through tech</h2>
+      <div class="three" data-read lang="en">
+        <div class="col data"><h3>What the data shows</h3><ul>
+          <li>Of the <span data-draw="msb-h_n" data-source="trk_tk" data-field="h_n" data-row="0">—</span> highly exposed jobs, <b><span data-draw="msb-b_hi" data-source="trk_tk" data-field="b_hi" data-row="0">—</span></b> are halfway or more to AI engineering. <span data-draw="msb-h_under" data-source="trk_tk" data-field="h_under" data-row="0">—</span> are under halfway on both tracks.</li>
+          <li>Every job that ends in "Closer to building" is a tech job and comes from High.</li>
+          <li>Only <b><span data-draw="msb-b_groups" data-source="trk_tk" data-field="b_groups" data-row="0">—</span> of the <span data-draw="msb-groups" data-source="trk_tk" data-field="groups" data-row="0">—</span></b> job groups have any job halfway or more: tech, legal and business, and engineering and management.</li>
+          <li>Just two of these jobs come from outside High: architects and civil engineers.</li>
+          <li>None of the <span data-draw="msb-d_n" data-source="trk_tk" data-field="d_n" data-row="0">—</span> jobs that employers expect to shrink is halfway to AI engineering.</li>
+        </ul></div>
+        <div class="col"><h3>What it means for you</h3><ul>
+          <li>Exposure alone does not open this door. The skills behind the job do.</li>
+          <li>Clerical and tech jobs are about equally exposed, but nearly all tech jobs reach this track and no clerical job does.</li>
+          <li>If your job is outside tech and engineering, expect a longer route to building AI than to checking it.</li>
+          <li>The jobs under most pressure are also far from this track, so it is rarely a quick way out.</li>
+          <li>Economists show it can be done from outside tech, through maths and data work.</li>
+        </ul></div>
+        <div class="col act"><h3>What to consider</h3><ul>
+          <li>Point at your job group and see whether any band reaches the two green ends on the building side.</li>
+          <li>Click the "Closer to building" band to list those jobs, then compare their skills with yours.</li>
+          <li>If your group has no route here, look at the AI compliance tab before giving up on AI work.</li>
+          <li>Start with maths and data skills, which are useful in many jobs even if you never build AI.</li>
+          <li>Look for less exposed work in your own field as well. AI jobs are not the only option.</li>
+        </ul></div>
+      </div>
+      </div>
+      <div data-track-note="assure" hidden>
+      <h2 class="headline">The way into checking AI starts from many kinds of work</h2>
+      <div class="three" data-read lang="en">
+        <div class="col data"><h3>What the data shows</h3><ul>
+          <li><b><span data-draw="msa-a_n" data-source="trk_tk" data-field="a_n" data-row="0">—</span></b> jobs are halfway or more to AI compliance work, and they come from <span data-draw="msa-a_groups" data-source="trk_tk" data-field="a_groups" data-row="0">—</span> of the <span data-draw="msa-groups" data-source="trk_tk" data-field="groups" data-row="0">—</span> job groups.</li>
+          <li>They start at every exposure level: <span data-draw="msa-a_hi" data-source="trk_tk" data-field="a_hi" data-row="0">—</span> from High, <span data-draw="msa-a_mo" data-source="trk_tk" data-field="a_mo" data-row="0">—</span> from Moderate, <span data-draw="msa-a_mi" data-source="trk_tk" data-field="a_mi" data-row="0">—</span> from Minimal and <span data-draw="msa-a_no" data-source="trk_tk" data-field="a_no" data-row="0">—</span> from Not exposed.</li>
+          <li>Finance supplies the most, with <b><span data-draw="msa-a_fin" data-source="trk_tk" data-field="a_fin" data-row="0">—</span> of its <span data-draw="msa-fin_n" data-source="trk_tk" data-field="fin_n" data-row="0">—</span></b> scored jobs.</li>
+          <li><b><span data-draw="msa-a_dec" data-source="trk_tk" data-field="a_dec" data-row="0">—</span> of the <span data-draw="msa-d_n" data-source="trk_tk" data-field="d_n" data-row="0">—</span></b> jobs employers expect to shrink are here: accountants and auditors, and data entry clerks.</li>
+          <li>No job in language and media, trades, or food and personal service is halfway or more on this track.</li>
+        </ul></div>
+        <div class="col"><h3>What it means for you</h3><ul>
+          <li>This route does not depend on being exposed to AI. It depends on working with rules.</li>
+          <li>Finance, law, engineering and health workers can bring what they already know instead of starting again.</li>
+          <li>Some jobs under pressure still have a route here, accounting most clearly.</li>
+          <li>Language and media jobs are often exposed but lack the rules side. Writing skill alone does not carry them over.</li>
+          <li>Most jobs are under halfway here too, so being there is normal.</li>
+        </ul></div>
+        <div class="col act"><h3>What to consider</h3><ul>
+          <li>Follow your job group to "Closer to assurance" and click the band to see which jobs make it.</li>
+          <li>List the rules, standards or checks you already handle at work. That is your starting point.</li>
+          <li>If you work in finance, look at how accountants and loan officers score, criterion by criterion.</li>
+          <li>If your job is under halfway, see whether a nearby job in your group is not, and what it does differently.</li>
+          <li>Read the data entry clerks result with care. One unusually high rating lifts it.</li>
+        </ul></div>
+      </div>
+      </div>
+      </div>
+      <div data-iiview-note="ranges" hidden>
+      <div data-track-note="build">
+      <h2 class="headline">The AI engineering results are firm. Only one job is too close to call</h2>
+      <div class="three" data-read lang="en">
+        <div class="col data"><h3>What the data shows</h3><ul>
+          <li>Every job was scored 2,000 times, moving all the weights by up to 25% either way. The bar shows where 95% of the scores landed.</li>
+          <li><b><span data-draw="mrb-b_up" data-source="rng_tk" data-field="b_up" data-row="0">—</span></b> jobs stay above halfway in nearly every run. Only <b><span data-draw="mrb-b_mid" data-source="rng_tk" data-field="b_mid" data-row="0">—</span></b> is too close to call: IT and technical support.</li>
+          <li>Programmers stay ahead of every other job even at the low end of their range, <span data-draw="mrb-b_l1" data-source="trk_tk" data-field="b_l1" data-row="0">—</span> to <span data-draw="mrb-b_h1" data-source="trk_tk" data-field="b_h1" data-row="0">—</span>.</li>
+          <li>There is a clear gap between architects at <span data-draw="mrb-b_arch" data-source="trk_tk" data-field="b_arch" data-row="0">—</span> and the next job, IT and technical support, at <span data-draw="mrb-b_it" data-source="trk_tk" data-field="b_it" data-row="0">—</span>.</li>
+          <li>The typical range is <span data-draw="mrb-b_w" data-source="rng_tk" data-field="b_w" data-row="0">—</span> points wide.</li>
+        </ul></div>
+        <div class="col"><h3>What it means for you</h3><ul>
+          <li>Which jobs are close to building AI hardly depends on how the index is weighted.</li>
+          <li>Second and third place are level. Data scientists and database administrators cannot be told apart.</li>
+          <li>Being in IT support means being around halfway: close enough that a little more programming or data work could settle it.</li>
+          <li>A narrow bar means a job scores evenly across the criteria, or that its strengths carry similar weight.</li>
+          <li>The bars cover the choice of weights only, not errors in the source ratings or differences between people.</li>
+        </ul></div>
+        <div class="col act"><h3>What to consider</h3><ul>
+          <li>Read the whole bar, not only the dot.</li>
+          <li>If two bars overlap a lot, treat the two jobs as level.</li>
+          <li>If your bar sits just below the line, open the job in the table below to see which criterion holds it back.</li>
+          <li>Switch to AI compliance to see whether your job is as firm there. Many are not.</li>
+          <li>If you quote a score, quote its range too.</li>
+        </ul></div>
+      </div>
+      </div>
+      <div data-track-note="assure" hidden>
+      <h2 class="headline">AI compliance is a closer call: seven jobs sit on the halfway line</h2>
+      <div class="three" data-read lang="en">
+        <div class="col data"><h3>What the data shows</h3><ul>
+          <li>The same test was run on this track: 2,000 scores for each job, with the weights moved by up to 25% either way.</li>
+          <li><b><span data-draw="mra-a_up" data-source="rng_tk" data-field="a_up" data-row="0">—</span></b> jobs stay above halfway and <b><span data-draw="mra-a_mid" data-source="rng_tk" data-field="a_mid" data-row="0">—</span></b> are too close to call.</li>
+          <li>Lawyers and architects lead, but their ranges overlap, so first place is not settled.</li>
+          <li>The widest range is <span data-draw="mra-wide" data-source="rng_tk" data-field="wide" data-row="0">—</span> points, for <span data-draw="mra-wide_job" data-source="rng_tk" data-field="wide_job" data-row="0">—</span>.</li>
+          <li>Database administrators score <span data-draw="mra-db" data-source="rng_tk" data-field="db" data-row="0">—</span>, with a range of <span data-draw="mra-db_lo" data-source="rng_tk" data-field="db_lo" data-row="0">—</span> to <span data-draw="mra-db_hi" data-source="rng_tk" data-field="db_hi" data-row="0">—</span>.</li>
+        </ul></div>
+        <div class="col"><h3>What it means for you</h3><ul>
+          <li>This track depends more on the weights, because knowledge of rules and regulation counts for a third of the score.</li>
+          <li>Amber means around halfway. It is neither a pass nor a fail.</li>
+          <li>Database administrators' place among jobs strong on both tracks is not certain.</li>
+          <li>A wide bar belongs to a job that is strong on some criteria and weak on others, as paralegals are.</li>
+          <li>The bars cover the choice of weights only, not errors in the source ratings or differences between people.</li>
+        </ul></div>
+        <div class="col act"><h3>What to consider</h3><ul>
+          <li>Treat every amber job as "possible" rather than "close" or "not close".</li>
+          <li>When comparing two jobs, check whether the bars overlap before deciding that one is ahead.</li>
+          <li>If your job has a wide bar, open it in the table below to see which criteria pull it up and down.</li>
+          <li>If knowledge of the rules is your weak point, that is the criterion that moves this score most.</li>
+          <li>If you quote a score, quote its range too.</li>
+        </ul></div>
+      </div>
+      </div>
+      </div>
+      <div data-iiview-note="map" hidden>
+      <div data-track-note="build">
+      <h2 class="headline">Building AI sits in the upper right, and tech jobs have it nearly to themselves</h2>
+      <div class="three" data-read lang="en">
+        <div class="col data"><h3>What the data shows</h3><ul>
+          <li>Two directions hold <b><span data-draw="mmb-both" data-source="rng_tk" data-field="both" data-row="0">—</span>%</b> of the differences between jobs across the eight skills measured.</li>
+          <li>The arrows for computing and programming point up and to the right. That is the direction of AI engineering.</li>
+          <li>Programmers are at the top. Their nearest neighbours are software developers and data scientists.</li>
+          <li>Maths and data work point mostly to the right, so they help with both tracks.</li>
+          <li>Civil engineers and economists are as far right as tech jobs, but near the middle rather than the top.</li>
+        </ul></div>
+        <div class="col"><h3>What it means for you</h3><ul>
+          <li>Tech jobs share so many of these skills that moving between them is a short step on this map.</li>
+          <li>Maths and data work are the safest foundation, because they do not commit you to one track.</li>
+          <li>What separates builders from other skilled jobs is computing and programming, not judgement.</li>
+          <li>Engineers and economists have the depth already. Computing is the direction they are missing.</li>
+          <li>A job on the left needs fewer of these eight skills. It may need many others that are not measured here.</li>
+        </ul></div>
+        <div class="col act"><h3>What to consider</h3><ul>
+          <li>Find your job and imagine a line to the programmers. It shows how much is depth and how much is computing.</li>
+          <li>If you are far right but low, learn programming. If you are high but left, build maths and data skills.</li>
+          <li>Look at your nearest neighbours in the upper right for realistic next steps.</li>
+          <li>Do not treat neighbours as career advice. Eight skills are too few to judge a whole job.</li>
+          <li>Use the scatterplot for exact scores. This map shows likeness, not rank.</li>
+        </ul></div>
+      </div>
+      </div>
+      <div data-track-note="assure" hidden>
+      <h2 class="headline">Checking AI sits in the lower right, where law, finance and health meet</h2>
+      <div class="three" data-read lang="en">
+        <div class="col data"><h3>What the data shows</h3><ul>
+          <li>The arrow for law and rules points down more steeply than any other. That is the direction of AI compliance.</li>
+          <li>Compliance checks and documentation point the same way, but less steeply.</li>
+          <li>Lawyers are at the bottom. Their nearest neighbours are accountants and auditors, doctors, and loan officers.</li>
+          <li>Judgement points almost straight right, so it helps with both tracks.</li>
+          <li>The up and down direction nearly matches the gap between the two tracks (correlation <b><span data-draw="mma-diff" data-source="rng_tk" data-field="diff" data-row="0">—</span></b>), although the map does not use the index's weights.</li>
+        </ul></div>
+        <div class="col"><h3>What it means for you</h3><ul>
+          <li>Jobs with nothing in common on paper, such as doctors and accountants, share the skills that checking AI needs.</li>
+          <li>Law, finance and health each offer a way in, so you may not need to change field first.</li>
+          <li>Good judgement is valuable but does not point to one track. Knowing the rules does.</li>
+          <li>Building and checking pull in different directions, so it makes sense to choose one to start with.</li>
+          <li>The lower left has jobs with some of the rules side but less depth, such as HR and paralegal work.</li>
+        </ul></div>
+        <div class="col act"><h3>What to consider</h3><ul>
+          <li>Find your job and see whether it sits below the middle line. If it does, this is your nearer track.</li>
+          <li>If you are low but left, build judgement, data and documentation skills to move right.</li>
+          <li>Look at which regulated field is closest to you, and start there.</li>
+          <li>Do not treat neighbours as career advice. Eight skills are too few to judge a whole job.</li>
+          <li>Use the scatterplot for exact scores. This map shows likeness, not rank.</li>
+        </ul></div>
+      </div>
+      </div>
+      </div>
+      <div data-iiview-note="land" hidden>
+      <div data-track-note="build">
+      <h2 class="headline">On the building side, there is a hill, a gap, and a small group of tech jobs</h2>
+      <div class="three" data-read lang="en">
+        <div class="col data"><h3>What the data shows</h3><ul>
+          <li><b><span data-draw="mlb-b_b0" data-source="trk_tk" data-field="b_b0" data-row="0">—</span> of <span data-draw="mlb-n" data-source="rng_tk" data-field="n" data-row="0">—</span></b> scored jobs are under 25 on II-Build. They make the main hill.</li>
+          <li>Only <span data-draw="mlb-b_n" data-source="trk_tk" data-field="b_n" data-row="0">—</span> are at 50 or more, and just one is above 75: programmers.</li>
+          <li>No job scores between <span data-draw="mlb-b_it" data-source="trk_tk" data-field="b_it" data-row="0">—</span> and <span data-draw="mlb-b_arch" data-source="trk_tk" data-field="b_arch" data-row="0">—</span>. The slope there is empty.</li>
+          <li>A small rise on the far side is made mostly of tech jobs, near 70 on II-Build.</li>
+          <li>Half of all scored jobs are at <span data-draw="mlb-b_med" data-source="trk_tk" data-field="b_med" data-row="0">—</span> or lower.</li>
+        </ul></div>
+        <div class="col"><h3>What it means for you</h3><ul>
+          <li>The gap means there are few halfway jobs to step through on the way to AI engineering.</li>
+          <li>Height shows how many jobs are nearby. It does not show how good a job is.</li>
+          <li>Being past halfway here already sets a job apart from most of this list.</li>
+          <li>The surface counts kinds of job, not workers. One dot can stand for very many people or very few.</li>
+          <li>The slopes are drawn by smoothing between dots. Trust the dots, and treat the shape as a guide.</li>
+        </ul></div>
+        <div class="col act"><h3>What to consider</h3><ul>
+          <li>Turn the chart until II-Build runs left to right, then look for the gap.</li>
+          <li>Find your dot, and see whether it is on the hill or already on the far side.</li>
+          <li>If you want to cross the gap, plan for a course or a project, not a quick switch.</li>
+          <li>Look at IT and technical support, the job nearest the gap, to see what one more step involves.</li>
+          <li>Use the scatterplot to read exact scores. A 3D view is good for shape and poor for measuring.</li>
+        </ul></div>
+      </div>
+      </div>
+      <div data-track-note="assure" hidden>
+      <h2 class="headline">On the compliance side, the ground slopes more gently and more jobs are on the way</h2>
+      <div class="three" data-read lang="en">
+        <div class="col data"><h3>What the data shows</h3><ul>
+          <li><b><span data-draw="mla-a_b0" data-source="trk_tk" data-field="a_b0" data-row="0">—</span> of <span data-draw="mla-n" data-source="rng_tk" data-field="n" data-row="0">—</span></b> scored jobs are under 25 on II-Assure, against <span data-draw="mla-b_b0b" data-source="trk_tk" data-field="b_b0" data-row="0">—</span> on II-Build.</li>
+          <li><b><span data-draw="mla-a_b1" data-source="trk_tk" data-field="a_b1" data-row="0">—</span></b> jobs are between 25 and 50, partway up. On II-Build there are <span data-draw="mla-b_b1" data-source="trk_tk" data-field="b_b1" data-row="0">—</span>.</li>
+          <li><span data-draw="mla-a_b3" data-source="trk_tk" data-field="a_b3" data-row="0">—</span> jobs score above 75: lawyers, architects, accountants and auditors, loan officers, and tax preparers.</li>
+          <li>A small rise near 80 on II-Assure is made of legal and finance jobs.</li>
+          <li>Only <span data-draw="mla-hi60" data-source="rng_tk" data-field="hi60" data-row="0">—</span> jobs reach 60 on both tracks, civil engineers and economists, and none reaches 75 on both.</li>
+        </ul></div>
+        <div class="col"><h3>What it means for you</h3><ul>
+          <li>There is no empty gap here. Jobs are spread along the way, so moving in steps is more realistic.</li>
+          <li>Height shows how many jobs are nearby. It does not show how good a job is.</li>
+          <li>Few of today's jobs combine checking AI with building it, so people who can do both would stand out.</li>
+          <li>The surface counts kinds of job, not workers. One dot can stand for very many people or very few.</li>
+          <li>The slopes are drawn by smoothing between dots. Trust the dots, and treat the shape as a guide.</li>
+        </ul></div>
+        <div class="col act"><h3>What to consider</h3><ul>
+          <li>Turn the chart until II-Assure runs left to right, and see how the jobs are spread along it.</li>
+          <li>Look for jobs a little further along than yours. They may be your next step.</li>
+          <li>If you are strong here, adding some data skills takes you where few jobs are today.</li>
+          <li>Use the Sankey to see which job groups make up the main hill.</li>
+          <li>Use the scatterplot to read exact scores. A 3D view is good for shape and poor for measuring.</li>
+        </ul></div>
+      </div>
+      </div>
+      </div>
+      <div data-iiview-note="near" hidden>
+      <div data-track-note="build">
+      <h2 class="headline">There are few stepping stones into building AI, and most lead through economics</h2>
+      <div class="three" data-read lang="en">
+        <div class="col data"><h3>What the data shows</h3><ul>
+          <li>For <b><span data-draw="mnb-h_same" data-source="near_tk" data-field="h_same" data-row="0">—</span> of the <span data-draw="mnb-h" data-source="near_tk" data-field="h" data-row="0">—</span></b> highly exposed jobs, the closest match is highly exposed too.</li>
+          <li>Only <b><span data-draw="mnb-b_step" data-source="near_tk" data-field="b_step" data-row="0">—</span> of the <span data-draw="mnb-b_out" data-source="near_tk" data-field="b_out" data-row="0">—</span></b> jobs under halfway on II-Build have a close match that is past it.</li>
+          <li>For <span data-draw="mnb-b_econ" data-source="near_tk" data-field="b_econ" data-row="0">—</span> of those <span data-draw="mnb-b_stepx" data-source="near_tk" data-field="b_step" data-row="0">—</span>, that match is economists. The exception is graphic designers, who are close to web developers.</li>
+          <li>Tech jobs are tightly linked to each other. Programmers, web and software developers, testers and database administrators all match closely.</li>
+          <li>IT and technical support, the job nearest to halfway, has no close match on this list.</li>
+        </ul></div>
+        <div class="col"><h3>What it means for you</h3><ul>
+          <li>Moving to a similar job does not usually lower your exposure to AI.</li>
+          <li>Getting into building AI normally means learning a new set of skills, not taking one short step.</li>
+          <li>Finance, market research and consulting have the shortest bridge, because they share analysis with economics.</li>
+          <li>If you already work in tech, sideways moves are easy, but they lead to other highly exposed jobs.</li>
+          <li>A close match compares what the work asks for. It does not say whether jobs are open or which licence you need.</li>
+        </ul></div>
+        <div class="col act"><h3>What to consider</h3><ul>
+          <li>Pick your job above the chart to see its closest matches in the table.</li>
+          <li>Look for a green ring. It marks a job that is halfway or more on the chosen track.</li>
+          <li>If your bridge is economics, think of data analysis as the skill to learn, not the job title.</li>
+          <li>Check the preparation column, which shows whether a move is likely to need more training.</li>
+          <li>Talk to someone who does the job before acting on a match.</li>
+        </ul></div>
+      </div>
+      </div>
+      <div data-track-note="assure" hidden>
+      <h2 class="headline">Checking AI has more stepping stones, including some for jobs expected to shrink</h2>
+      <div class="three" data-read lang="en">
+        <div class="col data"><h3>What the data shows</h3><ul>
+          <li><b><span data-draw="mna-a_step" data-source="near_tk" data-field="a_step" data-row="0">—</span> of the <span data-draw="mna-a_out" data-source="near_tk" data-field="a_out" data-row="0">—</span></b> jobs under halfway on II-Assure have a close match that is past it, against <span data-draw="mna-b_step" data-source="near_tk" data-field="b_step" data-row="0">—</span> of <span data-draw="mna-b_out" data-source="near_tk" data-field="b_out" data-row="0">—</span> on II-Build.</li>
+          <li><b><span data-draw="mna-a_dec" data-source="near_tk" data-field="a_dec" data-row="0">—</span></b> of them are on employers' lists of jobs expected to shrink: bookkeeping clerks, payroll clerks and customer service staff.</li>
+          <li>Bookkeeping and payroll clerks are close to accountants and tax preparers. Customer service staff are close to loan officers.</li>
+          <li>Paralegals and human resources specialists are both close to lawyers.</li>
+          <li><span data-draw="mna-a_db" data-source="near_tk" data-field="a_db" data-row="0">—</span> tech jobs count only because they are close to database administrators, whose own score is too close to halfway to call.</li>
+          <li><b><span data-draw="mna-h_none" data-source="near_tk" data-field="h_none" data-row="0">—</span> of the <span data-draw="mna-h" data-source="near_tk" data-field="h" data-row="0">—</span></b> highly exposed jobs have no close match at a lower exposure level.</li>
+        </ul></div>
+        <div class="col"><h3>What it means for you</h3><ul>
+          <li>For clerical and finance workers, the nearer way into AI work runs through accounting and tax, not through tech.</li>
+          <li>Some close matches need far more preparation. Law is the clearest case.</li>
+          <li>Many of these stepping stones are highly exposed too. The move changes the kind of work, not the exposure.</li>
+          <li>Regulated work next to your own is more realistic than starting in a new field.</li>
+          <li>A close match compares what the work asks for. It does not say whether jobs are open or which licence you need.</li>
+        </ul></div>
+        <div class="col act"><h3>What to consider</h3><ul>
+          <li>Pick your job above the chart, then look for matches with a green ring.</li>
+          <li>Look at "Next closest with lower exposure" in the table if your aim is less exposure rather than AI work.</li>
+          <li>Prefer matches that are also on O*NET's related list. Two methods agree on those.</li>
+          <li>Check the preparation column and local licence rules before planning a move.</li>
+          <li>Treat a match marked weak as an idea to look into, not a recommendation.</li>
+        </ul></div>
+      </div>
+      </div>
+      </div>
+      <p class="note">The first column is data. The other two are interpretation, not tested advice.</p>
+      </details>
+    </div>
+
     <div class="block" id="ii-quad" data-embeddable>
       <div class="headrow"><h2>Where each job stands on the two tracks</h2><button class="btn clear" data-clear="ii" disabled><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13zm2.9 8.3-1.1 1.1L8 9.1l-1.8 1.8-1.1-1.1L6.9 8 5.1 6.2l1.1-1.1L8 6.9l1.8-1.8 1.1 1.1L9.1 8z"/></svg>Clear selection</button></div>
-      <p class="note">Each dot is a job, scored from 0 to 100 on both tracks. Colour is its exposure to AI tools. Click a dot or a quarter of the chart to show those jobs in the table below.</p>
-      <ul class="legend">
+      <div class="controls">
+        <div class="seg" role="group" aria-label="Chart type">
+          <button data-iiview="scatter" aria-pressed="true">Scatterplot</button>
+          <button data-iiview="sankey" aria-pressed="false">Sankey</button>
+          <button data-iiview="ranges" aria-pressed="false">Score ranges</button>
+          <button data-iiview="map" aria-pressed="false">Skills map</button>
+          <button data-iiview="land" aria-pressed="false">3D landscape</button>
+          <button data-iiview="near" aria-pressed="false">Nearest jobs</button>
+        </div>
+      </div>
+      <div class="controls" data-iiview-note="ranges near" hidden>
+        <div class="seg" role="group" aria-label="Track for this chart">
+          <button data-track="build" aria-pressed="true">AI engineering (II-Build)</button>
+          <button data-track="assure" aria-pressed="false">AI compliance (II-Assure)</button>
+        </div>
+      </div>
+      <p class="note" data-iiview-note="ranges" hidden>The 25 highest-scoring jobs on the chosen track. The dot is the score; the bar is where 95% of the scores land when the weights are moved by up to 25%, 2,000 times. The dashed line is halfway to the target roles. Click a job to show it in the table below.</p>
+      <p class="note" data-iiview-note="map" hidden>Jobs with similar AI-related skills sit close together. The arrows show which way each of the eight skills pulls. Colour is exposure to AI tools. The axes have no units: only distance and direction matter. Click a dot to show the job in the table below.</p>
+      <p class="note" data-iiview-note="land" hidden>The same two scores as the scatterplot, seen as a landscape. Hills are where many jobs have similar scores. Each dot is a job, coloured by its exposure to AI tools. Drag sideways or use the slider to turn it.</p>
+      <p class="note" data-iiview-note="near" hidden>Two jobs are joined when they ask for much the same skills, knowledge, abilities and work activities. Thicker lines mean a closer match; a dashed line is the best match of a job that has no close one. Colour is exposure to AI tools, and a green ring marks jobs at 50 or more on the chosen track. Pick a job or click a dot to see its closest matches below the chart.</p>
+      <div data-iiview-note="near" data-draw="nearpick" data-source="nearest_jobs" hidden></div>
+      <label class="ctl" data-iiview-note="land" hidden>Turn <input type="range" id="ii-rot" min="-180" max="180" value="-28" step="2"></label>
+      <ul class="legend" data-iiview-note="ranges" hidden>
+        <li><span class="sw" style="background:var(--color-ok)"></span>Halfway or more in nearly every run</li>
+        <li><span class="sw" style="background:#e0a526"></span>Too close to halfway to call</li>
+        <li><span class="sw" style="background:var(--cds-chart-muted)"></span>Under halfway in nearly every run</li>
+      </ul>
+      <p class="note" data-iiview-note="sankey" hidden>Read left to right: each job group splits into the exposure levels of its jobs, then into where those jobs stand on the two AI readiness tracks. Band width is the number of jobs. Point at a group, level or band to trace it across the chart, and click to show those jobs in the table below.</p>
+      <p class="note" data-iiview-note="scatter">Each dot is a job, scored from 0 to 100 on both tracks. Colour is its exposure to AI tools. Jobs at 50 or more on either track are named (fewer on a small screen), along with some of the Not exposed jobs in the lower left. Click a dot or a quarter of the chart to show those jobs in the table below.</p>
+      <ul class="legend" data-iiview-note="scatter sankey map land near">
         <li><span class="sw" data-band="High"></span>High exposure</li>
         <li><span class="sw" data-band="Moderate"></span>Moderate</li>
         <li><span class="sw" data-band="Minimal"></span>Minimal</li>
         <li><span class="sw" data-band="Not exposed"></span>Not exposed</li>
       </ul>
-      <div class="chart" data-draw="iiquad" data-source="world_occ" role="img" aria-label="Occupations by II-Build and II-Assure score"></div>
-      <details class="howto"><summary>How to read this chart</summary><p class="note">Across: II-Build, how close a job's skills are to AI engineering (data science and AI research). Up: II-Assure, how close they are to AI compliance and governance (compliance and regulatory affairs). 100 means the job already matches the target roles on every measure; 50 means halfway from the average job to the target. The dashed lines mark 50 on each track and split the chart into four quarters. A red dot far to the right is a job that AI is changing and whose workers already have much of what AI engineering needs. A red dot in the lower left is exposed and far from both tracks: those workers would need the most retraining for either move.</p></details>
+      <ul class="legend" data-iiview-note="sankey" hidden>
+        <li><span class="sw" data-quad="Halfway or more on both"></span>Halfway or more on both</li>
+        <li><span class="sw" data-quad="Closer to building"></span>Closer to building (II-Build 50+)</li>
+        <li><span class="sw" data-quad="Closer to assurance"></span>Closer to assurance (II-Assure 50+)</li>
+        <li><span class="sw" data-quad="Under halfway on both"></span>Under halfway on both</li>
+      </ul>
+      <div class="chart" data-draw="iiquad" data-source="world_occ ii_ranges ii_axes nearest_jobs" role="img" aria-label="Occupations by II-Build and II-Assure score"></div>
+      <div class="tablewrap" data-iiview-note="near" data-draw="neartab" data-source="nearest_jobs" hidden></div>
+      <details class="howto"><summary>How to read this chart</summary><p class="note" data-iiview-note="near" hidden>This is a similarity network. Each job has 161 importance ratings in O*NET: 35 skills, 33 knowledge areas, 52 abilities and 41 work activities. Likeness is how closely two jobs' ratings rise and fall together (a correlation), averaged over the four areas: 1 is an identical profile and 0 is no likeness. A close match is 0.6 or more, which is about the top 5% of all pairs here. As a check, the method was run on 910 occupations: 55% of each job's 10 closest matches are on O*NET's own list of 20 related occupations, where chance would give about 2%. That list draws on some of the same data, so the check is helpful but not fully independent. Only the jobs on this dashboard are compared, so a better match may exist elsewhere. Preparation compares O*NET job zones, which group jobs by the education, experience and training they usually need in the United States. Positions on the chart have no meaning of their own; only the lines do. Financial analysts have no ratings and are left out.</p><p class="note" data-iiview-note="ranges" hidden>This is a dot plot with ranges, a common way to show how firm a result is. The weights decide how much each criterion counts, and other reasonable choices are possible, so each job was scored again with many slightly different weights. A green bar sits wholly above 50, a grey one wholly below, and an amber one crosses it. A short bar means the result barely depends on the weights. The dot is the published score.</p><p class="note" data-iiview-note="map" hidden>The map comes from principal component analysis (PCA), a standard method that squeezes many measures into a few directions while keeping as much of the difference between jobs as possible. It uses the eight skill criteria only, each put on the same scale; exposure and AI use are left out. Because two directions cannot hold everything, some jobs that look close may still differ on one skill. Hover over a dot for its scores.</p><p class="note" data-iiview-note="land" hidden>This is a density surface, a smoothed count drawn in 3D. The floor is the scatterplot: II-Build along one side and II-Assure along the other, with dashed lines at 50. Every job adds a small mound 8 points wide, and the mounds are added up. The height has no unit. Dots are always drawn on top, so one behind a hill can look closer than it is, which is why the scatterplot is better for exact reading.</p><p class="note" data-iiview-note="sankey" hidden>The left column is the job group, most exposed at the top, with its number of scored jobs in brackets. The middle column is the exposure level. The right column is the AI readiness result, using the same cut-off of 50 out of 100 as the scatterplot. Bands on the right are green when a job is halfway or more on at least one track, and grey when it is on neither. A wide grey band out of High means many jobs that AI is changing but whose skills are far from AI work. Jobs near the cut-off could fall on either side with slightly different weights, so read the totals as approximate. Financial analysts have no skill ratings and are left out.</p><p class="note" data-iiview-note="scatter">Across: II-Build, how close a job's skills are to AI engineering (data science and AI research). Up: II-Assure, how close they are to AI compliance and governance (compliance and regulatory affairs). 100 means the job already matches the target roles on every measure; 50 means halfway from the average job to the target. The dashed lines mark 50 on each track and split the chart into four quarters. A red dot far to the right is a job that AI is changing and whose workers already have much of what AI engineering needs. A red dot in the lower left is exposed and far from both tracks: those workers would need the most retraining for either move.</p></details>
     </div>
 
     <div class="block" id="ii-drivers">
@@ -587,7 +1135,7 @@
       <li><h3>What AI could do runs well ahead of what people use it for.</h3>
         <p class="note">Transcriptionists, billing clerks and paralegals score high on the task-based exposure index but low on Microsoft's measure of actual chatbot use. That gap is where adoption, and new products, are still to come.</p></li>
       <li><h3>Being exposed does not make a job ready for AI work.</h3>
-        <p class="note">Only <span data-draw="i-hb2" data-source="ii_sum" data-field="high_b50" data-row="0">—</span> of the <span data-draw="i-hn2" data-source="ii_sum" data-field="high_n" data-row="0">—</span> highly exposed jobs are halfway or more to AI engineering on the AI readiness index, and all are already tech or analysis jobs. Clerical jobs, the most exposed group, average <span data-draw="i-clb" data-source="ii_sum" data-field="cler_b" data-row="0">—</span> out of 100 for AI engineering and <span data-draw="i-cla" data-source="ii_sum" data-field="cler_a" data-row="0">—</span> for AI compliance work: moving those workers into AI roles would mean substantial retraining.</p></li>
+        <p class="note">Only <span data-draw="i-hb2" data-source="ii_sum" data-field="high_b50" data-row="0">—</span> of the <span data-draw="i-hn2" data-source="ii_sum" data-field="high_n" data-row="0">—</span> highly exposed jobs are halfway or more to AI engineering on the AI readiness index, and all are already tech or analysis jobs. Clerical jobs, among the most exposed, average <span data-draw="i-clb" data-source="ii_sum" data-field="cler_b" data-row="0">—</span> out of 100 for AI engineering and <span data-draw="i-cla" data-source="ii_sum" data-field="cler_a" data-row="0">—</span> for AI compliance work: moving those workers into AI roles would mean substantial retraining.</p></li>
       <li><h3>For students choosing what to study, the index points to subjects, not job titles.</h3>
         <p class="note">Most of II-Build's weight sits on mathematics, computing knowledge, data work and programming; most of II-Assure's sits on law and regulation, checking work against standards, and clear writing. Courses that build those foundations, such as mathematics, statistics, computer science and engineering, or law and accounting, lead to the jobs that score highest on either track, and those jobs combine more than one of them. The index measures today's jobs, so it shows which foundations transfer, not which job will be in demand in ten years.</p></li>
       <li><h3>Trust the posters' order, not their numbers.</h3>
@@ -858,9 +1406,13 @@
           <figcaption><h3>Bitcoin</h3><p class="note">Send BTC on the Bitcoin network only; coins sent on another network or any other coin will be lost. Address:</p><code>3QuPvZkw342TD9JbQkei3m3H3z5HZPbi5K</code></figcaption>
         </figure>
       </div>
-      <p class="note">Contributions are voluntary and do not buy access, features or influence over the analysis. Please check the recipient name or address in your app before you confirm any payment, and never trust a payment request that claims to come from this page through another channel.</p>
+      <p class="note">Contributions are voluntary and do not buy access, features or influence over the analysis. Please check the recipient name or address in your app before you confirm any payment, and never trust a payment request that claims to come from this page through another channel. Anyone can change a copy of this dashboard, so use only the details on <a href="https://claude.ai/artifact/EdWjQQvNJ1tbs3mAFwDVte">the original</a>.</p>
     </div>
   </section>
+
+  <footer class="credit" data-read lang="en">
+    <p class="note"><b>© 2026 Ishafizan Ishak, "Which jobs is AI really coming for?"</b> If you copy, share or adapt this dashboard or its charts, please keep this credit and link to the original: <a href="https://claude.ai/artifact/EdWjQQvNJ1tbs3mAFwDVte">dashboard</a>, <a href="https://github.com/ishafizan/ai-jobs">data and code</a>. The text, charts and derived data are under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>: free to share and adapt, including commercially, if you give credit, link to the licence and say what you changed. The code is under the MIT licence, whose notice must be kept. Third-party data and the posters keep their own terms.</p>
+  </footer>
 </div>
 
 <script src="core.js"></script>
@@ -870,3 +1422,4 @@
 <script src="countries.js"></script>
 <script src="singapore.js"></script>
 <script src="asean.js"></script>
+<script src="readiness.js"></script>

@@ -43,7 +43,7 @@ AJ.sankey = (el, spec, tipFn) => {
   const leftW = Math.min(W * 0.28, AJ.measure(svg, cols[0].map((n) => lab(0, n))) + 8);
   const rightW = Math.min(W * 0.34, AJ.measure(svg, cols[last].map((n) => lab(last, n))) + 8);
   const nodeW = 10;
-  const H = Math.max(260, maxN * rowMin + 20);
+  const H = Math.max(spec.minH || 260, maxN * rowMin + 20);
   const k = d3.min(cols, (c, ci) => (H - 10 - pad * (c.length - 1)) / d3.sum(c, (n) => val[ci].get(n)));
   const innerW = W - leftW - rightW;
   const midLabelW = innerW / last - nodeW - 12;
@@ -104,11 +104,12 @@ dash.draw('worldviz', (el) => {
   if (d.status !== 'ok') { AJ.fail(el, d, 'the occupation data'); return; }
   const rows = AJ.worldRows();
   const v = AJ.state.view;
-  el.setAttribute('aria-label', { bars: 'Occupations ranked by exposure score', scatter: 'Exposure score against Microsoft AI applicability', sankey: 'Flow from occupation group to exposure level to employer outlook', donut: 'Share of occupations at each exposure level', pay: 'Exposure score against US median salary' }[v]);
+  el.setAttribute('aria-label', { bars: 'Occupations ranked by exposure score', scatter: 'Exposure score against Microsoft AI applicability', sankey: 'Flow from occupation group to exposure level to employer outlook', donut: 'Share of occupations at each exposure level', pay: 'Exposure score against US median salary', gap: 'Chatbot use above or below what exposure suggests' }[v]);
   if (v === 'scatter') return AJ.scatter(el, rows);
   if (v === 'sankey') return AJ.worldSankey(el, rows);
   if (v === 'donut') return AJ.donut(el, rows);
   if (v === 'pay') return AJ.payScatter(el, rows);
+  if (v === 'gap') return AJ.useGap(el, rows);
   return AJ.bars(el, rows);
 });
 
@@ -143,7 +144,7 @@ AJ.bars = (el, rows) => {
 
 AJ.scatter = (el, rows) => {
   el.replaceChildren();
-  const W = Math.max(320, el.clientWidth), H = Math.min(520, Math.max(320, W * 0.62));
+  const W = Math.max(320, el.clientWidth), H = Math.min(640, Math.max(360, W * 0.62));
   const m = { l: 42, r: 16, t: 14, b: 40 };
   const svg = d3.select(el).append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('height', H);
   const x = d3.scaleLinear().domain([0.05, 0.75]).range([m.l, W - m.r]);
@@ -164,38 +165,33 @@ AJ.scatter = (el, rows) => {
     .style('stroke-width', (r) => (sel && AJ.match(r, sel)) || r.wef ? 2.5 : 1).style('opacity', (r) => !sel || AJ.match(r, sel) ? 1 : 0.35)
     .on('mousemove', (ev, r) => AJ.tipShow(el, tip, ev, AJ.occTip(r))).on('mouseleave', () => { tip.hidden = true; })
     .on('click', (ev, r) => AJ.selWorld({ occupation: r.occupation }));
-  // label the 10 most exposed jobs in view, skipping a label that would collide
-  const top = rows.slice().sort((a, b) => (+b.ilo_score) - (+a.ilo_score)).slice(0, 10);
-  const placed = [];
-  const lg = svg.append('g');
-  top.forEach((r) => {
-    const cx = x(+r.ilo_score), cy = y(+r.ms_score);
-    const t = lg.append('text').attr('class', 'halo').style('font-size', '11px').text(r.occupation);
-    const w = t.node().getComputedTextLength();
-    const o = rad(r) + 3;
-    const tries = [[o, 4, 'start'], [-o, 4, 'end'], [o, -8, 'start'], [-o, -8, 'end'], [o, 16, 'start'], [-o, 16, 'end']];
-    let ok = false;
-    for (const [dx, dy, an] of tries) {
-      const x0 = an === 'start' ? cx + dx : cx + dx - w, x1 = x0 + w, yb = cy + dy, y0 = yb - 11;
-      if (x0 < 0 || x1 > W) continue;
-      if (placed.some((p) => !(x1 < p.x0 || x0 > p.x1 || yb < p.y0 || y0 > p.yb))) continue;
-      t.attr('x', cx + dx).attr('y', yb).attr('text-anchor', an); placed.push({ x0, x1, y0, yb }); ok = true; break;
-    }
-    if (!ok) t.remove();
-  });
+  // name the 10 most exposed jobs, the jobs where chatbots are used most, then a spread of the Not exposed jobs
+  const pts = rows.map((r) => ({ row: r, x: x(+r.ilo_score), y: y(+r.ms_score), r: rad(r) })), small = W < 560;
+  const chosen = pts.filter((p) => sel && sel.occupation && AJ.match(p.row, sel));
+  const top = pts.slice().sort((a, b) => (+b.row.ilo_score) - (+a.row.ilo_score)).slice(0, small ? 6 : 10);
+  const used = pts.slice().sort((a, b) => (+b.row.ms_score) - (+a.row.ms_score)).slice(0, small ? 4 : 15);
+  const none = AJ.spread(pts.filter((p) => p.row.band === 'Not exposed').sort((a, b) => (+b.row.ilo_score) - (+a.row.ilo_score)), small ? 4 : 10);
+  AJ.placeLabels(svg, [...new Set([...chosen, ...top, ...used, ...none])].map((p) => ({ x: p.x, y: p.y, r: p.r, dot: p, text: p.row.occupation })), pts, [m.l + 2, m.t + 8, W, H - m.b - 2]);
 };
 
 dash.calc('pay_sum', {
   title: 'US salary against exposure',
-  description: 'Rank correlation between exposure score and US median salary for the listed occupations, and how many High-level jobs pay more than the median for all US jobs.',
+  description: 'Rank correlation between exposure score and US median salary for the listed occupations, and how many High-level jobs pay more than the median for all US jobs, including those on employers\' lists to shrink or grow, and the best and least paid of them.',
   inputs: ['world_occ', 'us_pay_ref'],
   fn: (occ, ref) => {
     const p = occ.filter((r) => AJ.has(r.us_median_pay)), all = +ref[0].us_median_all, high = p.filter((r) => r.band === 'High');
     const rho = AJ.corr(AJ.rank(p.map((r) => +r.ilo_score)), AJ.rank(p.map((r) => +r.us_median_pay)));
-    return [{ n: p.length, rho: Math.round(rho * 100) / 100, high_n: high.length, high_above: high.filter((r) => +r.us_median_pay > all).length, us_median: all, mid_exp: d3.median(p, (r) => +r.ilo_score) }];
+    const dec = high.filter((r) => r.wef === 'declining'), gro = high.filter((r) => r.wef === 'growing');
+    const hi = d3.greatest(high, (r) => +r.us_median_pay), lo = d3.least(high, (r) => +r.us_median_pay);
+    return [{ dec_n: dec.length, dec_below: dec.filter((r) => +r.us_median_pay < all).length, gro_n: gro.length, gro_above: gro.filter((r) => +r.us_median_pay > all).length,
+      hi_job: hi.occupation, hi_pay: +hi.us_median_pay, lo_job: lo.occupation, lo_pay: +lo.us_median_pay, n: p.length, rho: Math.round(rho * 100) / 100, high_n: high.length, high_above: high.filter((r) => +r.us_median_pay > all).length, us_median: all, mid_exp: d3.median(p, (r) => +r.ilo_score) }];
   }
 });
 ['n', 'rho', 'high_n', 'high_above'].forEach((f) => AJ.val('pay-' + f, 'pay_sum', f));
+// Salary view: key takeaways
+['rho', 'high_n', 'high_above', 'dec_n', 'dec_below', 'gro_n', 'gro_above'].forEach((f) => AJ.val('sal-' + f, 'pay_sum', f));
+['us_median', 'hi_pay', 'lo_pay'].forEach((f) => AJ.val('sal-' + f, 'pay_sum', f, (v) => '$' + d3.format(',')(v)));
+['hi_job', 'lo_job'].forEach((f) => AJ.val('sal-' + f, 'pay_sum', f, (v) => v.toLowerCase()));
 
 AJ.payScatter = (el, all) => {
   const s = dash.data('pay_sum');
@@ -318,28 +314,59 @@ dash.draw('wtable', (tb) => {
 });
 
 // ---------- AI readiness (II) ----------
-AJ.placeLabels = (svg, items, W) => { // items: {x, y, r, text}; skips labels that would collide
-  const placed = []; const g = svg.append('g');
+// items: {x, y, r, text} in order of priority; dots: every point to keep clear of; box: [x0, y0, x1, y1] the names must stay in.
+// A name sits beside its dot when there is room, otherwise a little further away with a thin line back to it.
+AJ.placeLabels = (svg, items, dots, box, keep) => { // keep: other text on the chart to stay clear of
+  const lines = svg.append('g').style('pointer-events', 'none'), g = svg.append('g').style('pointer-events', 'none'), small = box[2] < 560, placed = (keep || []).map((n) => { const b = n.getBBox(); return [b.x - 2, b.y, b.x + b.width + 2, b.y + b.height]; });
+  const over = (a, b) => !(a[2] < b[0] || a[0] > b[2] || a[3] < b[1] || a[1] > b[3]);
+  const onDot = (b, it) => dots.some((d) => d !== it.dot && d.x + d.r > b[0] && d.x - d.r < b[2] && d.y + d.r > b[1] && d.y - d.r < b[3]);
   items.forEach((it) => {
-    const t = g.append('text').attr('class', 'halo').style('font-size', '11px').text(it.text);
-    const w = t.node().getComputedTextLength(), o = it.r + 3;
-    const tries = [[o, 4, 'start'], [-o, 4, 'end'], [o, -8, 'start'], [-o, -8, 'end'], [o, 16, 'start'], [-o, 16, 'end']];
-    let ok = false;
-    for (const [dx, dy, an] of tries) {
-      const x0 = an === 'start' ? it.x + dx : it.x + dx - w, x1 = x0 + w, yb = it.y + dy, y0 = yb - 11;
-      if (x0 < 0 || x1 > W) continue;
-      if (placed.some((p) => !(x1 < p.x0 || x0 > p.x1 || yb < p.y0 || y0 > p.yb))) continue;
-      t.attr('x', it.x + dx).attr('y', yb).attr('text-anchor', an); placed.push({ x0, x1, y0, yb }); ok = true; break;
+    const t = g.append('text').attr('class', 'halo').style('font-size', '11px').text(it.text), w = t.node().getComputedTextLength(), o = it.r + 3;
+    const tries = [[o, 4, 'start'], [-o, 4, 'end'], [o, -7, 'start'], [-o, -7, 'end'], [o, 14, 'start'], [-o, 14, 'end'], [0, -o - 2, 'middle'], [0, o + 10, 'middle']].map((a) => [...a, false]);
+    for (let d = 18; d <= (small ? 28 : 78); d += 10) for (let k = 0; k < 16; k++) {
+      const an = k / 16 * 2 * Math.PI, dx = d * Math.cos(an), dy = d * Math.sin(an);
+      tries.push([dx, dy + 4, dx > 6 ? 'start' : dx < -6 ? 'end' : 'middle', true]);
     }
-    if (!ok) t.remove();
+    const at = ([dx, dy, an]) => { const x0 = it.x + dx - (an === 'start' ? 0 : an === 'end' ? w : w / 2); return [x0 - 1, it.y + dy - 10, x0 + w + 1, it.y + dy + 2]; };
+    const fits = (a) => { const b = at(a); return b[0] >= box[0] && b[2] <= box[2] && b[1] >= box[1] && b[3] <= box[3] && !placed.some((p) => over(b, p)); };
+    const a = tries.find((q) => fits(q) && !onDot(at(q), it)) || (small ? null : tries.slice(0, 8).find(fits));
+    if (!a) { t.remove(); return; }
+    t.attr('x', it.x + a[0]).attr('y', it.y + a[1]).attr('text-anchor', a[2]); placed.push(at(a));
+    if (a[3]) lines.append('line').attr('x1', it.x).attr('y1', it.y).attr('x2', it.x + a[0]).attr('y2', it.y + a[1] - 4).style('stroke', 'var(--color-fg-muted)').style('stroke-width', 0.75);
   });
+};
+// n jobs spread as far apart as possible, so their names have room
+AJ.spread = (pts, n) => {
+  const left = pts.slice(), out = left.length ? [left.shift()] : [];
+  while (out.length < n && left.length) { const k = d3.greatestIndex(left, (p) => d3.min(out, (q) => Math.hypot(p.x - q.x, p.y - q.y))); out.push(left.splice(k, 1)[0]); }
+  return out;
+};
+// job group -> exposure level -> where the job stands on the two tracks
+AJ.iiSankey = (el) => {
+  el.setAttribute('aria-label', 'Flow from job group to exposure level to AI readiness');
+  const rows = AJ.iiRows(), key = ['group', 'band', 'quad'], links = [];
+  const add = (c, s, t) => { const f = links.find((l) => l.c === c && l.s === s && l.t === t); if (f) f.v++; else links.push({ c, s, t, v: 1 }); };
+  rows.forEach((r) => { add(0, r.group, r.band); add(1, r.band, r.quad); });
+  const groups = [...d3.rollup(rows, (v) => d3.mean(v, (r) => +r.ilo_score), (r) => r.group)].sort((a, b) => b[1] - a[1]).map((a) => a[0]);
+  const sel = AJ.state.isel, hit = (r) => !!sel && AJ.match(r, sel);
+  AJ.sankey(el, { cols: [groups, AJ.bands, AJ.QUADS.slice(0, 4)], links, minH: 480,
+    label: (ci, n, v) => el.clientWidth >= 560 ? n + ' (' + v + ')' : ci === 1 ? n : (ci === 2 ? { 'Halfway or more on both': 'Both', 'Closer to building': 'Building', 'Closer to assurance': 'Assurance', 'Under halfway on both': 'Neither' }[n] : n) + ' (' + v + ')',
+    color: (ci, n) => ci === 0 ? 'var(--color-fg-muted)' : ci === 1 ? AJ.bandColor(n) : AJ.quadColor(n),
+    linkColor: (l) => l.c === 0 ? AJ.bandColor(l.t) : AJ.quadColor(l.t),
+    hasSel: !!sel, recs: rows.map((r) => key.map((f) => r[f])), recSel: (i) => hit(rows[i]),
+    onNode: (ci, n) => AJ.selIi({ [key[ci]]: n }), onLink: (l) => AJ.selIi({ [key[l.c]]: l.s, [key[l.c + 1]]: l.t })
+  }, (l) => { const rs = rows.filter((r) => r[key[l.c]] === l.s && r[key[l.c + 1]] === l.t);
+    return [L('b', l.s + ' to ' + l.t), L('span', l.v + (l.v === 1 ? ' job' : ' jobs')), L('span', rs.map((r) => r.occupation).join(', '))]; });
 };
 dash.draw('iiquad', (el) => {
   const d = dash.data('world_occ');
   if (d.status !== 'ok') { AJ.fail(el, d, 'the occupation data'); return; }
+  const other = { sankey: AJ.iiSankey, ranges: AJ.iiRanges, map: AJ.iiMap, land: AJ.iiLand, near: AJ.iiNear }[AJ.state.iiview];
+  if (other) { other(el); return; }
+  el.setAttribute('aria-label', 'Occupations by II-Build and II-Assure score');
   el.replaceChildren();
   const rows = AJ.iiRows();
-  const W = Math.max(320, el.clientWidth), H = Math.min(560, Math.max(340, W * 0.66));
+  const W = Math.max(320, el.clientWidth), H = Math.min(680, Math.max(420, W * 0.66));
   const m = { l: 42, r: 16, t: 16, b: 40 };
   const svg = d3.select(el).append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('height', H);
   const x = d3.scaleLinear().domain([0, 100]).range([m.l, W - m.r]);
@@ -361,7 +388,7 @@ dash.draw('iiquad', (el) => {
   ql.append('text').attr('class', 'muted').attr('x', W - m.r - 4).attr('y', y(50) - 8).attr('text-anchor', 'end').style('font-size', '11px').text('Closer to building');
   ql.append('text').attr('class', 'muted').attr('x', W - m.r - 4).attr('y', m.t + 22).attr('text-anchor', 'end').style('font-size', '11px').text('Halfway or more on both');
   ql.append('text').attr('class', 'muted').attr('x', m.l + 6).attr('y', y(50) - 8).style('font-size', '11px').text('Closer to assurance');
-  ql.append('text').attr('class', 'muted').attr('x', m.l + 6).attr('y', H - m.b - 8).style('font-size', '11px').text('Under halfway on both');
+  ql.append('text').attr('class', 'muted').attr('x', x(50) - 6).attr('y', H - m.b - 8).attr('text-anchor', 'end').style('font-size', '11px').text('Under halfway on both');
   const tip = AJ.tip(el);
   const hit = (r) => sel && AJ.match(r, sel);
   svg.append('g').selectAll('circle').data(rows).join('circle').attr('class', 'clickable').attr('cx', (r) => x(+r.ii_build)).attr('cy', (r) => y(+r.ii_assure))
@@ -371,10 +398,14 @@ dash.draw('iiquad', (el) => {
     .on('mousemove', (ev, r) => AJ.tipShow(el, tip, ev, [L('b', r.occupation), L('span', AJ.iiText(r)), L('span', 'Exposure to AI tools: ' + r.band + ' (score ' + d3.format('.2f')(r.ilo_score) + ')'), L('span', r.group)]))
     .on('mouseleave', () => { tip.hidden = true; })
     .on('click', (ev, r) => { ev.stopPropagation(); AJ.selIi({ occupation: r.occupation }); });
-  const lab = new Map();
-  [...AJ.iiTop(rows, 'ii_build', 5), ...AJ.iiTop(rows, 'ii_assure', 5)].forEach((n) => lab.set(n, true));
-  rows.filter((r) => hit(r) && sel.occupation).forEach((r) => lab.set(r.occupation, true));
-  AJ.placeLabels(svg, rows.filter((r) => lab.has(r.occupation)).map((r) => ({ x: x(+r.ii_build), y: y(+r.ii_assure), r: 6, text: r.occupation })), W);
+  // name every job at 50 or more on either track, then a spread of the Not exposed jobs in the lower left
+  const pts = rows.map((r) => ({ row: r, x: x(+r.ii_build), y: y(+r.ii_assure), r: 6 }));
+  const best = (p) => Math.max(+p.row.ii_build, +p.row.ii_assure), low = (p) => p.row.quad === 'Under halfway on both';
+  const chosen = pts.filter((p) => hit(p.row) && sel.occupation), small = W < 560;
+  const lead = new Set([...AJ.iiTop(rows, 'ii_build', 5), ...AJ.iiTop(rows, 'ii_assure', 5)]);
+  const ready = pts.filter((p) => !low(p) && (!small || lead.has(p.row.occupation))).sort((a, b) => best(b) - best(a));
+  const none = AJ.spread(pts.filter((p) => low(p) && p.row.band === 'Not exposed').sort((a, b) => best(b) - best(a)), small ? 3 : 9);
+  AJ.placeLabels(svg, [...new Set([...chosen, ...ready, ...none])].map((p) => ({ x: p.x, y: p.y, r: 6, dot: p, text: p.row.occupation })), pts, [m.l + 2, m.t + 8, W - 2, H - m.b - 2], ql.selectAll('text').nodes());
 });
 dash.draw('iiheat', (el) => {
   const d = dash.data('world_occ');

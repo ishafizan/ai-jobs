@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-26",
+ "jobs": 76,
+ "sources": {
+  "exposure": "ILO Working Paper 140 (2025)",
+  "chatbot use": "Microsoft, Working with AI (2025)",
+  "skills": "O*NET 31.1",
+  "employers": "WEF Future of Jobs Report 2025",
+  "salary": "BLS OEWS May 2025"
+ },
+ "ii_weights": {
+  "build": {
+   "B1": 17,
+   "B2": 21,
+   "B3": 22,
+   "B4": 20,
+   "B5": 10,
+   "B6": 10
+  },
+  "build_distinct": {
+   "B1": 0.955,
+   "B2": 1.145,
+   "B3": 1.194,
+   "B4": 1.099
+  },
+  "assure": {
+   "A1": 34,
+   "A2": 23,
+   "A3": 8,
+   "A4": 15,
+   "A5": 10,
+   "A6": 10
+  },
+  "assure_distinct": {
+   "A1": 1.51,
+   "A2": 1.026,
+   "A3": 0.38,
+   "A4": 0.655
+  }
+ }
+}
