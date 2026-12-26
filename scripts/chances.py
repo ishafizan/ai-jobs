@@ -12,7 +12,8 @@ Adverts were checked twice on 26 December 2026. The second check covered four jo
 these chances, so the models steered what was checked again. Adverts level:
 fleet technician some -> many (25 -> 30), authenticity examiner none -> some (25 -> 40), building and grid cyber technician (30) and AI auditor (40) unchanged.
 The fleet technician then also got the point "several names would count", which most of the other jobs already had (30 -> 40). That gap was noticed after
-the other models' higher answers had been read.
+the other models' higher answers had been read. The same gap was then closed for robot site manager and care robot coordinator (15 -> 25 each),
+after Ishafizan questioned the first. Adverts for that work exist, but under ordinary titles, so the adverts level stayed at "some".
 Run this before new_jobs.py and converge.py, which take their chances from chances.json:  python scripts/chances.py
 """
 import collections, csv, json, os, re, zipfile
@@ -52,8 +53,8 @@ J = [  # name, view, adverts today, points for, points against
     ('Digital afterlife manager', TEN, 'none', [], ['estate administrators are already listed']),
     ('Legal engineer', SIX, 'many', ['adverts grew more than tenfold in a year', 'several names would count'], []),
     ('Building and grid cyber technician', SIX, 'some', ['several names would count', 'cybersecurity brought a technician'], ['control systems technicians are already listed']),
-    ('Care robot coordinator', SIX, 'some', [], ['robotics technicians are already listed']),
-    ('Robot site manager', SIX, 'some', [], ['construction managers can take it on']),
+    ('Care robot coordinator', SIX, 'some', ['several names would count'], ['robotics technicians are already listed']),
+    ('Robot site manager', SIX, 'some', ['several names would count'], ['construction managers can take it on']),
     ('AI companion safety reviewer', SIX, 'none', ['a California law asks for safety protocols and yearly reports', 'several names would count'], []),
     ('Fair decisions advocate', SIX, 'none', ['a Colorado law gives a right to human review from 2027'], ['ombudsmen and appeals specialists are already listed'])]
 

@@ -28,7 +28,7 @@ const circle = (el, side, K) => { // ribbons join two families; their width is t
   const pick = (d) => { S.cvfam = fams[d.index]; paint(); }; g.on('click', (ev, d) => pick(d)).on('keydown', (ev, d) => { if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); pick(d); } }); paint();
 };
 
-const SRC = 'Job titles and skill ratings: O*NET 31.1. Two jobs count as unlike when the correlation of their 161 skill, knowledge, ability and activity ratings is below 0.3, which is true of about three quarters of all pairs. Titles that name no field, such as Manager or Technician, are left out, and so are supervisor, helper and "all other" occupations. New lines in the US list: official code table 2010 to 2018. All 723 pairs are in the public repository.';
+const SRC = 'Job titles and skill ratings: O*NET 31.1. Two jobs count as unlike when the correlation of their 161 skill, knowledge, ability and activity ratings is below 0.3, which is true of about three quarters of all pairs. Titles that name no field, such as Manager or Technician, are left out, and so are supervisor, helper and "all other" occupations. New lines in the US list: official code table 2010 to 2018. All 723 pairs are in the public repository. Robots on building sites: BuiltWorlds survey of contractors, 2026, read through press reports, and job adverts of three makers of building robots, read in December 2026.';
 dash.draw('cv', (el) => {
   if (!ready(el, NEED)) return; AJ.fj.style(); css(); el.classList.add('nj');
   const K = one('converge_links'), P = one('converge_pairs'), N = one('converge_next'), f = one('converge_facts')[0];

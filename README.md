@@ -168,7 +168,7 @@ The skills they may need, on the two AI readiness scores. Circle size is the cha
 
 ![Starting rate and final chance of the sixteen predicted jobs](docs/img/outlook-chances.png)
 
-**What other AI models said.** Eight other AI models got the same question about the same sixteen jobs. Their average was 52%, and 41% after they read the past rates above. The average here is 29%. On twelve job titles from 2022, four of the eight did worse than saying 50% every time. Their answers led to a second look at the job adverts for four jobs, and two chances rose. Work they named that is not among the sixteen is shown without a chance. The questions and raw answers are in `data/future-jobs/`.
+**What other AI models said.** Eight other AI models got the same question about the same sixteen jobs. Their average was 52%, and 41% after they read the past rates above. The average here is 30%. On twelve job titles from 2022, four of the eight did worse than saying 50% every time. Their answers led to a second look at the job adverts for four jobs, and two chances rose. Work they named that is not among the sixteen is shown without a chance. The questions and raw answers are in `data/future-jobs/`.
 
 ![Chance on the page beside the answers of eight other AI models, and five ideas that are missing](docs/img/outlook-other-models.png)
 
