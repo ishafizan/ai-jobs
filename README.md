@@ -146,7 +146,15 @@ The same subjects by closeness to AI engineering. Jobs that rely on maths and co
 
 **Ten jobs that do not exist yet: predictions from an AI model**, made on 26 December 2026. The chances are the model's judgement, not a calculation. Each is the chance that a job with this meaning is on O*NET's list of job titles by the end of 2030. On the day of the prediction a search for each found none, and the searches are saved in `data/history/new-jobs-2026-12-26.csv`.
 
+![Family tree: two jobs of today join into each future job, and the branch length is its chance](docs/img/outlook-family-tree.png)
+
+Each job has a card with the reason, an early sign and what would prove it wrong:
+
 ![Four of the ten predicted jobs, with chance, parent jobs, early sign and what would prove it wrong](docs/img/outlook-new-jobs.png)
+
+The skills they may need, on the two AI readiness scores. Circle size is the chance. Halfway between the two parent jobs is an assumption, not a measurement.
+
+![Map of the ten future jobs by II-Build and II-Assure](docs/img/outlook-future-map.png)
 
 New AI occupations may hold 0.5 to 2 million US jobs by 2035 (McKinsey Global Institute, 2026), or 3 to 12 for every 1,000 jobs of today. Most people will do a changed job, not a new one.
 
