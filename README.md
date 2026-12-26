@@ -152,7 +152,11 @@ The same subjects by closeness to AI engineering. Jobs that rely on maths and co
 
 ![Family tree: two jobs of today join into each future job, and the branch length is its chance](docs/img/outlook-family-tree.png)
 
-Each job has a card with the reason, an early sign and what would prove it wrong:
+**Yesterday's future jobs.** It has happened before: solar installers, wind turbine technicians, information security analysts and data scientists were once counted under older jobs. These are examples of jobs that grew, not a fair sample.
+
+![Four jobs that were once new, by how many times as many jobs there are in 2025 as at the first count](docs/img/outlook-yesterday.png)
+
+Each predicted job has a card with the reason, an early sign and what would prove it wrong:
 
 ![Four of the ten predicted jobs, with chance, parent jobs, early sign and what would prove it wrong](docs/img/outlook-new-jobs.png)
 
@@ -164,13 +168,13 @@ The skills they may need, on the two AI readiness scores. Circle size is the cha
 
 ![Starting rate and final chance of the sixteen predicted jobs](docs/img/outlook-chances.png)
 
-**What other AI models said.** Eight other AI models got the same question about the same sixteen jobs. Their average was 52%, and 41% after they read the past rates above. The average here is 28%. On twelve job titles from 2022, four of the eight did worse than saying 50% every time. Their answers led to a second look at the job adverts for four jobs, and two chances rose because adverts were found. Work they named that is not among the sixteen is shown without a chance. The questions and raw answers are in `data/future-jobs/`.
+**What other AI models said.** Eight other AI models got the same question about the same sixteen jobs. Their average was 52%, and 41% after they read the past rates above. The average here is 29%. On twelve job titles from 2022, four of the eight did worse than saying 50% every time. Their answers led to a second look at the job adverts for four jobs, and two chances rose. Work they named that is not among the sixteen is shown without a chance. The questions and raw answers are in `data/future-jobs/`.
 
 ![Chance on the page beside the answers of eight other AI models, and five ideas that are missing](docs/img/outlook-other-models.png)
 
-New AI occupations may hold 0.5 to 2 million US jobs by 2035 (McKinsey Global Institute, 2026), or 3 to 12 for every 1,000 jobs of today. Most people will do a changed job, not a new one.
+**Most openings will be in jobs you already know.** Over the ten years to 2035, existing US jobs are expected to have about 156 million openings, mostly because people retire or move on. New AI occupations may hold 0.5 to 2 million jobs by 2035 (McKinsey Global Institute, 2026).
 
-![New kinds of AI jobs by 2035 beside 1,000 US jobs of today](docs/img/outlook-new-jobs-count.png)
+![Ten years of openings in existing US jobs beside new kinds of AI jobs by 2035](docs/img/outlook-new-jobs-count.png)
 
 **Where jobs converge.** Of 253,116 pairs among 712 US jobs, 723 come from different job families, need unlike skills, and still share at least one job title. This describes today. It does not predict new jobs: tested on 22 jobs that got their own line in the official US list in 2018, it scored 0.40, where 0.50 is chance.
 
@@ -249,7 +253,7 @@ python3 scripts/usa.py               # United States: groups, education, project
 python3 scripts/chances.py            # how the chances of the sixteen predictions were set -> data/processed/chances.json, chance_rates.json, title_check.csv
 python3 scripts/other_models.py       # what eight other AI models answered (run chances.py first) -> data/processed/others*.json
 python3 scripts/growing.py            # jobs growing fast now: Malaysia, United States, Singapore -> data/processed/growing*.json
-python3 scripts/new_jobs.py           # ten predicted jobs, how earlier new jobs were born, early signs (run outlook.py, usa.py and chances.py first) -> data/processed/new_jobs*.json, data/history/
+python3 scripts/new_jobs.py           # ten predicted jobs, four earlier jobs that were once new, early signs (run outlook.py, usa.py and chances.py first) -> data/processed/new_jobs*.json, data/history/
 python3 scripts/converge.py          # shared job titles between unlike jobs, six predicted convergences (run outlook.py and chances.py first) -> data/processed/converge*, data/history/
 python3 scripts/working_there.py     # "Working in ..." cards (run china.py first; reads usa.py) -> data/processed/work_there.json
 python3 scripts/poster4.py           # Poster 4's scores against the source data
@@ -335,7 +339,7 @@ The dashboard page runs on Claude's artifact runtime (its `dash` API supplies da
 | Microsoft Research, *Working with AI* (Tomlinson et al., 2025), github.com/microsoft/working-with-ai | AI applicability scores | CC BY 4.0 |
 | O*NET 31.1 Database, National Center for O*NET Development | Skill, knowledge and work-activity ratings | CC BY 4.0 |
 | World Economic Forum, *Future of Jobs Report 2025* | Fastest-growing and declining job lists (membership only) | Quoted with citation |
-| US Bureau of Labor Statistics, *Occupational Employment and Wage Statistics*, May 2025, national and state files | US median salary by occupation; employees by state | Public domain, cited |
+| US Bureau of Labor Statistics, *Occupational Employment and Wage Statistics*, May 2025, national and state files; first counts of four jobs from May 2012 and May 2021 | US median salary by occupation; employees by state; four jobs that were once new | Public domain, cited |
 | US Bureau of Labor Statistics, *Employment Projections 2025-35* and AI exposure categories | Expected change in jobs, openings, usual education | Public domain, cited |
 | Autor, Chin, Salomons and Seegmiller (2024, 2026); McKinsey Global Institute, *Workforce in motion* (2026); Harris, *The New Work of Generative AI* (2026); Indeed Hiring Lab (July 2026); Motghare, GLO Discussion Paper 1885 (2026) | New jobs: history, size, early signs. Read as abstracts, summaries or in part | Findings quoted with citation |
 | Stanford Digital Economy Lab, *Canaries in the Coal Mine?* (Brynjolfsson, Chandar and Chen) | Jobs of young workers in exposed occupations | Figures quoted with citation |

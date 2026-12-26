@@ -1,4 +1,4 @@
-"""Ten jobs not yet on the US job list: dated predictions, how earlier new jobs were born, and early signs -> data/processed/new_jobs*.json
+"""Ten jobs not yet on the US job list: dated predictions, four earlier jobs that were once new, and early signs -> data/processed/new_jobs*.json
 
 THE PREDICTIONS COME FROM AN AI MODEL. They were first drafted on 26 December 2026. The chances come from chances.py: a measured start and a rule with
 judgement in it. FIXED holds the day on which they become final. While it is empty they are a draft, and no dated record is written. The first draft,
@@ -10,8 +10,8 @@ NOT_COUNTED names close titles that do not count.
 Rule for choosing the jobs: a person must take the blame, be on site, or be trusted as a person. Otherwise the work becomes a task inside
 other jobs, which is what happened to "prompt engineer".
 
-Needs data/processed/chances.json, outlook.json, usa_sum.json, data/raw/onet/db_31_1_csv.zip (onetcenter.org), data/raw/bls/ai-exposure-categories.xlsx (bls.gov/emp)
-and data/raw/crosswalks/soc_2010_to_2018_crosswalk.xlsx (bls.gov/soc). Run from the repository root:  python scripts/new_jobs.py
+Needs data/processed/chances.json, outlook.json, data/raw/onet/db_31_1_csv.zip (onetcenter.org), data/raw/bls/ai-exposure-categories.xlsx (bls.gov/emp)
+and data/raw/bls/oesm25nat.zip (bls.gov/oes). Run from the repository root:  python scripts/new_jobs.py
 """
 import csv, json, re, sys, zipfile
 import pandas as pd
@@ -31,7 +31,11 @@ P = [  # name, what, why it stays a job, parents (US occupation codes), early si
     ('AI learning coach in schools', 'Helps pupils and teachers learn with AI tutors: sets limits, spots pupils who only copy, and keeps the teaching human.', 'Children learn for a person who knows them.', ['25-2021', '25-9031'], 'Some US school districts already advertise posts that help teachers use AI. Instructional coaches are listed, but none for AI.', 'It becomes part of every teacher\'s job, or schools have no money for a new post.', rf'{AI}.*(Coach|Teach|Instruct|Learning|Literacy|Tutor|Educat)|(Coach|Teach|Instruct|Learning|Literacy|Tutor|Educat).*{AI}'),
     ('"Made by humans" certifier', 'Inspects how a book, song or craft was made and certifies that a person made it, much like an organic food label.', 'A label is worth something only if somebody checks.', ['51-9061', '25-4013'], 'Labels for books written by people are spreading. A well-known one takes the author\'s word, with no inspector.', 'Too few buyers care enough to pay for it.', r'Human[- ](Made|Created|Authored|Origin)|(Certif|Inspect).*Human|AI[- ]Free'),
     ('Digital afterlife manager', 'Settles what happens to a person\'s accounts, files and AI likeness after death, as the family and the will ask.', 'Families want a person to talk to, and the law needs someone responsible.', ['39-4031', '23-1011'], 'Estate administrators and memorial advisers are listed. Nothing is listed for digital remains.', 'Lawyers and phone companies handle it as a form to fill in.', r'Digital (Legacy|Estate|Afterlife|Remains|Memorial|Inherit)|(Legacy|Estate|Afterlife|Memorial).*Digital')]
-BORN = [('15-2051', '15-2099'), ('15-1255', '15-1134'), ('13-1082', '11-9199'), ('13-2054', '13-2051'), ('25-3041', '25-3099')]  # added in 2018, counted before inside
+PAST = [  # jobs that once had no line of their own in the official list: code, short name, counted before under, on the list since, first count: year and jobs
+    # Before: Federal Register, 21 January 2009 (list of 2010) and the 2010 to 2018 code table. First counts, employer survey (OEWS): May 2012 in Monthly Labor
+    # Review, May 2013; May 2021 on bls.gov/oes. 2025 is read from the May 2025 file of the same survey. Four examples that grew, not a fair sample.
+    ('47-2231', 'Solar panel installers', 'Electricians, roofers and others', 2010, 2012, 4710), ('49-9081', 'Wind turbine technicians', 'Repair workers (other)', 2010, 2012, 3200),
+    ('15-1212', 'Information security analysts', 'Network and data analysts', 2010, 2012, 72670), ('15-2051', 'Data scientists', 'Mathematical science jobs (other)', 2018, 2021, 105980)]
 
 O = {r['soc']: r for r in json.load(open('data/processed/outlook.json'))['rows']}
 z = zipfile.ZipFile('data/raw/onet/db_31_1_csv.zip'); rd = lambda n: pd.read_csv(z.open(f'db_31_1_csv/{n}.csv'), dtype=str)
@@ -47,16 +51,14 @@ for name, what, why, par, sign, wrong, test in P:
     rows.append({'name': name, 'chance': CH[name], 'what': what, 'why': why, 'parents': '|'.join(f"{r['job']}~{r['pay']}~{r['ii_build']}~{r['ii_assure']}~{r['band']}" for r in par), 'sign': sign, 'wrong': wrong, 'test': test, 'not_counted': NOT_COUNTED.get(name, ''), 'titles_today': 0, 'made': FIXED or MADE, 'due': '2030-12-31', 'made_by': 'AI model'})
 
 b = pd.read_excel('data/raw/bls/ai-exposure-categories.xlsx', header=1).iloc[:, [0, 1, 2, 3, 5]]; b.columns = ['title', 'soc', 'e25', 'e35', 'pct']; b['soc'] = b.soc.astype(str).str.strip(); b = b.drop_duplicates('soc').set_index('soc')
-x = pd.read_excel('data/raw/crosswalks/soc_2010_to_2018_crosswalk.xlsx', header=None, dtype=str).iloc[:, :4]; x.columns = ['s10', 't10', 's18', 't18']; x = x.dropna(); x = x.assign(**{c: x[c].str.strip() for c in x}); clean = lambda t: re.sub(r'\s*\(#+\)', '', t)
-born = []
-for new, old in BORN:
-    q = x[(x.s18 == new) & (x.s10 == old)]; assert len(q) == 1 and new not in set(x.s10), (new, old)
-    born.append({'job': clean(q.t18.iloc[0]), 'before': clean(q.t10.iloc[0]), 'jobs_k': round(float(b.e25[new]), 1), 'pct': round(float(b.e35[new] / b.e25[new] * 100 - 100), 1)})
+z = zipfile.ZipFile('data/raw/bls/oesm25nat.zip'); w = pd.read_excel(z.open('oesm25nat/national_M2025_dl.xlsx'), dtype=str); w.columns = [c.upper() for c in w.columns]
+now = w[w.O_GROUP == 'detailed'].set_index('OCC_CODE').TOT_EMP.astype(str).str.replace(',', '')
+born = [{'job': n, 'before': old, 'listed': yl, 'y0': y0, 'n0': n0, 'n1': int(now[c]), 'times': round(int(now[c]) / n0, 2), 'pct': round(float(b.e35[c] / b.e25[c] * 100 - 100), 1)} for c, n, old, yl, y0, n0 in PAST]
+born.sort(key=lambda r: -r['times']); tiny = sum(r['n1'] for r in born if r['n0'] < 10000) / float(w[w.OCC_CODE == '00-0000'].TOT_EMP.iloc[0].replace(',', '')) * 10000
 ai = T[T['Job Title'].str.contains(rf'{AI}|Machine Learning', regex=True) & ~T['Job Title'].str.contains('Insemination')]
 total = float(pd.to_numeric(b.e25[b.index.str.match(r'\d\d-\d{4}$')], errors='coerce').sum())  # thousand US jobs in 2025
 low, high = 500, 2000  # thousand jobs in occupations that do not exist yet or are too small to measure, by 2035: McKinsey Global Institute, 2026
-us = json.load(open('data/processed/usa_sum.json'))['rows'][0]
-facts = [{'ai_titles': int(ai['Job Title'].nunique()), 'ai_title_jobs': int(ai['O*NET-SOC Code'].nunique()), 'titles': len(T), 'drone_jobs': int(E[E.Task.str.contains(r'\bdrones?\b', case=False)].Title.nunique()), 'jobs_m': round(total / 1000, 1), 'new_lo': low / 1000, 'new_hi': high / 1000, 'lo_1000': round(low / total * 1000, 1), 'hi_1000': round(high / total * 1000, 1), 'high_1000': round(us['high_pct'] * 10), 'expected': round(sum(r['chance'] for r in rows) / 100, 1), 'n': len(rows), 'made': MADE, 'fixed': FIXED}]
+facts = [{'ai_titles': int(ai['Job Title'].nunique()), 'ai_title_jobs': int(ai['O*NET-SOC Code'].nunique()), 'titles': len(T), 'drone_jobs': int(E[E.Task.str.contains(r'\bdrones?\b', case=False)].Title.nunique()), 'jobs_m': round(total / 1000, 1), 'new_lo': low / 1000, 'new_hi': high / 1000, 'open10_m': round(sum(r['open'] or 0 for r in O.values()) / 100), 'tiny_10k': round(tiny, 1), 'expected': round(sum(r['chance'] for r in rows) / 100, 1), 'n': len(rows), 'made': MADE, 'fixed': FIXED}]
 for n, r in (('new_jobs', rows), ('new_jobs_born', born), ('new_jobs_facts', facts)):
     json.dump({'rows': r}, open(f'data/processed/{n}.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 if FIXED:
