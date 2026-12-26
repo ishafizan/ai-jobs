@@ -1,6 +1,7 @@
-"""The "Working in ..." cards: one row for each of the 76 jobs, with what Malaysia, Singapore and China publish about it.
+"""The "Working in ..." cards: one row for each of the 76 jobs, with what Malaysia, Singapore, China and the United States publish about it.
 
-Every figure is about the occupation GROUP that holds the job, because no country here publishes all of it for single jobs. Groups differ in
+For Malaysia, Singapore and China every figure is about the occupation GROUP that holds the job, because none of them publishes all of it for
+single jobs. The United States does, so its figures are for the job itself (scripts/usa.py). Groups differ in
 size between countries (9 in Malaysia, about 40 in Singapore, 73 in China), and pay is measured differently, so nothing is converted or ranked.
 Sources, read on 26 December 2026:
   Malaysia  people: DOSM 2025 (data/processed/my_dosm_exposure.json). Median pay by group: DOSM Salaries & Wages Survey Report 2025 (21 Sep 2026).
@@ -9,9 +10,12 @@ Sources, read on 26 December 2026:
             Shortage list: MOM, COMPASS C5 list for applications from 1 January 2027. Pass: MOM, qualifying salary from 1 January 2027.
   China     people: 2020 census (scripts/china.py). Average pay by kind of job in larger firms, 2025: National Bureau of Statistics (15 May 2026).
             No national shortage list newer than the end of 2022 was found.
-Chinese job titles are this project's translations. Run after china.py, from the repository root:  python scripts/working_there.py
+  USA       Employment 2025, projection to 2035, openings, median pay and usual education: Bureau of Labor Statistics. States: OEWS, May 2025.
+Chinese job titles are this project's translations. Run after china.py and usa.py, from the repository root:  python scripts/working_there.py
 """
-import json
+import json, sys
+sys.path.insert(0, 'scripts')
+from usa import card  # US figures for one job
 
 load = lambda n: json.load(open(f'data/processed/{n}.json', encoding='utf-8'))['rows']
 MY_PAY = {1: 6186, 2: 6124, 3: 3852, 4: 2693, 5: 2035, 6: 1992, 7: 2173, 8: 2083, 9: 1758}
@@ -51,7 +55,7 @@ for j in load('world_occupations'):
     kind = KIND[m]
     rows.append({'job': j['occupation'], 'zh': zh, 'major': int(c[0]), 'my_group': g['name'], 'my_1000': round(g['dosm_k'] / my_all * 1000, 1), 'my_pay': MY_PAY[int(c[0])], 'my_list': MYCOL.get(j['occupation'], ''),
                  'sg_group': s['name'], 'sg_1000': round(s['all'] / sg_all * 1000, 1), 'sg_pay': SG_PAY.get(int(c[0])), 'sg_list': SOL.get(j['occupation'], ''),
-                 'cn_group': cn[m]['name'], 'cn_zh': m, 'cn_1000': round(cn[m]['per1000'], 1), 'cn_kind': kind or '', 'cn_pay': CN_PAY[kind] if kind else None})
+                 'cn_group': cn[m]['name'], 'cn_zh': m, 'cn_1000': round(cn[m]['per1000'], 1), 'cn_kind': kind or '', 'cn_pay': CN_PAY[kind] if kind else None, **card(j['soc'])})
 assert len(rows) == 76 and set(CN) == {r['job'] for r in rows} and set(MYCOL) | set(SOL) <= set(CN)
 json.dump({'rows': rows}, open('data/processed/work_there.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 pay = [('All regions', 106080, 210016, 155491, 94936, 79857, 80739), ('East', 117017, 244072, 178144, 106554, 87308, 82365), ('Central', 83745, 146120, 109327, 73102, 65613, 72893), ('West', 95942, 173471, 127950, 82694, 70438, 85044), ('North-east', 91712, 169385, 114053, 81503, 74287, 80204)]

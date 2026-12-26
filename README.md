@@ -1,7 +1,7 @@
 # ai-jobs: which jobs is AI really coming for?
 It started at home. My daughter was thinking about her future, and most of what I could find about AI and jobs was a scary poster with no source. So I went and read the sources. Then I couldn't stop.
 
-- 712 US jobs, 175 countries, and a closer look at Malaysia, Singapore and China
+- 712 US jobs, 175 countries, and a closer look at Malaysia, Singapore, China and the United States
 - every figure has a source, and where the answer is "nobody knows", it says so
 - free and open, with no ads and no sign-up
 - made by a team of one. I am also the tea lady
@@ -20,8 +20,8 @@ An open, source-checked analysis of which occupations are most exposed to AI too
 | AI readiness (II) | How close each job's current skills are to AI engineering (**II-Build**) and, as an experimental measure, to compliance and regulatory work, which AI governance draws on (**II-Assure**), from O*NET 31.1. Every score has a range. |
 | For students and parents | School subjects and the jobs that rely on them (712 US occupations: salary, exposure, and a two-subject picker). How far to study: salary, exposure and outlook by study level. Plan A and plan B for 44 courses: the jobs each leads to and the closest other jobs. All three also show AI readiness (II-Build and II-Assure), worked out for the 712 occupations. Fields of study (ISCED-F 2013), the graduate jobs they lead to, and, where a national tracer study exists, graduate employment by field. |
 | Jobs Outlook | A prediction for 2035. One chart that answers four widely shared questions about losing a job to AI: 712 US jobs sorted into five groups by AI exposure, chatbot use and the official job projection to 2035. Also openings, courses, ways out of shrinking jobs, and five dated predictions that can be checked later. |
-| Countries | 175 countries on one map (ILO exposure levels applied to ILO modelled employment by occupation group, 2025), a searchable country picker, and takeaways for every country in three cards: what the data shows, what it means, and what to consider. ASEAN countries add a comparison from detailed occupation groups. Malaysia adds national sources: TalentCorp, DOSM and the Ministry of Higher Education. Singapore adds the Ministry of Manpower's detailed occupation table and its survey of firms using AI, the finance jobs map for generative AI, and the joint graduate survey. China adds the 2020 census (73 occupation groups, 31 provinces, age), pay by kind of job, and what studies of job adverts show. For people looking for work, "Working in ..." shows any of 76 jobs in the selected country: pay, shortage list, work pass and, for China, the Chinese job title. |
-| Key takeaways | What the data shows, what it means and what to consider, for the world, Malaysia, Singapore and China. |
+| Countries | 175 countries on one map (ILO exposure levels applied to ILO modelled employment by occupation group, 2025), a searchable country picker, and takeaways for every country in three cards: what the data shows, what it means, and what to consider. ASEAN countries add a comparison from detailed occupation groups. Malaysia adds national sources: TalentCorp, DOSM and the Ministry of Higher Education. Singapore adds the Ministry of Manpower's detailed occupation table and its survey of firms using AI, the finance jobs map for generative AI, and the joint graduate survey. China adds the 2020 census (73 occupation groups, 31 provinces, age), pay by kind of job, and what studies of job adverts show. The United States adds 820 occupations counted one by one, all 50 states, entry education, the official projection to 2035 and the Census Bureau's survey of firms. For people looking for work, "Working in ..." shows any of 76 jobs in the selected country: pay, shortage list, work pass and, for China, the Chinese job title. |
+| Key takeaways | What the data shows, what it means and what to consider, for the world, Malaysia, Singapore, China and the United States. |
 | Data sources | How the analysis works, four widely shared "AI will take your job" posters checked against the data, and every source. |
 
 ## A look inside
@@ -150,7 +150,7 @@ The same subjects by closeness to AI engineering. Jobs that rely on maths and co
 
 The projection covers the United States only and counts every cause, not only AI. No forecast is made for Malaysia or Singapore.
 
-**Working in Malaysia, Singapore or China**: look up any of 76 jobs in the selected country. Countries with national data are outlined in amber on the map.
+**Working in Malaysia, Singapore, China or the United States**: look up any of 76 jobs in the selected country. Countries with national data are outlined in amber on the map.
 
 ![Software developers in China: how common, pay, shortage list and work pass](docs/img/working-there.png)
 
@@ -161,6 +161,18 @@ The projection covers the United States only and counts every cause, not only AI
 **China: the 31 provinces**
 
 ![Share of workers in highly exposed jobs by province](docs/img/china-provinces.png)
+
+**United States: jobs by occupation group and exposure**, 2025. 14.5% of jobs are highly exposed, about 24.5 million, and office support holds 59% of them. US statistics count each occupation, so this is more precise than the figure on the map (13.3%). Exposure levels could be linked to 820 occupations, which hold 99% of all jobs. The Jobs Outlook and student tabs use 712 of them, those that also have skill ratings and a published salary.
+
+![US occupation groups by exposure level](docs/img/usa-groups.png)
+
+**United States: where the numbers are heading.** The official projection expects highly exposed jobs to stand still by 2035 while all others grow by about 4%.
+
+![Projected change in US jobs by exposure level](docs/img/usa-ahead.png)
+
+**United States: the states.** The gap between the highest and the lowest is small.
+
+![Share of employees in highly exposed jobs by state](docs/img/usa-states.png)
 
 ## View the dashboard on your computer
 
@@ -197,7 +209,8 @@ python3 scripts/asean_detailed.py    # ASEAN comparison from detailed occupation
 python3 scripts/sg_national.py       # Singapore: firm survey, finance roles, graduates
 python3 scripts/sg_workers.py        # Singapore: residents by detailed occupation
 python3 scripts/china.py             # China: 2020 census by occupation, age and province -> data/processed/china_*.json
-python3 scripts/working_there.py     # "Working in ..." cards (run china.py first) -> data/processed/work_there.json
+python3 scripts/usa.py               # United States: groups, education, projection, states (uses us_levels.py) -> data/processed/usa_*.json
+python3 scripts/working_there.py     # "Working in ..." cards (run china.py first; reads usa.py) -> data/processed/work_there.json
 python3 scripts/poster4.py           # Poster 4's scores against the source data
 npm install && node scripts/map_paths.mjs   # world map shapes, map positions, nearest neighbours
 python3 scripts/snapshot.py save     # dated record of every job's scores -> data/history/
@@ -249,14 +262,15 @@ scripts/            data preparation, II computation, country estimates, map (ru
 data/processed/     the tables the dashboard reads
 data/history/       dated records of every job's scores, for tracking changes
 data/china/         two occupation tables of the 2020 population census, as published by the National Bureau of Statistics
+data/usa/           employees and median pay by state and occupation, May 2025: columns taken from the state file (oesm25st.zip) of bls.gov/oes/tables.htm
 data/simulated/     answers written by an AI model to test a questionnaire (not evidence)
 data/ii/            O*NET extract, parameters, II scores with ranges, sensitivity results, method
 data/raw/microsoft/ Microsoft "Working with AI" applicability scores (CC BY 4.0)
 data/raw/ilostat/   ILOSTAT modelled employment by occupation, 2025, all countries
 data/raw/onet/      not included: download the O*NET 31.1 database (CSV, all files) from onetcenter.org/database.html as db_31_1_csv.zip to rerun nearest_jobs.py (the II scripts use the extract in data/ii/)
-data/raw/crosswalks/ not included: download ISCO_SOC_Crosswalk.xls and soc_2010_to_2018_crosswalk.xlsx from bls.gov/soc to rerun subjects.py, and CIP2020_SOC2018_Crosswalk.xlsx from nces.ed.gov/ipeds/cipcode to rerun courses.py
+data/raw/crosswalks/ not included: download ISCO_SOC_Crosswalk.xls and soc_2010_to_2018_crosswalk.xlsx from bls.gov/soc to rerun subjects.py and usa.py, and CIP2020_SOC2018_Crosswalk.xlsx from nces.ed.gov/ipeds/cipcode to rerun courses.py
 data/raw/mom/       not included: download mrsd_69_Emp_Res_DetailedOcc_Sex.xlsx from stats.mom.gov.sg to rerun sg_workers.py
-data/raw/bls/       not included: download oesm25nat.zip (May 2025, National, XLSX) from bls.gov/oes/tables.htm to rerun merge_us_pay.py, and ai-exposure-categories.xlsx (AI exposure categories and 2025-35 projections) from bls.gov/emp to rerun outlook.py
+data/raw/bls/       not included: download oesm25nat.zip (May 2025, National, XLSX) from bls.gov/oes/tables.htm to rerun merge_us_pay.py, and ai-exposure-categories.xlsx (AI exposure categories and 2025-35 projections) from bls.gov/emp to rerun outlook.py and usa.py
 data/raw/ilo-explorer/ not included: export "Employment by sex and occupation - ISCO level 2 (thousands)", annual, South-Eastern Asia, from the ILOSTAT data explorer to rerun asean_detailed.py
 ```
 
@@ -279,7 +293,7 @@ The dashboard page runs on Claude's artifact runtime (its `dash` API supplies da
 | Microsoft Research, *Working with AI* (Tomlinson et al., 2025), github.com/microsoft/working-with-ai | AI applicability scores | CC BY 4.0 |
 | O*NET 31.1 Database, National Center for O*NET Development | Skill, knowledge and work-activity ratings | CC BY 4.0 |
 | World Economic Forum, *Future of Jobs Report 2025* | Fastest-growing and declining job lists (membership only) | Quoted with citation |
-| US Bureau of Labor Statistics, *Occupational Employment and Wage Statistics*, May 2025 | US median salary by occupation | Public domain, cited |
+| US Bureau of Labor Statistics, *Occupational Employment and Wage Statistics*, May 2025, national and state files | US median salary by occupation; employees by state | Public domain, cited |
 | US Bureau of Labor Statistics, *Employment Projections 2025-35* and AI exposure categories | Expected change in jobs, openings, usual education | Public domain, cited |
 | Stanford Digital Economy Lab, *Canaries in the Coal Mine?* (Brynjolfsson, Chandar and Chen) | Jobs of young workers in exposed occupations | Figures quoted with citation |
 | NIST, *AI Risk Management Framework 1.0*, and MOSTI, *National Guidelines on AI Governance and Ethics* (Malaysia, 2024) | Basis for the 36 tasks in data/simulated | Tasks are this project's wording |
@@ -292,6 +306,8 @@ The dashboard page runs on Claude's artifact runtime (its `dash` API supplies da
 | MAS and IBF, *Generative AI Jobs Transformation Map* for financial services (2025) | Finance job titles and impact groups | Titles quoted with citation; functions and occupation matches are this project's |
 | National Bureau of Statistics of China, *China Population Census Yearbook 2020* (tables 4-6 and 4-7) and average pay 2025 (15 May 2026) | China: workers by occupation, pay | Figures quoted with citation |
 | PwC, Bloomberg News, ShanghaiTech University (job adverts), MyCOS (graduates), all 2026 | China: published findings | Findings quoted with citation |
+| US Census Bureau, *Business Trends and Outlook Survey*, 17 December 2026 (read through a published summary) | What US firms that use AI report | Figures quoted with citation |
+| US Citizenship and Immigration Services; US Department of Labor (Schedule A) | "Working in the United States" card: visas, shortage list | Rules summarised with citation |
 | DOSM *Salaries & Wages Survey Report 2025*, TalentCorp *MyCOL 2024/2025*, Expatriate Services Division; Ministry of Manpower, Singapore (pay 2025, shortage occupation list for 2027, Employment Pass) | "Working in ..." cards | Figures quoted with citation |
 | *Joint Autonomous Universities Graduate Employment Survey 2025*, Singapore | Graduate employment and pay by course cluster | Figures quoted with citation |
 

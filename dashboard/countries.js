@@ -3,7 +3,8 @@
 const AJ = window.AJ;
 const L = (t, s) => AJ.line(t, s);
 AJ.state.country = AJ.state.country || 'MYS';
-const NATIONAL = { MYS: 'DOSM, TalentCorp and the Ministry of Higher Education', SGP: 'the Ministry of Manpower, the finance jobs map for generative AI and the joint graduate survey', CHN: 'the 2020 population census and the National Bureau of Statistics' };
+const the = (r) => (/^(United |Netherlands|Philippines|Bahamas|Gambia|Maldives|Comoros|Solomon |Central African|Dominican Rep|Democratic Rep|Russian Fed|Syrian|Lao People|Channel |Occupied|Congo)/.test(r.name) ? 'the ' : '') + r.name.replace(' of America', ''); // country name inside a sentence
+const NATIONAL = { MYS: 'DOSM, TalentCorp and the Ministry of Higher Education', SGP: 'the Ministry of Manpower, the finance jobs map for generative AI and the joint graduate survey', CHN: 'the 2020 population census and the National Bureau of Statistics', USA: 'the Bureau of Labor Statistics and the Census Bureau' };
 
 AJ.countryRows = () => (dash.data('country_exp').data || []).filter((r) => r.iso3 !== 'WLD');
 AJ.worldRow = () => (dash.data('country_exp').data || []).find((r) => r.iso3 === 'WLD');
@@ -64,7 +65,7 @@ dash.draw('clede', (el) => {
   el.replaceChildren();
   if (!r || !w) { el.textContent = '—'; return; }
   const b = (t) => { const e = document.createElement('b'); e.textContent = t; return e; };
-  el.append('In ', r.name, ', about ', b(d3.format('.1f')(r.high_pct) + '%'), ' of workers are in occupations rated highly exposed to AI tools that read, write and summarise, and ',
+  el.append('In ', the(r), ', about ', b(d3.format('.1f')(r.high_pct) + '%'), ' of workers are in occupations rated highly exposed to AI tools that read, write and summarise, and ',
     b(d3.format('.1f')(r.exposed_pct) + '%'), ' are in occupations with some exposure. Estimated the same way, the world figures are ',
     d3.format('.1f')(w.high_pct) + '% and ' + d3.format('.1f')(w.exposed_pct) + '%.');
 });
@@ -75,13 +76,13 @@ dash.draw('cnpick', (el) => {
   if (!AJ.countryRows().length) return;
   const note = document.createElement('span'); note.className = 'note'; note.textContent = 'Outlined in amber: countries with their own national data. Click one here or on the map.';
   const seg = document.createElement('div'); seg.className = 'seg'; seg.setAttribute('role', 'group'); seg.setAttribute('aria-label', 'Countries with national data');
-  seg.append(...Object.keys(NATIONAL).map((iso) => { const b = document.createElement('button'); b.type = 'button'; b.dataset.nat = iso; b.textContent = AJ.countryRow(iso)?.name || iso; b.setAttribute('aria-pressed', AJ.state.country === iso ? 'true' : 'false'); b.addEventListener('click', () => { AJ.selCountry(iso); document.querySelector('[data-nat="' + iso + '"]')?.focus(); }); return b; }));
+  seg.append(...Object.keys(NATIONAL).map((iso) => { const b = document.createElement('button'); b.type = 'button'; b.dataset.nat = iso; b.textContent = (AJ.countryRow(iso)?.name || iso).replace(' of America', ''); b.setAttribute('aria-pressed', AJ.state.country === iso ? 'true' : 'false'); b.addEventListener('click', () => { AJ.selCountry(iso); document.querySelector('[data-nat="' + iso + '"]')?.focus(); }); return b; }));
   el.replaceChildren(seg, note);
 });
 dash.draw('cnat', (el) => {
   const r = AJ.countryRow();
-  el.textContent = r ? (NATIONAL[r.iso3] ? r.name + ' also has national sources (' + NATIONAL[r.iso3] + '), shown below the core estimate.' : 'No national study is included for ' + r.name + ' yet, so only the core estimate is shown. Suggestions for official national sources are welcome on the project\'s GitHub page.') : '';
-  if (r && NATIONAL[r.iso3]) { const b = document.createElement('button'); b.type = 'button'; b.className = 'lnk'; b.textContent = 'Go to the national data for ' + r.name; b.addEventListener('click', () => document.getElementById('wthere')?.scrollIntoView({ block: 'start' })); el.append(' ', b); }
+  el.textContent = r ? (NATIONAL[r.iso3] ? the(r).replace(/^t/, 'T') + ' also has national sources (' + NATIONAL[r.iso3] + '), shown below the core estimate.' : 'No national study is included for ' + the(r) + ' yet, so only the core estimate is shown. Suggestions for official national sources are welcome on the project\'s GitHub page.') : '';
+  if (r && NATIONAL[r.iso3]) { const b = document.createElement('button'); b.type = 'button'; b.className = 'lnk'; b.textContent = 'Go to the national data for ' + the(r); b.addEventListener('click', () => document.getElementById('wthere')?.scrollIntoView({ block: 'start' })); el.append(' ', b); }
 });
 
 dash.draw('cmap', (el) => {
@@ -115,7 +116,7 @@ dash.draw('cmap', (el) => {
   if (sf) { svg.append('path').attr('d', sf.d).style('fill', 'none').style('stroke', 'var(--color-fg)').style('stroke-width', 1.8).style('pointer-events', 'none'); c = [+sf.cx, +sf.cy]; }
   else if (sr && sr.sx != null) { c = [+sr.sx, +sr.sy]; svg.append('circle').attr('cx', c[0]).attr('cy', c[1]).attr('r', 7).style('fill', 'none').style('stroke', 'var(--color-fg)').style('stroke-width', 1.8); }
   if (c && sr) {
-    const t = svg.append('text').attr('class', 'halo').style('font-size', '15px').style('font-weight', 600).attr('y', Math.max(18, c[1] - 12)).text(sr.name + ' ' + d3.format('.1f')(sr.high_pct) + '%');
+    const t = svg.append('text').attr('class', 'halo').style('font-size', '15px').style('font-weight', 600).attr('y', Math.max(18, c[1] - 12)).text(sr.name.replace(' of America', '') + ' ' + d3.format('.1f')(sr.high_pct) + '%');
     const tw = t.node().getComputedTextLength();
     t.attr('x', Math.min(VW - tw - 4, Math.max(4, c[0] - tw / 2)));
   }
@@ -198,7 +199,7 @@ dash.draw('cgroups', (el) => {
   });
 });
 
-dash.draw('tkc-h', (el) => { const r = AJ.countryRow(); el.textContent = r ? r.name : '—'; });
+dash.draw('tkc-h', (el) => { const r = AJ.countryRow(); el.textContent = r ? r.name.replace(' of America', '') : '—'; });
 // ---------- key takeaways for the selected country: three cards, written by the same rules for all 175 ----------
 const BY_TOP = { // the occupation group that holds the largest share of the highly exposed workers
   '2': ['A degree or a professional title does not lower exposure. Much professional work is reading, writing and analysis.', 'Professionals: take on more of the work that needs judgement, and check what AI tools produce.'],
@@ -212,7 +213,9 @@ const NATIONAL_POINTS = { // [data], [meaning], [action]: added when the country
   SGP: () => { const a = first('sg_work'), f = dash.data('sg_firms'), c = f.status === 'ok' && f.data.find((x) => x.measure === 'Reduced headcount'); return a && c && [[d3.format('.1f')(a.high_pct) + '% of employed residents are in highly exposed jobs in the detailed national table. It uses finer groups than the map and leaves out foreign workers.', 'In that table, professionals make up ' + a.prof_pct + '% of the highly exposed workers and clerks ' + a.cler_pct + '%.', d3.format('.1f')(c.q3) + '% of firms using AI said they had cut headcount by the third quarter of 2026, up from ' + d3.format('.1f')(c.q1) + '% in the first.'],
     ['Firms still report redesigning jobs more often than cutting them.'], ['Workers: ask how the role is being redesigned, and which new tasks come with it.']]; },
   CHN: () => { const s = first('china_sum'), d = dash.data('china_age'), a = d.status === 'ok' && d.data.find((x) => x.age === '25-29'); return s && a && [[d3.format('.1f')(s.high_pct) + '% of workers were in highly exposed jobs in the 2020 census (range ' + d3.format('.1f')(s.lo) + '% to ' + d3.format('.1f')(s.hi) + '%). It uses finer groups than the map, and another year.', 'In the census, workers aged 25 to 29 were the most exposed, at ' + d3.format('.1f')(a.high_pct) + '%.'],
-    ['Farming and factory work keep the national figure low. In Beijing and Shanghai the share is far higher.'], ['Compare provinces and regions as well as jobs. They differ more than the national figure suggests.']]; } };
+    ['Farming and factory work keep the national figure low. In Beijing and Shanghai the share is far higher.'], ['Compare provinces and regions as well as jobs. They differ more than the national figure suggests.']]; },
+  USA: () => { const s = first('usa_sum'), f = first('usa_firms'), p = d3.format('.1f'); return s && f && [[p(s.high_pct) + '% of jobs are highly exposed, about ' + p(s.high_m) + ' million. National statistics count each occupation, so this is more precise than the map.', 'Office support holds ' + s.office_share + '% of those jobs.', p(f.down) + '% of firms that use AI say it lowered their number of staff, and ' + p(f.up) + '% say it raised it.'],
+    ['The official projection to 2035 is slow change: highly exposed jobs stand still while all others grow by about ' + d3.format('.0f')(s.growth_rest) + '%.'], ['Open the Jobs Outlook tab for the same US projections, job by job.']]; } };
 dash.draw('tkc', (el) => {
   const r = AJ.countryRow(), w = AJ.worldRow();
   if (!r || !w || dash.data('isco_shares').status !== 'ok') return;
@@ -220,7 +223,7 @@ dash.draw('tkc', (el) => {
   const g = AJ.groupHigh(r).sort((a, b) => b.vals[0] - a.vals[0]), tot = d3.sum(g, (x) => x.vals[0]), top = g[0], share = tot ? Math.round(top.vals[0] / tot * 100) : 0, lead = r.iso3 === 'SGP' ? '2' : String(top.group), by = BY_TOP[lead] || BY_TOP['4']; // Singapore's own table puts professionals first
   const phys = Math.round(['7', '8', '96'].reduce((a, k) => a + (+r['g' + k] || 0), 0) / r.emp_k * 100), ratio = +r.high_pct / +w.high_pct, side = ratio >= 1.05 ? 1 : ratio <= 0.95 ? -1 : 0;
   const near = [r, ...String(r.near || '').split(',').map((k) => AJ.countryRow(k)).filter(Boolean)].sort((a, b) => +b.high_pct - +a.high_pct), above = AJ.countryRows().filter((x) => +x.high_pct > +w.high_pct).length;
-  const nat = (NATIONAL_POINTS[r.iso3] && NATIONAL_POINTS[r.iso3]()) || [[], [], []], own = !!NATIONAL[r.iso3], lead1 = r.iso3 === 'SGP' || r.iso3 === 'CHN'; // their heading uses the national figure, so it comes first
+  const nat = (NATIONAL_POINTS[r.iso3] && NATIONAL_POINTS[r.iso3]()) || [[], [], []], own = !!NATIONAL[r.iso3], lead1 = ['SGP', 'CHN', 'USA'].includes(r.iso3); // their heading uses the national figure, so it comes first
   const word = top.name.replace(/^./, (c) => c.toLowerCase()).replace('clerical support', 'clerical').replace(' & ', ' and ');
   const bold = (t) => { const li = document.createElement('li'), m = t.match(/\d[\d.,]*(%| of (the )?\d+)/); if (!m) { li.textContent = t; return li; } const b = L('b', m[0]); li.append(t.slice(0, m.index), b, t.slice(m.index + m[0].length)); return li; };
   const col = (cls, title, items) => { const d = document.createElement('div'), u = document.createElement('ul'); d.className = 'col ' + cls; u.append(...items.map((t) => cls === 'data' ? bold(t) : L('li', t))); d.append(L('h3', title), u); return d; };
@@ -228,7 +231,7 @@ dash.draw('tkc', (el) => {
   cards.append(
     col('data', 'What the data shows', [...(lead1 ? nat[0] : []),
       (lead1 ? 'The map uses a simpler estimate, so that countries can be compared: ' : own ? 'By the map\'s estimate, ' : '') + fp(r.high_pct) + ' of workers are in highly exposed jobs, about ' + people(r.emp_High) + ' people.',
-      'It ranks ' + rank + ' of ' + n + ' countries, where 1 is the most exposed' + (near.length > 1 ? '. Beside its nearest neighbours: ' + near.map((x) => x.name + ' ' + fp(x.high_pct)).join('; ') + '.' : '.'),
+      'It ranks ' + rank + ' of ' + n + ' countries, where 1 is the most exposed' + (near.length > 1 ? '. Beside its nearest neighbours: ' + near.map((x) => x.name.replace(' of America', '') + ' ' + fp(x.high_pct)).join('; ') + '.' : '.'),
       'Counting moderate exposure too, AI tools could do part of the work of ' + fp(r.exposed_pct) + ' of workers.',
       (own ? 'By the map\'s broad groups, ' + word + ' make up about ' : top.name + ' make up about ') + share + '% of the highly exposed workers.',
       phys + '% of workers do mostly physical work, such as farming, building, making things and operating machines.', ...(lead1 ? [] : nat[0])]),
@@ -243,14 +246,15 @@ dash.draw('tkc', (el) => {
       'Look up your own job in the World tab. The job matters more than the country.', by[1],
       'Students and parents: compare courses by the jobs they lead to, in the tab for students and parents.',
       near.length > 1 ? 'Thinking of working nearby? Click a neighbour on the map to compare.' : 'Click other countries on the map to compare.',
-      own ? 'Read the national data for ' + r.name + ' further down before you decide anything.' : 'Look for a national study before you decide anything. None is included here for ' + r.name + ' yet.', ...nat[2]]));
+      own ? 'Read the national data for ' + the(r) + ' further down before you decide anything.' : 'Look for a national study before you decide anything. None is included here for ' + the(r) + ' yet.', ...nat[2]]));
   // each heading leads with the country's own figure; the three with national data use that data where it is more detailed
   const oneIn = (p) => { const k = 100 / p; return p > 18 ? 'About ' + d3.format('.0f')(p) + '%' : 'About 1 in ' + (k > 30 ? Math.round(k / 5) * 5 : Math.round(k)); }, is = (p) => p > 18 ? ' are ' : ' is ';
-  const sg = first('sg_work'), cn = first('china_sum');
+  const sg = first('sg_work'), cn = first('china_sum'), us = first('usa_sum');
   const who = share > 50 ? 'most of them are ' + word : 'the largest group is ' + word;
   const head = L('h2', r.iso3 === 'SGP' && sg ? 'About 1 in ' + Math.round(100 / sg.high_pct) + ' working residents of Singapore is in a highly exposed job, and more of them are professionals than clerks'
     : r.iso3 === 'CHN' && cn ? 'In the 2020 census, about 1 in ' + Math.round(100 / cn.high_pct) + ' workers in China was in a highly exposed job, and the share was highest among people in their late twenties'
-    : oneIn(+r.high_pct) + (+r.high_pct > 18 ? ' of' : '') + ' workers in ' + r.name + is(+r.high_pct) + 'in ' + (+r.high_pct > 18 ? 'highly exposed jobs' : 'a highly exposed job') + ', and ' + who); head.className = 'headline';
+    : r.iso3 === 'USA' && us ? 'About 1 in ' + Math.round(100 / us.high_pct) + ' jobs in the United States is highly exposed to AI tools, and office support jobs make up most of them'
+    : oneIn(+r.high_pct) + (+r.high_pct > 18 ? ' of' : '') + ' workers in ' + the(r) + is(+r.high_pct) + 'in ' + (+r.high_pct > 18 ? 'highly exposed jobs' : 'a highly exposed job') + ', and ' + who); head.className = 'headline';
   el.replaceChildren(head, cards);
 });
 
