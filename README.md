@@ -19,7 +19,7 @@ An open, source-checked analysis of which occupations are most exposed to AI too
 | World | How exposed 76 common occupations are to AI tools that read, write and summarise (ILO 2025), set beside actual chatbot use (Microsoft), employers' outlook to 2030 (WEF) and US median salary (BLS). |
 | AI readiness (II) | How close each job's current skills are to AI engineering (**II-Build**) and, as an experimental measure, to compliance and regulatory work, which AI governance draws on (**II-Assure**), from O*NET 31.1. Every score has a range. |
 | For students and parents | School subjects and the jobs that rely on them (712 US occupations: salary, exposure, and a two-subject picker). How far to study: salary, exposure and outlook by study level. Plan A and plan B for 44 courses: the jobs each leads to and the closest other jobs. All three also show AI readiness (II-Build and II-Assure), worked out for the 712 occupations. Fields of study (ISCED-F 2013), the graduate jobs they lead to, and, where a national tracer study exists, graduate employment by field. |
-| Jobs Outlook | A prediction for 2035. One chart that answers four widely shared questions about losing a job to AI: 712 US jobs sorted into five groups by AI exposure, chatbot use and the official job projection to 2035. Also openings, courses, ways out of shrinking jobs, and five dated predictions that can be checked later. |
+| Jobs Outlook | A prediction for 2035. One chart that answers four widely shared questions about losing a job to AI: 712 US jobs sorted into five groups by AI exposure, chatbot use and the official job projection to 2035. Also openings, courses, cooler jobs for people whose job is burnt, ten jobs that do not exist yet (predictions from an AI model, each with a chance and a check), and dated predictions that can be checked later. |
 | Countries | 175 countries on one map (ILO exposure levels applied to ILO modelled employment by occupation group, 2025), a searchable country picker, and takeaways for every country in three cards: what the data shows, what it means, and what to consider. ASEAN countries add a comparison from detailed occupation groups. Malaysia adds national sources: TalentCorp, DOSM and the Ministry of Higher Education. Singapore adds the Ministry of Manpower's detailed occupation table and its survey of firms using AI, the finance jobs map for generative AI, and the joint graduate survey. China adds the 2020 census (73 occupation groups, 31 provinces, age), pay by kind of job, and what studies of job adverts show. The United States adds 820 occupations counted one by one, all 50 states, entry education, the official projection to 2035 and the Census Bureau's survey of firms. For people looking for work, "Working in ..." shows any of 76 jobs in the selected country: pay, shortage list, work pass and, for China, the Chinese job title. |
 | Key takeaways | What the data shows, what it means and what to consider, for the world, Malaysia, Singapore, China and the United States. |
 | Data sources | How the analysis works, four widely shared "AI will take your job" posters checked against the data, and every source. |
@@ -140,9 +140,17 @@ The same subjects by closeness to AI engineering. Jobs that rely on maths and co
 
 ![44 courses by the expected change of the jobs they lead to](docs/img/outlook-courses.png)
 
-**Ways out**: cooler jobs with skills close to those of the 28 burnt jobs.
+**If your job is burnt**: cooler jobs with skills close to those of the 28 burnt jobs.
 
 ![Burnt jobs linked to cooler jobs with close skills](docs/img/outlook-ways-out.png)
+
+**Ten jobs that do not exist yet: predictions from an AI model**, made on 26 December 2026. The chances are the model's judgement, not a calculation. Each is the chance that a job with this meaning is on O*NET's list of job titles by the end of 2030. On the day of the prediction a search for each found none, and the searches are saved in `data/history/new-jobs-2026-12-26.csv`.
+
+![Four of the ten predicted jobs, with chance, parent jobs, early sign and what would prove it wrong](docs/img/outlook-new-jobs.png)
+
+New AI occupations may hold 0.5 to 2 million US jobs by 2035 (McKinsey Global Institute, 2026), or 3 to 12 for every 1,000 jobs of today. Most people will do a changed job, not a new one.
+
+![New kinds of AI jobs by 2035 beside 1,000 US jobs of today](docs/img/outlook-new-jobs-count.png)
 
 **Where the sources disagree**: employers and the official projection point in opposite directions for some jobs, such as accountants and programmers.
 
@@ -201,7 +209,7 @@ python3 scripts/merge_us_pay.py      # adds US median salary to data/processed/w
 python3 scripts/nearest_jobs.py      # nearest jobs by skill -> data/processed/nearest_jobs.json
 python3 scripts/subjects.py          # subjects that jobs rely on -> data/processed/subjects.json
 python3 scripts/courses.py           # courses, plan A and plan B jobs (run subjects.py first) -> data/processed/courses.json
-python3 scripts/outlook.py           # Jobs Outlook groups, courses, ways out, checks -> data/processed/outlook*.json, data/history/
+python3 scripts/outlook.py           # Jobs Outlook groups, courses, cooler jobs, checks -> data/processed/outlook*.json, data/history/
 python3 scripts/simulated_panel.py   # an experiment, not used in any score -> data/simulated/
 python3 scripts/role_ii.py           # II for TalentCorp's 84 roles
 python3 scripts/country_exposure.py  # 175 countries + world
@@ -210,6 +218,7 @@ python3 scripts/sg_national.py       # Singapore: firm survey, finance roles, gr
 python3 scripts/sg_workers.py        # Singapore: residents by detailed occupation
 python3 scripts/china.py             # China: 2020 census by occupation, age and province -> data/processed/china_*.json
 python3 scripts/usa.py               # United States: groups, education, projection, states (uses us_levels.py) -> data/processed/usa_*.json
+python3 scripts/new_jobs.py           # ten predicted jobs, how earlier new jobs were born, early signs (run outlook.py and usa.py first) -> data/processed/new_jobs*.json, data/history/
 python3 scripts/working_there.py     # "Working in ..." cards (run china.py first; reads usa.py) -> data/processed/work_there.json
 python3 scripts/poster4.py           # Poster 4's scores against the source data
 npm install && node scripts/map_paths.mjs   # world map shapes, map positions, nearest neighbours
@@ -244,7 +253,7 @@ python3 scripts/snapshot.py save
 python3 scripts/snapshot.py compare 2026-12-26-v2 <new date>
 ```
 
-`outlook-2026-12-26.csv` records the Outlook group and signals of all 712 US jobs, so that the dated predictions on the Jobs Outlook tab can be checked against later data.
+`outlook-2026-12-26.csv` records the Outlook group and signals of all 712 US jobs, so that the dated predictions on the Jobs Outlook tab can be checked against later data. `new-jobs-2026-12-26.csv` does the same for the ten predicted jobs: chance, reason, and the exact search for each. Do not rerun `new_jobs.py` over it with changed text or chances; save a new dated file instead.
 
 Scores move only when a source publishes new data or the method changes, so each record also stores its sources and weights.
 
@@ -295,6 +304,7 @@ The dashboard page runs on Claude's artifact runtime (its `dash` API supplies da
 | World Economic Forum, *Future of Jobs Report 2025* | Fastest-growing and declining job lists (membership only) | Quoted with citation |
 | US Bureau of Labor Statistics, *Occupational Employment and Wage Statistics*, May 2025, national and state files | US median salary by occupation; employees by state | Public domain, cited |
 | US Bureau of Labor Statistics, *Employment Projections 2025-35* and AI exposure categories | Expected change in jobs, openings, usual education | Public domain, cited |
+| Autor, Chin, Salomons and Seegmiller (2024, 2026); McKinsey Global Institute, *Workforce in motion* (2026); Harris, *The New Work of Generative AI* (2026); Indeed Hiring Lab (July 2026); Motghare, GLO Discussion Paper 1885 (2026) | New jobs: history, size, early signs. Read as abstracts, summaries or in part | Findings quoted with citation |
 | Stanford Digital Economy Lab, *Canaries in the Coal Mine?* (Brynjolfsson, Chandar and Chen) | Jobs of young workers in exposed occupations | Figures quoted with citation |
 | NIST, *AI Risk Management Framework 1.0*, and MOSTI, *National Guidelines on AI Governance and Ethics* (Malaysia, 2024) | Basis for the 36 tasks in data/simulated | Tasks are this project's wording |
 | ILOSTAT, *Employment by sex and occupation, ISCO level 2* | ASEAN comparison | Per ILOSTAT terms, cited |

@@ -1,4 +1,4 @@
-// outlook to 2035: how burnt is each job, openings, courses, ways out, and the scorecard
+// outlook to 2035: how burnt is each job, openings, courses, cooler jobs for burnt ones, and the scorecard
 (function () {
 const AJ = window.AJ, L = (t, s) => AJ.line(t, s);
 const f0 = d3.format('.0f'), f2 = d3.format('.2f'), num = d3.format(','), money = (v) => '$' + num(Math.round(v));
@@ -147,7 +147,7 @@ dash.draw('ocourse', (el) => {
   svg.append('text').attr('class', 'muted').attr('x', W - 4).attr('y', H - 6).attr('text-anchor', 'end').text(small ? 'US jobs, 2025 to 2035 →' : 'Change in US jobs, 2025 to 2035. Black line and figure: all the course\'s jobs together');
 });
 
-// ---------- ways out ----------
+// ---------- if your job is burnt: cooler jobs with close skills ----------
 dash.draw('oways', (el) => {
   if (!ok(el, ['outlook'])) return;
   el.replaceChildren();
@@ -183,7 +183,7 @@ dash.draw('odis', (el) => {
 
 // ---------- controls ----------
 document.querySelectorAll('.aj .sw[data-lv]').forEach((s) => { s.style.background = LV[s.dataset.lv].color; });
-const CH = { burnt: ['oburnt'], open: ['oopen'], course: ['ocourse'], ways: ['oways'], score: ['odis'] };
+const CH = { burnt: ['oburnt'], open: ['oopen'], course: ['ocourse'], ways: ['oways'], new: ['njtk', 'nj'], score: ['odis', 'njscore'] };
 press('data-oview', 'oview', (v) => {
   const b = document.querySelector('.aj [data-oview="' + v + '"]'), y0 = b.getBoundingClientRect().top; S.oview = v;
   document.querySelectorAll('.aj [data-out-note]').forEach((n) => { n.hidden = n.dataset.outNote !== v; });
