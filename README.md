@@ -1,4 +1,10 @@
 # ai-jobs: which jobs is AI really coming for?
+It started at home. My daughter was thinking about her future, and most of what I could find about AI and jobs was a scary poster with no source. So I went and read the sources. Then I couldn't stop.
+
+- 712 US jobs, 175 countries, and a closer look at Malaysia and Singapore
+- every figure has a source, and where the answer is "nobody knows", it says so
+- free and open, with no ads and no sign-up
+- made by a team of one. I am also the tea lady
 
 An open, source-checked analysis of which occupations are most exposed to AI tools, what that means for each country's workforce, and how close each job's skills are to AI engineering and to compliance work, using **Ishafizan's Index of AI readiness (II)**. Everything here comes from public data, and every figure can be rerun from this repository.
 
