@@ -136,7 +136,7 @@ const f0 = d3.format('.0f');
 AJ.ACROSS = { // what the horizontal axis can show, shared by the charts of this tab
   exposure: { f: 'exposure', fmt: f2, name: 'exposure', lo: 'less exposed', hi: 'more exposed', axis: 'More of the work AI tools could do →' },
   build: { f: 'ii_build', fmt: f0, name: 'II-Build', lo: 'further from AI engineering', hi: 'closer to AI engineering', axis: 'Closer to AI engineering (II-Build, 0 to 100) →' },
-  assure: { f: 'ii_assure', fmt: f0, name: 'II-Assure', lo: 'further from AI compliance', hi: 'closer to AI compliance', axis: 'Closer to AI compliance (II-Assure, 0 to 100) →' }
+  assure: { f: 'ii_assure', fmt: f0, name: 'II-Assure', lo: 'further from compliance work', hi: 'closer to compliance work', axis: 'Closer to compliance and regulatory work (II-Assure, 0 to 100) →' }
 };
 const LV = { deg: (r) => +r.zone >= 4, non: (r) => +r.zone < 4 };
 Object.assign(AJ.state, { slevel: 'deg', sx: 'exposure', s1: null, s2: null, sall: false });

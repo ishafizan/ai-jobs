@@ -11,8 +11,7 @@ Method. A job relies on a subject when O*NET rates that knowledge area 3.5 or hi
 salary and an ILO exposure score, linked through the two code tables; where a job links to several international
 occupations, their scores are averaged; jobs that are in the dashboard's own list keep the score shown there. Study level is the O*NET job zone: 4 and 5 usually need a degree.
 University lecturers are left out: each lecturer job mirrors its own subject, which would count the subject twice.
-AI readiness (II-Build and II-Assure) uses the same criteria, weights and target roles as scripts/ii_compute.py, read from
-data/ii/ii_params.json, so the scores compare directly with the 75 jobs scored there. The script checks this on every run.
+AI readiness (II-Build and II-Assure) comes from ii_model.py, so the scores compare directly with the dashboard's own jobs.
 Knowledge areas that describe a job function (such as customer service, transport or security) are left out.
 """
 import json, sys, zipfile
@@ -60,23 +59,12 @@ for o in OCC:
     for soc in o[3]:
         if o[0] in own and soc in ilo.index: ilo[soc] = own[o[0]]['ilo_score']; band[soc] = own[o[0]]['band']
 
-# AI readiness, as in ii_compute.py
-par = json.load(open('data/ii/ii_params.json')); MEAN = json.load(open('data/ii/onet_all_means.json'))
-ms = pd.read_csv('data/raw/microsoft/ai_applicability_scores.csv').set_index('SOC Code').ai_applicability_score
-FILES = {'t': 'transferable_skills', 'e': 'essential_skills', 'k': 'knowledge', 'w': 'work_activities'}; LV = []
-for key, f in FILES.items():
-    q = rd(f); q = q[q['Scale ID'] == 'LV']; LV.append(pd.DataFrame({'soc': q['O*NET-SOC Code'].str[:7], 'code': q['O*NET-SOC Code'], 'key': key + ':' + q['Element Name'], 'v': q['Data Value'].astype(float)}))
-LV = pd.concat(LV); need = {e for t in par['crit'].values() for _, els in t.values() for e in els}; LV = LV[LV.key.isin(need)]
-LV = LV.pivot_table(index='code', columns='key', values='v').dropna(); LV = by_soc(LV)
-def ii(soc, track):
-    pre, tgt = ('B', par['target_lv']['build']) if track == 'build' else ('A', par['target_lv']['assure']); s = 0
-    for c, (_, els) in par['crit'][track].items():
-        v = [min(max((LV.loc[soc, e] - MEAN[e]['LV']) / (tgt[e] - MEAN[e]['LV']), 0), 1) for e in els if tgt[e] > MEAN[e]['LV']]
-        s += par['weights'][track][c] * round(10 * sum(v) / len(v), 2)
-    s += par['weights'][track][pre + '5'] * round(10 * min(ilo[soc] / 0.70, 1), 2) + par['weights'][track][pre + '6'] * round(10 * min(ms[soc] / 0.4922, 1), 2)
-    return round(s / 10, 1)
-off = [(o[0], k, ii(o[3][0], k), own[o[0]]['ii_' + k]) for o in OCC for k in ('build', 'assure') if len(o[3]) == 1 and o[0] in own and own[o[0]]['ii_build'] is not None and o[3][0] in LV.index and o[3][0] in ilo.index]
-bad = [q for q in off if abs(q[2] - q[3]) > 0.2]; print('AI readiness check:', len(off) - len(bad), 'of', len(off), 'scores match ii_compute.py', bad)
+# AI readiness: the same model as the dashboard's own jobs (ii_model.py)
+import ii_model as M
+groups = {s: M.onet(s) for s in K.index}; groups = {s: c for s, c in groups.items() if c}; II = M.scores(groups).join(M.ranges(groups))
+II.assign(title=[M.TITLE[groups[s][0]] for s in II.index]).to_csv('data/ii/ii_scores_us.csv', index_label='soc')  # every US occupation with ratings
+dash = {o[0]: o[3][0] for o in OCC if len(o[3]) == 1 and o[0] in own and own[o[0]]['ii_build'] is not None and o[3][0] in II.index}
+bad = [(n, k) for n, s in dash.items() for k in ('build', 'assure') if abs(II['ii_' + k][s] - own[n]['ii_' + k]) > 0.1]; print('AI readiness check:', 2 * len(dash) - len(bad), 'of', 2 * len(dash), 'scores match the dashboard', bad)
 
 rows = []; no = {'salary': 0, 'exposure': 0, 'lecturer': 0}
 for soc in K.index:
@@ -84,7 +72,7 @@ for soc in K.index:
     if soc not in ilo.index: no['exposure'] += 1; continue
     t = d.OCC_TITLE[soc]
     if t.endswith('Postsecondary'): no['lecturer'] += 1; continue
-    rows.append({'soc': soc, 'job': t, 'pay': int(pay[soc]), 'zone': int(zone[soc]), 'exposure': round(float(ilo[soc]), 3), 'band': band[soc], **({'ii_build': ii(soc, 'build'), 'ii_assure': ii(soc, 'assure')} if soc in LV.index and soc in ms.index else {'ii_build': None, 'ii_assure': None}),
+    rows.append({'soc': soc, 'job': t, 'pay': int(pay[soc]), 'zone': int(zone[soc]), 'exposure': round(float(ilo[soc]), 3), 'band': band[soc], **({'ii_build': float(II.ii_build[soc]), 'ii_assure': float(II.ii_assure[soc]), 'b_side': II.build_side[soc], 'a_side': II.assure_side[soc]} if soc in II.index else {'ii_build': None, 'ii_assure': None, 'b_side': None, 'a_side': None}),
                  'subjects': '|'.join(n for e, (n, g) in SUBJECTS.items() if K.loc[soc, e] >= CUT)})
 json.dump({'rows': rows}, open('data/processed/subjects.json', 'w'), separators=(',', ':'))
 print(len(rows), 'jobs saved; left out:', no)

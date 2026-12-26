@@ -1,0 +1,25 @@
+{
+ "date": "2026-12-26-v2",
+ "jobs": 76,
+ "sources": {
+  "exposure": "ILO Working Paper 140 (2025)",
+  "chatbot use": "Microsoft, Working with AI (2025)",
+  "skills": "O*NET 31.1",
+  "employers": "WEF Future of Jobs Report 2025",
+  "salary": "BLS OEWS May 2025"
+ },
+ "ii_weights": {
+  "build": {
+   "B1": 25.0,
+   "B2": 21.5,
+   "B3": 31.5,
+   "B4": 22.0
+  },
+  "assure": {
+   "A1": 43.3,
+   "A2": 28.3,
+   "A3": 9.8,
+   "A4": 18.7
+  }
+ }
+}

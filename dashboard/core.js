@@ -14,20 +14,22 @@ AJ.FAMILIES = ['Finance document processing', 'Data entry & records', 'Customer 
   'IT support & operations', 'Software development', 'Planning, purchasing & logistics', 'Warehouse & production floor', 'Lab, quality & safety',
   'HR & people admin', 'Sales, marketing & advisory', 'Legal', 'Engineering & licensed professions', 'Hands-on trades & services'];
 
-// II: Ishafizan's Index of AI readiness. Default weights from the local workbook (II_AI_Readiness.xlsx).
+// II: Ishafizan's Index of AI readiness, version 2 (skills only). Weights and ranges come from scripts/ii_model.py.
 AJ.II = {
-  build: { key: 'ii_build', name: 'II-Build', long: 'AI engineering', crit: [['ii_b1', 'Programming and systems', 17], ['ii_b2', 'Quantitative foundation', 21],
-    ['ii_b3', 'Computing knowledge', 22], ['ii_b4', 'Data work', 20], ['ii_b5', 'Domain exposure', 10], ['ii_b6', 'AI already in use', 10]] },
-  assure: { key: 'ii_assure', name: 'II-Assure', long: 'AI compliance and governance', crit: [['ii_a1', 'Rules and regulation', 34], ['ii_a2', 'Compliance checking', 23],
-    ['ii_a3', 'Judgement', 8], ['ii_a4', 'Documentation', 15], ['ii_a5', 'Domain exposure', 10], ['ii_a6', 'AI already in use', 10]] }
+  build: { key: 'ii_build', name: 'II-Build', long: 'AI engineering', crit: [['ii_b1', 'Programming and systems', 25], ['ii_b2', 'Quantitative foundation', 22],
+    ['ii_b3', 'Computing knowledge', 31], ['ii_b4', 'Data work', 22]] },
+  assure: { key: 'ii_assure', name: 'II-Assure', long: 'compliance and regulatory work', crit: [['ii_a1', 'Rules and regulation', 43], ['ii_a2', 'Compliance checking', 28],
+    ['ii_a3', 'Judgement', 10], ['ii_a4', 'Documentation', 19]] }
 };
-AJ.QUADS = ['Halfway or more on both', 'Closer to building', 'Closer to assurance', 'Under halfway on both', 'No II data'];
+// a note for scores whose range crosses 50
+AJ.close = (job, track) => { const d = dash.data('ii_ranges'), r = d.status === 'ok' && d.data.find((q) => q.occupation === job); return r && r[track + '_side'] === 'too close' ? ' (too close to call)' : ''; };
+AJ.QUADS = ['Halfway or more on both', 'Closer to building', 'Closer to compliance', 'Under halfway on both', 'No II data'];
 AJ.quadColor = (q) => ({ 'Halfway or more on both': 'var(--color-ok)', 'Closer to building': 'color-mix(in oklab, var(--color-ok) 55%, var(--color-fg))',
-  'Closer to assurance': 'color-mix(in oklab, var(--color-ok) 45%, var(--color-bg))', 'Under halfway on both': 'var(--cds-chart-muted)' })[q] || 'var(--color-border-line)';
+  'Closer to compliance': 'color-mix(in oklab, var(--color-ok) 45%, var(--color-bg))', 'Under halfway on both': 'var(--cds-chart-muted)' })[q] || 'var(--color-border-line)';
 AJ.has = (v) => v !== null && v !== undefined && v !== '';
 AJ.iiTop = (rows, key, k) => new Set(rows.filter((r) => AJ.has(r[key])).sort((a, b) => (+b[key]) - (+a[key])).slice(0, k || 10).map((r) => r.occupation));
-AJ.quad = (r) => !AJ.has(r.ii_build) ? null : (+r.ii_build >= 50 ? (+r.ii_assure >= 50 ? 'Halfway or more on both' : 'Closer to building') : (+r.ii_assure >= 50 ? 'Closer to assurance' : 'Under halfway on both'));
-AJ.iiText = (r) => AJ.has(r.ii_build) ? 'II-Build ' + d3.format('.0f')(r.ii_build) + ', II-Assure ' + d3.format('.0f')(r.ii_assure) + ' (of 100)' : 'II: no O*NET skill ratings for this job';
+AJ.quad = (r) => !AJ.has(r.ii_build) ? null : (+r.ii_build >= 50 ? (+r.ii_assure >= 50 ? 'Halfway or more on both' : 'Closer to building') : (+r.ii_assure >= 50 ? 'Closer to compliance' : 'Under halfway on both'));
+AJ.iiText = (r) => AJ.has(r.ii_build) ? 'II-Build ' + d3.format('.0f')(r.ii_build) + AJ.close(r.occupation, 'build') + ', II-Assure ' + d3.format('.0f')(r.ii_assure) + AJ.close(r.occupation, 'assure') + ', of 100' : 'II: no O*NET skill ratings for this job';
 AJ.line = (tag, text) => { const e = document.createElement(tag); e.textContent = text; return e; };
 AJ.tip = (el) => { const t = document.createElement('div'); t.className = 'tip'; t.hidden = true; el.appendChild(t); return t; };
 AJ.tipShow = (box, tip, ev, nodes) => {
@@ -200,7 +202,7 @@ dash.calc('ii_tk', {
     const tb = d3.greatest(s, (r) => +r.ii_build), ta = d3.greatest(s, (r) => +r.ii_assure), lp = d3.least(B, (r) => +r.us_median_pay), cl = s.filter((r) => r.group === 'Clerical');
     const j = (n, f) => { const r = s.find((x) => x.occupation === n); return r ? Math.round(+r[f]) : null; };
     const under = (r) => +r.ii_build < 50 && +r.ii_assure < 50, H = s.filter(hi), D = s.filter((r) => r.wef === 'declining'), of = (n) => s.filter((r) => r.group === n);
-    return [{ h_n: H.length, h_under: num(H, under), h_near: num(H, (r) => !under(r)), h_b: num(H, (r) => AJ.quad(r) === 'Closer to building'), h_a: num(H, (r) => AJ.quad(r) === 'Closer to assurance'), h_both: num(H, (r) => AJ.quad(r) === 'Halfway or more on both'),
+    return [{ h_n: H.length, h_under: num(H, under), h_near: num(H, (r) => !under(r)), h_b: num(H, (r) => AJ.quad(r) === 'Closer to building'), h_a: num(H, (r) => AJ.quad(r) === 'Closer to compliance'), h_both: num(H, (r) => AJ.quad(r) === 'Halfway or more on both'),
       d_n: D.length, d_under: num(D, under), te_n: of('Tech').length, te_near: num(of('Tech'), (r) => !under(r)), la_n: of('Language & media').length, fi_n: of('Finance').length, fi_a: num(of('Finance'), (r) => +r.ii_assure >= 50),
       under: num(s, under), n: s.length, b_n: B.length, a_n: A.length, both: num(B, (r) => +r.ii_assure >= 50), b_high: num(B, hi), a_high: num(A, hi),
       b_gro: num(B, (r) => r.wef === 'growing'), a_dec: num(A, (r) => r.wef === 'declining'), b_top: tb.occupation, b_max: Math.round(+tb.ii_build), a_top: ta.occupation, a_max: Math.round(+ta.ii_assure),

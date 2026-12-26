@@ -64,7 +64,7 @@ def allowed(course, group, s):
 
 c = pd.read_excel('data/raw/crosswalks/CIP2020_SOC2018_Crosswalk.xlsx', sheet_name='CIP-SOC', dtype=str); c.columns = ['cip', 'title', 'soc', 'job']
 rows, summ = [], []
-info = lambda s: {'job': R.job[s], 'pay': int(R.pay[s]), 'zone': int(R.zone[s]), 'exposure': float(R.exposure[s]), 'band': R.band[s], 'ii_build': None if pd.isna(R.ii_build[s]) else float(R.ii_build[s]), 'ii_assure': None if pd.isna(R.ii_assure[s]) else float(R.ii_assure[s])}
+info = lambda s: {'job': R.job[s], 'pay': int(R.pay[s]), 'zone': int(R.zone[s]), 'exposure': float(R.exposure[s]), 'band': R.band[s], 'ii_build': None if pd.isna(R.ii_build[s]) else float(R.ii_build[s]), 'ii_assure': None if pd.isna(R.ii_assure[s]) else float(R.ii_assure[s]), 'b_side': R.b_side[s], 'a_side': R.a_side[s]}
 for name, group, cips in COURSES:
     A = [s for s in dict.fromkeys(c[c.cip.apply(lambda x: starts(x, *cips))].soc) if s in R.index and s not in skip and (s not in teach or name.startswith('Teaching'))]
     if not A: print('no jobs:', name); continue

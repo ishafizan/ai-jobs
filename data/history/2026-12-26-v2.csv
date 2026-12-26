@@ -1,0 +1,77 @@
+occupation,group,band,ilo_score,ms_score,wef,us_median_pay,ii_build,ii_assure,rank_build,rank_assure
+Data entry clerks,Clerical,High,0.7,0.315,declining,41340,7.3,51.6,44,12
+Typists & word processors,Clerical,High,0.65,0.265,,49280,4.9,23.2,51,33
+Transcriptionists,Clerical,High,0.65,0.084,,40410,3.2,13.5,54,38
+Insurance claims & policy clerks,Finance,High,0.64,0.307,declining,49230,0.3,0.0,60,59
+Bookkeeping & accounting clerks,Finance,High,0.64,0.244,declining,50670,8.9,0.0,42,59
+Billing & posting clerks,Finance,High,0.64,0.223,,48500,16.8,13.0,30,40
+Securities & finance dealers,Finance,High,0.63,0.232,,78660,27.2,36.7,18,26
+Financial analysts,Finance,High,0.62,0.278,,102740,,,,
+Telemarketers,Customer service & sales,High,0.61,0.404,declining,35450,4.9,3.7,51,51
+Payroll clerks,Finance,High,0.61,0.218,declining,58260,13.9,10.2,38,43
+Web developers,Tech,High,0.6,0.353,,92650,56.3,9.6,8,44
+Loan officers & clerks,Finance,High,0.6,0.265,,66680,16.5,75.0,32,4
+General office clerks,Clerical,High,0.6,0.242,,45010,0.0,0.0,64,59
+Translators & interpreters,Language & media,High,0.59,0.492,,60170,0.1,29.7,61,28
+Customer service reps (contact centre),Customer service & sales,High,0.58,0.408,declining,44770,1.2,0.0,58,59
+Secretaries & admin assistants,Clerical,High,0.58,0.256,declining,47540,6.4,2.4,48,52
+Bank tellers,Finance,High,0.58,0.25,declining,43030,6.5,7.3,47,46
+Financial advisers,Finance,High,0.57,0.355,,105070,36.5,51.3,13,13
+Programmers,Tech,High,0.57,0.31,growing,100390,86.0,15.3,1,37
+Database administrators,Tech,High,0.57,0.297,,104620,84.1,42.2,2,20
+Receptionists,Clerical,High,0.57,0.241,,38010,1.8,0.0,57,59
+Data scientists & statisticians,Tech,High,0.56,0.357,growing,120230,70.3,28.5,5,29
+Travel agents,Customer service & sales,High,0.56,0.237,,50160,6.9,1.0,45,54
+Writers & copywriters,Language & media,High,0.55,0.454,,76910,15.3,20.4,36,35
+Editors,Language & media,High,0.55,0.367,,77920,16.4,40.3,33,23
+Market research & marketing,Legal & business,High,0.55,0.35,,78760,32.5,27.6,15,30
+Economists,Legal & business,High,0.55,0.328,,124720,54.9,56.1,9,11
+Software testers,Tech,High,0.55,0.328,,104300,70.0,37.6,6,24
+Journalists,Language & media,High,0.54,0.383,,62200,19.2,37.6,25,24
+Software developers,Tech,High,0.53,0.278,growing,135980,71.5,27.6,4,30
+Insurance agents,Finance,High,0.53,0.228,,62280,8.2,21.5,43,34
+Proofreaders & coding clerks,Clerical,High,0.51,0.369,,51120,0.0,8.2,64,45
+Medical records & coding,Clerical,High,0.51,0.264,,51140,10.0,25.7,40,32
+Accountants & auditors,Finance,High,0.51,0.195,declining,83680,31.2,84.7,16,3
+Logistics coordinators,Logistics,High,0.5,0.162,,82320,35.4,49.1,14,16
+Tax preparers,Finance,Moderate,0.49,0.312,,54920,25.9,73.0,20,6
+Sales representatives,Customer service & sales,Moderate,0.49,0.305,,72080,4.2,1.0,53,54
+Graphic designers,Language & media,Moderate,0.49,0.228,declining,62960,25.0,1.7,21,53
+Historians,Language & media,Moderate,0.47,0.462,,76750,6.1,20.2,50,36
+IT & technical support,Tech,Moderate,0.47,0.334,,61860,47.0,7.3,11,46
+Management consultants,Legal & business,Moderate,0.46,0.353,,101860,44.5,68.4,12,9
+HR & recruitment specialists,Legal & business,Moderate,0.45,0.201,,75940,2.5,41.9,55,21
+Postal service clerks,Clerical,Moderate,0.41,0.219,declining,62130,0.5,0.9,59,57
+Cashiers,Customer service & sales,Moderate,0.39,0.298,declining,32880,0.0,0.0,64,59
+Purchasing agents & buyers,Logistics,Minimal,0.39,0.203,,77710,20.0,42.8,24,19
+Paralegals & legal assistants,Legal & business,Moderate,0.39,0.057,,62890,6.8,50.2,46,15
+Shop salespersons,Customer service & sales,Moderate,0.38,0.299,growing,35410,0.1,0.0,61,59
+Chief executives,Engineering & management,Minimal,0.38,0.156,,213990,50.6,71.4,10,8
+Stock & warehouse clerks,Logistics,Minimal,0.37,0.184,declining,45260,0.0,0.0,64,59
+Architects,Engineering & management,Minimal,0.37,0.175,,99280,65.3,93.1,7,2
+Lawyers,Legal & business,Minimal,0.36,0.18,,159670,17.7,98.4,28,1
+Real estate agents,Customer service & sales,Minimal,0.35,0.265,,52830,14.0,47.5,37,17
+Video editors,Language & media,Minimal,0.35,0.116,,75420,26.4,13.1,19,39
+Civil engineers,Engineering & management,Not exposed,0.3,0.205,,100840,72.1,74.2,3,5
+Teachers (secondary),Education & health,Not exposed,0.3,0.176,growing,72040,11.8,13.0,39,40
+Doctors,Education & health,Not exposed,0.29,0.165,,244180,15.4,71.5,34,7
+Waiters,Food & personal service,Minimal,0.28,0.261,growing,35230,0.0,0.0,64,59
+Delivery drivers,Trades & manual,Moderate,0.28,0.119,growing,44860,0.0,5.0,64,49
+Assemblers & factory workers,Trades & manual,Minimal,0.28,0.1,,45850,2.1,0.0,56,59
+Pilots,Trades & manual,Not exposed,0.27,0.099,,232140,28.9,51.1,17,14
+Nurses,Education & health,Not exposed,0.25,0.122,growing,97550,20.3,34.6,23,27
+Truck drivers,Trades & manual,Minimal,0.24,0.138,,58640,0.0,6.8,64,48
+Security guards,Food & personal service,Not exposed,0.2,0.139,declining,38020,17.0,43.6,29,18
+Electricians,Trades & manual,Not exposed,0.19,0.151,,63190,15.4,1.0,34,54
+Cooks,Food & personal service,Not exposed,0.18,0.172,,37390,0.0,0.0,64,59
+Mechanics,Trades & manual,Not exposed,0.18,0.124,,50620,18.4,4.4,27,50
+Plumbers,Trades & manual,Not exposed,0.18,0.074,,63800,16.8,0.0,30,59
+Firefighters,Food & personal service,Not exposed,0.18,0.07,,59280,6.2,41.2,49,22
+Hairdressers,Food & personal service,Not exposed,0.17,0.069,,35790,0.1,0.0,61,59
+Dentists,Education & health,Not exposed,0.15,0.046,,170950,20.8,65.2,22,10
+Nursing & care assistants,Education & health,Not exposed,0.14,0.029,growing,42260,0.0,0.0,64,59
+Carpenters,Trades & manual,Not exposed,0.13,0.056,growing,60580,18.6,0.2,26,58
+Dishwashers & kitchen helpers,Food & personal service,Not exposed,0.13,0.018,,34810,0.0,0.0,64,59
+Roofers,Trades & manual,Not exposed,0.13,0.009,,55440,9.9,12.4,41,42
+Cleaners,Food & personal service,Not exposed,0.12,0.108,declining,36840,0.0,0.0,64,59
+Farmworkers,Trades & manual,Not exposed,0.09,0.048,growing,35660,0.0,0.0,64,59

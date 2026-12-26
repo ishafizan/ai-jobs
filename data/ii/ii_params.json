@@ -1,89 +1,32 @@
 {
+ "version": 2,
  "weights": {
   "build": {
-   "B1": 17,
-   "B2": 21,
-   "B3": 22,
-   "B4": 20,
-   "B5": 10,
-   "B6": 10
-  },
-  "build_distinct": {
-   "B1": 0.955,
-   "B2": 1.145,
-   "B3": 1.194,
-   "B4": 1.099
+   "B1": 25.0,
+   "B2": 21.5,
+   "B3": 31.5,
+   "B4": 22.0
   },
   "assure": {
-   "A1": 34,
-   "A2": 23,
-   "A3": 8,
-   "A4": 15,
-   "A5": 10,
-   "A6": 10
-  },
-  "assure_distinct": {
-   "A1": 1.51,
-   "A2": 1.026,
-   "A3": 0.38,
-   "A4": 0.655
+   "A1": 43.3,
+   "A2": 28.3,
+   "A3": 9.8,
+   "A4": 18.7
   }
  },
  "targets": {
   "build": [
-   "15-2051.00",
-   "15-1221.00"
+   "15-1221.00 Computer and Information Research Scientists",
+   "15-1299.08 Computer Systems Engineers/Architects",
+   "15-2051.00 Data Scientists"
   ],
   "assure": [
-   "13-1041.00",
-   "13-1041.07"
+   "11-9199.01 Regulatory Affairs Managers",
+   "11-9199.02 Compliance Managers",
+   "13-1041.00 Compliance Officers",
+   "13-1041.01 Environmental Compliance Inspectors",
+   "13-1041.07 Regulatory Affairs Specialists"
   ]
- },
- "target_lv": {
-  "build": {
-   "e:Critical Thinking": 4.44,
-   "e:Mathematics": 4.69,
-   "e:Science": 2.75,
-   "e:Writing": 4.12,
-   "k:Computers and Electronics": 5.98,
-   "k:Engineering and Technology": 4.18,
-   "k:Law and Government": 1.99,
-   "k:Mathematics": 5.56,
-   "t:Complex Problem Solving": 4.25,
-   "t:Judgment and Decision Making": 4.31,
-   "t:Programming": 4.19,
-   "t:Quality Control Analysis": 2.0,
-   "t:Systems Analysis": 3.63,
-   "t:Systems Evaluation": 3.94,
-   "t:Technology Design": 2.56,
-   "w:Analyzing Data or Information": 6.26,
-   "w:Documenting/Recording Information": 4.84,
-   "w:Evaluating Information to Determine Compliance with Standards": 3.7,
-   "w:Processing Information": 6.3,
-   "w:Working with Computers": 5.46
-  },
-  "assure": {
-   "e:Critical Thinking": 4.12,
-   "e:Mathematics": 2.44,
-   "e:Science": 0.19,
-   "e:Writing": 4.06,
-   "k:Computers and Electronics": 3.94,
-   "k:Engineering and Technology": 1.52,
-   "k:Law and Government": 4.04,
-   "k:Mathematics": 3.14,
-   "t:Complex Problem Solving": 3.44,
-   "t:Judgment and Decision Making": 3.75,
-   "t:Programming": 0.68,
-   "t:Quality Control Analysis": 1.62,
-   "t:Systems Analysis": 3.44,
-   "t:Systems Evaluation": 3.31,
-   "t:Technology Design": 0.44,
-   "w:Analyzing Data or Information": 4.49,
-   "w:Documenting/Recording Information": 4.19,
-   "w:Evaluating Information to Determine Compliance with Standards": 5.06,
-   "w:Processing Information": 5.12,
-   "w:Working with Computers": 3.56
-  }
  },
  "crit": {
   "build": {
@@ -149,5 +92,72 @@
     ]
    ]
   }
- }
+ },
+ "average_level": {
+  "t:Programming": 0.826,
+  "t:Systems Analysis": 2.644,
+  "t:Systems Evaluation": 2.639,
+  "t:Technology Design": 0.964,
+  "e:Mathematics": 2.549,
+  "e:Science": 1.416,
+  "k:Mathematics": 3.382,
+  "k:Computers and Electronics": 3.513,
+  "k:Engineering and Technology": 2.365,
+  "w:Analyzing Data or Information": 3.754,
+  "w:Processing Information": 4.119,
+  "w:Working with Computers": 3.24,
+  "k:Law and Government": 2.283,
+  "w:Evaluating Information to Determine Compliance with Standards": 3.712,
+  "t:Judgment and Decision Making": 3.2,
+  "e:Critical Thinking": 3.581,
+  "t:Complex Problem Solving": 3.159,
+  "w:Documenting/Recording Information": 3.627,
+  "e:Writing": 3.316
+ },
+ "target_level": {
+  "build": {
+   "t:Programming": 4.21,
+   "t:Systems Analysis": 3.753,
+   "t:Systems Evaluation": 4.0,
+   "t:Technology Design": 2.623,
+   "e:Mathematics": 4.167,
+   "e:Science": 2.873,
+   "k:Mathematics": 4.94,
+   "k:Computers and Electronics": 6.09,
+   "k:Engineering and Technology": 4.27,
+   "w:Analyzing Data or Information": 5.6,
+   "w:Processing Information": 5.76,
+   "w:Working with Computers": 5.563,
+   "k:Law and Government": 2.103,
+   "w:Evaluating Information to Determine Compliance with Standards": 3.803,
+   "t:Judgment and Decision Making": 4.207,
+   "e:Critical Thinking": 4.29,
+   "t:Complex Problem Solving": 4.167,
+   "w:Documenting/Recording Information": 4.75,
+   "e:Writing": 4.08
+  },
+  "assure": {
+   "t:Programming": 0.85,
+   "t:Systems Analysis": 3.502,
+   "t:Systems Evaluation": 3.5,
+   "t:Technology Design": 0.652,
+   "e:Mathematics": 2.574,
+   "e:Science": 1.202,
+   "k:Mathematics": 3.424,
+   "k:Computers and Electronics": 3.962,
+   "k:Engineering and Technology": 2.162,
+   "w:Analyzing Data or Information": 4.592,
+   "w:Processing Information": 5.122,
+   "w:Working with Computers": 3.522,
+   "k:Law and Government": 4.246,
+   "w:Evaluating Information to Determine Compliance with Standards": 5.208,
+   "t:Judgment and Decision Making": 3.852,
+   "e:Critical Thinking": 4.148,
+   "t:Complex Problem Solving": 3.55,
+   "w:Documenting/Recording Information": 4.374,
+   "e:Writing": 4.096
+  }
+ },
+ "runs": 2000,
+ "seed": 42
 }

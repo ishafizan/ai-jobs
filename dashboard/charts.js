@@ -350,7 +350,7 @@ AJ.iiSankey = (el) => {
   const groups = [...d3.rollup(rows, (v) => d3.mean(v, (r) => +r.ilo_score), (r) => r.group)].sort((a, b) => b[1] - a[1]).map((a) => a[0]);
   const sel = AJ.state.isel, hit = (r) => !!sel && AJ.match(r, sel);
   AJ.sankey(el, { cols: [groups, AJ.bands, AJ.QUADS.slice(0, 4)], links, minH: 480,
-    label: (ci, n, v) => el.clientWidth >= 560 ? n + ' (' + v + ')' : ci === 1 ? n : (ci === 2 ? { 'Halfway or more on both': 'Both', 'Closer to building': 'Building', 'Closer to assurance': 'Assurance', 'Under halfway on both': 'Neither' }[n] : n) + ' (' + v + ')',
+    label: (ci, n, v) => el.clientWidth >= 560 ? n + ' (' + v + ')' : ci === 1 ? n : (ci === 2 ? { 'Halfway or more on both': 'Both', 'Closer to building': 'Building', 'Closer to compliance': 'Compliance', 'Under halfway on both': 'Neither' }[n] : n) + ' (' + v + ')',
     color: (ci, n) => ci === 0 ? 'var(--color-fg-muted)' : ci === 1 ? AJ.bandColor(n) : AJ.quadColor(n),
     linkColor: (l) => l.c === 0 ? AJ.bandColor(l.t) : AJ.quadColor(l.t),
     hasSel: !!sel, recs: rows.map((r) => key.map((f) => r[f])), recSel: (i) => hit(rows[i]),
@@ -372,7 +372,7 @@ dash.draw('iiquad', (el) => {
   const x = d3.scaleLinear().domain([0, 100]).range([m.l, W - m.r]);
   const y = d3.scaleLinear().domain([0, 100]).range([H - m.b, m.t]);
   const sel = AJ.state.isel;
-  const quads = [['Under halfway on both', 0, 50, 0, 50], ['Closer to building', 50, 100, 0, 50], ['Closer to assurance', 0, 50, 50, 100], ['Halfway or more on both', 50, 100, 50, 100]];
+  const quads = [['Under halfway on both', 0, 50, 0, 50], ['Closer to building', 50, 100, 0, 50], ['Closer to compliance', 0, 50, 50, 100], ['Halfway or more on both', 50, 100, 50, 100]];
   svg.append('g').selectAll('rect').data(quads).join('rect').attr('class', 'clickable')
     .attr('x', (q) => x(q[1])).attr('width', (q) => x(q[2]) - x(q[1])).attr('y', (q) => y(q[4])).attr('height', (q) => y(q[3]) - y(q[4]))
     .style('fill', (q) => sel && sel.quad === q[0] ? 'var(--color-border-line)' : 'transparent').style('fill-opacity', 0.5)
@@ -383,11 +383,11 @@ dash.draw('iiquad', (el) => {
   svg.append('line').attr('x1', x(50)).attr('x2', x(50)).attr('y1', m.t).attr('y2', H - m.b).style('stroke', 'var(--cds-chart-axis)').style('stroke-dasharray', '4 3');
   svg.append('line').attr('x1', m.l).attr('x2', W - m.r).attr('y1', y(50)).attr('y2', y(50)).style('stroke', 'var(--cds-chart-axis)').style('stroke-dasharray', '4 3');
   svg.append('text').attr('class', 'muted').attr('x', W - m.r).attr('y', H - 6).attr('text-anchor', 'end').text('II-Build: closeness to AI engineering');
-  svg.append('text').attr('class', 'muted').attr('x', m.l + 6).attr('y', m.t + 4).text('II-Assure: closeness to AI compliance and governance');
+  svg.append('text').attr('class', 'muted').attr('x', m.l + 6).attr('y', m.t + 4).text(W < 560 ? 'II-Assure: closeness to compliance work' : 'II-Assure: closeness to compliance and regulatory work (experimental)');
   const ql = svg.append('g').style('pointer-events', 'none');
   ql.append('text').attr('class', 'muted').attr('x', W - m.r - 4).attr('y', y(50) - 8).attr('text-anchor', 'end').style('font-size', '11px').text('Closer to building');
   ql.append('text').attr('class', 'muted').attr('x', W - m.r - 4).attr('y', m.t + 22).attr('text-anchor', 'end').style('font-size', '11px').text('Halfway or more on both');
-  ql.append('text').attr('class', 'muted').attr('x', m.l + 6).attr('y', y(50) - 8).style('font-size', '11px').text('Closer to assurance');
+  ql.append('text').attr('class', 'muted').attr('x', W < 560 ? m.l + 6 : x(50) - 8).attr('y', W < 560 ? y(50) - 8 : y(100) + 18).attr('text-anchor', W < 560 ? 'start' : 'end').style('font-size', '11px').text('Closer to compliance');
   ql.append('text').attr('class', 'muted').attr('x', x(50) - 6).attr('y', H - m.b - 8).attr('text-anchor', 'end').style('font-size', '11px').text('Under halfway on both');
   const tip = AJ.tip(el);
   const hit = (r) => sel && AJ.match(r, sel);
@@ -421,7 +421,7 @@ dash.draw('iiheat', (el) => {
   const th = (t, cls, f) => { const e = document.createElement('th'); e.textContent = t; if (cls) e.className = cls; if (f) e.setAttribute('data-field', f); hr.appendChild(e); };
   th('Occupation', null, 'occupation');
   T.crit.forEach(([k, n, w]) => th(n + ' (' + w + ')', 'num', k));
-  th(T.name, 'num', T.key);
+  th(T.name, 'num', T.key); th('Exposure to AI tools', null, 'band');
   const tb = table.createTBody();
   const shade = (v) => { const t = Math.min(Math.abs(v - 5) / 5, 1); const hue = v >= 5 ? 'var(--color-ok)' : 'var(--color-bad)';
     return 'color-mix(in oklab, color-mix(in oklab, ' + hue + ' ' + Math.round(t * 100) + '%, var(--cds-chart-muted)) 45%, var(--color-bg))'; };
@@ -433,9 +433,9 @@ dash.draw('iiheat', (el) => {
     const c = tr.insertCell(); c.className = 'num total';
     const bar = document.createElement('span'); bar.className = 'bar'; bar.style.width = Math.max(1, +r[T.key]) * 0.6 + 'px';
     const num = document.createElement('b'); num.textContent = d3.format('.0f')(r[T.key]);
-    c.append(bar, num);
+    c.append(bar, num); tr.insertCell().textContent = r.band;
   });
-  if (!rows.length) { const td = tb.insertRow().insertCell(); td.colSpan = 8; td.textContent = 'No jobs in this selection.'; }
+  if (!rows.length) { const td = tb.insertRow().insertCell(); td.colSpan = 7; td.textContent = 'No jobs in this selection.'; }
   el.appendChild(table);
 });
 

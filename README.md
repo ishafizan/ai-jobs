@@ -1,6 +1,6 @@
 # ai-jobs: which jobs is AI really coming for?
 
-An open, source-checked analysis of which occupations are most exposed to AI tools, what that means for each country's workforce, and which jobs are closest to two kinds of AI work, using **Ishafizan's Index of AI readiness (II)**. Everything here comes from public data, and every figure can be rerun from this repository.
+An open, source-checked analysis of which occupations are most exposed to AI tools, what that means for each country's workforce, and how close each job's skills are to AI engineering and to compliance work, using **Ishafizan's Index of AI readiness (II)**. Everything here comes from public data, and every figure can be rerun from this repository.
 
 **Live dashboard:** _add the public link here_ · **Run it locally:** see [View the dashboard on your computer](#view-the-dashboard-on-your-computer)
 
@@ -11,7 +11,7 @@ An open, source-checked analysis of which occupations are most exposed to AI too
 | Tab | What it answers |
 |---|---|
 | World | How exposed 76 common occupations are to AI tools that read, write and summarise (ILO 2025), set beside actual chatbot use (Microsoft), employers' outlook to 2030 (WEF) and US median salary (BLS). |
-| AI readiness (II) | How close each job's current skills are to AI engineering (**II-Build**) and to AI compliance and governance (**II-Assure**), from O*NET 31.1. |
+| AI readiness (II) | How close each job's current skills are to AI engineering (**II-Build**) and, as an experimental measure, to compliance and regulatory work, which AI governance draws on (**II-Assure**), from O*NET 31.1. Every score has a range. |
 | For students and parents | School subjects and the jobs that rely on them (712 US occupations: salary, exposure, and a two-subject picker). How far to study: salary, exposure and outlook by study level. Plan A and plan B for 44 courses: the jobs each leads to and the closest other jobs. All three also show AI readiness (II-Build and II-Assure), worked out for the 712 occupations. Fields of study (ISCED-F 2013), the graduate jobs they lead to, and, where a national tracer study exists, graduate employment by field. |
 | Countries | 175 countries on one map (ILO exposure levels applied to ILO modelled employment by occupation group, 2025), a searchable country picker, and five automatic takeaways per country. ASEAN countries add a comparison from detailed occupation groups. Malaysia adds national sources: TalentCorp, DOSM and the Ministry of Higher Education. Singapore adds the Ministry of Manpower's detailed occupation table and its survey of firms using AI, the finance jobs map for generative AI, and the joint graduate survey. |
 | Key takeaways | What the data shows, what it means and what to consider, for the world, Malaysia and Singapore. |
@@ -19,7 +19,7 @@ An open, source-checked analysis of which occupations are most exposed to AI too
 
 ## A look inside
 
-**Most exposed jobs, ranked (ILO 2025)**, with employers' outlook (▲ ▼) and the top 10 for AI engineering (◆) and AI compliance (◇):
+**Most exposed jobs, ranked (ILO 2025)**, with employers' outlook (▲ ▼) and the top 10 for AI engineering (◆) and for compliance and regulatory work (◇, experimental):
 
 ![Sankey: job groups to AI exposure levels to 76 occupations](docs/img/world-sankey.png)
 
@@ -49,11 +49,11 @@ Salaries are US medians for employees (Bureau of Labor Statistics, May 2025). Th
 
 ![II-Build against II-Assure](docs/img/ii-quadrant.png)
 
-**From exposure to readiness**: 22 of the 34 highly exposed jobs with skill ratings are under halfway on both tracks.
+**From exposure to readiness**: 23 of the 34 highly exposed jobs with skill ratings are under halfway on both tracks.
 
 ![Sankey: job groups to exposure levels to AI readiness](docs/img/ii-sankey.png)
 
-**How firm is each score?** Every job scored 2,000 times with the weights moved by up to 25%. Green stays above halfway, amber is too close to call:
+**How firm is each score?** Every job was scored 2,000 times, varying the skill ratings within their published error, the target roles and the weights. Green stays at halfway or more, amber is too close to call:
 
 ![Score ranges on II-Build](docs/img/ii-ranges.png)
 
@@ -77,7 +77,7 @@ Salaries are US medians for employees (Bureau of Labor Statistics, May 2025). Th
 
 ![Subjects by salary and AI exposure of the jobs that rely on them](docs/img/students-subjects.png)
 
-The same subjects by closeness to AI engineering. Jobs that rely on maths and computing together average 64 on II-Build; with only one of the two, the average is 40 or less.
+The same subjects by closeness to AI engineering. Jobs that rely on maths and computing together average 68 on II-Build; with only one of the two, the average is 41 or less.
 
 ![Subjects by salary and II-Build of the jobs that rely on them](docs/img/students-subjects-ii.png)
 
@@ -142,10 +142,8 @@ Poster screenshots and the donation QR codes are not part of this repository, so
 
 ```bash
 pip install pandas numpy openpyxl
-python3 scripts/ii_compute.py        # II for the 76 occupations -> data/ii/ii_scores.csv
-python3 scripts/ii_sensitivity.py    # weight sensitivity -> data/ii/ii_sensitivity.json
-python3 scripts/ii_ranges.py         # score ranges and skills map -> data/processed/ii_ranges.json, ii_axes.json
-python3 scripts/merge_ii.py          # adds II to data/processed/world_occupations.*
+python3 scripts/ii_compute.py        # II for the dashboard's occupations, ranges and skills map -> data/ii/, data/processed/
+python3 scripts/ii_sensitivity.py    # how far the order depends on the weights -> data/ii/ii_sensitivity.json
 python3 scripts/merge_us_pay.py      # adds US median salary to data/processed/world_occupations.*
 python3 scripts/nearest_jobs.py      # nearest jobs by skill -> data/processed/nearest_jobs.json
 python3 scripts/subjects.py          # subjects that jobs rely on -> data/processed/subjects.json
@@ -162,21 +160,24 @@ python3 scripts/snapshot.py save     # dated record of every job's scores -> dat
 
 ## AI readiness index (II): method in brief
 
-- **Targets.** II-Build: Data Scientists (15-2051.00) and Computer and Information Research Scientists (15-1221.00). II-Assure: Compliance Officers (13-1041.00) and Regulatory Affairs Specialists (13-1041.07).
-- **Criteria.** Four skill criteria per track, built from O*NET skill, knowledge and work-activity level ratings, plus two shared head-start signals: ILO exposure and Microsoft AI applicability.
-- **Scoring.** For each element, a job's level is placed on a line from the average of all 910 rated O*NET occupations (0) to the target level (1), clamped. A criterion's score is 10 times the mean position of its elements.
-- **Weights.** The skill criteria share 80 points in proportion to how much more the target roles need each one than the average job does (O*NET importance). The two head-start signals get 10 points each, a stated judgement. II = Σ(weight × score) / 10, giving 0 to 100.
-- **Checks.** In 2,000 random weight sets (each weight ±25%), at least 9 of each track's top 10 stay in the top 10, and the rank correlation never falls below 0.98.
+This is version 2. Version 1 also gave points for exposure to AI tools and for current AI use; version 2 counts skills only.
+
+- **Targets, set by a rule.** II-Build: every rated O*NET occupation with "machine learning" among its job titles (Computer and Information Research Scientists, Computer Systems Engineers/Architects, Data Scientists). II-Assure: every rated occupation with "Compliance" or "Regulatory" in its name (five occupations). O*NET has no AI governance occupation, which is one reason II-Assure is marked experimental.
+- **Criteria.** Four skill criteria per track, built from O*NET skill, knowledge and work-activity ratings.
+- **Scoring.** For each element, a job's level is placed on a line from the average of all 910 rated O*NET occupations (0) to the target level (1), and kept within that range. A criterion's score is 10 times the mean position of its elements.
+- **Weights.** The criteria share 100 points in proportion to how much more important each one is for the target roles than for the average job. II = Σ(weight × score) / 10, giving 0 to 100.
+- **Ranges.** 2,000 runs vary the ratings within their standard errors, the target roles and the weights. The middle 95% is the range. A job is clearly halfway or more if its whole range is 50 or above, clearly under if all of it is below 50, and otherwise too close to call.
+- **Checks.** II-Build tells occupations that list Python among their software from the rest very well (0.93, where 0.5 is chance). II-Assure is weaker (0.74 to 0.76 for compliance and regulatory tasks and job titles). Version 2 is not more accurate than version 1 on these tests (0.94, and 0.74 to 0.79); it is simpler, rule-based and shows its uncertainty.
 
 The full method, with known limits, is in [`data/ii/ii_method.txt`](data/ii/ii_method.txt).
 
 ## Tracking changes over time
 
-`data/history/` keeps a dated record of all 76 jobs: exposure, chatbot use, employers' outlook, US salary, and both AI readiness scores and ranks. The first record is 26 December 2026. After a data update, save a new record and compare the two:
+`data/history/` keeps a dated record of all 76 jobs: exposure, chatbot use, employers' outlook, US salary, and both AI readiness scores and ranks. The first record is 26 December 2026 (`2026-12-26`, II version 1); `2026-12-26-v2` is the same day with II version 2. After a data update, save a new record and compare the two:
 
 ```bash
 python3 scripts/snapshot.py save
-python3 scripts/snapshot.py compare 2026-12-26 <new date>
+python3 scripts/snapshot.py compare 2026-12-26-v2 <new date>
 ```
 
 Scores move only when a source publishes new data or the method changes, so each record also stores its sources and weights.
@@ -194,10 +195,10 @@ docs/img/           chart snapshots used in this README
 scripts/            data preparation, II computation, country estimates, map (run from the repository root)
 data/processed/     the tables the dashboard reads
 data/history/       dated records of every job's scores, for tracking changes
-data/ii/            O*NET extracts, averages, parameters, II scores, sensitivity results, method
+data/ii/            O*NET extract, parameters, II scores with ranges, sensitivity results, method
 data/raw/microsoft/ Microsoft "Working with AI" applicability scores (CC BY 4.0)
 data/raw/ilostat/   ILOSTAT modelled employment by occupation, 2025, all countries
-data/raw/onet/      not included: download the O*NET 31.1 database (CSV, all files) from onetcenter.org/database.html as db_31_1_csv.zip to rerun nearest_jobs.py
+data/raw/onet/      not included: download the O*NET 31.1 database (CSV, all files) from onetcenter.org/database.html as db_31_1_csv.zip to rerun nearest_jobs.py (the II scripts use the extract in data/ii/)
 data/raw/crosswalks/ not included: download ISCO_SOC_Crosswalk.xls and soc_2010_to_2018_crosswalk.xlsx from bls.gov/soc to rerun subjects.py, and CIP2020_SOC2018_Crosswalk.xlsx from nces.ed.gov/ipeds/cipcode to rerun courses.py
 data/raw/mom/       not included: download mrsd_69_Emp_Res_DetailedOcc_Sex.xlsx from stats.mom.gov.sg to rerun sg_workers.py
 data/raw/bls/       not included: download oesm25nat.zip (May 2025, National, XLSX) from bls.gov/oes/tables.htm to rerun merge_us_pay.py
@@ -208,10 +209,9 @@ Recompute II:
 
 ```bash
 pip install pandas numpy
-python scripts/ii_compute.py      # II for the 76 occupations -> data/ii/ii_scores.csv
-python scripts/ii_sensitivity.py  # weight sensitivity -> data/ii/ii_sensitivity.json
-python scripts/merge_ii.py        # adds II to data/processed/world_occupations.*
-python scripts/role_ii.py         # II for TalentCorp's 84 roles
+python scripts/ii_compute.py      # the dashboard's occupations -> data/ii/ and data/processed/
+python scripts/ii_sensitivity.py  # weights alone -> data/ii/ii_sensitivity.json
+python scripts/role_ii.py         # TalentCorp's 84 roles
 ```
 
 The dashboard page runs on Claude's artifact runtime (its `dash` API supplies data and charts), so `dashboard/` is published for transparency rather than as a standalone site.

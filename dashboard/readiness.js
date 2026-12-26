@@ -15,16 +15,16 @@ AJ.iiRanges = (el) => {
   const tr = AJ.state.track, info = byOcc(AJ.iiRows()), sel = AJ.state.isel;
   const all = dash.data('ii_ranges').data.slice().sort((a, b) => b[tr] - a[tr]);
   const rows = all.slice(0, 25);
-  el.setAttribute('aria-label', 'The 25 highest scores on ' + AJ.II[tr].name + ' with the range each takes when the weights change');
+  el.setAttribute('aria-label', 'The 25 highest scores on ' + AJ.II[tr].name + ' with the range each takes when ratings, target roles and weights vary');
   const W = Math.max(320, el.clientWidth), rowH = 24, top = 26, H = top + rows.length * rowH + 28;
   const svg = d3.select(el).append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('height', H);
   const lw = Math.min(AJ.measure(svg, rows.map((r) => r.occupation)), W * 0.4), right = W < 560 ? 12 : 90;
-  const x = d3.scaleLinear().domain([20, 100]).range([lw + 16, W - right]).clamp(true), y = (i) => top + i * rowH + rowH / 2;
-  svg.append('g').attr('class', 'grid').selectAll('line').data([20, 40, 60, 80, 100]).join('line').attr('x1', x).attr('x2', x).attr('y1', top - 4).attr('y2', H - 24);
-  svg.append('g').attr('class', 'axis').selectAll('text').data([20, 40, 60, 80, 100]).join('text').attr('x', x).attr('y', 14).attr('text-anchor', 'middle').text(String);
+  const x = d3.scaleLinear().domain([0, 100]).range([lw + 16, W - right]).clamp(true), y = (i) => top + i * rowH + rowH / 2;
+  svg.append('g').attr('class', 'grid').selectAll('line').data([0, 25, 75, 100]).join('line').attr('x1', x).attr('x2', x).attr('y1', top - 4).attr('y2', H - 24);
+  svg.append('g').attr('class', 'axis').selectAll('text').data([0, 25, 75, 100]).join('text').attr('x', x).attr('y', 14).attr('text-anchor', 'middle').text(String);
   svg.append('line').attr('x1', x(50)).attr('x2', x(50)).attr('y1', top - 6).attr('y2', H - 24).style('stroke', 'var(--color-fg)').style('stroke-dasharray', '4 3');
   svg.append('text').attr('x', x(50)).attr('y', 14).attr('text-anchor', 'middle').style('font-size', '11px').text('50');
-  svg.append('text').attr('class', 'muted').attr('x', W - right).attr('y', H - 6).attr('text-anchor', 'end').text(AJ.II[tr].name + ': closeness to ' + (tr === 'build' ? 'AI engineering' : 'AI compliance'));
+  svg.append('text').attr('class', 'muted').attr('x', W - right).attr('y', H - 6).attr('text-anchor', 'end').text(AJ.II[tr].name + ': closeness to ' + AJ.II[tr].long);
   const on = (r) => !sel || (info.get(r.occupation) && AJ.match(info.get(r.occupation), sel)), tip = AJ.tip(el);
   const g = svg.append('g').selectAll('g').data(rows).join('g').attr('class', 'clickable').style('opacity', (r) => on(r) ? 1 : 0.35)
     .on('click', (ev, r) => AJ.selIi({ occupation: r.occupation })).on('mouseleave', () => { tip.hidden = true; })
@@ -236,7 +236,7 @@ dash.calc('near_tk', {
     const step = (k) => jobs.filter((n) => +o.get(n)[k] < 50).map((n) => ({ n, to: by.get(n).filter((p) => +p.sim >= 0.6 && +o.get(p.match)[k] >= 50).map((p) => p.match) }));
     const b = step('ii_build'), a = step('ii_assure'), bs = b.filter((s) => s.to.length), as = a.filter((s) => s.to.length);
     return [{ h: H.length, h_same: H.filter((n) => o.get(by.get(n)[0].match).band === 'High').length, h_none: H.filter((n) => !by.get(n).some((p) => +p.sim >= 0.6 && rank(p.match) > rank(n))).length,
-      b_out: b.length, b_step: bs.length, b_econ: bs.filter((s) => s.to.includes('Economists')).length, a_out: a.length, a_step: as.length, a_dec: as.filter((s) => o.get(s.n).wef === 'declining').length, a_db: as.filter((s) => s.to.length === 1 && s.to[0] === 'Database administrators').length }];
+      b_out: b.length, b_step: bs.length, b_econ: bs.filter((s) => s.to.includes('Economists')).length, a_out: a.length, a_step: as.length, a_dec: as.filter((s) => o.get(s.n).wef === 'declining').length }];
   }
 });
 dash.calc('gap_tk', {
@@ -248,11 +248,11 @@ dash.calc('gap_tk', {
 });
 dash.calc('rng_tk', {
   title: 'Score ranges, skills map and landscape: key takeaways',
-  description: 'Jobs clearly above, clearly below or too close to 50 when the weights move by up to 25%; typical range widths; the skills map\'s two directions; and how jobs spread over the two tracks.',
+  description: 'Jobs clearly above, clearly below or too close to 50 when ratings, target roles and weights vary; typical range widths; the skills map\'s two directions; and how jobs spread over the two tracks.',
   inputs: ['ii_ranges', 'ii_axes'],
   fn: (rows, ax) => {
     const n = (t, s) => rows.filter((r) => r[t + '_side'] === s).length, w = (t) => rows.map((r) => r[t + '_hi'] - r[t + '_lo']);
-    const db = rows.find((r) => r.occupation === 'Database administrators') || {}, wide = d3.greatest(rows, (r) => r.assure_hi - r.assure_lo), a = ax[0] || {};
+    const db = rows.find((r) => r.occupation === 'Civil engineers') || {}, wide = d3.greatest(rows, (r) => r.assure_hi - r.assure_lo), a = ax[0] || {};
     return [{ b_up: n('build', 'above'), b_mid: n('build', 'too close'), a_up: n('assure', 'above'), a_mid: n('assure', 'too close'), b_w: Math.round(d3.median(w('build')) * 10) / 10, a_w: Math.round(d3.median(w('assure')) * 10) / 10,
       wide_job: wide.occupation, wide: Math.round(wide.assure_hi - wide.assure_lo), db: Math.round(db.assure), db_lo: Math.round(db.assure_lo), db_hi: Math.round(db.assure_hi),
       both: Math.round((a.pc1_share + a.pc2_share) * 100), p1: Math.round(a.pc1_share * 100), p2: Math.round(a.pc2_share * 100), diff: a.pc2_vs_diff,
@@ -260,16 +260,16 @@ dash.calc('rng_tk', {
   }
 });
 [['mnb-h_same', 'h_same'], ['mnb-h', 'h'], ['mnb-b_step', 'b_step'], ['mnb-b_out', 'b_out'], ['mnb-b_econ', 'b_econ'], ['mnb-b_stepx', 'b_step'],
- ['mna-a_step', 'a_step'], ['mna-a_out', 'a_out'], ['mna-b_step', 'b_step'], ['mna-b_out', 'b_out'], ['mna-a_dec', 'a_dec'], ['mna-a_db', 'a_db'],
+ ['mna-a_step', 'a_step'], ['mna-a_out', 'a_out'], ['mna-b_step', 'b_step'], ['mna-b_out', 'b_out'], ['mna-a_dec', 'a_dec'],
  ['mna-h_none', 'h_none'], ['mna-h', 'h']].forEach(([n, f]) => AJ.val(n, 'near_tk', f));
 [['kg-r2', 'gap_tk', 'r2'], ['kg-high_below', 'gap_tk', 'high_below'], ['kg-high', 'gap_tk', 'high'], ['msb-h_n', 'trk_tk', 'h_n'], ['msb-b_hi', 'trk_tk', 'b_hi'],
  ['msb-h_under', 'trk_tk', 'h_under'], ['msb-b_groups', 'trk_tk', 'b_groups'], ['msb-groups', 'trk_tk', 'groups'], ['msb-d_n', 'trk_tk', 'd_n'], ['msa-a_n', 'trk_tk', 'a_n'],
  ['msa-a_groups', 'trk_tk', 'a_groups'], ['msa-groups', 'trk_tk', 'groups'], ['msa-a_hi', 'trk_tk', 'a_hi'], ['msa-a_mo', 'trk_tk', 'a_mo'], ['msa-a_mi', 'trk_tk', 'a_mi'],
  ['msa-a_no', 'trk_tk', 'a_no'], ['msa-a_fin', 'trk_tk', 'a_fin'], ['msa-fin_n', 'trk_tk', 'fin_n'], ['msa-a_dec', 'trk_tk', 'a_dec'], ['msa-d_n', 'trk_tk', 'd_n'],
- ['mrb-b_up', 'rng_tk', 'b_up'], ['mrb-b_mid', 'rng_tk', 'b_mid'], ['mrb-b_l1', 'trk_tk', 'b_l1'], ['mrb-b_h1', 'trk_tk', 'b_h1'], ['mrb-b_arch', 'trk_tk', 'b_arch'],
- ['mrb-b_it', 'trk_tk', 'b_it'], ['mrb-b_w', 'rng_tk', 'b_w'], ['mra-a_up', 'rng_tk', 'a_up'], ['mra-a_mid', 'rng_tk', 'a_mid'], ['mra-wide', 'rng_tk', 'wide'],
+ ['mrb-b_up', 'rng_tk', 'b_up'], ['qb-b_up', 'rng_tk', 'b_up'], ['qa-a_up', 'rng_tk', 'a_up'], ['mra-a_w', 'rng_tk', 'a_w'], ['mrb-b_mid', 'rng_tk', 'b_mid'], ['mrb-b_l1', 'trk_tk', 'b_l1'], ['mrb-b_h1', 'trk_tk', 'b_h1'],
+ ['mrb-b_w', 'rng_tk', 'b_w'], ['mra-a_up', 'rng_tk', 'a_up'], ['mra-a_mid', 'rng_tk', 'a_mid'], ['mra-wide', 'rng_tk', 'wide'],
  ['mra-wide_job', 'rng_tk', 'wide_job', (v) => v.toLowerCase()], ['mra-db', 'rng_tk', 'db'], ['mra-db_lo', 'rng_tk', 'db_lo'], ['mra-db_hi', 'rng_tk', 'db_hi'], ['mmb-both', 'rng_tk', 'both'],
- ['mma-diff', 'rng_tk', 'diff'], ['mlb-b_b0', 'trk_tk', 'b_b0'], ['mlb-n', 'rng_tk', 'n'], ['mlb-b_n', 'trk_tk', 'b_n'], ['mlb-b_it', 'trk_tk', 'b_it'],
- ['mlb-b_arch', 'trk_tk', 'b_arch'], ['mlb-b_med', 'trk_tk', 'b_med'], ['mla-a_b0', 'trk_tk', 'a_b0'], ['mla-n', 'rng_tk', 'n'], ['mla-b_b0b', 'trk_tk', 'b_b0'],
+ ['mma-diff', 'rng_tk', 'diff'], ['mlb-b_b0', 'trk_tk', 'b_b0'], ['mlb-n', 'rng_tk', 'n'], ['mlb-b_n', 'trk_tk', 'b_n'],
+ ['mlb-b_med', 'trk_tk', 'b_med'], ['mla-a_b0', 'trk_tk', 'a_b0'], ['mla-n', 'rng_tk', 'n'], ['mla-b_b0b', 'trk_tk', 'b_b0'],
  ['mla-a_b1', 'trk_tk', 'a_b1'], ['mla-b_b1', 'trk_tk', 'b_b1'], ['mla-a_b3', 'trk_tk', 'a_b3'], ['mla-hi60', 'rng_tk', 'hi60']].forEach(([n, s, f, m]) => AJ.val(n, s, f, m));
 })();

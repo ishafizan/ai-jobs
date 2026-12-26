@@ -1,40 +1,36 @@
 {
  "build": {
-  "top10_kept_mean": 9.78,
+  "top10_kept_mean": 9.95,
   "top10_kept_min": 9,
-  "share_runs_8plus": 1.0,
-  "spearman_min": 0.983,
-  "one_at_a_time_min_kept": 9,
+  "spearman_min": 0.993,
   "top10": [
    "Programmers",
-   "Data scientists & statisticians",
    "Database administrators",
-   "Software testers",
-   "Software developers",
    "Civil engineers",
-   "Economists",
-   "Web developers",
+   "Software developers",
+   "Data scientists & statisticians",
+   "Software testers",
    "Architects",
-   "IT & technical support"
+   "Web developers",
+   "Economists",
+   "Chief executives"
   ]
  },
  "assure": {
-  "top10_kept_mean": 9.62,
+  "top10_kept_mean": 9.99,
   "top10_kept_min": 9,
-  "share_runs_8plus": 1.0,
-  "spearman_min": 0.992,
-  "one_at_a_time_min_kept": 9,
+  "spearman_min": 0.995,
   "top10": [
    "Lawyers",
    "Architects",
    "Accountants & auditors",
    "Loan officers & clerks",
-   "Tax preparers",
    "Civil engineers",
-   "Management consultants",
-   "Chief executives",
+   "Tax preparers",
    "Doctors",
-   "Economists"
+   "Chief executives",
+   "Management consultants",
+   "Dentists"
   ]
  }
 }
