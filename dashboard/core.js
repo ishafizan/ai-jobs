@@ -362,6 +362,11 @@ dash.draw('iisel', (el) => {
     dash.draw('iiquad');
   }));
   document.querySelectorAll('#ii-all').forEach((c) => c.addEventListener('change', () => { AJ.state.iall = c.checked; dash.draw('iisel'); dash.draw('iiheat'); }));
+  document.querySelectorAll('.aj [data-copy]').forEach((b) => b.addEventListener('click', async () => { // copy, or select the text when the browser does not allow copying
+    const code = document.getElementById(b.dataset.copy), msg = document.querySelector('[data-copied="' + b.dataset.copy + '"]'), t = code.textContent; let ok = false;
+    try { await navigator.clipboard.writeText(t); ok = true; } catch (e) { const r = document.createRange(), q = window.getSelection(); r.selectNodeContents(code); q.removeAllRanges(); q.addRange(r); try { ok = document.execCommand('copy'); } catch (x) { ok = false; } }
+    msg.textContent = ok ? 'Copied. After you paste it, check that it starts with ' + t.slice(0, 5) + ' and ends with ' + t.slice(-5) + '.' : 'The address is selected. Copy it with your phone\u2019s menu or Ctrl+C.';
+  }));
   document.querySelectorAll('.aj .enlarge').forEach((b) => b.addEventListener('click', () => {
     const art = b.closest('.poster'); if (!art) return;
     const big = !art.classList.contains('big');

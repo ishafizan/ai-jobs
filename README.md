@@ -19,7 +19,7 @@ An open, source-checked analysis of which occupations are most exposed to AI too
 | World | How exposed 76 common occupations are to AI tools that read, write and summarise (ILO 2025), set beside actual chatbot use (Microsoft), employers' outlook to 2030 (WEF) and US median salary (BLS). |
 | AI readiness (II) | How close each job's current skills are to AI engineering (**II-Build**) and, as an experimental measure, to compliance and regulatory work, which AI governance draws on (**II-Assure**), from O*NET 31.1. Every score has a range. |
 | For students and parents | School subjects and the jobs that rely on them (712 US occupations: salary, exposure, and a two-subject picker). How far to study: salary, exposure and outlook by study level. Plan A and plan B for 44 courses: the jobs each leads to and the closest other jobs. All three also show AI readiness (II-Build and II-Assure), worked out for the 712 occupations. Fields of study (ISCED-F 2013), the graduate jobs they lead to, and, where a national tracer study exists, graduate employment by field. |
-| Jobs Outlook | A prediction for 2035. One chart that answers four widely shared questions about losing a job to AI: 712 US jobs sorted into five groups by AI exposure, chatbot use and the official job projection to 2035. Also openings, courses, cooler jobs for people whose job is burnt, ten jobs that do not exist yet (predictions from an AI model, each with a chance and a check), and dated predictions that can be checked later. |
+| Jobs Outlook | A prediction for 2035. One chart that answers four widely shared questions about losing a job to AI: 712 US jobs sorted into five groups by AI exposure, chatbot use and the official job projection to 2035. Also cooler jobs for people whose job is burnt, openings and jobs growing fast now, courses, ten jobs not yet on the US job list (predictions from an AI model, each with a chance and a check), how the chances of all sixteen predictions were set, where unlike jobs already share titles and six pairs that could converge next, and dated predictions that can be checked later. |
 | Countries | 175 countries on one map (ILO exposure levels applied to ILO modelled employment by occupation group, 2025), a searchable country picker, and takeaways for every country in three cards: what the data shows, what it means, and what to consider. ASEAN countries add a comparison from detailed occupation groups. Malaysia adds national sources: TalentCorp, DOSM and the Ministry of Higher Education. Singapore adds the Ministry of Manpower's detailed occupation table and its survey of firms using AI, the finance jobs map for generative AI, and the joint graduate survey. China adds the 2020 census (73 occupation groups, 31 provinces, age), pay by kind of job, and what studies of job adverts show. The United States adds 820 occupations counted one by one, all 50 states, entry education, the official projection to 2035 and the Census Bureau's survey of firms. For people looking for work, "Working in ..." shows any of 76 jobs in the selected country: pay, shortage list, work pass and, for China, the Chinese job title. |
 | Key takeaways | What the data shows, what it means and what to consider, for the world, Malaysia, Singapore, China and the United States. |
 | Data sources | How the analysis works, four widely shared "AI will take your job" posters checked against the data, and every source. |
@@ -132,19 +132,23 @@ The same subjects by closeness to AI engineering. Jobs that rely on maths and co
 
 ![712 US jobs by AI exposure and expected change to 2035](docs/img/outlook-burnt.png)
 
+**If your job is burnt**: cooler jobs with skills close to those of the 28 burnt jobs.
+
+![Burnt jobs linked to cooler jobs with close skills](docs/img/outlook-ways-out.png)
+
 **Where the openings are**, by the education level usually needed to get in:
 
 ![US jobs with the most openings a year](docs/img/outlook-openings.png)
+
+**Growing fast now: clues to where work is going.** In Malaysia, the share of job adverts that mention AI rose from 1.0% to 3.2% between January 2024 and October 2026, and adverts for data centre jobs rose 145.9% in two years. The fastest-growing jobs in the United States and Singapore are sorted into six groups. The grouping is this project's own.
+
+![Malaysia's job adverts that mention AI, and the fastest-growing jobs in the United States and Singapore](docs/img/outlook-growing.png)
 
 **Courses: where their jobs are heading**
 
 ![44 courses by the expected change of the jobs they lead to](docs/img/outlook-courses.png)
 
-**If your job is burnt**: cooler jobs with skills close to those of the 28 burnt jobs.
-
-![Burnt jobs linked to cooler jobs with close skills](docs/img/outlook-ways-out.png)
-
-**Ten jobs that do not exist yet: predictions from an AI model**, made on 26 December 2026. The chances are the model's judgement, not a calculation. Each is the chance that a job with this meaning is on O*NET's list of job titles by the end of 2030. On the day of the prediction a search for each found none, and the searches are saved in `data/history/new-jobs-2026-12-26.csv`.
+**Ten jobs not yet on the US job list: predictions from an AI model.** They are a draft until 1 January 2027, when the searches are run again and the chances are fixed. Each is the chance that a job with this meaning is on O*NET's list of job titles by the end of 2030. Today a search for each finds none.
 
 ![Family tree: two jobs of today join into each future job, and the branch length is its chance](docs/img/outlook-family-tree.png)
 
@@ -156,9 +160,21 @@ The skills they may need, on the two AI readiness scores. Circle size is the cha
 
 ![Map of the ten future jobs by II-Build and II-Assure](docs/img/outlook-future-map.png)
 
+**How the chances were set.** Of 37 jobs that experts imagined in 2017 and 2018, 14% had a similar title on the list four years later. Of 22 titles that were already growing fast in 2022 and 2023, 32% did. Each prediction starts from one of these rates, or halfway between them, and then moves with points for and against. The start is measured. The points are judgement. All sixteen predictions, the ten here and the six further down, are set by the same rule in `scripts/chances.py`, and every old title and decision is in `data/processed/title_check.csv`.
+
+![Starting rate and final chance of the sixteen predicted jobs](docs/img/outlook-chances.png)
+
 New AI occupations may hold 0.5 to 2 million US jobs by 2035 (McKinsey Global Institute, 2026), or 3 to 12 for every 1,000 jobs of today. Most people will do a changed job, not a new one.
 
 ![New kinds of AI jobs by 2035 beside 1,000 US jobs of today](docs/img/outlook-new-jobs-count.png)
+
+**Where jobs converge.** Of 253,116 pairs among 712 US jobs, 723 come from different job families, need unlike skills, and still share at least one job title. This describes today. It does not predict new jobs: tested on 22 jobs that got their own line in the official US list in 2018, it scored 0.40, where 0.50 is chance.
+
+![Circle of job families joined by the job titles they share](docs/img/outlook-converge-circle.png)
+
+**Six pairs that could converge next: predictions from an AI model**, with the same rule, the same dates and the same kind of check as the ten above:
+
+![Family tree of six possible convergences](docs/img/outlook-converge-next.png)
 
 **Where the sources disagree**: employers and the official projection point in opposite directions for some jobs, such as accountants and programmers.
 
@@ -226,7 +242,10 @@ python3 scripts/sg_national.py       # Singapore: firm survey, finance roles, gr
 python3 scripts/sg_workers.py        # Singapore: residents by detailed occupation
 python3 scripts/china.py             # China: 2020 census by occupation, age and province -> data/processed/china_*.json
 python3 scripts/usa.py               # United States: groups, education, projection, states (uses us_levels.py) -> data/processed/usa_*.json
-python3 scripts/new_jobs.py           # ten predicted jobs, how earlier new jobs were born, early signs (run outlook.py and usa.py first) -> data/processed/new_jobs*.json, data/history/
+python3 scripts/chances.py            # how the chances of the sixteen predictions were set -> data/processed/chances.json, chance_rates.json, title_check.csv
+python3 scripts/growing.py            # jobs growing fast now: Malaysia, United States, Singapore -> data/processed/growing*.json
+python3 scripts/new_jobs.py           # ten predicted jobs, how earlier new jobs were born, early signs (run outlook.py, usa.py and chances.py first) -> data/processed/new_jobs*.json, data/history/
+python3 scripts/converge.py          # shared job titles between unlike jobs, six predicted convergences (run outlook.py and chances.py first) -> data/processed/converge*, data/history/
 python3 scripts/working_there.py     # "Working in ..." cards (run china.py first; reads usa.py) -> data/processed/work_there.json
 python3 scripts/poster4.py           # Poster 4's scores against the source data
 npm install && node scripts/map_paths.mjs   # world map shapes, map positions, nearest neighbours
@@ -261,7 +280,7 @@ python3 scripts/snapshot.py save
 python3 scripts/snapshot.py compare 2026-12-26-v2 <new date>
 ```
 
-`outlook-2026-12-26.csv` records the Outlook group and signals of all 712 US jobs, so that the dated predictions on the Jobs Outlook tab can be checked against later data. `new-jobs-2026-12-26.csv` does the same for the ten predicted jobs: chance, reason, and the exact search for each. Do not rerun `new_jobs.py` over it with changed text or chances; save a new dated file instead.
+`outlook-2026-12-26.csv` records the Outlook group and signals of all 712 US jobs, so that the dated predictions on the Jobs Outlook tab can be checked against later data. `new-jobs-2026-12-26.csv` and `converge-2026-12-26.csv` are the first drafts of the sixteen predictions. Their chances were judgement alone and mostly higher: they are kept so that the change can be seen, and they will not be scored. The final records are written on the day that is set as `FIXED` in `new_jobs.py` and `converge.py`, planned for 1 January 2027. After that, do not rerun these scripts over them with changed text or chances.
 
 Scores move only when a source publishes new data or the method changes, so each record also stores its sources and weights.
 
@@ -345,7 +364,7 @@ You don't owe me anything. Really. But if it saved your family one bad night of 
 
 - 🧠 **Share what you know.** The *Support this work* tab of the dashboard has a form of about 5 minutes. Its questions change with your field and experience, and the answers will be used to improve the analysis and the II score. Nothing is sent or stored online: you copy your answers, then post them as an [issue](https://github.com/ishafizan/ai-jobs/issues) (public) or send them in private.
 - 🔍 **Tell me where I'm wrong.** [Open an issue](https://github.com/ishafizan/ai-jobs/issues). It stings for about ten minutes. Then the data is right.
-- 🍚 **Buy me lunch.** [Any amount](#donate). I count things for a living, so believe me, I will notice every ringgit.
+- 🍚 **Buy me lunch.** [Any amount](#donate). I count things for a living, so believe me, I will appreciate every ringgit.
 
 What a contribution really buys is time, and time is how the next country gets added.
 
@@ -353,10 +372,14 @@ What a contribution really buys is time, and time is how the next country gets a
 
 Contributions are voluntary and do not buy access, features or influence over the analysis.
 
-**From Malaysia:** a DuitNow QR code for Malaysian banks and e-wallets is in the *Donate* tab of the dashboard.
+**From Malaysia:** a DuitNow QR code for Malaysian banks and e-wallets is in the *Donate* tab of the dashboard. On a phone, take a screenshot of it and upload it from your gallery on the scan screen of your app.
+
+**PayPal:** [open the PayPal page](https://www.paypal.com/qrcodes/p2pqrc/2HJV9V8899ZCJ). The payment goes to Ishafizan bin Ishak.
 
 **Bitcoin:**
 
-`3QuPvZkw342TD9JbQkei3m3H3z5HZPbi5K`
+```text
+3QuPvZkw342TD9JbQkei3m3H3z5HZPbi5K
+```
 
 Send BTC on the Bitcoin network only. Coins sent on another network, or any other coin, will be lost.

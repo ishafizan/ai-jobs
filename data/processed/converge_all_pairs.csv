@@ -1,0 +1,724 @@
+one,two,likeness,n,titles
+"Inspectors, Testers, Sorters, Samplers, and Weighers",Transportation Inspectors,0.21,10,Equipment Inspector; Jet Inspector; Locomotive Inspector; Maintenance Inspector; Petroleum Inspector; Quality Control Inspector; Quality Inspector; Shipping Inspector; Tank Car Inspector; Wheel Inspector
+Compliance Officers,Cargo and Freight Agents,0.18,8,Air Export Agent; Cargo Agent; Export Coordinator; Export Specialist; Import Agent; Import Coordinator; Ocean Import Agent; Ocean Import Specialist
+"Camera Operators, Television, Video, and Film",Commercial Pilots,0.2,6,Advanced Air Mobility Operator; Advanced Air Mobility Pilot; Advanced Air Mobility Technician; Urban Air Mobility Operator; Urban Air Mobility Pilot; Urban Air Mobility Technician
+"Production, Planning, and Expediting Clerks",Stockers and Order Fillers,-0.08,6,Cycle Counter; Inventory Control Specialist; Inventory Controller; Inventory Coordinator; Inventory Management Specialist; Inventory Technician
+Construction and Building Inspectors,"Inspectors, Testers, Sorters, Samplers, and Weighers",-0.15,5,Boiler Inspector; Electrical Inspector; Elevator Inspector; Field Inspector; Line Inspector
+Compliance Officers,Occupational Health and Safety Specialists,0.2,5,Hazardous Waste Management Specialist; Health Inspector; Industrial Waste Inspector; Mortician Investigator; Sanitation Inspector
+Operations Research Analysts,Mechanical Engineering Technologists and Technicians,0.21,5,Operations Analyst; Process Analyst; Research Technician; Systems Analyst; Technical Analyst
+Amusement and Recreation Attendants,Machine Feeders and Offbearers,0.23,5,Racker; Stickman; Tableman; Take-Off Man; Take-Off Worker
+Orthotists and Prosthetists,Medical Appliance Technicians,0.25,4,Certified Orthotist; Certified Prosthetist; Orthotic Fitter; Orthotic Technician
+Information Security Analysts,Detectives and Criminal Investigators,0.13,4,Cyber Defense Analyst; Cyber Defense Forensics Analyst; Cyber Intelligence Specialist; Security Analyst
+Agricultural Inspectors,"Inspectors, Testers, Sorters, Samplers, and Weighers",0.2,4,Field Inspector; Plant Inspector; Tobacco Classer; Tobacco Grader
+"Transportation, Storage, and Distribution Managers",Cargo and Freight Agents,0.1,4,Freight Coordinator; Import Coordinator; Logistics Coordinator; Shipping Coordinator
+Order Clerks,Stockers and Order Fillers,-0.13,4,Fulfillment Associate; Order Builder; Order Filler; Warehouse Clerk
+Mechanical Engineers,Stationary Engineers and Boiler Operators,0.1,3,Air Conditioning Engineer; Plant Engineer; Refrigeration Engineer
+"Umpires, Referees, and Other Sports Officials",Amusement and Recreation Attendants,0.15,3,Athletic Events Scorer; Scoreboard Operator; Scorekeeper
+Chefs and Head Cooks,Food Batchmakers,0.0,3,Cake Maker; Chocolatier; Confectioner
+Public Relations Specialists,"Switchboard Operators, Including Answering Service",0.23,3,Communications Coordinator; Communications Specialist; Information Specialist
+"Opticians, Dispensing",Ophthalmic Laboratory Technicians,0.15,3,Contact Lens Technician; Optical Technician; Optician
+"Tax Examiners and Collectors, and Revenue Agents",Police and Sheriff's Patrol Officers,0.2,3,Customs Inspector; Customs Verifier; Special Agent
+Retail Salespersons,Stockers and Order Fillers,0.25,3,Dairy Clerk; Merchandise Coordinator; Store Clerk
+Survey Researchers,Data Entry Keyers,0.15,3,Data Collector; Field Data Collector; Retail Data Collector
+Postal Service Clerks,"Laborers and Freight, Stock, and Material Movers, Hand",0.24,3,Delivery Clerk; Package Handler; Package Sorter
+"Insurance Appraisers, Auto Damage","Inspectors, Testers, Sorters, Samplers, and Weighers",0.09,3,Estimator; Field Inspector; Reinspector
+Animal Trainers,"Farmworkers, Farm, Ranch, and Aquacultural Animals",0.16,3,Handler; Horse Wrangler; Wrangler
+Logisticians,Cargo and Freight Agents,0.02,3,Logistics Clerk; Logistics Coordinator; Logistics Technician
+Logisticians,Industrial Engineers,0.24,3,Logistics Engineer; Reliability Engineer; Systems Engineer
+Industrial Engineering Technologists and Technicians,"Molding, Coremaking, and Casting Machine Setters, Operators, and Tenders, Metal and Plastic",0.12,3,Manufacturing Associate; Process Technician; Production Technician
+"Weighers, Measurers, Checkers, and Samplers, Recordkeeping",Transportation Inspectors,0.09,3,Petroleum Inspector; Quality Assurance Inspector; Quality Inspector
+Industrial Engineering Technologists and Technicians,Chemical Plant and System Operators,0.18,3,Plant Technician; Process Technician; Production Technician
+Fast Food and Counter Workers,Food Batchmakers,0.29,2,Back of House Team Member; Juicer
+Athletes and Sports Competitors,"Laborers and Freight, Stock, and Material Movers, Hand",0.3,2,Boxer; Pitcher
+Civil Engineers,"Maintenance and Repair Workers, General",-0.17,2,Building Engineer; Maintenance Engineer
+Chemical Technicians,"Mixing and Blending Machine Setters, Operators, and Tenders",0.26,2,Color Maker; Formulator
+Financial Examiners,Construction and Building Inspectors,0.25,2,Compliance Analyst; Compliance Coordinator
+Conservation Scientists,Forest and Conservation Workers,-0.06,2,Conservation Specialist; Natural Resources Specialist
+Broadcast Technicians,Nuclear Power Reactor Operators,0.28,2,Control Operator; Control Room Operator
+Computer User Support Specialists,Customer Service Representatives,0.2,2,Customer Support Specialist; Product Support Specialist
+Merchandise Displayers and Window Trimmers,"Painting, Coating, and Decorating Workers",0.23,2,Decorator; Mannequin Decorator
+Software Developers,Photographic Process Workers and Processing Machine Operators,-0.01,2,Developer; Full Stack Developer
+Dietetic Technicians,Food Preparation Workers,0.26,2,Diet Aide; Dietary Aide
+"Sales Representatives, Wholesale and Manufacturing, Technical and Scientific Products",Construction and Building Inspectors,0.06,2,Energy Consultant; Solar Energy Consultant
+Compliance Officers,Environmental Engineers,0.05,2,Environmental Compliance Engineer; Hazardous Waste Management Specialist
+Cost Estimators,"Inspectors, Testers, Sorters, Samplers, and Weighers",-0.24,2,Estimator; Job Estimator
+"Secondary School Teachers, Except Special and Career/Technical Education",Exercise Trainers and Group Fitness Instructors,0.2,2,Exercise Teacher; Physical Fitness Teacher
+Museum Technicians and Conservators,Set and Exhibit Designers,0.26,2,Exhibit Preparator; Exhibit Technician
+Compliance Officers,"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",0.27,2,Exporter; Importer
+Facilities Managers,Civil Engineers,0.13,2,Facilities Engineer; Maintenance Engineer
+Fashion Designers,Retail Salespersons,0.16,2,Fashion Consultant; Wardrobe Image Consultant
+"Electronics Engineers, Except Computer","Computer, Automated Teller, and Office Machine Repairers",0.17,2,Field Engineer; Field Service Engineer
+Industrial Engineering Technologists and Technicians,"Maintenance and Repair Workers, General",0.18,2,Field Service Technician; Industrial Maintenance Technician
+Food Science Technicians,"Graders and Sorters, Agricultural Products",0.28,2,Food Taster; Laboratory Technician
+Cargo and Freight Agents,Transportation Inspectors,0.27,2,Freight Specialist; Transportation Technician
+Petroleum Engineers,Gas Compressor and Gas Pumping Station Operators,-0.26,2,Gas Engineer; Natural Gas Analyst
+Chemical Technicians,"Control and Valve Installers and Repairers, Except Mechanical Door",0.23,2,Gas Technician; Measurement Technician
+Broadcast Announcers and Radio Disc Jockeys,"Hosts and Hostesses, Restaurant, Lounge, and Coffee Shop",0.03,2,Host; Hostess
+Mechanical Engineers,"Environmental Scientists and Specialists, Including Health",0.29,2,Industrial Green Systems Designer; Industrial Retrofit Designer
+Logisticians,"Weighers, Measurers, Checkers, and Samplers, Recordkeeping",-0.21,2,Inventory Analyst; Supply Technician
+"Production, Planning, and Expediting Clerks","Inspectors, Testers, Sorters, Samplers, and Weighers",0.1,2,Job Estimator; Timer
+Mechanical Engineering Technologists and Technicians,Food Science Technicians,0.17,2,Laboratory Technician; Research Technician
+Chemical Technicians,Power Plant Operators,0.25,2,Landfill Gas Technician; Natural Gas Technician
+Construction and Building Inspectors,Electrical Power-Line Installers and Repairers,-0.02,2,Line Inspector; Utility Locator
+Industrial Production Managers,Industrial Engineering Technologists and Technicians,0.25,2,Manufacturing Coordinator; Manufacturing Planner
+"Transportation, Storage, and Distribution Managers","Production, Planning, and Expediting Clerks",0.29,2,Materials Planner; Transportation Coordinator
+Sound Engineering Technicians,"Mixing and Blending Machine Setters, Operators, and Tenders",0.12,2,Mixer; Mixing Operator
+Childcare Workers,"Farmworkers and Laborers, Crop, Nursery, and Greenhouse",0.03,2,Nursery Helper; Nursery Worker
+Industrial Engineering Technologists and Technicians,"Camera Operators, Television, Video, and Film",0.03,2,Operations Technician; Production Technician
+Industrial Engineering Technologists and Technicians,Power Plant Operators,0.19,2,Operations Technician; Plant Technician
+Surgical Assistants,Dental Assistants,0.27,2,Oral Surgery Assistant; Surgical Dental Assistant
+Fast Food and Counter Workers,Order Clerks,-0.06,2,Order Clerk; Order Filler
+Computer User Support Specialists,Sales Engineers,0.21,2,Product Support Engineer; Product Support Specialist
+Proofreaders and Copy Markers,Printing Press Operators,-0.1,2,Proofer; Typesetter
+Proofreaders and Copy Markers,Prepress Technicians and Workers,0.1,2,Proofreader; Typesetter
+Software Quality Assurance Analysts and Testers,Food Science Technicians,0.15,2,Quality Analyst; Quality Assurance Analyst
+Compliance Officers,"Inspectors, Testers, Sorters, Samplers, and Weighers",-0.3,2,Quality Assurance Specialist; Scales Inspector
+Software Quality Assurance Analysts and Testers,"Inspectors, Testers, Sorters, Samplers, and Weighers",-0.09,2,Quality Assurance Specialist; Quality Assurance Tester
+Order Clerks,"Laborers and Freight, Stock, and Material Movers, Hand",-0.19,2,Receiver; Warehouse Clerk
+Electrical Power-Line Installers and Repairers,Driver/Sales Workers,0.28,2,Relay Man; Relay Worker
+Logisticians,Mechanical Engineers,0.1,2,Reliability Engineer; Systems Engineer
+Operations Research Analysts,Biological Technicians,0.06,2,Research Assistant; Research Associate
+Biological Technicians,Statistical Assistants,0.15,2,Research Assistant; Research Associate
+Industrial Engineering Technologists and Technicians,"Medical Scientists, Except Epidemiologists",0.23,2,Research Scientist; Research Specialist
+Industrial Engineering Technologists and Technicians,Survey Researchers,0.08,2,Research Scientist; Research Specialist
+Industrial Engineering Technologists and Technicians,Sociologists,-0.1,2,Research Scientist; Research Specialist
+Industrial Engineering Technologists and Technicians,Social Science Research Assistants,0.17,2,Research Scientist; Research Technician
+Amusement and Recreation Attendants,Subway and Streetcar Operators,0.26,2,Ride Operator; Train Operator
+Cost Estimators,Customer Service Representatives,0.2,2,Service Advisor; Service Writer
+"Inspectors, Testers, Sorters, Samplers, and Weighers",Stockers and Order Fillers,0.29,2,Sorter; Stock Sorter
+Audio and Video Technicians,"Laborers and Freight, Stock, and Material Movers, Hand",-0.03,2,Stagehand; Theater Technician
+Procurement Clerks,Stockers and Order Fillers,-0.15,2,Supply Coordinator; Warehouse Clerk
+Gambling Surveillance Officers and Gambling Investigators,Security and Fire Alarm Systems Installers,-0.02,2,Surveillance Operator; Surveillance Technician
+Computer Systems Analysts,Mechanical Engineering Technologists and Technicians,0.24,2,Systems Analyst; Technical Analyst
+Computer Network Architects,Public Safety Telecommunicators,0.13,2,Telecommunications Operator; Telecommunications Specialist
+Highway Maintenance Workers,Traffic Technicians,0.13,2,Traffic Signal Technician; Transportation Technician
+"Transportation, Storage, and Distribution Managers",Locomotive Engineers,-0.15,2,Trainmaster; Transportation Specialist
+Data Scientists,"Title Examiners, Abstractors, and Searchers",0.25,1,Abstractor
+Sound Engineering Technicians,Drywall and Ceiling Tile Installers,-0.01,1,Acoustical Consultant
+"Claims Adjusters, Examiners, and Investigators",Timing Device Assemblers and Adjusters,-0.55,1,Adjuster
+"Claims Adjusters, Examiners, and Investigators","Cutting, Punching, and Press Machine Setters, Operators, and Tenders, Metal and Plastic",-0.59,1,Adjuster
+Administrative Services Managers,Database Administrators,0.11,1,Administrator
+Administrative Services Managers,Web and Digital Interface Designers,0.04,1,Administrator
+Agricultural Engineers,Farm and Home Management Educators,0.23,1,Agriculture Consultant
+Agricultural Technicians,Police and Sheriff's Patrol Officers,-0.17,1,Agriculture Specialist
+Environmental Engineering Technologists and Technicians,Atmospheric and Space Scientists,0.09,1,Air Analyst
+Environmental Engineering Technologists and Technicians,"Environmental Scientists and Specialists, Including Health",0.28,1,Air Analyst
+"Janitors and Cleaners, Except Maids and Housekeeping Cleaners",Passenger Attendants,0.3,1,Airport Attendant
+Veterinary Technologists and Technicians,Animal Breeders,0.29,1,Animal Technician
+Software Developers,Computer Numerically Controlled Tool Programmers,0.3,1,Application Engineer
+"Insurance Appraisers, Auto Damage",Jewelers and Precious Stone and Metal Workers,-0.05,1,Appraiser
+Zoologists and Wildlife Biologists,Animal Caretakers,-0.2,1,Aquarist
+Soil and Plant Scientists,Tree Trimmers and Pruners,-0.39,1,Arborist
+Athletes and Sports Competitors,Shoe Machine Operators and Tenders,0.12,1,Archer
+Music Directors and Composers,"Morticians, Undertakers, and Funeral Arrangers",0.27,1,Arranger
+Biological Technicians,Animal Breeders,0.13,1,Artificial Inseminator
+Special Effects Artists and Animators,Jewelers and Precious Stone and Metal Workers,0.09,1,Artist
+Graphic Designers,Jewelers and Precious Stone and Metal Workers,0.21,1,Artist
+Self-Enrichment Teachers,Athletic Trainers,0.28,1,Athletic Instructor
+Orderlies,Automotive and Watercraft Service Attendants,0.29,1,Attendant
+Childcare Workers,Parking Attendants,0.1,1,Attendant
+Childcare Workers,Automotive and Watercraft Service Attendants,-0.03,1,Attendant
+Customer Service Representatives,Automotive and Watercraft Service Attendants,-0.16,1,Automotive Service Advisor
+"Makeup Artists, Theatrical and Performance",Retail Salespersons,0.2,1,Beauty Advisor
+Bioengineers and Biomedical Engineers,Medical Equipment Repairers,0.08,1,Biomedical Technician
+Statisticians,Forensic Science Technicians,0.16,1,Biometrician
+"Fine Artists, Including Painters, Sculptors, and Illustrators","Forging Machine Setters, Operators, and Tenders, Metal and Plastic",0.19,1,Blacksmith
+Amusement and Recreation Attendants,"Office Clerks, General",0.04,1,Board Attendant
+Broadcast Announcers and Radio Disc Jockeys,Power Distributors and Dispatchers,0.05,1,Board Operator
+Broadcast Announcers and Radio Disc Jockeys,"Petroleum Pump System Operators, Refinery Operators, and Gaugers",-0.34,1,Board Operator
+"Insurance Appraisers, Auto Damage",Automotive Body and Related Repairers,0.02,1,Body Shop Estimator
+Gambling and Sports Book Writers and Runners,Print Binding and Finishing Workers,-0.02,1,Bookmaker
+Athletes and Sports Competitors,"Packers and Packagers, Hand",0.1,1,Boxer
+Interpreters and Translators,Data Entry Keyers,0.2,1,Braille Transcriber
+Human Resources Specialists,Data Scientists,0.14,1,Business Intelligence Engineer
+Architectural and Civil Drafters,Dental Laboratory Technicians,-0.05,1,CAD Tech
+Detectives and Criminal Investigators,Agricultural Inspectors,0.17,1,CSI
+Electrical Engineers,Operating Engineers and Other Construction Equipment Operators,-0.25,1,Cable Engineer
+Gambling and Sports Book Writers and Runners,Couriers and Messengers,0.2,1,Caller
+Fire Inspectors and Investigators,Animal Trainers,0.15,1,Canine Handler
+Cashiers,"Laborers and Freight, Stock, and Material Movers, Hand",0.29,1,Cart Attendant
+Telephone Operators,Metal-Refining Furnace Operators and Tenders,-0.21,1,Charge Operator
+Bill and Account Collectors,"Lathe and Turning Machine Tool Setters, Operators, and Tenders, Metal and Plastic",-0.35,1,Chaser
+Bill and Account Collectors,Jewelers and Precious Stone and Metal Workers,-0.19,1,Chaser
+Cashiers,"Weighers, Measurers, Checkers, and Samplers, Recordkeeping",0.19,1,Checker
+Cashiers,Proofreaders and Copy Markers,-0.1,1,Checker
+Cashiers,"Inspectors, Testers, Sorters, Samplers, and Weighers",0.02,1,Checker
+Proofreaders and Copy Markers,"Inspectors, Testers, Sorters, Samplers, and Weighers",0.02,1,Checker
+Agricultural Equipment Operators,Commercial Pilots,0.29,1,Chopper Operator
+Librarians and Media Collections Specialists,"Inspectors, Testers, Sorters, Samplers, and Weighers",-0.52,1,Classifier
+Library Technicians,"Bookkeeping, Accounting, and Auditing Clerks",0.26,1,Classifier
+Library Technicians,"Inspectors, Testers, Sorters, Samplers, and Weighers",-0.01,1,Classifier
+"Bookkeeping, Accounting, and Auditing Clerks","Inspectors, Testers, Sorters, Samplers, and Weighers",-0.18,1,Classifier
+Social and Human Service Assistants,Nursing Assistants,0.29,1,Clinical Assistant
+Loan Interviewers and Clerks,Shoe Machine Operators and Tenders,-0.53,1,Closer
+Retail Salespersons,"Sewers, Hand",0.0,1,Clothier
+Animal Control Workers,Construction and Building Inspectors,0.15,1,Code Enforcement Officer
+Curators,"Coin, Vending, and Amusement Machine Servicers and Repairers",-0.41,1,Coin Collector
+Historians,Bill and Account Collectors,0.18,1,Collections Specialist
+"Tax Examiners and Collectors, and Revenue Agents",Cashiers,0.04,1,Collector
+"Tax Examiners and Collectors, and Revenue Agents",Demonstrators and Product Promoters,-0.02,1,Collector
+"Tax Examiners and Collectors, and Revenue Agents",Postal Service Mail Carriers,-0.27,1,Collector
+"Tax Examiners and Collectors, and Revenue Agents",Refuse and Recyclable Material Collectors,-0.52,1,Collector
+Cashiers,Bill and Account Collectors,0.24,1,Collector
+Cashiers,"Credit Authorizers, Checkers, and Clerks",0.24,1,Collector
+Demonstrators and Product Promoters,Bill and Account Collectors,0.22,1,Collector
+Demonstrators and Product Promoters,"Credit Authorizers, Checkers, and Clerks",0.06,1,Collector
+Demonstrators and Product Promoters,Postal Service Mail Carriers,0.24,1,Collector
+Demonstrators and Product Promoters,Refuse and Recyclable Material Collectors,0.12,1,Collector
+Bill and Account Collectors,Refuse and Recyclable Material Collectors,-0.25,1,Collector
+"Credit Authorizers, Checkers, and Clerks",Refuse and Recyclable Material Collectors,-0.32,1,Collector
+Chemical Technicians,Commercial and Industrial Designers,0.25,1,Color Consultant
+Craft Artists,Food Batchmakers,0.1,1,Colorer
+Chemical Technicians,Craft Artists,0.12,1,Colorist
+Chemical Technicians,"Hairdressers, Hairstylists, and Cosmetologists",-0.22,1,Colorist
+Market Research Analysts and Marketing Specialists,"Switchboard Operators, Including Answering Service",0.06,1,Communications Specialist
+Market Research Analysts and Marketing Specialists,Public Safety Telecommunicators,0.19,1,Communications Specialist
+Computer Network Architects,"Radio, Cellular, and Tower Equipment Installers and Repairers",0.16,1,Communications Systems Technician
+Data Scientists,Detectives and Criminal Investigators,0.03,1,Competitive Intelligence Analyst
+Accountants and Auditors,Construction and Building Inspectors,0.22,1,Compliance Analyst
+Music Directors and Composers,Prepress Technicians and Workers,-0.09,1,Composer
+Data Entry Keyers,Prepress Technicians and Workers,0.06,1,Computer Typesetter
+Chemical Technicians,Cement Masons and Concrete Finishers,0.05,1,Concrete Technician
+Music Directors and Composers,Railroad Conductors and Yardmasters,-0.19,1,Conductor
+Forest and Conservation Technicians,Fish and Game Wardens,0.29,1,Conservation Officer
+Forest and Conservation Technicians,Museum Technicians and Conservators,-0.1,1,Conservation Technician
+Museum Technicians and Conservators,Forest and Conservation Workers,-0.05,1,Conservation Worker
+Construction Managers,Construction Laborers,-0.18,1,Construction Coordinator
+Civil Engineers,Operating Engineers and Other Construction Equipment Operators,-0.18,1,Construction Engineer
+Agricultural Technicians,Farm and Home Management Educators,-0.11,1,County Extension Agent
+Computer Network Support Specialists,Sales Engineers,0.09,1,Customer Engineer
+Computer User Support Specialists,"Telecommunications Equipment Installers and Repairers, Except Line Installers",0.23,1,Customer Service Technician
+Survey Researchers,"Weighers, Measurers, Checkers, and Samplers, Recordkeeping",-0.21,1,Data Collector
+Gambling Dealers,"Securities, Commodities, and Financial Services Sales Agents",0.06,1,Dealer
+Interior Designers,"Painting, Coating, and Decorating Workers",-0.23,1,Decorator
+"Door-to-Door Sales Workers, News and Street Vendors, and Related Workers",Couriers and Messengers,0.08,1,Deliverer
+"Door-to-Door Sales Workers, News and Street Vendors, and Related Workers",Light Truck Drivers,-0.11,1,Deliverer
+Graphic Designers,Retail Salespersons,0.21,1,Design Consultant
+Interior Designers,Retail Salespersons,0.25,1,Design Consultant
+Web and Digital Interface Designers,Fashion Designers,0.28,1,Designer
+Web and Digital Interface Designers,Set and Exhibit Designers,0.29,1,Designer
+Electrical and Electronics Drafters,Fashion Designers,0.19,1,Designer
+Electrical and Electronics Drafters,Interior Designers,0.26,1,Designer
+Fashion Designers,Fabric and Apparel Patternmakers,0.24,1,Designer
+Graphic Designers,Fabric and Apparel Patternmakers,0.27,1,Designer
+Interior Designers,Fabric and Apparel Patternmakers,0.16,1,Designer
+Computer User Support Specialists,Desktop Publishers,0.27,1,Desktop Support Engineer
+Database Architects,Photographic Process Workers and Processing Machine Operators,-0.12,1,Developer
+Training and Development Managers,Chemical Plant and System Operators,-0.44,1,Development Associate
+Fundraisers,Chemical Plant and System Operators,-0.64,1,Development Associate
+Training and Development Specialists,Chemical Plant and System Operators,-0.49,1,Development Associate
+Mechanical Engineering Technologists and Technicians,Urban and Regional Planners,-0.22,1,Development Technician
+Mechanical Engineers,Locomotive Engineers,-0.04,1,Diesel Engineer
+Dietitians and Nutritionists,"Cooks, Institution and Cafeteria",-0.06,1,Dietary Aide
+Dietitians and Nutritionists,Food Preparation Workers,-0.29,1,Dietary Aide
+Dietitians and Nutritionists,Fast Food and Counter Workers,-0.15,1,Dietary Aide
+Dietetic Technicians,Fast Food and Counter Workers,0.26,1,Dietary Aide
+"Geological Technicians, Except Hydrologic Technicians","Rotary Drill Operators, Oil and Gas",0.21,1,Directional Drill Operator
+Cashiers,Loan Interviewers and Clerks,-0.05,1,Disbursement Clerk
+Public Safety Telecommunicators,Power Distributors and Dispatchers,0.07,1,Dispatcher
+"Dispatchers, Except Police, Fire, and Ambulance",Power Distributors and Dispatchers,0.05,1,Dispatcher
+Logisticians,"Shipping, Receiving, and Inventory Clerks",-0.16,1,Distribution Associate
+"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products","Postal Service Mail Sorters, Processors, and Processing Machine Operators",-0.16,1,Distributor
+"Door-to-Door Sales Workers, News and Street Vendors, and Related Workers","Postal Service Mail Sorters, Processors, and Processing Machine Operators",-0.15,1,Distributor
+Athletes and Sports Competitors,Commercial Divers,0.12,1,Diver
+Archivists,"Office Machine Operators, Except Computer",-0.23,1,Document Scanner
+Merchandise Displayers and Window Trimmers,Fabric and Apparel Patternmakers,0.17,1,Draper
+Amusement and Recreation Attendants,"Farmworkers, Farm, Ranch, and Aquacultural Animals",0.22,1,Dude Wrangler
+Chief Executives,Power Plant Operators,-0.52,1,Energy and Sustainability Manager
+Compliance Officers,Parking Enforcement Workers,0.29,1,Enforcement Officer
+Industrial Engineers,Construction and Building Inspectors,0.22,1,Engineering Inspector
+Industrial Engineers,Industrial-Organizational Psychologists,0.2,1,Engineering Psychologist
+"Educational, Guidance, and Career Counselors and Advisors",File Clerks,0.26,1,Enrollment Specialist
+Insurance Sales Agents,File Clerks,0.26,1,Enrollment Specialist
+Compliance Officers,"Environmental Science and Protection Technicians, Including Health",0.14,1,Environmental Compliance Technician
+Environmental Engineers,"Geological Technicians, Except Hydrologic Technicians",-0.05,1,Environmental Engineer
+"Environmental Science and Protection Technicians, Including Health","Janitors and Cleaners, Except Maids and Housekeeping Cleaners",-0.14,1,Environmental Services Associate
+Nuclear Technicians,"Postal Service Mail Sorters, Processors, and Processing Machine Operators",0.26,1,Equipment Operator
+Nuclear Technicians,Highway Maintenance Workers,0.3,1,Equipment Operator
+Motion Picture Projectionists,"Explosives Workers, Ordnance Handling Experts, and Blasters",0.27,1,Equipment Operator
+"Postal Service Mail Sorters, Processors, and Processing Machine Operators","Explosives Workers, Ordnance Handling Experts, and Blasters",0.23,1,Equipment Operator
+Market Research Analysts and Marketing Specialists,Demonstrators and Product Promoters,0.05,1,Event Marketer
+Anthropologists and Archeologists,Operating Engineers and Other Construction Equipment Operators,-0.56,1,Excavator
+Anthropologists and Archeologists,"Excavating and Loading Machine and Dragline Operators, Surface Mining",-0.58,1,Excavator
+Facilities Managers,Industrial Engineers,0.02,1,Facilities Engineer
+Agricultural Technicians,"Office Clerks, General",-0.1,1,Field Assistant
+Curators,Bill and Account Collectors,0.17,1,Field Collector
+Agricultural Engineers,"Computer, Automated Teller, and Office Machine Repairers",-0.09,1,Field Engineer
+Bioengineers and Biomedical Engineers,"Computer, Automated Teller, and Office Machine Repairers",-0.06,1,Field Engineer
+Electrical Engineers,"Computer, Automated Teller, and Office Machine Repairers",-0.02,1,Field Engineer
+Industrial Engineers,"Computer, Automated Teller, and Office Machine Repairers",-0.11,1,Field Engineer
+"Mining and Geological Engineers, Including Mining Safety Engineers","Computer, Automated Teller, and Office Machine Repairers",-0.28,1,Field Engineer
+"Insurance Appraisers, Auto Damage",Surveyors,0.1,1,Field Inspector
+"Insurance Appraisers, Auto Damage",Agricultural Inspectors,0.06,1,Field Inspector
+"Insurance Appraisers, Auto Damage",Construction and Building Inspectors,0.26,1,Field Inspector
+Surveyors,Agricultural Inspectors,-0.01,1,Field Inspector
+Surveyors,"Inspectors, Testers, Sorters, Samplers, and Weighers",-0.09,1,Field Inspector
+Survey Researchers,Merchandise Displayers and Window Trimmers,-0.07,1,Field Representative
+Survey Researchers,Recreation Workers,0.16,1,Field Representative
+Survey Researchers,"Office Clerks, General",0.25,1,Field Representative
+"Child, Family, and School Social Workers",Merchandise Displayers and Window Trimmers,0.0,1,Field Representative
+"Child, Family, and School Social Workers","Office Clerks, General",0.3,1,Field Representative
+Merchandise Displayers and Window Trimmers,Recreation Workers,0.23,1,Field Representative
+Merchandise Displayers and Window Trimmers,Insurance Sales Agents,0.06,1,Field Representative
+Merchandise Displayers and Window Trimmers,"Interviewers, Except Eligibility and Loan",-0.06,1,Field Representative
+Merchandise Displayers and Window Trimmers,"Office Clerks, General",-0.08,1,Field Representative
+Recreation Workers,Insurance Sales Agents,0.21,1,Field Representative
+Recreation Workers,"Office Clerks, General",0.22,1,Field Representative
+"Geological Technicians, Except Hydrologic Technicians",Recreation Workers,-0.46,1,Field Scout
+Computer Hardware Engineers,"Roustabouts, Oil and Gas",-0.3,1,Field Service Engineer
+Computer Hardware Engineers,"Computer, Automated Teller, and Office Machine Repairers",0.08,1,Field Service Engineer
+Computer Hardware Engineers,Camera and Photographic Equipment Repairers,0.22,1,Field Service Engineer
+"Electronics Engineers, Except Computer","Roustabouts, Oil and Gas",-0.06,1,Field Service Engineer
+Mechanical Engineers,"Roustabouts, Oil and Gas",-0.11,1,Field Service Engineer
+Mechanical Engineers,"Computer, Automated Teller, and Office Machine Repairers",0.02,1,Field Service Engineer
+Mechanical Engineers,Camera and Photographic Equipment Repairers,0.28,1,Field Service Engineer
+"Child, Family, and School Social Workers",Sales Engineers,0.22,1,Field Service Representative
+"Child, Family, and School Social Workers",Home Appliance Repairers,-0.45,1,Field Service Representative
+"Child, Family, and School Social Workers",Industrial Machinery Mechanics,-0.63,1,Field Service Representative
+Insurance Sales Agents,Home Appliance Repairers,-0.24,1,Field Service Representative
+Insurance Sales Agents,Industrial Machinery Mechanics,-0.6,1,Field Service Representative
+"Sales Representatives, Wholesale and Manufacturing, Technical and Scientific Products",Home Appliance Repairers,-0.12,1,Field Service Representative
+"Sales Representatives, Wholesale and Manufacturing, Technical and Scientific Products",Industrial Machinery Mechanics,-0.49,1,Field Service Representative
+"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",Home Appliance Repairers,-0.03,1,Field Service Representative
+"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",Industrial Machinery Mechanics,-0.34,1,Field Service Representative
+Sales Engineers,Home Appliance Repairers,-0.18,1,Field Service Representative
+Sales Engineers,Industrial Machinery Mechanics,-0.41,1,Field Service Representative
+Customer Service Representatives,Home Appliance Repairers,-0.12,1,Field Service Representative
+Customer Service Representatives,Industrial Machinery Mechanics,-0.56,1,Field Service Representative
+Industrial Engineering Technologists and Technicians,"Roustabouts, Oil and Gas",-0.02,1,Field Service Technician
+Industrial Engineering Technologists and Technicians,"Computer, Automated Teller, and Office Machine Repairers",0.12,1,Field Service Technician
+Industrial Engineering Technologists and Technicians,"Radio, Cellular, and Tower Equipment Installers and Repairers",0.12,1,Field Service Technician
+Industrial Engineering Technologists and Technicians,"Telecommunications Equipment Installers and Repairers, Except Line Installers",0.14,1,Field Service Technician
+Industrial Engineering Technologists and Technicians,Farm Equipment Mechanics and Service Technicians,0.16,1,Field Service Technician
+Industrial Engineering Technologists and Technicians,"Mobile Heavy Equipment Mechanics, Except Engines",0.19,1,Field Service Technician
+Industrial Engineering Technologists and Technicians,Telecommunications Line Installers and Repairers,0.08,1,Field Service Technician
+Industrial Engineering Technologists and Technicians,Medical Equipment Repairers,0.27,1,Field Service Technician
+Industrial Engineering Technologists and Technicians,Wind Turbine Service Technicians,0.21,1,Field Service Technician
+Industrial Engineering Technologists and Technicians,"Coin, Vending, and Amusement Machine Servicers and Repairers",0.02,1,Field Service Technician
+Industrial Engineering Technologists and Technicians,Engine and Other Machine Assemblers,0.19,1,Field Service Technician
+Computer Network Support Specialists,Civil Engineering Technologists and Technicians,0.22,1,Field Technician
+Computer Network Support Specialists,"Environmental Science and Protection Technicians, Including Health",-0.01,1,Field Technician
+Computer Network Support Specialists,Forest and Conservation Technicians,-0.12,1,Field Technician
+Computer Network Support Specialists,"Meter Readers, Utilities",0.02,1,Field Technician
+Computer Network Support Specialists,"Roustabouts, Oil and Gas",-0.14,1,Field Technician
+Computer Network Support Specialists,"Electrical and Electronics Repairers, Powerhouse, Substation, and Relay",0.26,1,Field Technician
+Computer Network Support Specialists,Farm Equipment Mechanics and Service Technicians,0.21,1,Field Technician
+Computer Network Support Specialists,"Mobile Heavy Equipment Mechanics, Except Engines",0.08,1,Field Technician
+Computer Network Support Specialists,"Maintenance and Repair Workers, General",0.14,1,Field Technician
+Computer Network Support Specialists,"Welding, Soldering, and Brazing Machine Setters, Operators, and Tenders",0.0,1,Field Technician
+Computer Network Support Specialists,Gas Plant Operators,0.11,1,Field Technician
+Civil Engineering Technologists and Technicians,Forest and Conservation Technicians,-0.02,1,Field Technician
+Civil Engineering Technologists and Technicians,"Meter Readers, Utilities",-0.03,1,Field Technician
+Civil Engineering Technologists and Technicians,"Roustabouts, Oil and Gas",-0.19,1,Field Technician
+Civil Engineering Technologists and Technicians,"Computer, Automated Teller, and Office Machine Repairers",-0.05,1,Field Technician
+Civil Engineering Technologists and Technicians,"Radio, Cellular, and Tower Equipment Installers and Repairers",-0.01,1,Field Technician
+Civil Engineering Technologists and Technicians,"Telecommunications Equipment Installers and Repairers, Except Line Installers",-0.08,1,Field Technician
+Civil Engineering Technologists and Technicians,"Electrical and Electronics Repairers, Powerhouse, Substation, and Relay",0.13,1,Field Technician
+Civil Engineering Technologists and Technicians,Farm Equipment Mechanics and Service Technicians,-0.07,1,Field Technician
+Civil Engineering Technologists and Technicians,"Mobile Heavy Equipment Mechanics, Except Engines",-0.03,1,Field Technician
+Civil Engineering Technologists and Technicians,"Maintenance and Repair Workers, General",-0.02,1,Field Technician
+Civil Engineering Technologists and Technicians,"Welding, Soldering, and Brazing Machine Setters, Operators, and Tenders",-0.06,1,Field Technician
+Civil Engineering Technologists and Technicians,Gas Plant Operators,0.16,1,Field Technician
+Electro-Mechanical and Mechatronics Technologists and Technicians,"Environmental Science and Protection Technicians, Including Health",0.08,1,Field Technician
+Electro-Mechanical and Mechatronics Technologists and Technicians,Forest and Conservation Technicians,0.16,1,Field Technician
+"Environmental Science and Protection Technicians, Including Health","Meter Readers, Utilities",0.17,1,Field Technician
+"Environmental Science and Protection Technicians, Including Health","Roustabouts, Oil and Gas",-0.05,1,Field Technician
+"Environmental Science and Protection Technicians, Including Health","Computer, Automated Teller, and Office Machine Repairers",-0.0,1,Field Technician
+"Environmental Science and Protection Technicians, Including Health","Radio, Cellular, and Tower Equipment Installers and Repairers",-0.07,1,Field Technician
+"Environmental Science and Protection Technicians, Including Health","Telecommunications Equipment Installers and Repairers, Except Line Installers",0.01,1,Field Technician
+"Environmental Science and Protection Technicians, Including Health","Electrical and Electronics Repairers, Powerhouse, Substation, and Relay",0.12,1,Field Technician
+"Environmental Science and Protection Technicians, Including Health",Farm Equipment Mechanics and Service Technicians,0.02,1,Field Technician
+"Environmental Science and Protection Technicians, Including Health","Mobile Heavy Equipment Mechanics, Except Engines",0.01,1,Field Technician
+"Environmental Science and Protection Technicians, Including Health","Maintenance and Repair Workers, General",-0.08,1,Field Technician
+"Environmental Science and Protection Technicians, Including Health","Welding, Soldering, and Brazing Machine Setters, Operators, and Tenders",-0.08,1,Field Technician
+"Environmental Science and Protection Technicians, Including Health",Gas Plant Operators,0.12,1,Field Technician
+Forest and Conservation Technicians,"Computer, Automated Teller, and Office Machine Repairers",0.16,1,Field Technician
+Forest and Conservation Technicians,"Electrical and Electronics Repairers, Powerhouse, Substation, and Relay",0.27,1,Field Technician
+Forest and Conservation Technicians,Farm Equipment Mechanics and Service Technicians,0.19,1,Field Technician
+Forest and Conservation Technicians,"Maintenance and Repair Workers, General",0.28,1,Field Technician
+Forest and Conservation Technicians,"Welding, Soldering, and Brazing Machine Setters, Operators, and Tenders",0.27,1,Field Technician
+Forest and Conservation Technicians,Gas Plant Operators,0.29,1,Field Technician
+File Clerks,"Tool Grinders, Filers, and Sharpeners",-0.32,1,Filer
+File Clerks,"Grinding and Polishing Workers, Hand",-0.33,1,Filer
+Financial Examiners,Detectives and Criminal Investigators,0.3,1,Financial Crimes Investigator
+Fire Inspectors and Investigators,"Inspectors, Testers, Sorters, Samplers, and Weighers",-0.08,1,Fire Alarm Inspector
+Fire Inspectors and Investigators,Security and Fire Alarm Systems Installers,0.07,1,Fire Alarm Technician
+Health Education Specialists,Exercise Trainers and Group Fitness Instructors,0.23,1,Fitness Coach
+Security Guards,"Laborers and Freight, Stock, and Material Movers, Hand",0.15,1,Floorperson
+Occupational Health and Safety Specialists,Agricultural Inspectors,0.22,1,Food Inspector
+Occupational Health and Safety Specialists,"Graders and Sorters, Agricultural Products",-0.28,1,Food Inspector
+Food Scientists and Technologists,Agricultural Inspectors,0.28,1,Food Safety Auditor
+Compliance Officers,"Physicians, Pathologists",0.22,1,Forensic Pathologist
+Carpenters,Prepress Technicians and Workers,0.19,1,Form Setter
+Construction Laborers,Prepress Technicians and Workers,0.15,1,Form Setter
+Food Scientists and Technologists,"Mixing and Blending Machine Setters, Operators, and Tenders",-0.12,1,Formulator
+Craft Artists,"Textile Winding, Twisting, and Drawing Out Machine Setters, Operators, and Tenders",0.29,1,Framer
+"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",Cargo and Freight Agents,0.29,1,Freight Broker
+Web Developers,Photographic Process Workers and Processing Machine Operators,0.07,1,Full Stack Developer
+Funeral Home Managers,Funeral Attendants,0.18,1,Funeral Director
+Web and Digital Interface Designers,Amusement and Recreation Attendants,-0.29,1,Game Master
+"Dispatchers, Except Police, Fire, and Ambulance",Gas Plant Operators,-0.25,1,Gas Dispatcher
+Chemical Technicians,Home Appliance Repairers,0.04,1,Gas Technician
+"Fine Artists, Including Painters, Sculptors, and Illustrators","Molders, Shapers, and Casters, Except Metal and Plastic",0.27,1,Glass Artist
+Fundraisers,Technical Writers,0.25,1,Grant Writer
+"Ushers, Lobby Attendants, and Ticket Takers",Receptionists and Information Clerks,0.27,1,Greeter
+Funeral Attendants,Receptionists and Information Clerks,0.26,1,Greeter
+Compliance Officers,Hazardous Materials Removal Workers,-0.2,1,Hazardous Waste Specialist
+"Environmental Science and Protection Technicians, Including Health",Hazardous Materials Removal Workers,-0.05,1,Hazardous Waste Technician
+Computer Systems Analysts,Medical Records Specialists,0.15,1,Health Informatics Specialist
+Medical and Health Services Managers,"Office Clerks, General",0.28,1,Health Unit Coordinator
+Hearing Aid Specialists,Medical Equipment Repairers,0.1,1,Hearing Aid Technician
+Civil Engineering Technologists and Technicians,Highway Maintenance Workers,-0.15,1,Highway Technician
+Soil and Plant Scientists,"Farmworkers and Laborers, Crop, Nursery, and Greenhouse",-0.18,1,Horticulturist
+Amusement and Recreation Attendants,Receptionists and Information Clerks,0.25,1,Hospitality Aide
+Facilities Managers,Database Administrators,-0.1,1,IS Security Manager
+Fashion Designers,Skincare Specialists,0.2,1,Image Consultant
+Public Relations Specialists,Skincare Specialists,0.24,1,Image Consultant
+"Transportation, Storage, and Distribution Managers",Compliance Officers,0.25,1,Import Coordinator
+Data Scientists,Public Relations Specialists,0.19,1,Information Specialist
+Data Scientists,"Switchboard Operators, Including Answering Service",-0.13,1,Information Specialist
+Data Scientists,Telephone Operators,-0.1,1,Information Specialist
+Public Relations Specialists,Telephone Operators,0.12,1,Information Specialist
+Computer Network Support Specialists,Glaziers,-0.1,1,Installation Technician
+Computer Network Support Specialists,Solar Photovoltaic Installers,0.14,1,Installation Technician
+Computer Network Support Specialists,"Electronic Equipment Installers and Repairers, Motor Vehicles",0.24,1,Installation Technician
+Computer Network Support Specialists,Mechanical Door Repairers,0.02,1,Installation Technician
+Computer Network Support Specialists,Telecommunications Line Installers and Repairers,0.2,1,Installation Technician
+Surveying and Mapping Technicians,"Electric Motor, Power Tool, and Related Repairers",0.23,1,Instrumentation Technician
+Surveying and Mapping Technicians,"Control and Valve Installers and Repairers, Except Mechanical Door",0.25,1,Instrumentation Technician
+Web Developers,Industrial Engineers,0.29,1,Interface Designer
+Industrial Engineers,Graphic Designers,0.22,1,Interface Designer
+Compliance Officers,Economists,0.2,1,International Trade Specialist
+"Claims Adjusters, Examiners, and Investigators",Forensic Science Technicians,0.24,1,Investigator
+Anthropologists and Archeologists,"Credit Authorizers, Checkers, and Clerks",0.22,1,Investigator
+Forensic Science Technicians,"Credit Authorizers, Checkers, and Clerks",0.04,1,Investigator
+Detectives and Criminal Investigators,"Credit Authorizers, Checkers, and Clerks",0.17,1,Investigator
+Fashion Designers,Jewelers and Precious Stone and Metal Workers,0.15,1,Jewelry Designer
+Athletes and Sports Competitors,Heavy and Tractor-Trailer Truck Drivers,0.04,1,Jockey
+"Door-to-Door Sales Workers, News and Street Vendors, and Related Workers",Construction Laborers,-0.18,1,Kettle Worker
+"Door-to-Door Sales Workers, News and Street Vendors, and Related Workers",Metal-Refining Furnace Operators and Tenders,-0.35,1,Kettle Worker
+"Door-to-Door Sales Workers, News and Street Vendors, and Related Workers","Furnace, Kiln, Oven, Drier, and Kettle Operators and Tenders",-0.36,1,Kettle Worker
+Industrial Engineering Technologists and Technicians,"Environmental Science and Protection Technicians, Including Health",0.04,1,Lab Technician
+Industrial Engineering Technologists and Technicians,Ophthalmic Laboratory Technicians,0.2,1,Lab Technician
+Industrial Engineering Technologists and Technicians,Photographic Process Workers and Processing Machine Operators,0.09,1,Lab Technician
+"Environmental Science and Protection Technicians, Including Health",Ophthalmic Laboratory Technicians,-0.08,1,Lab Technician
+"Environmental Science and Protection Technicians, Including Health",Photographic Process Workers and Processing Machine Operators,-0.04,1,Lab Technician
+Graphic Designers,Sewing Machine Operators,-0.28,1,Label Maker
+Graphic Designers,Stockers and Order Fillers,-0.12,1,Label Maker
+Mechanical Engineering Technologists and Technicians,Cardiovascular Technologists and Technicians,-0.03,1,Laboratory Technician
+Mechanical Engineering Technologists and Technicians,"Graders and Sorters, Agricultural Products",0.13,1,Laboratory Technician
+Mechanical Engineering Technologists and Technicians,Photographic Process Workers and Processing Machine Operators,0.22,1,Laboratory Technician
+Food Science Technicians,Cardiovascular Technologists and Technicians,0.23,1,Laboratory Technician
+Food Science Technicians,Dental Laboratory Technicians,0.18,1,Laboratory Technician
+Food Science Technicians,Medical Appliance Technicians,0.18,1,Laboratory Technician
+Food Science Technicians,Photographic Process Workers and Processing Machine Operators,0.17,1,Laboratory Technician
+Chemical Technicians,"Graders and Sorters, Agricultural Products",0.2,1,Laboratory Technician
+Chemical Technicians,Dental Laboratory Technicians,0.3,1,Laboratory Technician
+Chemical Technicians,Photographic Process Workers and Processing Machine Operators,0.22,1,Laboratory Technician
+"Geological Technicians, Except Hydrologic Technicians",Cardiovascular Technologists and Technicians,0.05,1,Laboratory Technician
+"Geological Technicians, Except Hydrologic Technicians","Graders and Sorters, Agricultural Products",0.2,1,Laboratory Technician
+"Geological Technicians, Except Hydrologic Technicians",Dental Laboratory Technicians,0.28,1,Laboratory Technician
+"Geological Technicians, Except Hydrologic Technicians",Medical Appliance Technicians,0.08,1,Laboratory Technician
+"Geological Technicians, Except Hydrologic Technicians",Photographic Process Workers and Processing Machine Operators,0.27,1,Laboratory Technician
+Cardiovascular Technologists and Technicians,"Graders and Sorters, Agricultural Products",0.13,1,Laboratory Technician
+Cardiovascular Technologists and Technicians,Dental Laboratory Technicians,0.09,1,Laboratory Technician
+Cardiovascular Technologists and Technicians,Medical Appliance Technicians,0.16,1,Laboratory Technician
+Cardiovascular Technologists and Technicians,Photographic Process Workers and Processing Machine Operators,0.17,1,Laboratory Technician
+"Graders and Sorters, Agricultural Products",Dental Laboratory Technicians,0.19,1,Laboratory Technician
+"Graders and Sorters, Agricultural Products",Medical Appliance Technicians,0.28,1,Laboratory Technician
+"Graders and Sorters, Agricultural Products",Photographic Process Workers and Processing Machine Operators,0.27,1,Laboratory Technician
+Surveyors,"Title Examiners, Abstractors, and Searchers",0.18,1,Land Examiner
+"Property, Real Estate, and Community Association Managers",Wellhead Pumpers,-0.35,1,Lease Operator
+"Switchboard Operators, Including Answering Service",Electrical Power-Line Installers and Repairers,-0.19,1,Line Technician
+"Geological Technicians, Except Hydrologic Technicians",Electrical Power-Line Installers and Repairers,0.22,1,Locator
+Audio and Video Technicians,Electricians,0.27,1,Low Voltage Technician
+Facilities Managers,Audiovisual Equipment Installers and Repairers,-0.01,1,Maintenance Engineer
+Facilities Managers,"Maintenance and Repair Workers, General",0.09,1,Maintenance Engineer
+Civil Engineers,Audiovisual Equipment Installers and Repairers,-0.13,1,Maintenance Engineer
+"Janitors and Cleaners, Except Maids and Housekeeping Cleaners",Audiovisual Equipment Installers and Repairers,0.27,1,Maintenance Worker
+Industrial Engineering Technologists and Technicians,"Cutting, Punching, and Press Machine Setters, Operators, and Tenders, Metal and Plastic",0.12,1,Manufacturing Associate
+Industrial Engineering Technologists and Technicians,"Lathe and Turning Machine Tool Setters, Operators, and Tenders, Metal and Plastic",0.2,1,Manufacturing Associate
+Industrial Engineering Technologists and Technicians,"Multiple Machine Tool Setters, Operators, and Tenders, Metal and Plastic",0.24,1,Manufacturing Associate
+Industrial Engineering Technologists and Technicians,"Welding, Soldering, and Brazing Machine Setters, Operators, and Tenders",0.2,1,Manufacturing Associate
+Logisticians,Industrial Engineering Technologists and Technicians,0.08,1,Manufacturing Planner
+"Transportation, Storage, and Distribution Managers","Captains, Mates, and Pilots of Water Vessels",-0.02,1,Marine Superintendent
+Logisticians,Chemical Technicians,-0.2,1,Materials Analyst
+Food Preparation Workers,Retail Salespersons,0.16,1,Meat Clerk
+Retail Salespersons,"Meat, Poultry, and Fish Cutters and Trimmers",0.04,1,Meat Clerk
+Retail Salespersons,Slaughterers and Meat Packers,0.11,1,Meat Clerk
+Electro-Mechanical and Mechatronics Technologists and Technicians,Commercial and Industrial Designers,0.18,1,Mechanical Designer
+Library Technicians,Special Effects Artists and Animators,-0.03,1,Media Specialist
+Library Technicians,Public Relations Specialists,-0.02,1,Media Specialist
+Microbiologists,Cardiovascular Technologists and Technicians,0.12,1,Medical Technologist
+Food Service Managers,Dietitians and Nutritionists,0.18,1,Menu Planner
+Dietitians and Nutritionists,Chefs and Head Cooks,0.19,1,Menu Planner
+Dietetic Technicians,Chefs and Head Cooks,0.29,1,Menu Planner
+Merchandise Displayers and Window Trimmers,"Shipping, Receiving, and Inventory Clerks",0.17,1,Merchandiser
+Demonstrators and Product Promoters,"Shipping, Receiving, and Inventory Clerks",0.11,1,Merchandiser
+Food Science Technicians,Agricultural Inspectors,0.28,1,Milk Tester
+Sound Engineering Technicians,Bakers,0.08,1,Mixer
+Sound Engineering Technicians,Food Batchmakers,0.05,1,Mixer
+Broadcast Technicians,"Mixing and Blending Machine Setters, Operators, and Tenders",0.17,1,Mixer Operator
+Models,"Model Makers, Metal and Plastic",0.18,1,Model Builder
+Models,"Model Makers, Wood",0.22,1,Model Builder
+Web and Digital Interface Designers,"Camera Operators, Television, Video, and Film",0.06,1,Motion Designer
+"Electrical and Electronics Repairers, Powerhouse, Substation, and Relay",Power Distributors and Dispatchers,0.27,1,Motor Room Controller
+Librarians and Media Collections Specialists,Special Effects Artists and Animators,0.29,1,Multimedia Specialist
+Librarians and Media Collections Specialists,Film and Video Editors,0.25,1,Multimedia Specialist
+Conservation Scientists,Fish and Game Wardens,0.16,1,Natural Resource Officer
+"Environmental Scientists and Specialists, Including Health",Forest and Conservation Workers,-0.18,1,Natural Resources Specialist
+Geographers,Forest and Conservation Workers,-0.3,1,Natural Resources Specialist
+"Door-to-Door Sales Workers, News and Street Vendors, and Related Workers",Driver/Sales Workers,0.23,1,Newspaper Deliverer
+Police and Sheriff's Patrol Officers,Cargo and Freight Agents,0.21,1,Ocean Import Specialist
+Police and Sheriff's Patrol Officers,"Captains, Mates, and Pilots of Water Vessels",0.17,1,Officer
+Transit and Railroad Police,"Captains, Mates, and Pilots of Water Vessels",0.25,1,Officer
+Management Analysts,Mechanical Engineering Technologists and Technicians,-0.32,1,Operations Analyst
+Operations Research Analysts,Tellers,0.06,1,Operations Specialist
+Industrial Engineering Technologists and Technicians,Tellers,-0.1,1,Operations Specialist
+Industrial Engineering Technologists and Technicians,Brokerage Clerks,-0.01,1,Operations Specialist
+Industrial Engineering Technologists and Technicians,Nuclear Technicians,0.25,1,Operations Technician
+Industrial Engineering Technologists and Technicians,Audio and Video Technicians,0.17,1,Operations Technician
+Nuclear Technicians,"Camera Operators, Television, Video, and Film",0.28,1,Operations Technician
+"Camera Operators, Television, Video, and Film","Pump Operators, Except Wellhead Pumpers",0.28,1,Operations Technician
+Ophthalmic Medical Technicians,Ophthalmic Laboratory Technicians,0.21,1,Optical Technician
+Orthotists and Prosthetists,Medical Assistants,0.17,1,Orthopedic Assistant
+Orthotists and Prosthetists,Dental Laboratory Technicians,0.15,1,Orthotic and Prosthetic Technician
+"Fine Artists, Including Painters, Sculptors, and Illustrators","Painters, Construction and Maintenance",0.19,1,Painter
+"Fine Artists, Including Painters, Sculptors, and Illustrators","Painting, Coating, and Decorating Workers",0.29,1,Painter
+"Fine Artists, Including Painters, Sculptors, and Illustrators","Coating, Painting, and Spraying Machine Setters, Operators, and Tenders",0.26,1,Painter
+Conservation Scientists,"Lifeguards, Ski Patrol, and Other Recreational Protective Service Workers",-0.24,1,Park Ranger
+Parts Salespersons,Stockers and Order Fillers,0.19,1,Parts Clerk
+Parts Salespersons,"Production, Planning, and Expediting Clerks",0.08,1,Parts Coordinator
+Parts Salespersons,"Paper Goods Machine Setters, Operators, and Tenders",-0.11,1,Parts Runner
+Parts Salespersons,Light Truck Drivers,0.06,1,Parts Runner
+Parts Salespersons,"Laborers and Freight, Stock, and Material Movers, Hand",0.03,1,Parts Runner
+Parking Enforcement Workers,"Inspectors, Testers, Sorters, Samplers, and Weighers",0.14,1,Patroller
+Transit and Railroad Police,"Inspectors, Testers, Sorters, Samplers, and Weighers",-0.15,1,Patroller
+Data Entry Keyers,"Explosives Workers, Ordnance Handling Experts, and Blasters",-0.1,1,Perforator Operator
+Data Entry Keyers,"Cutting, Punching, and Press Machine Setters, Operators, and Tenders, Metal and Plastic",-0.17,1,Perforator Operator
+"Court, Municipal, and License Clerks",Construction and Building Inspectors,0.12,1,Permit Specialist
+"Court, Municipal, and License Clerks",Traffic Technicians,-0.03,1,Permit Technician
+Petroleum Engineers,"Petroleum Pump System Operators, Refinery Operators, and Gaugers",-0.26,1,Petroleum Supply Specialist
+"Middle School Teachers, Except Special and Career/Technical Education",Exercise Trainers and Group Fitness Instructors,0.14,1,Physical Fitness Teacher
+Craft Artists,Carpenters,0.27,1,Picture Framer
+Amusement and Recreation Attendants,Industrial Machinery Mechanics,0.08,1,Pin Setter
+Marine Engineers and Naval Architects,"Plumbers, Pipefitters, and Steamfitters",0.22,1,Piping Designer
+Human Resources Specialists,Cement Masons and Concrete Finishers,-0.58,1,Placement Specialist
+Urban and Regional Planners,"Production, Planning, and Expediting Clerks",0.1,1,Planning Technician
+Chemical Engineers,Stationary Engineers and Boiler Operators,0.03,1,Plant Engineer
+Electrical Engineers,Stationary Engineers and Boiler Operators,-0.04,1,Plant Engineer
+Industrial Engineers,Stationary Engineers and Boiler Operators,0.01,1,Plant Engineer
+"Environmental Scientists and Specialists, Including Health",Insurance Claims and Policy Processing Clerks,0.27,1,Policy Analyst
+Sociologists,Insurance Claims and Policy Processing Clerks,0.25,1,Policy Analyst
+Political Scientists,Insurance Claims and Policy Processing Clerks,0.25,1,Policy Analyst
+"Door-to-Door Sales Workers, News and Street Vendors, and Related Workers",Food Batchmakers,-0.38,1,Popcorn Machine Operator
+Computer User Support Specialists,Prepress Technicians and Workers,0.26,1,Printer Technician
+Bioengineers and Biomedical Engineers,Chemical Plant and System Operators,0.1,1,Process Development Associate
+Industrial Engineering Technologists and Technicians,"Forging Machine Setters, Operators, and Tenders, Metal and Plastic",0.17,1,Process Technician
+Loan Interviewers and Clerks,Photographic Process Workers and Processing Machine Operators,-0.26,1,Processor
+Loan Interviewers and Clerks,Etchers and Engravers,-0.47,1,Processor
+"Postal Service Mail Sorters, Processors, and Processing Machine Operators",Photographic Process Workers and Processing Machine Operators,0.24,1,Processor
+Marketing Managers,Commercial and Industrial Designers,0.27,1,Product Manager
+"Production, Planning, and Expediting Clerks",Food Batchmakers,-0.02,1,Production Associate
+Financial Managers,"Production, Planning, and Expediting Clerks",0.26,1,Production Controller
+Emergency Management Directors,"Production, Planning, and Expediting Clerks",0.0,1,Production Controller
+Industrial Engineers,Broadcast Technicians,0.17,1,Production Engineer
+"Farmers, Ranchers, and Other Agricultural Managers",Producers and Directors,0.01,1,Production Superintendent
+Broadcast Technicians,"Molding, Coremaking, and Casting Machine Setters, Operators, and Tenders, Metal and Plastic",0.29,1,Production Technician
+"Camera Operators, Television, Video, and Film",Chemical Plant and System Operators,0.21,1,Production Technician
+Detectives and Criminal Investigators,"Milling and Planing Machine Setters, Operators, and Tenders, Metal and Plastic",-0.5,1,Profiler
+Industrial Engineering Technologists and Technicians,"Inspectors, Testers, Sorters, Samplers, and Weighers",0.25,1,QA Technician
+Accountants and Auditors,"Inspectors, Testers, Sorters, Samplers, and Weighers",-0.44,1,QC Auditor
+Compliance Officers,"Weighers, Measurers, Checkers, and Samplers, Recordkeeping",-0.21,1,Quality Assurance Inspector
+Compliance Officers,Software Quality Assurance Analysts and Testers,0.04,1,Quality Assurance Specialist
+Environmental Engineering Technologists and Technicians,"Inspectors, Testers, Sorters, Samplers, and Weighers",0.27,1,Quality Technician
+Amusement and Recreation Attendants,"Plating Machine Setters, Operators, and Tenders, Metal and Plastic",0.15,1,Racker
+Nuclear Technicians,Nuclear Medicine Technologists,0.26,1,Radiation Safety Officer
+Civil Engineers,Locomotive Engineers,-0.17,1,Railroad Engineer
+Civil Engineers,"Rail Yard Engineers, Dinkey Operators, and Hostlers",-0.28,1,Railroad Engineer
+Cargo and Freight Agents,"Laborers and Freight, Stock, and Material Movers, Hand",0.15,1,Receiver
+Archivists,Data Entry Keyers,0.24,1,Records Clerk
+Computer Systems Analysts,Archivists,0.15,1,Records Manager
+"Lifeguards, Ski Patrol, and Other Recreational Protective Service Workers",Recreation Workers,0.25,1,Recreation Aide
+Archivists,"Court, Municipal, and License Clerks",0.3,1,Registrar
+Archivists,Receptionists and Information Clerks,0.13,1,Registrar
+Compliance Officers,"Health and Safety Engineers, Except Mining Safety Engineers and Inspectors",0.28,1,Regulatory Analyst
+Compliance Officers,Nuclear Engineers,-0.04,1,Regulatory Coordinator
+Rehabilitation Counselors,Physical Therapist Aides,0.13,1,Rehabilitation Technician
+Mechanical Engineers,"Electrical and Electronics Repairers, Powerhouse, Substation, and Relay",0.28,1,Relay Engineer
+Telephone Operators,Power Plant Operators,-0.12,1,Relief Operator
+Telephone Operators,Water and Wastewater Treatment Plant and System Operators,-0.09,1,Relief Operator
+"Computer, Automated Teller, and Office Machine Repairers",Furniture Finishers,0.19,1,Repair Technician
+Operations Research Analysts,"Geological Technicians, Except Hydrologic Technicians",-0.04,1,Research Associate
+"Geological Technicians, Except Hydrologic Technicians",Statistical Assistants,-0.03,1,Research Associate
+Mathematicians,Industrial Engineering Technologists and Technicians,0.25,1,Research Scientist
+Data Scientists,Industrial Engineering Technologists and Technicians,0.29,1,Research Scientist
+Industrial Engineering Technologists and Technicians,Animal Scientists,0.11,1,Research Scientist
+Industrial Engineering Technologists and Technicians,Soil and Plant Scientists,0.25,1,Research Scientist
+Industrial Engineering Technologists and Technicians,"Environmental Scientists and Specialists, Including Health",0.16,1,Research Scientist
+Industrial Engineering Technologists and Technicians,Industrial-Organizational Psychologists,-0.02,1,Research Scientist
+Industrial Engineering Technologists and Technicians,Microbiologists,0.3,1,Research Specialist
+Operations Research Analysts,Food Science Technicians,0.0,1,Research Technician
+Operations Research Analysts,Chemical Technicians,0.09,1,Research Technician
+Industrial Engineering Technologists and Technicians,Food Science Technicians,0.11,1,Research Technician
+Mechanical Engineering Technologists and Technicians,Social Science Research Assistants,0.05,1,Research Technician
+Training and Development Specialists,Computer and Information Research Scientists,0.19,1,Research and Development Specialist
+Mathematicians,Historians,0.26,1,Researcher
+Natural Sciences Managers,"Special Education Teachers, Secondary School",0.25,1,Resource Specialist
+Merchandise Displayers and Window Trimmers,"Sales Representatives, Wholesale and Manufacturing, Technical and Scientific Products",0.26,1,Retail Merchandiser
+Surveying and Mapping Technicians,Metal-Refining Furnace Operators and Tenders,0.11,1,Rodman
+Surveying and Mapping Technicians,Machine Feeders and Offbearers,0.11,1,Rodman
+"Door-to-Door Sales Workers, News and Street Vendors, and Related Workers",Postal Service Mail Carriers,0.24,1,Route Carrier
+"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",Driver/Sales Workers,0.01,1,Route Sales Representative
+"Sales Representatives, Wholesale and Manufacturing, Technical and Scientific Products",Driver/Sales Workers,0.11,1,Route Sales Representative
+"Office Clerks, General",Prepress Technicians and Workers,-0.09,1,Router
+"Office Clerks, General","Woodworking Machine Setters, Operators, and Tenders, Except Sawing",-0.41,1,Router
+Gambling and Sports Book Writers and Runners,Prepress Technicians and Workers,-0.14,1,Runner
+"Mining and Geological Engineers, Including Mining Safety Engineers",Transportation Inspectors,0.26,1,Safety Inspector
+Occupational Health and Safety Specialists,Transportation Inspectors,0.15,1,Safety Inspector
+Cashiers,Brokerage Clerks,0.21,1,Sales Assistant
+Parts Salespersons,Brokerage Clerks,0.27,1,Sales Assistant
+Retail Salespersons,Brokerage Clerks,0.24,1,Sales Assistant
+"Weighers, Measurers, Checkers, and Samplers, Recordkeeping","Model Makers, Wood",0.29,1,Sample Worker
+Environmental Engineers,Refuse and Recyclable Material Collectors,-0.47,1,Sanitation Engineer
+File Clerks,Prepress Technicians and Workers,-0.12,1,Scanning Clerk
+Logisticians,Receptionists and Information Clerks,0.11,1,Scheduler
+Logisticians,Medical Secretaries and Administrative Assistants,0.24,1,Scheduler
+"Meeting, Convention, and Event Planners","Production, Planning, and Expediting Clerks",0.17,1,Scheduling Coordinator
+"Educational, Guidance, and Career Counselors and Advisors","Production, Planning, and Expediting Clerks",-0.01,1,Scheduling Specialist
+"Health and Safety Engineers, Except Mining Safety Engineers and Inspectors",Security and Fire Alarm Systems Installers,-0.24,1,Security Engineer
+Facilities Managers,Information Security Analysts,-0.06,1,Security Specialist
+Facilities Managers,Security Guards,0.1,1,Security Specialist
+Information Security Analysts,Security Guards,-0.17,1,Security Specialist
+Cost Estimators,Bus and Truck Mechanics and Diesel Engine Specialists,-0.39,1,Service Advisor
+Customer Service Representatives,Bus and Truck Mechanics and Diesel Engine Specialists,-0.53,1,Service Advisor
+"Switchboard Operators, Including Answering Service","Service Unit Operators, Oil and Gas",-0.23,1,Service Operator
+"Switchboard Operators, Including Answering Service",Hoist and Winch Operators,-0.13,1,Service Operator
+Audio and Video Technicians,Baggage Porters and Bellhops,-0.0,1,Service Technician
+Audio and Video Technicians,Septic Tank Servicers and Sewer Pipe Cleaners,0.24,1,Service Technician
+Audio and Video Technicians,Tire Repairers and Changers,0.12,1,Service Technician
+Audio and Video Technicians,Home Appliance Repairers,0.28,1,Service Technician
+Audio and Video Technicians,"Coin, Vending, and Amusement Machine Servicers and Repairers",0.29,1,Service Technician
+Audio and Video Technicians,Automotive and Watercraft Service Attendants,0.2,1,Service Technician
+Baggage Porters and Bellhops,"Computer, Automated Teller, and Office Machine Repairers",0.27,1,Service Technician
+Baggage Porters and Bellhops,"Telecommunications Equipment Installers and Repairers, Except Line Installers",0.29,1,Service Technician
+Baggage Porters and Bellhops,"Electric Motor, Power Tool, and Related Repairers",0.09,1,Service Technician
+Baggage Porters and Bellhops,"Electrical and Electronics Repairers, Powerhouse, Substation, and Relay",0.02,1,Service Technician
+Baggage Porters and Bellhops,Security and Fire Alarm Systems Installers,0.28,1,Service Technician
+Baggage Porters and Bellhops,Automotive Service Technicians and Mechanics,0.2,1,Service Technician
+Baggage Porters and Bellhops,Bus and Truck Mechanics and Diesel Engine Specialists,0.22,1,Service Technician
+Baggage Porters and Bellhops,Farm Equipment Mechanics and Service Technicians,0.25,1,Service Technician
+Baggage Porters and Bellhops,Motorcycle Mechanics,0.27,1,Service Technician
+Baggage Porters and Bellhops,Recreational Vehicle Service Technicians,0.24,1,Service Technician
+Baggage Porters and Bellhops,"Control and Valve Installers and Repairers, Except Mechanical Door",0.19,1,Service Technician
+Baggage Porters and Bellhops,Medical Equipment Repairers,0.11,1,Service Technician
+Baggage Porters and Bellhops,Wind Turbine Service Technicians,0.15,1,Service Technician
+Brickmasons and Blockmasons,Prepress Technicians and Workers,0.22,1,Setter
+Gambling and Sports Book Writers and Runners,"Shipping, Receiving, and Inventory Clerks",0.16,1,Sheet Writer
+"Transportation, Storage, and Distribution Managers",Order Clerks,0.29,1,Shipping Coordinator
+"Transportation, Storage, and Distribution Managers","Shipping, Receiving, and Inventory Clerks",0.02,1,Shipping Coordinator
+Fashion Designers,Shoe and Leather Workers and Repairers,-0.06,1,Shoe Designer
+Retail Salespersons,Shoe Machine Operators and Tenders,-0.09,1,Shoe Fitter
+Signal and Track Switch Repairers,Transportation Inspectors,0.14,1,Signal Inspector
+Gambling Change Persons and Booth Cashiers,"Coin, Vending, and Amusement Machine Servicers and Repairers",0.29,1,Slot Technician
+Farm and Home Management Educators,Audiovisual Equipment Installers and Repairers,-0.43,1,Smart Home Expert
+"Environmental Science and Protection Technicians, Including Health",Transportation Inspectors,0.2,1,Smog Technician
+"Architects, Except Landscape and Naval",Technical Writers,0.19,1,Specifications Writer
+Pest Control Workers,"Painting, Coating, and Decorating Workers",0.28,1,Sprayer
+Library Technicians,"Weighers, Measurers, Checkers, and Samplers, Recordkeeping",-0.01,1,Stacker
+Library Technicians,Logging Equipment Operators,-0.13,1,Stacker
+Library Technicians,"Laborers and Freight, Stock, and Material Movers, Hand",0.02,1,Stacker
+"Weighers, Measurers, Checkers, and Samplers, Recordkeeping",Logging Equipment Operators,0.29,1,Stacker
+Power Distributors and Dispatchers,Gas Compressor and Gas Pumping Station Operators,0.21,1,Station Operator
+Fast Food and Counter Workers,Printing Press Operators,0.28,1,Steam Table Worker
+Food Preparation Workers,Flight Attendants,0.2,1,Steward
+Dishwashers,Flight Attendants,0.17,1,Steward
+Merchandise Displayers and Window Trimmers,"Securities, Commodities, and Financial Services Sales Agents",-0.03,1,Stock Associate
+"Securities, Commodities, and Financial Services Sales Agents",Stockers and Order Fillers,-0.22,1,Stock Associate
+Brokerage Clerks,"Laborers and Freight, Stock, and Material Movers, Hand",-0.42,1,Stock Clerk
+Brokerage Clerks,Stockers and Order Fillers,-0.19,1,Stock Clerk
+Prepress Technicians and Workers,Machine Feeders and Offbearers,0.26,1,Stripper
+"Office Clerks, General",Stockers and Order Fillers,-0.03,1,Stubber
+Fashion Designers,Barbers,-0.02,1,Stylist
+Interior Designers,Barbers,-0.07,1,Stylist
+Interior Designers,"Hairdressers, Hairstylists, and Cosmetologists",0.25,1,Stylist
+Logisticians,Stockers and Order Fillers,-0.22,1,Supply Specialist
+Logisticians,Medical Equipment Preparers,-0.49,1,Supply Technician
+Computer Network Support Specialists,File Clerks,0.07,1,Support Technician
+Computer User Support Specialists,File Clerks,0.19,1,Support Technician
+File Clerks,"Computer, Automated Teller, and Office Machine Repairers",-0.05,1,Support Technician
+Surgical Technologists,Orderlies,0.3,1,Surgical Orderly
+Gambling Surveillance Officers and Gambling Investigators,"Inspectors, Testers, Sorters, Samplers, and Weighers",-0.02,1,Surveillance Inspector
+Private Detectives and Investigators,Security and Fire Alarm Systems Installers,-0.21,1,Surveillance Operator
+Computer Network Support Specialists,Gambling Surveillance Officers and Gambling Investigators,0.18,1,Surveillance Technician
+Food Scientists and Technologists,Veterinary Technologists and Technicians,0.0,1,Swine Technician
+"Switchboard Operators, Including Answering Service","Telecommunications Equipment Installers and Repairers, Except Line Installers",0.01,1,Switch Technician
+"Switchboard Operators, Including Answering Service",Power Distributors and Dispatchers,0.07,1,Switchboard Operator
+Information Security Analysts,Mechanical Engineering Technologists and Technicians,0.18,1,Systems Analyst
+Software Quality Assurance Analysts and Testers,Mechanical Engineering Technologists and Technicians,0.23,1,Systems Analyst
+Logisticians,Computer Network Architects,0.22,1,Systems Engineer
+Logisticians,Network and Computer Systems Administrators,0.04,1,Systems Engineer
+Logisticians,Software Developers,0.25,1,Systems Engineer
+Logisticians,"Electronics Engineers, Except Computer",0.04,1,Systems Engineer
+Network and Computer Systems Administrators,Nuclear Technicians,0.27,1,Systems Operator
+Computer Network Architects,"Switchboard Operators, Including Answering Service",-0.01,1,Telecommunications Operator
+Data Entry Keyers,"Roustabouts, Oil and Gas",-0.32,1,Terminal Operator
+Data Entry Keyers,Gas Compressor and Gas Pumping Station Operators,-0.05,1,Terminal Operator
+Sales Managers,Conservation Scientists,0.2,1,Territory Manager
+"Property, Real Estate, and Community Association Managers",Conservation Scientists,0.16,1,Territory Manager
+Aerospace Engineering and Operations Technologists and Technicians,"Office Clerks, General",-0.08,1,Test Technician
+Aerospace Engineering and Operations Technologists and Technicians,"Telecommunications Equipment Installers and Repairers, Except Line Installers",0.3,1,Test Technician
+Electro-Mechanical and Mechatronics Technologists and Technicians,"Office Clerks, General",-0.26,1,Test Technician
+"Geological Technicians, Except Hydrologic Technicians","Office Clerks, General",-0.08,1,Test Technician
+"Geological Technicians, Except Hydrologic Technicians","Telecommunications Equipment Installers and Repairers, Except Line Installers",0.3,1,Test Technician
+"Office Clerks, General","Telecommunications Equipment Installers and Repairers, Except Line Installers",-0.22,1,Test Technician
+"Office Clerks, General",Avionics Technicians,-0.19,1,Test Technician
+"Office Clerks, General","Electric Motor, Power Tool, and Related Repairers",-0.33,1,Test Technician
+"Office Clerks, General","Electrical and Electronics Repairers, Powerhouse, Substation, and Relay",-0.29,1,Test Technician
+"Office Clerks, General","Inspectors, Testers, Sorters, Samplers, and Weighers",-0.21,1,Test Technician
+"Office Clerks, General",Ophthalmic Laboratory Technicians,-0.22,1,Test Technician
+Sound Engineering Technicians,"Laborers and Freight, Stock, and Material Movers, Hand",-0.14,1,Theater Technician
+"Umpires, Referees, and Other Sports Officials",Payroll and Timekeeping Clerks,-0.07,1,Timekeeper
+"Production, Planning, and Expediting Clerks",Photographic Process Workers and Processing Machine Operators,-0.03,1,Timer
+Mechanical Engineers,"Model Makers, Metal and Plastic",0.28,1,Tool Maker
+Rail-Track Laying and Maintenance Equipment Operators,Transportation Inspectors,0.16,1,Track Inspector
+Highway Maintenance Workers,Air Traffic Controllers,-0.16,1,Traffic Control Specialist
+Electricians,Traffic Technicians,0.13,1,Traffic Signal Technician
+"Transportation, Storage, and Distribution Managers",Railroad Conductors and Yardmasters,-0.0,1,Train Master
+Amusement and Recreation Attendants,"Rail Yard Engineers, Dinkey Operators, and Hostlers",0.14,1,Train Operator
+Logisticians,Traffic Technicians,0.0,1,Transportation Analyst
+Cargo and Freight Agents,Highway Maintenance Workers,0.26,1,Transportation Technician
+Cargo and Freight Agents,Traffic Technicians,0.25,1,Transportation Technician
+Highway Maintenance Workers,Transportation Inspectors,0.09,1,Transportation Technician
+Mental Health and Substance Abuse Social Workers,Veterinarians,0.26,1,Treatment Coordinator
+Merchandise Displayers and Window Trimmers,Tree Trimmers and Pruners,0.05,1,Trimmer
+Merchandise Displayers and Window Trimmers,"Farmworkers, Farm, Ranch, and Aquacultural Animals",0.01,1,Trimmer
+Merchandise Displayers and Window Trimmers,"Meat, Poultry, and Fish Cutters and Trimmers",0.07,1,Trimmer
+Merchandise Displayers and Window Trimmers,"Textile Cutting Machine Setters, Operators, and Tenders",0.05,1,Trimmer
+Merchandise Displayers and Window Trimmers,Upholsterers,0.27,1,Trimmer
+Merchandise Displayers and Window Trimmers,"Sawing Machine Setters, Operators, and Tenders, Wood",0.07,1,Trimmer
+Merchandise Displayers and Window Trimmers,"Cutters and Trimmers, Hand",0.11,1,Trimmer
+Merchandise Displayers and Window Trimmers,"Cutting and Slicing Machine Setters, Operators, and Tenders",0.02,1,Trimmer
+Merchandise Displayers and Window Trimmers,"Laborers and Freight, Stock, and Material Movers, Hand",0.15,1,Trimmer
+Cargo and Freight Agents,Industrial Truck and Tractor Operators,0.24,1,Truck Driver
+Diagnostic Medical Sonographers,"Inspectors, Testers, Sorters, Samplers, and Weighers",0.13,1,Ultrasonic Tester
+"Court, Municipal, and License Clerks",Parking Attendants,-0.05,1,Utility Clerk
+Receptionists and Information Clerks,Parking Attendants,0.12,1,Utility Clerk
+"Meter Readers, Utilities",Construction and Building Inspectors,0.04,1,Utility Locator
+Dishwashers,"Office Clerks, General",-0.24,1,Utility Worker
+"Janitors and Cleaners, Except Maids and Housekeeping Cleaners","Office Clerks, General",-0.19,1,Utility Worker
+"Office Clerks, General",Water and Wastewater Treatment Plant and System Operators,-0.21,1,Utility Worker
+"Office Clerks, General",Adhesive Bonding Machine Operators and Tenders,-0.31,1,Utility Worker
+"Office Clerks, General",Automotive and Watercraft Service Attendants,-0.09,1,Utility Worker
+"Door-to-Door Sales Workers, News and Street Vendors, and Related Workers","Coin, Vending, and Amusement Machine Servicers and Repairers",-0.11,1,Vendor
+Procurement Clerks,"Laborers and Freight, Stock, and Material Movers, Hand",-0.3,1,Warehouse Clerk
+Order Clerks,"Packers and Packagers, Hand",-0.27,1,Warehouse Order Picker
+"Plumbers, Pipefitters, and Steamfitters",Power Distributors and Dispatchers,-0.05,1,Water Distribution Operator
+Civil Engineers,Water and Wastewater Treatment Plant and System Operators,-0.16,1,Water Engineer
+Occupational Health and Safety Specialists,"Meter Readers, Utilities",-0.32,1,Water Inspector
+Natural Sciences Managers,"Environmental Science and Protection Technicians, Including Health",0.19,1,Water Quality Specialist
+Chemical Technicians,Water and Wastewater Treatment Plant and System Operators,0.3,1,Water Quality Technician
+Dental Laboratory Technicians,"Laborers and Freight, Stock, and Material Movers, Hand",0.21,1,Waxer
+Atmospheric and Space Scientists,Broadcast Announcers and Radio Disc Jockeys,0.24,1,Weather Anchor
+Community Health Workers,Exercise Trainers and Group Fitness Instructors,0.15,1,Wellness Coach
+Animal Control Workers,Animal Caretakers,0.17,1,Wildlife Rehabilitator

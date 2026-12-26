@@ -63,6 +63,20 @@ const mn = (v) => String(v).replace('-', '−'), K = (f) => people(f), one = (v)
  ['o-ways', 'ways'], ['o-noway', 'noway'], ['o-better', 'better'], ['o-more', 'more'], ['o-tg', 'targets'], ['o-pay', 'pay', money], ['o-payall', 'pay_all', money], ['o-p1', 'p1', mn], ['o-p2', 'p2', mn], ['o-p3', 'p3', mn], ['o-p4', 'p4', mn], ['o-n1', 'n1'], ['o-n2', 'n2'], ['o-n3', 'n3'], ['o-n4', 'n4'], ['o-x', 'x'], ['o-x2', 'x'], ['o-u', 'u'], ['o-wn', 'w_n'], ['o-wok', 'w_ok'], ['o-wg', 'w_g'], ['o-wgok', 'w_gok'], ['k-out', 'burnt_n'], ['k-oute', 'burnt_e', K]].forEach(([n, f, m]) => AJ.val(n, 'out_tk', f, m));
 [['oc-n', 'n'], ['oc-up', 'up'], ['oc-down', 'down'], ['oc-any', 'any'], ['oc-one', 'one'], ['oc-acc', 'acc', one], ['oc-accb', 'acc_b'], ['oc-accn', 'acc_n'], ['oc-cs', 'cs', one], ['oc-nur', 'nur', one], ['oc-mat', 'mat', one], ['oc-jou', 'jou', one]].forEach(([n, f, m]) => AJ.val(n, 'out_ctk', f, m));
 
+// ---------- one intro for each view; words between * are marked ----------
+const INTRO = {
+  burnt: () => 'Four viral posters asked how likely AI is to take your job. Each gave one number, and none could really answer. This view puts three separate kinds of evidence side by side: what AI tools could do, what people already use them for, and where the number of jobs is heading by 2035. Only when all three point the same way is a job called *most likely to get burnt*.',
+  ways: (t) => 'If your job is one of the ' + t.burnt_n + ' most likely to get burnt, moving on does not have to mean starting again. This view looks for *cooler jobs with close skills*, so that much of what you already know still counts.',
+  new: () => 'New work starts small, and official lists notice it late. This view describes ten jobs that are not on the US job list yet, the jobs of today they would grow out of, and how their chances were set. They are *predictions from an AI model*, each with a chance and a date to check it.',
+  join: () => 'New jobs often start where two old ones meet. This view shows *where very different jobs already share a title*, which is measured, and six more pairs that could be next, which are predictions from an AI model.',
+  open: () => 'Even a shrinking job needs new people, because workers retire and move on. This view shows *where the openings are expected to be* each year and how much study it usually takes to get in, and then *which jobs are growing fast right now*.',
+  course: (t, n) => 'Students choose a course, but they will live with the jobs behind it. This view follows ' + n + ' courses to the jobs they lead to, and shows *whether those jobs are expected to grow or shrink* by 2035.',
+  score: () => 'Predictions are easy to make and rarely checked. This view shows where the sources disagree today. It also lists *predictions made on this tab*, with their date, how they will be checked and when.' };
+dash.draw('ointro', (el) => {
+  const d = dash.data('out_tk'), c = dash.data('out_courses'); if (d.status !== 'ok' || c.status !== 'ok' || !d.data.length) return;
+  el.replaceChildren(...INTRO[S.oview](d.data[0], c.data.length).split('*').map((x, i) => i % 2 ? L('b', x) : x));
+});
+
 // ---------- find your job ----------
 dash.draw('ojob', (el) => {
   if (!ok(el, ['outlook'])) return;
@@ -183,11 +197,11 @@ dash.draw('odis', (el) => {
 
 // ---------- controls ----------
 document.querySelectorAll('.aj .sw[data-lv]').forEach((s) => { s.style.background = LV[s.dataset.lv].color; });
-const CH = { burnt: ['oburnt'], open: ['oopen'], course: ['ocourse'], ways: ['oways'], new: ['njtk', 'nj'], score: ['odis', 'njscore'] };
+const CH = { burnt: ['oburnt'], open: ['oopen', 'grow'], course: ['ocourse'], ways: ['oways'], new: ['njtk', 'nj', 'chance', 'nj2'], join: ['cvtk', 'cv'], score: ['odis', 'njscore'] };
 press('data-oview', 'oview', (v) => {
   const b = document.querySelector('.aj [data-oview="' + v + '"]'), y0 = b.getBoundingClientRect().top; S.oview = v;
   document.querySelectorAll('.aj [data-out-note]').forEach((n) => { n.hidden = n.dataset.outNote !== v; });
-  window.scrollBy(0, b.getBoundingClientRect().top - y0); CH[v].forEach((n) => dash.draw(n));
+  dash.draw('ointro'); window.scrollBy(0, b.getBoundingClientRect().top - y0); CH[v].forEach((n) => dash.draw(n));
 });
 press('data-oedu', 'oedu', (v) => { S.oedu = v; dash.draw('oopen'); });
 document.querySelectorAll('.aj #o-entry').forEach((c) => c.addEventListener('change', () => { S.oentry = c.checked; dash.draw('oopen'); }));

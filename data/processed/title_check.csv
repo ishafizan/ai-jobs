@@ -1,0 +1,91 @@
+group,years,title,result,match,search
+imagined,2018 to 2022,Data detective,not added,,Data (Detective|Investigat)
+imagined,2018 to 2022,Bring your own IT facilitator,not added,,(Bring Your Own|BYO|Shadow IT|IT Facilitat)
+imagined,2018 to 2022,Ethical sourcing manager,listed at the start,Sustainability Purchasing Agent,(Ethic|Responsib|Sustainab)\w*.*(Sourc|Procure|Purchas|Supply)|(Sourc|Procure|Purchas|Supply).*(Ethic|Responsib|Sustainab)
+imagined,2018 to 2022,AI business development manager,not added,,(\bAI\b|Artificial Intell).*(Business|Sales|Develop)
+imagined,2018 to 2022,Master of edge computing,not added,,Edge Comput
+imagined,2018 to 2022,Walker/talker,listed at the start,Elderly Companion,Walker|Companion
+imagined,2018 to 2022,Fitness commitment counsellor,listed at the start,Online Health and Fitness Coach,(Fitness|Wellness|Health) (Coach|Counsel)
+imagined,2018 to 2022,AI-assisted healthcare technician,not added,,(\bAI\b|Artificial Intell).*(Health|Medic|Clinic)|(Telehealth|Telemedicine).*Tech
+imagined,2018 to 2022,Cyber city analyst,not added,,(Cyber|Smart) ?Cit|City.*(Data|Cyber)
+imagined,2018 to 2022,Genomic portfolio director,not added,,Genom\w*.*(Director|Portfolio|Manager)
+imagined,2018 to 2022,Man-machine teaming manager,not added,,(Human|Man)[- ](Machine|Robot|AI|Computer).*Manag
+imagined,2018 to 2022,Financial wellness coach,listed at the start,Financial Wellness Coach,Financial (Wellness|Coach|Health)
+imagined,2018 to 2022,Digital tailor,not added,,Digital (Tailor|Fashion)|Virtual (Tailor|Fit)
+imagined,2018 to 2022,Chief trust officer,not added,,Trust (and|&) Safety|Chief.*Trust
+imagined,2018 to 2022,Quantum machine learning analyst,not added,,Quantum.*(Comput|Machine|Analy)
+imagined,2018 to 2022,Virtual store sherpa,added,E-Commerce Personal Shopper,(Virtual|E-Commerce|Online).*(Store|Shop)|Sherpa
+imagined,2018 to 2022,Personal data broker,not added,,Data Broker
+imagined,2018 to 2022,Personal memory curator,not added,,Memor(y|ies) (Cur|Keep)|Personal Histor|Reminisc
+imagined,2018 to 2022,Augmented reality journey builder,not added,,Augmented|Mixed Reality|Extended Reality|\bXR\b|AR/VR
+imagined,2018 to 2022,Highway controller,not added,,Drone Traffic|Unmanned.*Traffic|Traffic.*(Unmanned|Autonomous)
+imagined,2018 to 2022,Genetic diversity officer,not added,,Genetic Diversity|Genetic.*(Officer|Equal)
+imagined,2018 to 2022,Data trash engineer,added,Data Quality Analyst,Data (Trash|Clean|Quality|Hygiene|Curat)
+imagined,2018 to 2022,Juvenile cybercrime rehabilitation counsellor,not added,,(Juvenile|Youth).*Cyber|Cyber\w*.*(Counsel|Rehab)
+imagined,2018 to 2022,Joy adjutant,not added,,Happiness
+imagined,2018 to 2022,Head of business behaviour,not added,,Behavio\w+.*(Business|Insight|Econom)|Business Behavio|People Analytics
+imagined,2018 to 2022,Uni4Life coordinator,not added,,Life-?long
+imagined,2018 to 2022,E-sports arena builder,not added,,E-?sports.*(Build|Arena|Design)
+imagined,2018 to 2022,Tidewater architect,added,Coastal Engineer,Tidewater|Coastal.*(Architect|Engineer|Resil)
+imagined,2018 to 2022,Virtual reality arcade manager,not added,,(Virtual Reality|\bVR\b|Arcade).*Manag
+imagined,2018 to 2022,Vertical farm consultant,not added,,(Vertical|Urban|Indoor) (Farm|Agri)
+imagined,2018 to 2022,Subscription management specialist,not added,,Subscription.*Manag
+imagined,2018 to 2022,Chief purpose planner,not added,,Purpose (Officer|Plan)
+imagined,2018 to 2022,Cyber attack agent,listed at the start,Certified Ethical Hacker,Cyber.*(Attack|Offen|Operat|Warfare)|Red Team|Ethical Hack
+imagined,2018 to 2022,Voice UX designer,not added,,Voice.*(UX|User|Interface|Design)|Conversation\w*.*Design
+imagined,2018 to 2022,Smart home design manager,added,Smart Home Expert,Smart Home|Home Automation
+imagined,2018 to 2022,Algorithm bias auditor,not added,,Algorithm\w*.*(Bias|Audit)|Bias.*Audit
+imagined,2018 to 2022,Cyber calamity forecaster,added,Cybersecurity Threat Analyst,Cyber.*(Forecast|Threat|Risk)
+imagined,2018 to 2022,Virtual identity defender,not added,,Identity.*(Defend|Protect|Access|Theft|Verif)|Deepfake
+imagined,2018 to 2022,Head of machine personality design,not added,,(Machine|Robot|Bot|\bAI\b).*Personality|Chatbot
+imagined,2018 to 2022,Machine risk officer,not added,,(Model|Machine|\bAI\b) Risk
+imagined,2018 to 2022,Flying car developer,not added,,Flying Car|(eVTOL|Air Mobility|Air Taxi).*(Develop|Engineer|Design)
+imagined,2018 to 2022,Haptic interface designer,not added,,Haptic
+growing,2022 to 2026,Vaccine Specialist,listed at the start,Vaccinator,Vaccin
+growing,2022 to 2026,Diversity and Inclusion Manager,listed at the start,Diversity Manager,Diversity
+growing,2022 to 2026,Customer Marketing Manager,not added,,Customer Market
+growing,2022 to 2026,Machine Learning Engineer,listed at the start,Machine Learning Engineer,Machine Learning Eng
+growing,2022 to 2026,Process Development Scientist,listed at the start,Process Development Engineer,Process Development
+growing,2022 to 2026,Business Development Representative,listed at the start,Business Development Representative,Business Development Rep
+growing,2022 to 2026,Search Marketing Manager,listed at the start,Search Marketing Specialist,Search (Engine )?Market
+growing,2022 to 2026,User Experience Researcher,added,UX Researcher (User Experience Researcher),User (Experience|Research).*Research|UX Research
+growing,2022 to 2026,Business System Administrator,not added,,Business Systems? Admin
+growing,2022 to 2026,Analyst Relations Specialist,not added,,Analyst Relations
+growing,2022 to 2026,Technical Product Manager,not added,,Technical Product (Man|Own)
+growing,2022 to 2026,Talent Acquisition Specialist,listed at the start,Talent Acquisition Specialist,Talent Acquisition
+growing,2022 to 2026,Head of Financial Planning,listed at the start,Financial Planning Manager,Financial Planning
+growing,2022 to 2026,Surgical Intensive Care Nurse,not added,,Surgical (Intensive|ICU)|SICU
+growing,2022 to 2026,Back End Developer,listed at the start,Back-End Web Developer,Back[- ]?End
+growing,2022 to 2026,Mergers and Acquisitions Manager,listed at the start,Mergers and Acquisitions Associate (M and A Associate),Merger
+growing,2022 to 2026,Postpartum Nurse,listed at the start,Postpartum Nurse,Postpartum
+growing,2022 to 2026,Enterprise Account Director,listed at the start,Enterprise Salesperson,Enterprise (Account|Sales)
+growing,2022 to 2026,Customer Solutions Engineer,listed at the start,Solutions Engineer,Solutions Eng
+growing,2022 to 2026,Land Development Manager,listed at the start,Land Development Manager,Land Develop
+growing,2022 to 2026,Site Reliability Manager,listed at the start,Site Reliability Engineer,Site Reliab
+growing,2022 to 2026,Molecular Biologist,listed at the start,Molecular Biologist,Molecular Biolog
+growing,2022 to 2026,Head of Sales Operations,listed at the start,Sales Operations Analyst,Sales Operations
+growing,2022 to 2026,Strategic Sales Specialist,not added,,Strategic (Sales|Account)
+growing,2022 to 2026,Chief Human Resources Officer,not added,,Chief Human Res
+growing,2022 to 2026,Head of Revenue Operations,not added,,Revenue Op
+growing,2022 to 2026,Human Resources Analytics Manager,listed at the start,HR Analyst (Human Resources Analyst),(Human Resources?|HR|People|Workforce) Analy
+growing,2022 to 2026,Truck Driver,listed at the start,Truck Driver,^Truck Driver
+growing,2022 to 2026,Employee Experience Manager,added,Employee Experience Specialist,Employee Experience
+growing,2022 to 2026,Sales Enablement Specialist,not added,,Enablement
+growing,2022 to 2026,Advanced Practice Provider,listed at the start,Advanced Practice Provider,Advanced Practice Prov
+growing,2022 to 2026,Growth Marketing Manager,listed at the start,Growth Hacker,Growth (Hack|Market|Special)
+growing,2022 to 2026,Data Governance Manager,added,Data Governance Analyst,Data Govern
+growing,2022 to 2026,Grants Management Specialist,listed at the start,Grant Manager,Grants? Manage
+growing,2022 to 2026,Molecular Technologist,added,Molecular Technologist,Molecular Tech
+growing,2022 to 2026,Content Designer,not added,,Content Design
+growing,2022 to 2026,Sustainability Analyst,listed at the start,Sustainability Analyst,Sustainability (Analyst|Specialist)
+growing,2022 to 2026,Strategy and Operations Manager,not added,,Strategy (and|&) Op
+growing,2022 to 2026,Chief People Officer,not added,,Chief People
+growing,2022 to 2026,Sales Development Representative,listed at the start,Sales Development Representative,Sales Development
+growing,2022 to 2026,Online Campaign Manager,listed at the start,Campaign Manager,Campaign Manager
+growing,2022 to 2026,Product Operations Manager,not added,,Product Operations
+growing,2022 to 2026,Sales Compensation Manager,added,Sales Compensation Analyst,Sales Comp
+growing,2022 to 2026,Head of Rewards,added,Total Rewards Manager,Rewards
+growing,2022 to 2026,Deal Manager,not added,,\bDeal (Man|Desk)
+growing,2022 to 2026,Customer Success Associate,added,Customer Success Manager,Customer Success
+growing,2022 to 2026,Channel Account Executive,listed at the start,Channel Manager,Channel (Account|Sales|Manager)
+growing,2022 to 2026,Director of Bioinformatics,not added,,Bioinformatics (Director|Manager)|Director of Bioinf
