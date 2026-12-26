@@ -148,11 +148,12 @@
     <button class="tab" role="tab" data-tab="world" aria-selected="true">World</button>
     <button class="tab" role="tab" data-tab="ii" aria-selected="false">AI readiness (II)</button>
     <button class="tab" role="tab" data-tab="edu" aria-selected="false">For students and parents</button>
+    <button class="tab" role="tab" data-tab="outlook" aria-selected="false">Jobs Outlook</button>
     <button class="tab" role="tab" data-tab="countries" aria-selected="false">Countries</button>
-    <button class="tab" role="tab" data-tab="outlook" aria-selected="false">Outlook</button>
     <button class="tab" role="tab" data-tab="takeaways" aria-selected="false"><svg class="ico bulb" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1a4.5 4.5 0 0 0-2.6 8.2c.4.3.6.7.6 1.2V11h4v-.6c0-.5.2-.9.6-1.2A4.5 4.5 0 0 0 8 1zM6 12.5h4V13a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1z"/></svg>Key takeaways</button>
     <button class="tab" role="tab" data-tab="method" aria-selected="false">Data sources</button>
     <button class="tab" role="tab" data-tab="support" aria-selected="false">Support this work</button>
+    <button class="tab" role="tab" data-tab="donate" aria-selected="false">Donate</button>
   </nav>
 
   <!-- ============ WORLD ============ -->
@@ -433,6 +434,12 @@
       <div class="chart" data-draw="aseang" data-source="asean_groups" role="img" aria-label="Detailed occupation groups with the most highly exposed workers in the selected country" style="min-height:40px"></div>
     </div>
 
+    <div class="block" id="wthere" data-country="MYS,SGP,CHN">
+      <h2>Working there: one job in three countries</h2>
+      <p class="note">For anyone looking for a job in Malaysia, Singapore or China. The figures describe the group that holds the job, not the job alone, and each country measures pay in its own way. Checked on 26 December 2026.</p>
+      <div data-draw="wthere" data-source="work_there world_occ"></div>
+    </div>
+
     <div class="national" data-country="MYS">
       <h2 class="nat-h">Malaysia: national sources</h2>
 
@@ -499,6 +506,7 @@
       </div>
       <p class="note" id="my-caveat">TalentCorp counts AI, digital tools and the green transition together, and only the core skilled and semi-skilled workforce of 10 sectors (about 3.5 million people). The DOSM and modelled estimates cover the whole workforce but only AI tools that read, write and summarise. The two answer different questions.</p>
       </div>
+    <div class="national" data-country="CHN" hidden><div data-draw="cn" data-source="china_sum china_groups china_age china_prov china_pay"></div></div>
     <div class="national" data-country="SGP" hidden>
       <h2 class="nat-h">Singapore: national sources</h2>
 
@@ -1021,7 +1029,7 @@
         <div data-read lang="en">
         <p class="note"><b>A first trial.</b> Ranking US jobs by these tasks puts clinical research coordinators, penetration testers and regulatory affairs specialists near the top. Ranking them by II-Assure's skills puts judges, fraud examiners and detectives there. The task list looks closer to the real work, but the check rests on only 10 comparison jobs, so it is a lead, not a result.</p>
         <p class="note"><b>What it cannot show.</b> The model has never worked anywhere; "15 years" is only a viewpoint. All 40 profiles share one source, so their agreement is not agreement between people. Research on this method points the same way: AI answers can resemble group averages (Argyle and others, 2023), but they vary less than real answers and can mislead statistics (Bisbee and others, 2024, both in Political Analysis). Different wording or another model could give other answers; that was not tested.</p>
-        <p class="note"><b>What comes next.</b> Real people answer the same form. Their answers are kept apart from these, and the simulation is then checked against them, task by task. Tasks, answers and code are in the public repository (data/simulated, scripts/simulated_panel.py).</p>
+        <p class="note"><b>What comes next.</b> Real people answer a shorter form, in the "Support this work" tab: 12 of the 36 tasks for everyone, 6 chosen for their field and 2 drawn at random. Their answers are kept apart from these, and the simulation is then checked against them, task by task. Tasks, answers and code are in the public repository (data/simulated, scripts/simulated_panel.py).</p>
         </div>
       </details>
     </div>
@@ -1356,6 +1364,7 @@
 
   <!-- ============ OUTLOOK ============ -->
   <section id="outlook" role="tabpanel" hidden>
+    <p class="note" data-read lang="en"><b>A prediction, not a fact.</b> This tab looks ahead to 2035, using an official projection for US jobs and two measures of AI. Projections can be wrong, so the Scorecard lists five dated predictions that will be checked.</p>
     <p class="lede" data-read lang="en">Four viral posters asked how likely AI is to take your job. Each gave one number, and none could really answer. This tab puts three separate kinds of evidence side by side: what AI tools could do, what people already use them for, and where the number of jobs is heading by 2035. Only when all three point the same way is a job called <b>most likely to get burnt</b>.</p>
     <div class="controls">
       <div class="seg" role="group" aria-label="Choose a view">
@@ -1505,6 +1514,7 @@
         <button data-place="world" aria-pressed="true">World</button>
         <button data-place="malaysia" aria-pressed="false">Malaysia</button>
         <button data-place="singapore" aria-pressed="false">Singapore</button>
+        <button data-place="china" aria-pressed="false">China</button>
       </div>
     </div>
     <p class="note">The first column is data. The other two are interpretation.</p>
@@ -1518,7 +1528,7 @@
           <li>None of the <b><span data-draw="k-hand" data-source="tk" data-field="hands_n" data-row="0">—</span></b> jobs in trades, food and personal service, and education and health is highly exposed.</li>
           <li><b><span data-draw="k-hb" data-source="ii_sum" data-field="high_b50" data-row="0">—</span> of the <span data-draw="k-hn" data-source="ii_sum" data-field="high_n" data-row="0">—</span></b> highly exposed jobs with skill ratings score halfway or more on readiness for AI engineering.</li>
           <li><b><span data-draw="k-dip" data-source="lv_tk" data-field="up" data-row="0">—</span> of <span data-draw="k-dipn" data-source="lv_tk" data-field="z3n" data-row="0">—</span></b> US jobs that usually need a diploma or training pay at least as much as the typical first-degree job, and AI tools reach little of the work in <span data-draw="k-diplow" data-source="lv_tk" data-field="uplow" data-row="0">—</span> of them.</li>
-          <li><b><span data-draw="k-out" data-source="out_tk" data-field="burnt_n" data-row="0">—</span> of <span data-draw="o-n" data-source="out_tk" data-field="n" data-row="0">—</span></b> US jobs, with <span data-draw="k-oute" data-source="out_tk" data-field="burnt_e" data-row="0">—</span> people in them, are most likely to get burnt by 2035. The Outlook tab lists them, with cooler jobs close by.</li>
+          <li><b><span data-draw="k-out" data-source="out_tk" data-field="burnt_n" data-row="0">—</span> of <span data-draw="o-n" data-source="out_tk" data-field="n" data-row="0">—</span></b> US jobs, with <span data-draw="k-oute" data-source="out_tk" data-field="burnt_e" data-row="0">—</span> people in them, are most likely to get burnt by 2035. The Jobs Outlook tab lists them, with cooler jobs close by.</li>
         </ul></div>
         <div class="col"><h3>What it means</h3><ul>
           <li><b>Workers:</b> exposed means the tasks can change. It does not mean the job goes.</li>
@@ -1629,6 +1639,7 @@
       </ol>
       </details>
     </div>
+    <div class="block tkp" data-place-block="china" hidden><div data-draw="tkcn" data-source="china_sum china_age china_prov china_pay"></div></div>
   </section>
 
   <!-- ============ METHOD ============ -->
@@ -1773,9 +1784,9 @@
         <p class="note">Bureau of Labor Statistics, Occupational Employment and Wage Statistics, May 2025: median annual wage for the US occupation matched to each job. Employees only, before tax; the self-employed are left out. For jobs paid by the hour, the yearly figure assumes full-time work all year. Loan officers and clerks combine two occupations, so their figure is an employment-weighted average of two medians. Source: bls.gov/oes.</p></details>
       <details><summary>WEF Future of Jobs Report 2025 (employer outlook on every tab)</summary>
         <p class="note">Survey of over 1,000 employers on expected growth and decline 2025–2030. An occupation is marked declining or growing only if its WEF category is in Figure 2.2 (15 fastest) or Figure 2.4 (15 largest). Some matches are approximate: insurance clerks use "Claims Adjusters", care assistants "Personal Care Aides", carpenters "Building Framers, Finishers".</p></details>
-      <details><summary>US employment projections, 2025 to 2035 (Outlook tab)</summary>
+      <details><summary>US employment projections, 2025 to 2035 (Jobs Outlook tab)</summary>
         <p class="note">US Bureau of Labor Statistics, Employment Projections program: "AI exposure categories and 2025–35 employment projections", released August 2026. Used here: employment in 2025 and 2035, openings a year, and usual entry education and experience. The AI exposure categories are shown only as a comparison. Source: bls.gov/emp.</p></details>
-      <details><summary>Young workers in exposed jobs (Outlook tab)</summary>
+      <details><summary>Young workers in exposed jobs (Jobs Outlook tab)</summary>
         <p class="note">Brynjolfsson, Chandar and Chen, "Canaries in the Coal Mine?", Stanford Digital Economy Lab, updated August 2026: payroll records of a large US provider up to June 2026. Descriptive, not causal. Source: digitaleconomy.stanford.edu.</p></details>
       <details><summary>TalentCorp Impact Study, Phase 1 (Malaysia)</summary>
         <p class="note">Impact Study of AI, Digital and Green Economy on the Malaysian Workforce: Volume 1 overview and 10 sector volumes (2024–25). Sector figures here are from Volume 1. Several sector volumes print figures that disagree with it (Aerospace 3,500 vs 397; Chemical 20% vs 12%; Food 11% vs 28%; Wholesale and Retail 24,500 vs 245,817), and Global Business Services' three bands add to 252,000 against a stated 276,000. Two ICT roles (Associate UI Designer, Cloud Administrator) appear only on its career-pathway pages. A later Phase 2 volume on communications and multimedia is not included.</p></details>
@@ -1793,6 +1804,7 @@
         <p class="note">Published in 2025 by the Monetary Authority of Singapore, the Institute of Banking and Finance and the workforce agency. The 134 job titles and their two impact groups are as listed on the agency's page; combined titles count once. It covers finance only and describes expected change, not job losses. The function and closest occupation for each title were chosen by hand for this dashboard, with heads, directors and managers matched to management occupations; both are listed in the data folder. Six emerging roles named by the map are left out. Source: swda.gov.sg.</p></details>
       <details><summary>Singapore: Joint Autonomous Universities Graduate Employment Survey 2025</summary>
         <p class="note">Fresh graduates of six universities by course cluster: 19,887 surveyed, 72.4% response. Full-time permanent work means at least 35 hours a week and not temporary, including contracts of a year or more. Rates are shares of graduates in the labour force. In 2025 all six universities surveyed in November; in 2024 one of them surveyed the following March. Source: moe.gov.sg.</p></details>
+      <div data-draw="srccn"></div>
       <details><summary>Job families</summary>
         <p class="note">The 76 world occupations and the 84 TalentCorp roles were sorted into 15 job families, and each TalentCorp role was matched to its closest ILO occupation. Both are an independent classification.</p></details>
       <details><summary>Ministry of Higher Education graduate tracer study (students and parents tab)</summary>
@@ -1806,9 +1818,19 @@
 
   <!-- ============ SUPPORT ============ -->
   <section id="support" role="tabpanel" hidden>
-    <p class="lede" data-read lang="en">This dashboard was researched using only public data, and it is free to use and share. If it helped you or your family think through a decision, a contribution helps keep the data and the analysis up to date.</p>
+    <p class="lede" data-read lang="en">This dashboard was researched using only public data, and it is free to use and share. If it helped you or your family think through a decision, there are two ways to help back: share what you know, or give any amount.</p>
+    <div class="block" id="know">
+      <h2>Share what you know</h2>
+      <p class="note" data-read lang="en">Job data says little about the people who keep AI lawful, safe and fair at work: 9 of the 36 tasks behind this form have no close match in it. Your knowledge can fill that gap. Once enough people have answered, the results will be used to rebuild II-Assure, the weaker half of the AI readiness index, and to improve the analysis. Any field is welcome, from hospitals and schools to factories and banks. It takes about 5 minutes. Nothing is sent or stored online: a draft stays in this browser, and you copy your answers and send them yourself.</p>
+      <div data-draw="taskform"></div>
+    </div>
+  </section>
+
+  <!-- ============ DONATE ============ -->
+  <section id="donate" role="tabpanel" hidden>
+    <p class="lede" data-read lang="en">This dashboard was researched using only public data, and it is free to use and share. If it helped you or your family think through a decision, there are two ways to help back: share what you know, or give any amount.</p>
     <div class="block" id="give">
-      <h2>Ways to contribute</h2>
+      <h2>Donate</h2>
       <div class="give">
         <figure>
           <img src="/_blob/bc0b77524598877576c1839b4782e1cd" alt="DuitNow QR code for contributions">
@@ -1838,3 +1860,5 @@
 <script src="asean.js"></script>
 <script src="readiness.js"></script>
 <script src="outlook.js"></script>
+<script src="taskform.js"></script>
+<script src="china.js"></script>

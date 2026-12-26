@@ -1,4 +1,10 @@
 # ai-jobs: which jobs is AI really coming for?
+It started at home. My daughter was thinking about her future, and most of what I could find about AI and jobs was a scary poster with no source. So I went and read the sources. Then I couldn't stop.
+
+- 712 US jobs, 175 countries, and a closer look at Malaysia, Singapore and China
+- every figure has a source, and where the answer is "nobody knows", it says so
+- free and open, with no ads and no sign-up
+- made by a team of one. I am also the tea lady
 
 An open, source-checked analysis of which occupations are most exposed to AI tools, what that means for each country's workforce, and how close each job's skills are to AI engineering and to compliance work, using **Ishafizan's Index of AI readiness (II)**. Everything here comes from public data, and every figure can be rerun from this repository.
 
@@ -13,9 +19,9 @@ An open, source-checked analysis of which occupations are most exposed to AI too
 | World | How exposed 76 common occupations are to AI tools that read, write and summarise (ILO 2025), set beside actual chatbot use (Microsoft), employers' outlook to 2030 (WEF) and US median salary (BLS). |
 | AI readiness (II) | How close each job's current skills are to AI engineering (**II-Build**) and, as an experimental measure, to compliance and regulatory work, which AI governance draws on (**II-Assure**), from O*NET 31.1. Every score has a range. |
 | For students and parents | School subjects and the jobs that rely on them (712 US occupations: salary, exposure, and a two-subject picker). How far to study: salary, exposure and outlook by study level. Plan A and plan B for 44 courses: the jobs each leads to and the closest other jobs. All three also show AI readiness (II-Build and II-Assure), worked out for the 712 occupations. Fields of study (ISCED-F 2013), the graduate jobs they lead to, and, where a national tracer study exists, graduate employment by field. |
-| Countries | 175 countries on one map (ILO exposure levels applied to ILO modelled employment by occupation group, 2025), a searchable country picker, and five automatic takeaways per country. ASEAN countries add a comparison from detailed occupation groups. Malaysia adds national sources: TalentCorp, DOSM and the Ministry of Higher Education. Singapore adds the Ministry of Manpower's detailed occupation table and its survey of firms using AI, the finance jobs map for generative AI, and the joint graduate survey. |
-| Outlook | One chart that answers four widely shared questions about losing a job to AI: 712 US jobs sorted into five groups by AI exposure, chatbot use and the official job projection to 2035. Also openings, courses, ways out of shrinking jobs, and five dated predictions that can be checked later. |
-| Key takeaways | What the data shows, what it means and what to consider, for the world, Malaysia and Singapore. |
+| Jobs Outlook | A prediction for 2035. One chart that answers four widely shared questions about losing a job to AI: 712 US jobs sorted into five groups by AI exposure, chatbot use and the official job projection to 2035. Also openings, courses, ways out of shrinking jobs, and five dated predictions that can be checked later. |
+| Countries | 175 countries on one map (ILO exposure levels applied to ILO modelled employment by occupation group, 2025), a searchable country picker, and five automatic takeaways per country. ASEAN countries add a comparison from detailed occupation groups. Malaysia adds national sources: TalentCorp, DOSM and the Ministry of Higher Education. Singapore adds the Ministry of Manpower's detailed occupation table and its survey of firms using AI, the finance jobs map for generative AI, and the joint graduate survey. China adds the 2020 census (73 occupation groups, 31 provinces, age), pay by kind of job, and what studies of job adverts show. "Working there" compares 76 jobs in Malaysia, Singapore and China for people looking for work: pay, shortage lists, work passes, and the Chinese job title. |
+| Key takeaways | What the data shows, what it means and what to consider, for the world, Malaysia, Singapore and China. |
 | Data sources | How the analysis works, four widely shared "AI will take your job" posters checked against the data, and every source. |
 
 ## A look inside
@@ -122,7 +128,7 @@ The same subjects by closeness to AI engineering. Jobs that rely on maths and co
 
 ![Workforce changes reported by Singapore firms using AI](docs/img/singapore-firms.png)
 
-**Outlook: how burnt is your job?** 28 of 712 US jobs show all three signs of trouble: AI tools could do much of the work, people already use chatbots for it, and the number of jobs is expected to fall by 2035. They employ about 12.0 million people, and that is expected to fall by 6.2%. Exposure alone says almost nothing about shrinking: across the 712 jobs its rank correlation with the projection is 0.02.
+**Jobs Outlook: how burnt is your job?** 28 of 712 US jobs show all three signs of trouble: AI tools could do much of the work, people already use chatbots for it, and the number of jobs is expected to fall by 2035. They employ about 12.0 million people, and that is expected to fall by 6.2%. Exposure alone says almost nothing about shrinking: across the 712 jobs its rank correlation with the projection is 0.02.
 
 ![712 US jobs by AI exposure and expected change to 2035](docs/img/outlook-burnt.png)
 
@@ -143,6 +149,18 @@ The same subjects by closeness to AI engineering. Jobs that rely on maths and co
 ![Employers' outlook against the official projection](docs/img/outlook-disagree.png)
 
 The projection covers the United States only and counts every cause, not only AI. No forecast is made for Malaysia or Singapore.
+
+**Working there**: one job in three countries, for people looking for work abroad.
+
+![Software developers in Malaysia, Singapore and China](docs/img/working-there.png)
+
+**China: workers by occupation group and exposure**, from the 2020 census. About 8.9% of workers were in highly exposed jobs. The range is 6.3% to 12.5%, because the census does not say how many people do each job inside a group.
+
+![Chinese occupation groups by exposure level](docs/img/china-groups.png)
+
+**China: the 31 provinces**
+
+![Share of workers in highly exposed jobs by province](docs/img/china-provinces.png)
 
 ## View the dashboard on your computer
 
@@ -171,13 +189,15 @@ python3 scripts/merge_us_pay.py      # adds US median salary to data/processed/w
 python3 scripts/nearest_jobs.py      # nearest jobs by skill -> data/processed/nearest_jobs.json
 python3 scripts/subjects.py          # subjects that jobs rely on -> data/processed/subjects.json
 python3 scripts/courses.py           # courses, plan A and plan B jobs (run subjects.py first) -> data/processed/courses.json
-python3 scripts/outlook.py           # Outlook groups, courses, ways out, checks -> data/processed/outlook*.json, data/history/
+python3 scripts/outlook.py           # Jobs Outlook groups, courses, ways out, checks -> data/processed/outlook*.json, data/history/
 python3 scripts/simulated_panel.py   # an experiment, not used in any score -> data/simulated/
 python3 scripts/role_ii.py           # II for TalentCorp's 84 roles
 python3 scripts/country_exposure.py  # 175 countries + world
 python3 scripts/asean_detailed.py    # ASEAN comparison from detailed occupations
 python3 scripts/sg_national.py       # Singapore: firm survey, finance roles, graduates
 python3 scripts/sg_workers.py        # Singapore: residents by detailed occupation
+python3 scripts/china.py             # China: 2020 census by occupation, age and province -> data/processed/china_*.json
+python3 scripts/working_there.py     # "Working there" cards (run china.py first) -> data/processed/work_there.json
 python3 scripts/poster4.py           # Poster 4's scores against the source data
 npm install && node scripts/map_paths.mjs   # world map shapes, map positions, nearest neighbours
 python3 scripts/snapshot.py save     # dated record of every job's scores -> data/history/
@@ -211,7 +231,7 @@ python3 scripts/snapshot.py save
 python3 scripts/snapshot.py compare 2026-12-26-v2 <new date>
 ```
 
-`outlook-2026-12-26.csv` records the Outlook group and signals of all 712 US jobs, so that the dated predictions on the Outlook tab can be checked against later data.
+`outlook-2026-12-26.csv` records the Outlook group and signals of all 712 US jobs, so that the dated predictions on the Jobs Outlook tab can be checked against later data.
 
 Scores move only when a source publishes new data or the method changes, so each record also stores its sources and weights.
 
@@ -228,6 +248,7 @@ docs/img/           chart snapshots used in this README
 scripts/            data preparation, II computation, country estimates, map (run from the repository root)
 data/processed/     the tables the dashboard reads
 data/history/       dated records of every job's scores, for tracking changes
+data/china/         two occupation tables of the 2020 population census, as published by the National Bureau of Statistics
 data/simulated/     answers written by an AI model to test a questionnaire (not evidence)
 data/ii/            O*NET extract, parameters, II scores with ranges, sensitivity results, method
 data/raw/microsoft/ Microsoft "Working with AI" applicability scores (CC BY 4.0)
@@ -269,6 +290,9 @@ The dashboard page runs on Claude's artifact runtime (its `dash` API supplies da
 | Ministry of Manpower, Singapore, Comprehensive Labour Force Survey, *Number of Employed Residents by Detailed Occupation and Sex* (stats.mom.gov.sg) | Singapore residents by occupation group, 2025 | Per the publisher's terms; cite MRSD, MOM |
 | Ministry of Manpower, Singapore, *Labour Market Report Third Quarter 2026* press release | Changes reported by firms using AI | Figures quoted with citation |
 | MAS and IBF, *Generative AI Jobs Transformation Map* for financial services (2025) | Finance job titles and impact groups | Titles quoted with citation; functions and occupation matches are this project's |
+| National Bureau of Statistics of China, *China Population Census Yearbook 2020* (tables 4-6 and 4-7) and average pay 2025 (15 May 2026) | China: workers by occupation, pay | Figures quoted with citation |
+| PwC, Bloomberg News, ShanghaiTech University (job adverts), MyCOS (graduates), all 2026 | China: published findings | Findings quoted with citation |
+| DOSM *Salaries & Wages Survey Report 2025*, TalentCorp *MyCOL 2024/2025*, Expatriate Services Division; Ministry of Manpower, Singapore (pay 2025, shortage occupation list for 2027, Employment Pass) | "Working there" cards | Figures quoted with citation |
 | *Joint Autonomous Universities Graduate Employment Survey 2025*, Singapore | Graduate employment and pay by course cluster | Figures quoted with citation |
 
 The posters are third-party content and are not included here; `data/processed/poster3.*` and `poster4*` hold only the numbers typed from two of them, for checking.
@@ -281,11 +305,21 @@ This repository includes information from the O*NET 31.1 Database by the U.S. De
 
 O*NET describes US jobs, so for Malaysia it is a proxy. Exposure measures what AI tools could do, not job losses. Matches between classifications (ISCO, US SOC, WEF titles, TalentCorp roles, study fields) were made by hand and are listed in `scripts/`. See the dashboard's *Data sources* tab and `data/ii/ii_method.txt` for the full list.
 
-## Support this work
+## If it helped you
 
-If this analysis helped you, a contribution helps keep the data and the analysis up to date. Contributions are voluntary and do not buy access, features or influence over the analysis.
+You don't owe me anything. Really. But if it saved your family one bad night of worrying, here is what keeps it going:
 
-**From Malaysia:** a DuitNow QR code for Malaysian banks and e-wallets is in the *Support this work* tab of the dashboard.
+- 🧠 **Share what you know.** The *Support this work* tab of the dashboard has a form of about 5 minutes. Its questions change with your field and experience, and the answers will be used to improve the analysis and the II score. Nothing is sent or stored online: you copy your answers, then post them as an [issue](https://github.com/ishafizan/ai-jobs/issues) (public) or send them in private.
+- 🔍 **Tell me where I'm wrong.** [Open an issue](https://github.com/ishafizan/ai-jobs/issues). It stings for about ten minutes. Then the data is right.
+- 🍚 **Buy me lunch.** [Any amount](#donate). I count things for a living, so believe me, I will notice every ringgit.
+
+What a contribution really buys is time, and time is how the next country gets added.
+
+## Donate
+
+Contributions are voluntary and do not buy access, features or influence over the analysis.
+
+**From Malaysia:** a DuitNow QR code for Malaysian banks and e-wallets is in the *Donate* tab of the dashboard.
 
 **Bitcoin:**
 

@@ -29,7 +29,7 @@ const pick = (job) => { S.ojob = job; ['ojob', 'oburnt'].forEach((n) => dash.dra
 
 // ---------- figures for the text ----------
 dash.calc('out_tk', {
-  title: 'Outlook to 2035: key figures',
+  title: 'Jobs outlook to 2035: key figures',
   description: 'Counts, US employment, openings and projected change by outlook level; highly exposed jobs that shrink or grow; openings by usual entry education; and the closest cooler jobs of the jobs most likely to get burnt.',
   inputs: ['outlook', 'outlook_checks', 'courses'],
   fn: (o, chk, crs) => {

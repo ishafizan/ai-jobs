@@ -310,7 +310,7 @@ dash.draw('iisel', (el) => {
   tabs.forEach((t) => t.addEventListener('click', () => show(t.dataset.tab)));
   const h = (location.hash || '').slice(1);
   const hh = h === 'malaysia' ? 'countries' : h === 'posters' ? 'method' : h; // old links to tabs that have moved
-  if (['world', 'countries', 'ii', 'edu', 'outlook', 'takeaways', 'method', 'support'].includes(hh)) show(hh);
+  if (['world', 'countries', 'ii', 'edu', 'outlook', 'takeaways', 'method', 'support', 'donate'].includes(hh)) show(hh);
   if (h === 'posters') document.querySelectorAll('#posters').forEach((e) => e.scrollIntoView());
   window.addEventListener('beforeprint', () => document.querySelectorAll('.aj section[role="tabpanel"]').forEach((s) => { s.hidden = false; }));
 

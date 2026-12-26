@@ -3,7 +3,7 @@
 const AJ = window.AJ;
 const L = (t, s) => AJ.line(t, s);
 AJ.state.country = AJ.state.country || 'MYS';
-const NATIONAL = { MYS: 'DOSM, TalentCorp and the Ministry of Higher Education', SGP: 'the Ministry of Manpower, the finance jobs map for generative AI and the joint graduate survey' };
+const NATIONAL = { MYS: 'DOSM, TalentCorp and the Ministry of Higher Education', SGP: 'the Ministry of Manpower, the finance jobs map for generative AI and the joint graduate survey', CHN: 'the 2020 population census and the National Bureau of Statistics' };
 
 AJ.countryRows = () => (dash.data('country_exp').data || []).filter((r) => r.iso3 !== 'WLD');
 AJ.worldRow = () => (dash.data('country_exp').data || []).find((r) => r.iso3 === 'WLD');
@@ -23,7 +23,7 @@ AJ.selCountry = (iso) => {
   if (!iso) return;
   AJ.state.country = iso; AJ.state.msel = null; AJ.state.gsel = null;
   AJ.applyCountry();
-  ['cmap', 'cpick', 'clede', 'cgroups', 'crank', 'tkc', 'fieldstrip', 'tkc-h', 'cnat', 'csel', 'asean', 'asean-h', 'aseang'].forEach((n) => dash.draw(n));
+  ['cmap', 'cpick', 'clede', 'cgroups', 'crank', 'tkc', 'fieldstrip', 'tkc-h', 'cnat', 'csel', 'asean', 'asean-h', 'aseang', 'wthere'].forEach((n) => dash.draw(n));
   // charts in the country's own section were hidden until now: draw them at the right width
   [...new Set([...document.querySelectorAll('.national[data-country="' + iso + '"] [data-draw]')].map((e) => e.dataset.draw))].forEach((n) => dash.draw(n));
 };
