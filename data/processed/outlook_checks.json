@@ -1,0 +1,64 @@
+{
+"rows": [
+{
+"what": "poster1",
+"n": 44,
+"rho": -0.48
+},
+{
+"what": "poster2",
+"n": 37,
+"rho": -0.48
+},
+{
+"what": "poster3",
+"n": 24,
+"rho": -0.67
+},
+{
+"what": "poster4",
+"n": 40,
+"rho": -0.36
+},
+{
+"what": "exposure",
+"n": 712,
+"rho": 0.02
+},
+{
+"what": "use",
+"n": 712,
+"rho": 0.04
+},
+{
+"what": "rule base",
+"n": 28,
+"rho": null
+},
+{
+"what": "rule used: top half",
+"n": 30,
+"rho": null
+},
+{
+"what": "rule used: top quarter",
+"n": 26,
+"rho": null
+},
+{
+"what": "rule shrinks: any fall",
+"n": 35,
+"rho": null
+},
+{
+"what": "rule shrinks: 2% or more",
+"n": 24,
+"rho": null
+},
+{
+"what": "rule shrinks: 5% or more",
+"n": 22,
+"rho": null
+}
+]
+}

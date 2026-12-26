@@ -1,0 +1,713 @@
+soc,job,own,level,exposure,band,use,used,pct,e25,e35,open,edu,entry,zone,pay,cat,wef,ii_build,ii_assure
+11-1011,Chief Executives,Chief executives,cool,0.38,Minimal,0.156,0,3.2,291.6,300.9,19.1,Bachelor's degree,0,5,213990,Very high,,50.6,71.4
+11-1021,General and Operations Managers,,cool,0.401,Minimal,0.11,0,5.0,3599.0,3780.3,285.0,Bachelor's degree,0,4,105770,High,,22.0,29.9
+11-2011,Advertising and Promotions Managers,,other,0.39,Minimal,0.189,1,-3.7,33.2,31.9,2.3,Bachelor's degree,0,4,133660,Very high,,20.2,23.0
+11-2021,Marketing Managers,,cool,0.41,Moderate,0.189,1,6.9,421.6,450.8,34.0,Bachelor's degree,0,4,166790,Very high,,22.6,32.7
+11-2022,Sales Managers,,cool,0.41,Moderate,0.164,0,4.5,650.1,679.1,47.3,Bachelor's degree,0,4,148270,High,,23.7,22.5
+11-2032,Public Relations Managers,,cool,0.393,Minimal,0.222,1,5.7,80.8,85.4,6.1,Bachelor's degree,0,4,146910,Very high,,20.4,50.4
+11-2033,Fundraising Managers,,cool,0.393,Minimal,0.143,0,5.4,48.8,51.4,3.7,Bachelor's degree,0,4,125470,High,,12.3,24.6
+11-3012,Administrative Services Managers,,cool,0.42,Moderate,0.087,0,5.2,279.0,293.3,22.0,Bachelor's degree,0,3,114130,Moderate,,12.0,22.3
+11-3013,Facilities Managers,,cool,0.42,Moderate,0.062,0,4.6,165.9,173.5,14.2,Bachelor's degree,0,3,106660,High,,22.3,27.0
+11-3021,Computer and Information Systems Managers,,cool,0.44,Moderate,0.152,0,15.8,685.8,793.9,53.5,Bachelor's degree,0,4,175140,Very high,,72.3,39.2
+11-3031,Financial Managers,,cool,0.42,Minimal,0.149,0,9.7,879.7,964.6,65.6,Bachelor's degree,0,4,166570,Very high,,26.8,61.9
+11-3051,Industrial Production Managers,,cool,0.38,Minimal,0.12,0,2.6,252.1,258.6,17.0,Bachelor's degree,0,4,126060,High,,34.8,18.8
+11-3061,Purchasing Managers,,cool,0.42,Moderate,0.105,0,4.0,88.3,91.8,6.4,Bachelor's degree,0,4,148080,Very high,,26.9,61.7
+11-3071,"Transportation, Storage, and Distribution Managers",,cool,0.38,Minimal,0.205,1,6.1,228.1,242.1,18.3,High school diploma or equivalent,0,4,107230,Very high,,28.0,46.1
+11-3111,Compensation and Benefits Managers,,cool,0.36,Minimal,0.141,0,1.1,23.7,24.0,1.6,Bachelor's degree,0,4,149230,High,,27.5,61.6
+11-3121,Human Resources Managers,,cool,0.36,Minimal,0.137,0,5.5,224.9,237.4,16.8,Bachelor's degree,0,4,149280,High,,26.5,80.1
+11-3131,Training and Development Managers,,cool,0.36,Minimal,0.193,1,6.4,50.2,53.5,4.1,Bachelor's degree,0,4,133000,Very high,,23.6,37.8
+11-9013,"Farmers, Ranchers, and Other Agricultural Managers",,other,0.245,Not exposed,0.076,0,-3.4,788.7,762.2,70.8,High school diploma or equivalent,0,4,89900,Moderate,,29.5,35.6
+11-9021,Construction Managers,,cool,0.24,Minimal,0.145,0,9.1,609.1,664.3,49.7,Bachelor's degree,1,4,114990,High,,49.8,72.0
+11-9031,"Education and Childcare Administrators, Preschool and Daycare",,other,0.3,Minimal,0.125,0,-3.1,91.9,89.0,5.2,Bachelor's degree,0,4,59300,High,,8.4,54.6
+11-9032,"Education Administrators, Kindergarten through Secondary",,cool,0.36,Minimal,0.135,0,-0.3,343.8,342.7,20.6,Master's degree,0,5,105870,High,,27.3,24.7
+11-9041,Architectural and Engineering Managers,,cool,0.4,Minimal,0.163,0,5.5,220.9,233.1,14.9,Bachelor's degree,0,5,171270,High,,65.0,77.5
+11-9051,Food Service Managers,,cool,0.36,Minimal,0.091,0,5.8,344.3,364.2,38.8,High school diploma or equivalent,0,2,69390,Moderate,,7.4,1.0
+11-9071,Gambling Managers,,cool,0.32,Minimal,0.185,1,3.6,5.6,5.8,0.6,High school diploma or equivalent,0,2,93220,High,,14.6,35.1
+11-9072,"Entertainment and Recreation Managers, Except Gambling",,cool,0.367,Minimal,0.253,1,6.0,43.9,46.5,5.1,Bachelor's degree,0,4,79520,Very high,,5.4,10.6
+11-9081,Lodging Managers,,cool,0.37,Moderate,0.183,1,3.8,54.8,56.9,5.5,High school diploma or equivalent,0,4,69250,High,,20.7,25.5
+11-9111,Medical and Health Services Managers,,cool,0.35,Minimal,0.163,0,24.2,640.4,795.5,62.3,Bachelor's degree,0,4,123860,High,,45.4,71.9
+11-9121,Natural Sciences Managers,,cool,0.4,Minimal,0.112,0,8.2,112.2,121.5,9.2,Bachelor's degree,0,5,167220,High,,65.1,45.6
+11-9131,Postmasters and Mail Superintendents,,cool,0.42,Moderate,0.109,0,-0.3,13.3,13.2,0.9,High school diploma or equivalent,0,2,96660,High,,14.8,34.2
+11-9141,"Property, Real Estate, and Community Association Managers",,cool,0.35,Minimal,0.139,0,3.7,460.4,477.6,36.9,High school diploma or equivalent,0,4,69990,High,,14.7,48.0
+11-9151,Social and Community Service Managers,,cool,0.37,Minimal,0.156,0,7.2,231.0,247.7,18.5,Bachelor's degree,0,4,80390,Very high,,23.4,42.9
+11-9161,Emergency Management Directors,,cool,0.38,Minimal,0.198,1,3.9,14.0,14.5,1.1,Bachelor's degree,0,4,93330,High,,33.7,84.9
+11-9171,Funeral Home Managers,,cool,0.42,Moderate,0.166,0,4.1,34.8,36.2,2.6,Associate's degree,0,3,78790,High,,13.9,53.9
+11-9179,"Personal Service Managers, All Other",,cool,0.367,Minimal,0.146,0,6.2,25.5,27.1,2.0,High school diploma or equivalent,0,4,69770,High,,10.6,9.0
+11-9199,"Managers, All Other",,cool,0.367,Minimal,0.146,0,4.9,1338.8,1404.4,100.9,Bachelor's degree,0,4,141900,High,,33.6,87.2
+13-1011,"Agents and Business Managers of Artists, Performers, and Athletes",,cool,0.44,Moderate,0.269,1,9.7,26.9,29.5,2.4,Bachelor's degree,0,4,82890,Very high,,4.6,14.2
+13-1031,"Claims Adjusters, Examiners, and Investigators",,heat,0.45,Moderate,0.207,1,-5.5,376.1,355.5,20.9,High school diploma or equivalent,1,4,78000,Very high,,15.7,57.9
+13-1032,"Insurance Appraisers, Auto Damage",,heat,0.45,Moderate,0.272,1,-8.7,13.5,12.4,0.7,Postsecondary nondegree award,1,3,78240,High,,7.8,22.6
+13-1041,Compliance Officers,,cool,0.4,Moderate,0.199,1,3.8,436.4,453.1,32.7,Bachelor's degree,1,4,80730,Very high,,10.8,68.5
+13-1051,Cost Estimators,,heat,0.44,Moderate,0.255,1,-3.1,226.4,219.5,17.6,Bachelor's degree,1,4,78740,High,,55.2,35.6
+13-1071,Human Resources Specialists,HR & recruitment specialists,cool,0.45,Moderate,0.201,1,6.4,939.7,999.7,73.7,Bachelor's degree,1,4,75940,Very high,,2.5,41.9
+13-1074,Farm Labor Contractors,,cool,0.39,Minimal,0.04,0,7.4,1.9,2.0,0.1,No formal educational credential,0,2,58460,Low,,2.6,30.4
+13-1075,Labor Relations Specialists,,cool,0.45,Moderate,0.067,0,2.1,66.3,67.7,4.8,Bachelor's degree,0,4,95420,High,,11.4,77.3
+13-1081,Logisticians,Logistics coordinators,change,0.5,High,0.162,0,17.6,255.1,300.0,26.6,Bachelor's degree,1,4,82320,Very high,,35.4,49.1
+13-1082,Project Management Specialists,,cool,0.41,Moderate,0.182,1,6.7,1094.3,1167.4,76.5,Bachelor's degree,1,4,102320,Very high,,30.9,37.6
+13-1111,Management Analysts,Management consultants,cool,0.46,Moderate,0.353,1,10.1,1077.1,1186.3,94.1,Bachelor's degree,0,4,101860,Very high,,44.5,68.4
+13-1121,"Meeting, Convention, and Event Planners",,cool,0.48,Moderate,0.147,0,5.8,172.1,182.1,16.8,Bachelor's degree,1,4,61160,High,,11.9,25.8
+13-1131,Fundraisers,,cool,0.43,Moderate,0.123,0,5.5,140.9,148.7,10.0,Bachelor's degree,1,4,72550,High,,17.1,29.3
+13-1141,"Compensation, Benefits, and Job Analysis Specialists",,cool,0.45,Moderate,0.167,0,6.0,118.1,125.2,9.0,Bachelor's degree,0,4,78210,Very high,,35.1,52.9
+13-1151,Training and Development Specialists,,cool,0.44,Moderate,0.242,1,10.8,472.5,523.7,46.0,Bachelor's degree,0,4,69280,Very high,,14.6,22.0
+13-1161,Market Research Analysts and Marketing Specialists,Market research & marketing,change,0.55,High,0.35,1,7.0,952.7,1019.0,82.0,Bachelor's degree,1,4,78760,Very high,,32.5,27.6
+13-1199,"Business Operations Specialists, All Other",,cool,0.43,Minimal,0.219,1,3.9,1157.6,1202.3,98.7,Bachelor's degree,1,4,83050,Very high,,32.1,48.4
+13-2011,Accountants and Auditors,Accountants & auditors,change,0.51,High,0.195,1,5.0,1595.2,1674.6,115.3,Bachelor's degree,1,4,83680,Very high,declining,31.2,84.7
+13-2031,Budget Analysts,,change,0.51,High,0.234,1,1.9,50.4,51.3,2.9,Bachelor's degree,1,4,91640,Very high,,32.6,34.5
+13-2041,Credit Analysts,,heat,0.62,High,0.162,0,-4.3,64.7,61.9,3.1,Bachelor's degree,1,4,83510,Very high,,30.0,45.0
+13-2052,Personal Financial Advisors,Financial advisers,change,0.57,High,0.355,1,1.4,299.4,303.5,17.1,Bachelor's degree,1,4,105070,Very high,,36.5,51.3
+13-2053,Insurance Underwriters,,heat,0.53,High,0.161,0,-3.8,125.6,120.8,6.8,Bachelor's degree,1,4,81370,Very high,,14.5,34.1
+13-2061,Financial Examiners,,change,0.62,High,0.139,0,9.3,70.0,76.5,4.5,Bachelor's degree,1,4,94160,Very high,,33.7,82.8
+13-2071,Credit Counselors,,change,0.6,High,0.289,1,3.3,31.2,32.3,2.0,Bachelor's degree,1,4,52230,Very high,,18.5,31.9
+13-2072,Loan Officers,,change,0.6,High,0.247,1,1.1,283.0,286.0,17.1,Bachelor's degree,0,4,76690,Very high,,12.9,64.3
+13-2081,"Tax Examiners and Collectors, and Revenue Agents",,heat,0.49,Moderate,0.34,1,-1.0,60.1,59.5,4.4,Bachelor's degree,1,3,62370,Very high,,9.0,48.5
+13-2082,Tax Preparers,Tax preparers,cool,0.49,Moderate,0.312,1,4.7,95.8,100.3,9.4,High school diploma or equivalent,1,3,54920,Very high,,25.9,73.0
+13-2099,"Financial Specialists, All Other",,cool,0.44,Moderate,0.246,1,4.1,137.8,143.4,9.4,Bachelor's degree,1,4,81100,Very high,,49.2,63.7
+15-1211,Computer Systems Analysts,,cool,0.49,Moderate,0.313,1,7.9,544.4,587.2,32.9,Bachelor's degree,1,4,105850,Very high,,64.7,30.5
+15-1212,Information Security Analysts,,cool,0.49,Moderate,0.222,1,21.0,192.9,233.4,14.1,Bachelor's degree,0,4,129180,Very high,,59.3,62.6
+15-1221,Computer and Information Research Scientists,,cool,0.49,Moderate,0.169,0,21.8,38.6,47.0,2.9,Master's degree,1,5,140300,Very high,,100.0,43.8
+15-1231,Computer Network Support Specialists,,cool,0.43,Moderate,0.302,1,1.2,152.5,154.4,9.0,Associate's degree,1,4,76220,Very high,,50.4,4.8
+15-1232,Computer User Support Specialists,IT & technical support,heat,0.47,Moderate,0.334,1,-3.5,750.6,724.4,39.7,"Some college, no degree",1,3,61860,Very high,,47.0,7.3
+15-1241,Computer Network Architects,,change,0.52,High,0.252,1,7.7,181.8,195.8,9.6,Bachelor's degree,0,4,134050,Very high,,76.3,55.7
+15-1242,Database Administrators,Database administrators,heat,0.57,High,0.297,1,-0.1,75.0,74.9,3.3,Bachelor's degree,1,4,104620,Very high,,84.1,42.2
+15-1243,Database Architects,,change,0.537,High,0.312,1,9.4,69.5,76.0,3.9,Bachelor's degree,0,4,139500,Very high,,87.3,49.1
+15-1244,Network and Computer Systems Administrators,,burnt,0.55,High,0.253,1,-4.1,323.6,310.4,13.4,Bachelor's degree,1,3,99130,Very high,,63.8,37.8
+15-1251,Computer Programmers,Programmers,burnt,0.57,High,0.31,1,-7.3,110.8,102.7,4.4,Bachelor's degree,1,4,100390,Very high,growing,86.0,15.3
+15-1252,Software Developers,Software developers,change,0.53,High,0.278,1,10.2,1717.8,1892.6,95.3,Bachelor's degree,1,4,135980,Very high,growing,71.5,27.6
+15-1253,Software Quality Assurance Analysts and Testers,Software testers,change,0.55,High,0.328,1,5.7,187.6,198.2,10.7,Bachelor's degree,1,4,104300,Very high,,70.0,37.6
+15-1254,Web Developers,Web developers,change,0.6,High,0.353,1,3.8,87.4,90.6,5.3,Bachelor's degree,1,3,92650,Very high,,56.3,9.6
+15-1255,Web and Digital Interface Designers,,change,0.542,High,0.294,1,6.0,132.7,140.8,8.3,Bachelor's degree,1,4,104000,Very high,,42.4,17.4
+15-1299,"Computer Occupations, All Other",,cool,0.49,Moderate,0.298,1,5.1,471.2,495.3,27.0,Bachelor's degree,1,4,116580,Very high,,67.3,52.4
+15-2011,Actuaries,,change,0.56,High,0.158,0,9.2,31.2,34.1,1.5,Bachelor's degree,1,4,130000,Very high,,60.1,69.7
+15-2021,Mathematicians,,heat,0.56,High,0.386,1,0.6,2.2,2.2,0.1,Master's degree,1,5,126710,Very high,,76.3,22.5
+15-2031,Operations Research Analysts,,change,0.56,High,0.307,1,11.9,113.1,126.6,7.5,Bachelor's degree,1,5,88940,Very high,,84.6,23.1
+15-2041,Statisticians,,change,0.56,High,0.315,1,11.0,31.3,34.7,1.9,Master's degree,1,5,105650,Very high,,64.3,46.6
+15-2051,Data Scientists,Data scientists & statisticians,change,0.56,High,0.357,1,34.6,275.6,371.0,24.8,Bachelor's degree,1,4,120230,Very high,growing,70.3,28.5
+15-2099,"Mathematical Science Occupations, All Other",,change,0.57,High,0.336,1,7.1,4.0,4.2,0.2,Bachelor's degree,1,4,81490,Very high,,78.1,21.3
+17-1011,"Architects, Except Landscape and Naval",Architects,cool,0.37,Minimal,0.175,0,4.3,124.6,129.9,6.9,Bachelor's degree,1,5,99280,High,,65.3,93.1
+17-1012,Landscape Architects,,cool,0.37,Minimal,0.218,1,4.4,23.5,24.5,1.7,Bachelor's degree,1,4,79870,High,,42.4,51.2
+17-1021,Cartographers and Photogrammetrists,,cool,0.44,Moderate,0.176,0,7.4,14.7,15.7,0.9,Bachelor's degree,1,4,81390,High,,32.2,23.6
+17-1022,Surveyors,,cool,0.44,Moderate,0.149,0,5.8,52.0,55.0,3.1,Bachelor's degree,1,4,75440,High,,64.9,86.0
+17-2011,Aerospace Engineers,,cool,0.32,Not exposed,0.196,1,8.3,68.7,74.4,3.8,Bachelor's degree,1,4,134960,Very high,,79.6,43.0
+17-2021,Agricultural Engineers,,cool,0.32,Not exposed,0.153,0,6.9,1.5,1.6,0.1,Bachelor's degree,1,4,98590,High,,94.1,76.0
+17-2031,Bioengineers and Biomedical Engineers,,cool,0.3,Not exposed,0.298,1,7.6,23.8,25.7,1.2,Bachelor's degree,1,4,109370,Very high,,95.8,59.9
+17-2041,Chemical Engineers,,cool,0.35,Minimal,0.172,0,4.7,21.9,22.9,1.1,Bachelor's degree,1,4,125040,High,,81.3,61.2
+17-2051,Civil Engineers,Civil engineers,cool,0.3,Not exposed,0.205,1,6.4,380.6,405.1,22.7,Bachelor's degree,1,4,100840,High,,72.1,74.2
+17-2061,Computer Hardware Engineers,,cool,0.42,Moderate,0.315,1,9.1,76.1,83.0,4.1,Bachelor's degree,1,4,161740,Very high,,92.2,63.6
+17-2071,Electrical Engineers,,cool,0.31,Not exposed,0.11,0,9.9,199.7,219.5,11.4,Bachelor's degree,1,4,120630,High,,83.8,47.3
+17-2072,"Electronics Engineers, Except Computer",,cool,0.45,Moderate,0.274,1,3.7,98.2,101.8,4.9,Bachelor's degree,1,4,130220,Very high,,91.7,41.0
+17-2081,Environmental Engineers,,cool,0.38,Minimal,0.208,1,6.3,39.1,41.6,2.3,Bachelor's degree,1,4,107110,Very high,,73.1,85.6
+17-2111,"Health and Safety Engineers, Except Mining Safety Engineers and Inspectors",,cool,0.3,Not exposed,0.24,1,5.4,22.3,23.5,1.2,Bachelor's degree,1,4,115160,High,,51.0,83.5
+17-2112,Industrial Engineers,,cool,0.37,Minimal,0.253,1,12.4,365.1,410.6,23.1,Bachelor's degree,1,4,102440,Very high,,63.4,29.1
+17-2121,Marine Engineers and Naval Architects,,cool,0.32,Not exposed,0.2,1,6.7,8.4,8.9,0.5,Bachelor's degree,1,4,112230,High,,72.1,72.0
+17-2131,Materials Engineers,,cool,0.295,Not exposed,0.179,0,7.5,23.8,25.6,1.3,Bachelor's degree,1,4,112860,High,,79.3,49.8
+17-2141,Mechanical Engineers,,cool,0.32,Not exposed,0.257,1,11.2,298.5,332.0,17.8,Bachelor's degree,1,4,104110,Very high,,68.2,41.5
+17-2151,"Mining and Geological Engineers, Including Mining Safety Engineers",,cool,0.29,Not exposed,0.225,1,3.8,6.2,6.4,0.3,Bachelor's degree,1,4,106220,High,,78.3,62.7
+17-2161,Nuclear Engineers,,cool,0.3,Not exposed,0.209,1,0.4,16.6,16.6,0.8,Bachelor's degree,1,4,133970,High,,82.7,88.0
+17-2171,Petroleum Engineers,,cool,0.29,Not exposed,0.2,1,2.0,18.5,18.8,1.0,Bachelor's degree,1,4,144910,High,,72.6,60.3
+17-2199,"Engineers, All Other",,cool,0.3,Not exposed,0.211,1,3.7,166.7,173.0,8.8,Bachelor's degree,1,4,122930,Very high,,78.5,37.8
+17-3011,Architectural and Civil Drafters,,cool,0.35,Minimal,0.222,1,5.2,104.1,109.5,9.1,Associate's degree,1,3,66150,High,,44.4,49.8
+17-3012,Electrical and Electronics Drafters,,other,0.35,Minimal,0.308,1,-3.4,18.9,18.2,1.4,Associate's degree,1,3,76870,Very high,,46.9,18.3
+17-3013,Mechanical Drafters,,other,0.35,Minimal,0.173,0,-6.0,42.1,39.6,2.9,Associate's degree,1,3,71550,High,,40.2,1.0
+17-3021,Aerospace Engineering and Operations Technologists and Technicians,,cool,0.26,Not exposed,0.228,1,11.9,11.6,12.9,1.1,Associate's degree,1,3,82890,High,,48.7,22.3
+17-3022,Civil Engineering Technologists and Technicians,,cool,0.28,Not exposed,0.199,1,3.2,70.9,73.2,6.1,Associate's degree,1,3,64950,Very high,,45.1,38.1
+17-3023,Electrical and Electronic Engineering Technologists and Technicians,,cool,0.36,Minimal,0.203,1,2.4,96.9,99.2,8.1,Associate's degree,1,3,78190,High,,50.3,18.2
+17-3024,Electro-Mechanical and Mechatronics Technologists and Technicians,,cool,0.265,Not exposed,0.168,0,2.6,15.7,16.2,1.4,Associate's degree,1,3,73900,Moderate,,49.9,16.1
+17-3025,Environmental Engineering Technologists and Technicians,,cool,0.26,Not exposed,0.18,0,3.1,12.5,12.9,1.1,Associate's degree,1,4,59920,High,,43.6,37.3
+17-3026,Industrial Engineering Technologists and Technicians,,cool,0.26,Not exposed,0.174,0,3.1,76.7,79.0,6.6,Associate's degree,1,3,66120,High,,68.4,19.1
+17-3027,Mechanical Engineering Technologists and Technicians,,cool,0.26,Not exposed,0.225,1,1.3,36.9,37.4,3.1,Associate's degree,1,3,74510,High,,51.2,22.8
+17-3029,"Engineering Technologists and Technicians, Except Drafters, All Other",,cool,0.28,Not exposed,0.204,1,2.8,62.4,64.1,5.4,Associate's degree,1,2,78350,High,,52.7,30.4
+17-3031,Surveying and Mapping Technicians,,cool,0.28,Not exposed,0.218,1,5.8,58.8,62.2,6.9,High school diploma or equivalent,1,3,54240,High,,38.6,31.1
+19-1011,Animal Scientists,,cool,0.4,Moderate,0.262,1,5.8,3.4,3.6,0.2,Bachelor's degree,1,5,68940,High,,63.0,46.8
+19-1012,Food Scientists and Technologists,,cool,0.4,Moderate,0.259,1,6.2,14.1,14.9,1.0,Bachelor's degree,1,4,88720,High,,51.6,61.4
+19-1013,Soil and Plant Scientists,,cool,0.345,Not exposed,0.182,1,6.7,19.9,21.3,1.4,Bachelor's degree,1,5,78850,Very high,,73.8,67.9
+19-1021,Biochemists and Biophysicists,,cool,0.4,Moderate,0.251,1,12.3,35.2,39.5,2.9,Doctoral or professional degree,1,5,127410,Very high,,87.1,41.5
+19-1022,Microbiologists,,cool,0.4,Moderate,0.177,0,6.2,20.1,21.4,1.5,Bachelor's degree,1,4,87990,High,,59.4,54.9
+19-1023,Zoologists and Wildlife Biologists,,cool,0.4,Moderate,0.212,1,3.6,19.5,20.2,1.4,Bachelor's degree,1,4,76780,High,,50.3,86.5
+19-1029,"Biological Scientists, All Other",,cool,0.4,Moderate,0.24,1,4.7,59.6,62.4,4.3,Bachelor's degree,1,5,98920,Very high,,66.5,29.7
+19-1031,Conservation Scientists,,cool,0.38,Minimal,0.155,0,5.3,27.7,29.2,2.1,Bachelor's degree,1,4,73010,High,,52.5,72.2
+19-1032,Foresters,,cool,0.29,Not exposed,0.07,0,2.2,13.2,13.5,0.9,Bachelor's degree,1,4,76400,Moderate,,54.7,70.0
+19-1041,Epidemiologists,,cool,0.4,Moderate,0.177,0,18.7,12.8,15.2,0.8,Master's degree,1,5,87220,High,,60.5,40.8
+19-1042,"Medical Scientists, Except Epidemiologists",,cool,0.4,Moderate,0.192,1,12.6,181.0,203.7,10.5,Doctoral or professional degree,1,5,103410,Very high,,54.5,28.5
+19-2011,Astronomers,,cool,0.38,Moderate,0.281,1,7.8,2.4,2.6,0.1,Doctoral or professional degree,1,5,128820,Very high,,78.5,28.3
+19-2012,Physicists,,cool,0.38,Moderate,0.235,1,7.2,23.2,24.8,1.3,Doctoral or professional degree,1,5,172250,Very high,,99.0,28.5
+19-2021,Atmospheric and Space Scientists,,change,0.54,High,0.321,1,2.6,10.7,10.9,0.8,Bachelor's degree,1,4,99070,Very high,,77.0,28.8
+19-2031,Chemists,,cool,0.39,Minimal,0.238,1,6.4,84.9,90.3,5.9,Bachelor's degree,1,4,91240,Very high,,51.5,57.7
+19-2032,Materials Scientists,,cool,0.34,Not exposed,0.245,1,8.3,8.6,9.3,0.6,Bachelor's degree,1,4,117790,Very high,,67.4,49.2
+19-2041,"Environmental Scientists and Specialists, Including Health",,cool,0.38,Minimal,0.172,0,6.1,93.4,99.2,7.3,Bachelor's degree,1,4,82220,Very high,,58.4,81.5
+19-2042,"Geoscientists, Except Hydrologists and Geographers",,cool,0.36,Minimal,0.174,0,5.1,25.4,26.7,1.8,Bachelor's degree,1,4,101920,High,,74.5,68.5
+19-2043,Hydrologists,,cool,0.36,Minimal,0.18,1,1.5,6.3,6.4,0.4,Bachelor's degree,1,4,96600,High,,77.9,47.2
+19-3011,Economists,Economists,change,0.55,High,0.328,1,4.7,18.6,19.5,1.1,Master's degree,1,5,124720,Very high,,54.9,56.1
+19-3022,Survey Researchers,,heat,0.56,High,0.131,0,-4.8,9.8,9.3,0.6,Master's degree,1,5,69460,Very high,,57.6,33.2
+19-3032,Industrial-Organizational Psychologists,,cool,0.39,Moderate,0.257,1,6.5,4.0,4.3,0.3,Master's degree,1,5,193950,Very high,,57.0,76.9
+19-3033,Clinical and Counseling Psychologists,,cool,0.39,Moderate,0.211,1,11.7,81.3,90.9,4.1,Doctoral or professional degree,1,5,100580,High,,18.7,69.2
+19-3034,School Psychologists,,cool,0.39,Moderate,0.223,1,0.8,64.0,64.5,3.4,Master's degree,1,5,95990,Very high,,30.7,82.1
+19-3039,"Psychologists, All Other",,cool,0.39,Moderate,0.194,1,2.3,60.0,61.4,3.5,Master's degree,1,5,110840,High,,38.0,63.2
+19-3041,Sociologists,,cool,0.48,Moderate,0.286,1,3.8,2.7,2.8,0.2,Master's degree,1,5,106030,Very high,,49.5,46.0
+19-3051,Urban and Regional Planners,,cool,0.41,Minimal,0.33,1,3.9,45.8,47.6,3.2,Master's degree,1,5,89320,Very high,,47.2,91.9
+19-3091,Anthropologists and Archeologists,,cool,0.48,Moderate,0.198,1,6.0,10.2,10.8,0.8,Master's degree,1,5,70770,Very high,,31.2,55.2
+19-3092,Geographers,,heat,0.48,Moderate,0.352,1,-2.1,1.5,1.5,0.1,Bachelor's degree,1,4,102040,Very high,,47.6,49.3
+19-3093,Historians,Historians,cool,0.47,Moderate,0.462,1,3.0,3.8,3.9,0.3,Master's degree,1,5,76750,Very high,,6.1,20.2
+19-3094,Political Scientists,,heat,0.47,Moderate,0.391,1,-2.0,6.1,6.0,0.4,Master's degree,1,5,142080,Very high,,43.7,80.0
+19-3099,"Social Scientists and Related Workers, All Other",,heat,0.53,High,0.329,1,-0.2,41.5,41.4,2.7,Bachelor's degree,1,4,101110,Very high,,71.6,77.7
+19-4012,Agricultural Technicians,,cool,0.26,Not exposed,0.127,0,5.4,19.5,20.6,2.8,Associate's degree,1,3,49630,High,,20.2,0.8
+19-4013,Food Science Technicians,,cool,0.26,Not exposed,0.093,0,4.8,20.8,21.8,3.0,Associate's degree,1,3,52130,High,,14.2,3.1
+19-4021,Biological Technicians,,cool,0.38,Moderate,0.091,0,7.4,74.4,79.9,9.4,Bachelor's degree,1,4,57510,High,,20.7,16.2
+19-4031,Chemical Technicians,,cool,0.26,Not exposed,0.14,0,4.9,60.0,63.0,7.6,Associate's degree,1,3,60390,High,,24.2,22.1
+19-4042,"Environmental Science and Protection Technicians, Including Health",,cool,0.38,Moderate,0.154,0,6.9,36.4,38.9,5.3,Associate's degree,1,4,55090,High,,34.9,54.9
+19-4043,"Geological Technicians, Except Hydrologic Technicians",,cool,0.27,Not exposed,0.127,0,3.6,7.3,7.6,1.0,Associate's degree,1,4,53350,High,,37.8,6.3
+19-4051,Nuclear Technicians,,cool,0.26,Not exposed,0.151,0,1.1,6.7,6.8,0.9,Associate's degree,1,3,110240,Moderate,,39.7,32.9
+19-4061,Social Science Research Assistants,,change,0.57,High,0.204,1,5.0,38.4,40.4,4.9,Bachelor's degree,1,4,61990,Very high,,43.4,14.6
+19-4071,Forest and Conservation Technicians,,other,0.21,Not exposed,0.032,0,-2.1,32.8,32.2,3.8,Associate's degree,1,3,54560,Moderate,,21.3,28.9
+19-4092,Forensic Science Technicians,,cool,0.26,Not exposed,0.181,1,13.3,20.1,22.8,2.8,Bachelor's degree,1,3,72060,High,,16.0,68.1
+19-4099,"Life, Physical, and Social Science Technicians, All Other",,cool,0.26,Not exposed,0.164,0,4.4,89.5,93.4,11.2,Associate's degree,1,4,62280,Very high,,40.5,10.6
+19-5011,Occupational Health and Safety Specialists,,cool,0.28,Not exposed,0.146,0,18.5,143.1,169.6,17.1,Bachelor's degree,1,4,90150,High,,55.5,80.8
+19-5012,Occupational Health and Safety Technicians,,cool,0.24,Not exposed,0.099,0,19.4,31.2,37.2,3.8,High school diploma or equivalent,1,3,61560,Moderate,,43.4,76.7
+21-1012,"Educational, Guidance, and Career Counselors and Advisors",,cool,0.39,Minimal,0.325,1,2.9,389.5,400.9,27.8,Master's degree,1,5,64330,Very high,,18.2,57.7
+21-1013,Marriage and Family Therapists,,cool,0.28,Not exposed,0.231,1,13.5,76.3,86.6,6.9,Master's degree,1,5,66940,High,,23.0,62.4
+21-1015,Rehabilitation Counselors,,cool,0.28,Not exposed,0.232,1,2.2,96.9,99.0,8.2,Master's degree,1,5,46850,High,,17.1,48.4
+21-1021,"Child, Family, and School Social Workers",,cool,0.28,Not exposed,0.334,1,4.4,405.1,422.9,33.9,Bachelor's degree,1,4,59550,High,,9.3,53.6
+21-1022,Healthcare Social Workers,,cool,0.28,Not exposed,0.189,1,8.5,194.8,211.3,16.9,Master's degree,1,5,67880,High,,10.4,51.6
+21-1023,Mental Health and Substance Abuse Social Workers,,cool,0.28,Not exposed,0.146,0,10.3,138.9,153.2,12.5,Master's degree,1,5,60280,Moderate,,17.1,42.1
+21-1091,Health Education Specialists,,cool,0.28,Not exposed,0.166,0,5.6,70.4,74.4,6.9,Bachelor's degree,1,4,64070,Very high,,33.6,35.0
+21-1092,Probation Officers and Correctional Treatment Specialists,,cool,0.28,Not exposed,0.288,1,3.0,93.7,96.5,7.9,Bachelor's degree,1,4,66270,High,,8.1,92.4
+21-1093,Social and Human Service Assistants,,cool,0.33,Minimal,0.255,1,7.4,463.4,497.6,48.9,High school diploma or equivalent,1,4,45930,High,,7.5,24.1
+21-1094,Community Health Workers,,cool,0.22,Not exposed,0.297,1,12.7,64.7,72.9,7.0,High school diploma or equivalent,1,4,51850,High,,9.3,34.9
+21-2011,Clergy,,cool,0.17,Not exposed,0.28,1,2.4,242.0,247.8,19.2,Bachelor's degree,1,5,60810,High,,4.7,46.2
+21-2021,"Directors, Religious Activities and Education",,cool,0.17,Not exposed,0.218,1,3.3,141.9,146.6,13.0,Bachelor's degree,0,4,52100,Very high,,4.0,12.6
+23-1011,Lawyers,Lawyers,cool,0.36,Minimal,0.18,1,4.7,863.7,904.3,28.7,Doctoral or professional degree,1,5,159670,Very high,,17.7,98.4
+23-1012,Judicial Law Clerks,,cool,0.39,Moderate,0.074,0,2.8,14.0,14.4,1.5,Doctoral or professional degree,1,5,64920,High,,10.4,76.9
+23-1021,"Administrative Law Judges, Adjudicators, and Hearing Officers",,cool,0.31,Not exposed,0.14,0,0.0,17.4,17.4,0.5,Doctoral or professional degree,0,5,117860,Very high,,14.7,100.0
+23-1022,"Arbitrators, Mediators, and Conciliators",,cool,0.37,Minimal,0.112,0,4.7,10.5,11.0,0.3,Bachelor's degree,0,5,75530,Very high,,10.4,90.8
+23-1023,"Judges, Magistrate Judges, and Magistrates",,cool,0.31,Not exposed,0.076,0,2.8,25.3,26.0,0.8,Doctoral or professional degree,0,5,153990,High,,13.9,98.4
+23-2011,Paralegals and Legal Assistants,Paralegals & legal assistants,cool,0.39,Moderate,0.057,0,-0.3,404.9,403.8,40.8,Associate's degree,1,3,62890,High,,6.8,50.2
+23-2093,"Title Examiners, Abstractors, and Searchers",,cool,0.39,Moderate,0.067,0,2.1,59.8,61.1,5.3,High school diploma or equivalent,1,2,58650,High,,3.6,32.6
+25-2011,"Preschool Teachers, Except Special Education",,cool,0.21,Not exposed,0.159,0,4.5,583.2,609.4,66.7,Associate's degree,1,3,38140,Moderate,,0.0,0.0
+25-2012,"Kindergarten Teachers, Except Special Education",,cool,0.21,Not exposed,0.199,1,-0.3,111.2,110.9,11.9,Bachelor's degree,1,4,62680,Moderate,,6.1,1.0
+25-2021,"Elementary School Teachers, Except Special Education",,cool,0.26,Not exposed,0.189,1,-0.4,1419.3,1413.4,87.5,Bachelor's degree,1,4,63970,High,,12.1,11.0
+25-2022,"Middle School Teachers, Except Special and Career/Technical Education",,cool,0.26,Not exposed,0.177,0,-0.4,630.1,627.4,38.8,Bachelor's degree,1,4,64370,High,,14.4,23.6
+25-2023,"Career/Technical Education Teachers, Middle School",,cool,0.35,Minimal,0.18,0,-0.5,16.6,16.6,1.0,Bachelor's degree,0,4,65030,High,,19.8,9.2
+25-2031,"Secondary School Teachers, Except Special and Career/Technical Education",Teachers (secondary),cool,0.3,Not exposed,0.176,0,-0.2,1087.5,1085.0,63.5,Bachelor's degree,1,4,72040,High,growing,11.8,13.0
+25-2032,"Career/Technical Education Teachers, Secondary School",,cool,0.35,Minimal,0.18,1,-0.4,110.5,110.1,6.4,Bachelor's degree,0,4,66270,High,,18.8,25.4
+25-2051,"Special Education Teachers, Preschool",,cool,0.28,Not exposed,0.173,0,2.4,30.5,31.3,2.0,Bachelor's degree,1,4,64830,High,,6.2,26.5
+25-2057,"Special Education Teachers, Middle School",,cool,0.28,Not exposed,0.167,0,-0.4,94.8,94.4,6.0,Bachelor's degree,1,4,66810,High,,12.0,29.2
+25-2058,"Special Education Teachers, Secondary School",,cool,0.28,Not exposed,0.198,1,-0.2,164.8,164.5,10.4,Bachelor's degree,1,4,74260,High,,13.2,47.9
+25-2059,"Special Education Teachers, All Other",,cool,0.28,Not exposed,0.195,1,1.9,34.8,35.5,2.3,Bachelor's degree,1,4,76580,High,,12.7,78.1
+25-3011,"Adult Basic Education, Adult Secondary Education, and English as a Second Language Instructors",,other,0.34,Minimal,0.17,0,-13.9,41.1,35.4,3.8,Bachelor's degree,1,4,61540,Very high,,3.1,6.8
+25-3021,Self-Enrichment Teachers,,cool,0.31,Minimal,0.205,1,3.5,419.1,433.7,50.0,High school diploma or equivalent,0,3,46800,High,,0.0,0.0
+25-3031,"Substitute Teachers, Short-Term",,cool,0.34,Minimal,0.229,1,2.0,556.1,567.0,65.0,Bachelor's degree,1,4,41670,High,,0.0,0.8
+25-3041,Tutors,,cool,0.34,Minimal,0.292,1,-0.2,208.4,208.0,34.2,"Some college, no degree",1,3,43350,Very high,,9.6,6.4
+25-4011,Archivists,,cool,0.47,Moderate,0.276,1,3.4,10.3,10.6,1.1,Master's degree,1,5,64550,Very high,,22.1,57.5
+25-4012,Curators,,cool,0.47,Moderate,0.248,1,4.9,14.2,14.9,1.6,Master's degree,1,5,63420,Very high,,20.8,26.7
+25-4013,Museum Technicians and Conservators,,cool,0.37,Moderate,0.193,1,3.6,14.0,14.5,1.6,Bachelor's degree,1,5,51440,Moderate,,21.5,18.4
+25-4022,Librarians and Media Collections Specialists,,change,0.55,High,0.254,1,2.6,142.3,145.9,12.6,Master's degree,1,5,68270,Very high,,20.8,22.5
+25-4031,Library Technicians,,heat,0.415,Moderate,0.256,1,-6.4,72.8,68.1,10.8,Postsecondary nondegree award,1,3,44580,Very high,,0.5,0.0
+25-9021,Farm and Home Management Educators,,other,0.29,Not exposed,0.324,1,-3.2,9.7,9.4,0.8,Master's degree,1,5,60220,High,,36.2,33.4
+25-9031,Instructional Coordinators,,cool,0.39,Moderate,0.314,1,1.6,248.7,252.8,23.1,Master's degree,0,5,77440,Very high,,31.5,36.3
+27-1011,Art Directors,,cool,0.37,Minimal,0.243,1,4.2,140.2,146.0,12.2,Bachelor's degree,0,4,114850,Very high,,19.1,17.1
+27-1012,Craft Artists,,cool,0.225,Not exposed,0.198,1,2.0,11.5,11.8,1.0,No formal educational credential,1,3,46080,High,,0.0,0.0
+27-1013,"Fine Artists, Including Painters, Sculptors, and Illustrators",,other,0.28,Not exposed,0.183,1,-2.9,28.9,28.0,2.2,Bachelor's degree,1,3,55490,High,,11.4,0.0
+27-1014,Special Effects Artists and Animators,,cool,0.49,Moderate,0.131,0,-0.3,51.9,51.8,4.2,Bachelor's degree,1,4,102030,High,,33.5,1.7
+27-1021,Commercial and Industrial Designers,,cool,0.35,Minimal,0.209,1,2.4,35.4,36.3,2.8,Bachelor's degree,1,4,83910,High,,57.6,16.2
+27-1022,Fashion Designers,,cool,0.35,Minimal,0.271,1,0.1,32.7,32.8,2.5,Bachelor's degree,1,3,80960,High,,10.8,7.5
+27-1023,Floral Designers,,other,0.14,Not exposed,0.17,0,-5.6,45.2,42.7,5.2,High school diploma or equivalent,1,2,37360,Moderate,,0.9,0.0
+27-1024,Graphic Designers,Graphic designers,heat,0.49,Moderate,0.228,1,-1.7,253.1,248.8,16.0,Bachelor's degree,1,4,62960,Very high,declining,25.0,1.7
+27-1025,Interior Designers,,cool,0.37,Minimal,0.207,1,2.7,97.1,99.7,7.7,Bachelor's degree,1,4,67190,High,,24.1,41.2
+27-1026,Merchandise Displayers and Window Trimmers,,cool,0.37,Minimal,0.169,0,2.7,164.8,169.2,17.2,High school diploma or equivalent,1,3,39390,Moderate,,0.0,0.0
+27-1027,Set and Exhibit Designers,,cool,0.37,Minimal,0.24,1,1.4,31.6,32.0,2.2,Bachelor's degree,1,5,75240,High,,27.7,4.2
+27-2012,Producers and Directors,,cool,0.37,Minimal,0.167,0,4.0,181.0,188.3,12.1,Bachelor's degree,0,4,90360,High,,19.3,17.4
+27-2021,Athletes and Sports Competitors,,cool,0.23,Not exposed,0.222,1,5.5,22.9,24.1,2.2,No formal educational credential,1,2,66710,Moderate,,7.7,4.4
+27-2022,Coaches and Scouts,,cool,0.37,Minimal,0.169,0,6.1,298.8,316.9,36.4,Bachelor's degree,1,4,47320,Moderate,,14.5,17.1
+27-2023,"Umpires, Referees, and Other Sports Officials",,cool,0.37,Minimal,0.087,0,5.2,18.2,19.2,4.3,High school diploma or equivalent,1,2,40710,Moderate,,0.0,4.5
+27-2032,Choreographers,,cool,0.19,Not exposed,0.157,0,3.1,4.7,4.9,0.6,High school diploma or equivalent,0,3,55310,Moderate,,0.5,0.0
+27-2041,Music Directors and Composers,,cool,0.28,Not exposed,0.137,0,1.2,51.1,51.7,4.2,Bachelor's degree,0,4,73710,High,,8.6,3.2
+27-3011,Broadcast Announcers and Radio Disc Jockeys,,heat,0.47,Moderate,0.409,1,-7.6,21.8,20.2,2.0,Bachelor's degree,1,4,47340,Very high,,3.9,13.1
+27-3023,"News Analysts, Reporters, and Journalists",Journalists,burnt,0.54,High,0.383,1,-5.9,47.1,44.3,3.4,Bachelor's degree,1,4,62200,Very high,,19.2,37.6
+27-3031,Public Relations Specialists,,cool,0.43,Moderate,0.365,1,1.8,314.5,320.2,23.0,Bachelor's degree,1,4,74750,Very high,,10.6,17.4
+27-3041,Editors,Editors,burnt,0.55,High,0.367,1,-1.1,105.0,103.8,7.9,Bachelor's degree,0,4,77920,Very high,,16.4,40.3
+27-3042,Technical Writers,,heat,0.55,High,0.373,1,0.8,46.4,46.7,3.2,Bachelor's degree,0,4,90390,Very high,,25.7,20.7
+27-3043,Writers and Authors,Writers & copywriters,heat,0.55,High,0.454,1,-0.3,140.3,139.9,11.9,Bachelor's degree,1,4,76910,Very high,,15.3,20.4
+27-3091,Interpreters and Translators,Translators & interpreters,change,0.59,High,0.492,1,2.0,73.9,75.4,6.0,Bachelor's degree,1,4,60170,Very high,,0.1,29.7
+27-3092,Court Reporters and Simultaneous Captioners,,heat,0.54,High,0.202,1,-0.1,19.9,19.9,1.8,Postsecondary nondegree award,1,3,72420,Very high,,14.0,48.3
+27-4011,Audio and Video Technicians,,cool,0.35,Minimal,0.172,0,3.9,87.6,91.1,6.6,Postsecondary nondegree award,1,3,58100,High,,28.5,9.3
+27-4012,Broadcast Technicians,,other,0.35,Minimal,0.14,0,-3.1,24.1,23.3,1.6,Associate's degree,1,3,59570,High,,52.9,37.0
+27-4014,Sound Engineering Technicians,,other,0.35,Minimal,0.072,0,-3.1,15.0,14.6,1.0,Postsecondary nondegree award,1,3,73130,Moderate,,38.5,4.6
+27-4021,Photographers,,cool,0.39,Moderate,0.246,1,-0.7,145.0,144.0,10.7,High school diploma or equivalent,1,3,44660,High,,14.9,0.0
+27-4031,"Camera Operators, Television, Video, and Film",,cool,0.35,Minimal,0.205,1,1.3,32.6,33.0,2.5,Bachelor's degree,1,3,74990,High,,9.6,0.0
+27-4032,Film and Video Editors,Video editors,cool,0.35,Minimal,0.116,0,3.7,39.4,40.8,3.1,Bachelor's degree,1,4,75420,High,,26.4,13.1
+29-1011,Chiropractors,,cool,0.2,Not exposed,0.111,0,8.7,61.7,67.0,2.6,Doctoral or professional degree,1,5,79200,Moderate,,28.8,73.2
+29-1021,"Dentists, General",Dentists,cool,0.15,Not exposed,0.046,0,5.7,141.9,150.0,4.2,Doctoral or professional degree,1,5,170950,Moderate,,20.8,65.2
+29-1022,Oral and Maxillofacial Surgeons,,cool,0.15,Not exposed,0.026,0,5.6,5.6,5.9,0.2,Doctoral or professional degree,1,5,352220,Low,,48.7,75.9
+29-1023,Orthodontists,,cool,0.15,Not exposed,0.179,0,6.0,7.1,7.5,0.2,Doctoral or professional degree,1,5,289140,Moderate,,20.8,26.2
+29-1024,Prosthodontists,,cool,0.15,Not exposed,0.015,0,5.8,1.0,1.1,0.0,Doctoral or professional degree,1,5,311180,Low,,26.5,32.3
+29-1031,Dietitians and Nutritionists,,cool,0.41,Minimal,0.221,1,7.7,86.3,93.0,5.7,Bachelor's degree,1,5,76400,Very high,,33.3,30.7
+29-1041,Optometrists,,cool,0.24,Not exposed,0.066,0,9.5,45.1,49.4,2.0,Doctoral or professional degree,1,5,136570,Low,,34.8,64.5
+29-1051,Pharmacists,,cool,0.33,Minimal,0.278,1,5.2,325.2,342.3,12.5,Doctoral or professional degree,1,5,140910,High,,37.6,75.8
+29-1071,Physician Assistants,,cool,0.23,Not exposed,0.051,0,21.1,168.9,204.6,11.5,Master's degree,1,5,135880,Low,,35.4,66.4
+29-1081,Podiatrists,,cool,0.2,Not exposed,0.144,0,2.0,10.0,10.2,0.2,Doctoral or professional degree,1,5,160300,Moderate,,31.4,35.0
+29-1122,Occupational Therapists,,cool,0.2,Not exposed,0.106,0,14.8,169.6,194.8,10.0,Master's degree,1,5,100330,High,,18.8,38.1
+29-1123,Physical Therapists,,cool,0.28,Minimal,0.172,0,11.9,283.7,317.6,13.4,Doctoral or professional degree,1,5,102760,High,,14.5,38.3
+29-1124,Radiation Therapists,,cool,0.22,Not exposed,0.088,0,2.8,17.4,17.9,0.7,Associate's degree,1,3,105310,Moderate,,26.0,26.3
+29-1125,Recreational Therapists,,cool,0.2,Not exposed,0.065,0,4.8,15.6,16.3,1.4,Bachelor's degree,1,4,61960,Moderate,,5.2,18.2
+29-1126,Respiratory Therapists,,cool,0.3,Minimal,0.054,0,8.5,142.0,154.2,8.6,Associate's degree,1,3,82280,Low,,32.8,70.1
+29-1127,Speech-Language Pathologists,,cool,0.24,Not exposed,0.138,0,16.6,193.4,225.5,12.5,Master's degree,1,5,97870,High,,24.5,49.5
+29-1128,Exercise Physiologists,,cool,0.28,Minimal,0.123,0,12.8,21.2,23.9,1.4,Bachelor's degree,1,4,59460,Moderate,,25.3,26.3
+29-1129,"Therapists, All Other",,cool,0.2,Not exposed,0.097,0,12.6,56.1,63.2,3.6,Bachelor's degree,1,4,77930,High,,5.9,37.5
+29-1131,Veterinarians,,cool,0.14,Not exposed,0.155,0,9.4,91.1,99.6,3.1,Doctoral or professional degree,1,5,130100,High,,26.9,30.2
+29-1141,Registered Nurses,Nurses,cool,0.25,Not exposed,0.122,0,5.6,3465.4,3660.1,180.8,Bachelor's degree,1,4,97550,High,growing,20.3,34.6
+29-1151,Nurse Anesthetists,,cool,0.25,Not exposed,0.075,0,9.7,54.5,59.8,2.4,Master's degree,1,5,236590,Low,,48.2,71.5
+29-1161,Nurse Midwives,,cool,0.3,Minimal,0.125,0,11.5,8.2,9.1,0.4,Master's degree,1,5,134040,High,,22.1,71.6
+29-1171,Nurse Practitioners,,cool,0.25,Not exposed,0.143,0,41.0,336.3,474.1,29.4,Master's degree,1,5,132300,High,,32.1,76.0
+29-1181,Audiologists,,cool,0.24,Not exposed,0.149,0,11.0,14.2,15.7,0.6,Doctoral or professional degree,1,5,95780,High,,41.3,63.1
+29-1211,Anesthesiologists,,cool,0.27,Not exposed,0.036,0,3.6,41.5,43.0,1.1,Doctoral or professional degree,1,5,391490,Low,,54.1,90.6
+29-1213,Dermatologists,,cool,0.28,Not exposed,0.113,0,6.8,12.2,13.0,0.4,Doctoral or professional degree,1,5,328730,Moderate,,19.3,27.3
+29-1214,Emergency Medicine Physicians,,cool,0.28,Not exposed,0.077,0,3.2,34.9,36.1,0.9,Doctoral or professional degree,1,5,335550,High,,37.6,56.9
+29-1215,Family Medicine Physicians,Doctors,cool,0.29,Not exposed,0.165,0,3.3,114.3,118.0,2.9,Doctoral or professional degree,1,5,244180,High,,15.4,71.5
+29-1216,General Internal Medicine Physicians,,cool,0.29,Not exposed,0.163,0,4.0,73.1,76.0,1.9,Doctoral or professional degree,1,5,256560,High,,45.0,71.4
+29-1217,Neurologists,,cool,0.28,Not exposed,0.129,0,6.4,11.4,12.1,0.3,Doctoral or professional degree,1,5,248560,High,,48.6,76.2
+29-1218,Obstetricians and Gynecologists,,cool,0.27,Not exposed,0.156,0,1.7,22.8,23.2,0.5,Doctoral or professional degree,1,5,292910,High,,31.5,63.4
+29-1221,"Pediatricians, General",,cool,0.29,Not exposed,0.145,0,1.5,42.2,42.9,1.0,Doctoral or professional degree,1,5,210040,High,,18.8,31.0
+29-1222,"Physicians, Pathologists",,cool,0.28,Not exposed,0.124,0,4.8,11.8,12.4,0.3,Doctoral or professional degree,1,5,312400,High,,36.9,54.9
+29-1223,Psychiatrists,,cool,0.27,Not exposed,0.167,0,7.2,30.0,32.1,0.9,Doctoral or professional degree,1,5,281870,High,,31.5,71.9
+29-1224,Radiologists,,cool,0.28,Not exposed,0.142,0,3.4,28.7,29.6,0.7,Doctoral or professional degree,1,5,420860,High,,49.3,56.3
+29-1229,"Physicians, All Other",,cool,0.28,Not exposed,0.113,0,3.4,367.4,380.1,9.4,Doctoral or professional degree,1,5,265930,High,,36.9,64.0
+29-1241,"Ophthalmologists, Except Pediatric",,cool,0.28,Not exposed,0.088,0,4.5,9.7,10.2,0.2,Doctoral or professional degree,1,5,300080,Moderate,,40.4,51.3
+29-1291,Acupuncturists,,cool,0.23,Not exposed,0.055,0,8.6,14.8,16.0,0.8,Master's degree,1,5,76040,Moderate,,6.5,18.4
+29-1292,Dental Hygienists,,cool,0.16,Not exposed,0.057,0,8.0,225.3,243.2,15.0,Associate's degree,1,3,98100,Low,,4.8,11.1
+29-1299,"Healthcare Diagnosing or Treating Practitioners, All Other",,cool,0.23,Not exposed,0.134,0,5.5,39.6,41.8,1.9,Master's degree,1,5,115210,High,,23.7,29.9
+29-2031,Cardiovascular Technologists and Technicians,,cool,0.3,Minimal,0.089,0,3.7,64.5,66.9,3.4,Associate's degree,1,3,74310,Moderate,,12.0,19.3
+29-2032,Diagnostic Medical Sonographers,,cool,0.22,Not exposed,0.075,0,13.9,92.2,105.1,6.0,Associate's degree,1,3,96590,Moderate,,13.6,15.0
+29-2033,Nuclear Medicine Technologists,,cool,0.22,Not exposed,0.087,0,4.4,17.4,18.2,0.8,Associate's degree,1,3,101370,High,,18.3,16.5
+29-2034,Radiologic Technologists and Technicians,,cool,0.22,Not exposed,0.103,0,5.0,234.2,246.0,13.0,Associate's degree,1,3,80110,Moderate,,34.4,42.1
+29-2035,Magnetic Resonance Imaging Technologists,,cool,0.22,Not exposed,0.079,0,7.7,43.9,47.3,2.3,Associate's degree,0,3,95480,Moderate,,21.0,18.2
+29-2036,Medical Dosimetrists,,cool,0.3,Minimal,0.164,0,5.0,3.5,3.7,0.2,Bachelor's degree,1,4,147470,High,,53.6,47.6
+29-2043,Paramedics,,cool,0.22,Not exposed,0.077,0,5.7,102.2,108.0,4.3,Postsecondary nondegree award,0,3,60600,Low,,3.6,37.1
+29-2051,Dietetic Technicians,,cool,0.3,Minimal,0.125,0,2.7,32.1,32.9,4.2,Associate's degree,1,3,37640,High,,11.3,0.0
+29-2052,Pharmacy Technicians,,cool,0.3,Minimal,0.193,1,6.4,471.2,501.3,44.7,High school diploma or equivalent,1,3,45750,High,,8.8,21.9
+29-2053,Psychiatric Technicians,,cool,0.3,Minimal,0.062,0,22.3,161.5,197.5,17.0,Postsecondary nondegree award,0,3,45130,Moderate,,4.8,3.1
+29-2055,Surgical Technologists,,cool,0.3,Minimal,0.029,0,5.0,118.4,124.3,7.1,Postsecondary nondegree award,1,3,64650,Low,,14.8,32.3
+29-2056,Veterinary Technologists and Technicians,,cool,0.14,Not exposed,0.07,0,9.4,131.4,143.8,13.4,Associate's degree,1,3,47380,Moderate,,9.9,16.0
+29-2057,Ophthalmic Medical Technicians,,cool,0.35,Moderate,0.007,0,21.4,72.5,88.0,11.8,Postsecondary nondegree award,1,3,45570,Low,,2.3,2.4
+29-2061,Licensed Practical and Licensed Vocational Nurses,,cool,0.22,Minimal,0.034,0,3.0,666.9,686.7,51.8,Postsecondary nondegree award,1,3,64400,Low,,14.1,18.0
+29-2072,Medical Records Specialists,Medical records & coding,change,0.51,High,0.264,1,7.8,200.7,216.3,14.0,Postsecondary nondegree award,1,3,51140,Very high,,10.0,25.7
+29-2081,"Opticians, Dispensing",,cool,0.24,Not exposed,0.136,0,4.2,74.3,77.4,5.6,High school diploma or equivalent,1,3,47260,Moderate,,11.6,47.0
+29-2091,Orthotists and Prosthetists,,cool,0.18,Not exposed,0.051,0,12.9,9.5,10.7,0.7,Master's degree,1,5,81110,Low,,49.7,53.6
+29-2092,Hearing Aid Specialists,,cool,0.18,Not exposed,0.095,0,19.4,11.2,13.4,0.9,High school diploma or equivalent,1,3,65160,Moderate,,28.2,0.2
+29-2099,"Health Technologists and Technicians, All Other",,cool,0.3,Minimal,0.097,0,5.9,185.6,196.4,12.4,Postsecondary nondegree award,1,3,50290,High,,9.0,24.4
+29-9091,Athletic Trainers,,cool,0.25,Not exposed,0.111,0,12.7,35.2,39.6,2.4,Master's degree,1,5,62520,Moderate,,9.8,38.1
+29-9092,Genetic Counselors,,cool,0.2,Not exposed,0.311,1,10.4,4.2,4.6,0.3,Master's degree,1,5,100040,Very high,,32.3,43.8
+29-9093,Surgical Assistants,,cool,0.23,Not exposed,0.012,0,6.1,24.4,25.9,1.4,Postsecondary nondegree award,1,3,66800,Low,,12.1,23.0
+29-9099,"Healthcare Practitioners and Technical Workers, All Other",,cool,0.23,Not exposed,0.139,0,5.1,39.1,41.0,2.2,Postsecondary nondegree award,1,5,65790,Moderate,,16.3,52.6
+31-1131,Nursing Assistants,Nursing & care assistants,cool,0.14,Not exposed,0.029,0,2.6,1505.9,1544.9,196.2,Postsecondary nondegree award,1,3,42260,Low,growing,0.0,0.0
+31-1132,Orderlies,,cool,0.15,Not exposed,0.0,0,4.0,52.8,54.9,7.2,High school diploma or equivalent,1,2,38290,Low,,0.0,0.0
+31-1133,Psychiatric Aides,,cool,0.14,Not exposed,0.068,0,1.9,36.9,37.6,4.9,High school diploma or equivalent,1,2,44910,Low,,0.0,9.3
+31-2011,Occupational Therapy Assistants,,cool,0.3,Minimal,0.086,0,21.5,52.2,63.4,8.1,Associate's degree,1,3,72300,Moderate,,3.4,7.4
+31-2012,Occupational Therapy Aides,,cool,0.15,Not exposed,0.046,0,3.6,4.4,4.6,0.6,High school diploma or equivalent,1,3,39160,Moderate,,4.0,0.0
+31-2021,Physical Therapist Assistants,,cool,0.17,Not exposed,0.044,0,23.0,114.1,140.4,18.5,Associate's degree,1,3,68380,Low,,11.7,17.7
+31-2022,Physical Therapist Aides,,cool,0.15,Not exposed,0.038,0,4.0,49.0,51.0,6.4,High school diploma or equivalent,1,2,35240,Low,,2.4,5.7
+31-9011,Massage Therapists,,cool,0.17,Not exposed,0.012,0,15.3,155.4,179.1,20.4,Postsecondary nondegree award,1,3,58450,Low,,0.0,0.0
+31-9091,Dental Assistants,,cool,0.155,Not exposed,0.055,0,7.4,388.6,417.4,53.0,Postsecondary nondegree award,1,3,48070,Low,,4.6,13.2
+31-9092,Medical Assistants,,cool,0.35,Moderate,0.069,0,12.9,833.9,941.5,109.7,Postsecondary nondegree award,1,3,45690,Moderate,,22.2,28.8
+31-9093,Medical Equipment Preparers,,cool,0.15,Not exposed,0.021,0,10.8,79.9,88.6,10.7,High school diploma or equivalent,1,2,47700,Low,,16.7,37.6
+31-9094,Medical Transcriptionists,Transcriptionists,heat,0.65,High,0.084,0,-4.4,42.0,40.2,6.2,Postsecondary nondegree award,1,3,40410,High,,3.2,13.5
+31-9095,Pharmacy Aides,,cool,0.15,Not exposed,0.089,0,-0.7,39.2,39.0,5.1,High school diploma or equivalent,1,2,37680,Moderate,,2.9,26.5
+31-9096,Veterinary Assistants and Laboratory Animal Caretakers,,cool,0.14,Not exposed,0.034,0,9.1,132.1,144.2,23.2,High school diploma or equivalent,1,2,38150,Moderate,,8.3,4.2
+31-9097,Phlebotomists,,cool,0.15,Not exposed,0.022,0,6.8,143.9,153.7,18.0,Postsecondary nondegree award,1,3,45230,Low,,8.2,15.8
+31-9099,"Healthcare Support Workers, All Other",,cool,0.225,Not exposed,0.054,0,4.8,113.9,119.4,14.1,High school diploma or equivalent,1,2,48430,Moderate,,0.1,2.5
+33-1011,First-Line Supervisors of Correctional Officers,,other,0.14,Not exposed,0.124,0,-2.5,56.3,54.8,3.7,High school diploma or equivalent,0,3,77970,Moderate,,14.4,85.5
+33-1012,First-Line Supervisors of Police and Detectives,,cool,0.23,Not exposed,0.083,0,3.3,160.2,165.4,10.6,High school diploma or equivalent,0,2,106040,Moderate,,12.0,83.3
+33-1021,First-Line Supervisors of Firefighting and Prevention Workers,,cool,0.24,Not exposed,0.009,0,3.7,101.6,105.4,6.6,Postsecondary nondegree award,0,3,93530,Low,,19.1,59.1
+33-1091,First-Line Supervisors of Security Workers,,cool,0.2,Not exposed,0.084,0,3.7,82.7,85.7,6.8,High school diploma or equivalent,0,2,55940,Moderate,,17.5,49.6
+33-2011,Firefighters,Firefighters,cool,0.18,Not exposed,0.07,0,3.7,355.3,368.4,26.8,Postsecondary nondegree award,1,2,59280,Low,,6.2,41.2
+33-2021,Fire Inspectors and Investigators,,cool,0.27,Not exposed,0.113,0,4.2,14.7,15.3,1.6,Postsecondary nondegree award,0,3,75920,Moderate,,14.7,75.8
+33-2022,Forest Fire Inspectors and Prevention Specialists,,cool,0.26,Not exposed,0.049,0,13.1,3.0,3.4,0.4,High school diploma or equivalent,0,3,56870,Moderate,,13.0,40.7
+33-3011,Bailiffs,,heat,0.39,Moderate,0.209,1,-1.9,18.0,17.7,1.6,High school diploma or equivalent,1,3,56600,Moderate,,1.7,46.4
+33-3012,Correctional Officers and Jailers,,other,0.14,Not exposed,0.108,0,-7.4,397.8,368.2,28.4,High school diploma or equivalent,1,2,58940,Moderate,,5.9,47.8
+33-3021,Detectives and Criminal Investigators,,cool,0.23,Not exposed,0.145,0,0.2,120.5,120.7,7.8,High school diploma or equivalent,0,3,93790,High,,25.7,98.2
+33-3031,Fish and Game Wardens,,other,0.2,Not exposed,0.125,0,-5.7,6.2,5.8,0.5,Bachelor's degree,1,3,74060,Moderate,,25.9,64.4
+33-3041,Parking Enforcement Workers,,other,0.2,Not exposed,0.153,0,-1.1,9.4,9.3,0.8,High school diploma or equivalent,1,2,46730,Moderate,,0.0,47.4
+33-3051,Police and Sheriff's Patrol Officers,,cool,0.23,Minimal,0.143,0,3.5,693.2,717.3,51.5,High school diploma or equivalent,1,3,76210,High,,11.0,89.8
+33-3052,Transit and Railroad Police,,cool,0.14,Not exposed,0.086,0,3.2,4.4,4.5,0.3,High school diploma or equivalent,1,3,90230,Moderate,,1.6,52.6
+33-9011,Animal Control Workers,,cool,0.2,Not exposed,0.203,1,4.0,13.8,14.3,1.5,High school diploma or equivalent,1,2,45660,Moderate,,4.1,64.7
+33-9021,Private Detectives and Investigators,,cool,0.39,Moderate,0.172,0,5.5,39.5,41.7,3.2,High school diploma or equivalent,0,3,51220,High,,13.2,66.1
+33-9031,Gambling Surveillance Officers and Gambling Investigators,,heat,0.295,Moderate,0.156,0,-1.8,9.8,9.6,1.1,High school diploma or equivalent,0,2,43370,High,,15.6,48.0
+33-9032,Security Guards,Security guards,cool,0.2,Not exposed,0.139,0,0.9,1294.3,1305.6,156.0,High school diploma or equivalent,1,2,38020,Moderate,declining,17.0,43.6
+33-9091,Crossing Guards and Flaggers,,cool,0.2,Not exposed,0.189,1,3.5,94.8,98.1,17.3,No formal educational credential,1,2,38100,Moderate,,0.0,0.0
+33-9092,"Lifeguards, Ski Patrol, and Other Recreational Protective Service Workers",,cool,0.2,Not exposed,0.034,0,5.5,162.0,170.8,45.4,No formal educational credential,1,2,33580,Low,,0.0,0.0
+33-9093,Transportation Security Screeners,,other,0.2,Not exposed,0.211,1,-4.2,53.5,51.2,4.5,High school diploma or equivalent,1,2,66770,Moderate,,0.1,6.8
+33-9094,School Bus Monitors,,other,0.2,Not exposed,0.275,1,-1.9,76.7,75.3,13.4,High school diploma or equivalent,1,2,35100,High,,0.0,0.0
+33-9099,"Protective Service Workers, All Other",,cool,0.2,Not exposed,0.051,0,3.0,82.1,84.6,22.6,High school diploma or equivalent,1,2,42540,Moderate,,18.8,71.7
+35-1011,Chefs and Head Cooks,,cool,0.25,Not exposed,0.151,0,6.6,220.3,234.7,25.2,High school diploma or equivalent,0,3,62470,Moderate,,10.7,7.6
+35-1012,First-Line Supervisors of Food Preparation and Serving Workers,,cool,0.215,Not exposed,0.117,0,5.4,1236.4,1303.5,171.5,High school diploma or equivalent,0,2,44080,High,,9.2,4.3
+35-2011,"Cooks, Fast Food",,cool,0.18,Not exposed,0.191,1,0.6,640.5,644.1,86.4,No formal educational credential,1,2,30890,Moderate,,0.0,0.0
+35-2012,"Cooks, Institution and Cafeteria",,cool,0.18,Not exposed,0.072,0,2.8,454.0,466.6,62.9,No formal educational credential,1,2,37450,Low,,0.9,0.0
+35-2013,"Cooks, Private Household",,cool,0.18,Not exposed,0.26,1,5.1,35.4,37.2,5.0,Postsecondary nondegree award,0,3,47940,Moderate,,0.0,0.0
+35-2014,"Cooks, Restaurant",Cooks,cool,0.18,Not exposed,0.172,0,12.1,1417.5,1588.8,218.6,No formal educational credential,0,2,37390,Moderate,,0.0,0.0
+35-2015,"Cooks, Short Order",,other,0.18,Not exposed,0.142,0,-5.2,138.7,131.5,17.4,No formal educational credential,1,2,35880,Low,,0.0,0.0
+35-2021,Food Preparation Workers,,other,0.13,Not exposed,0.137,0,-3.0,908.5,881.3,135.7,No formal educational credential,1,2,35320,Low,,0.0,0.0
+35-3011,Bartenders,,cool,0.26,Not exposed,0.178,0,5.0,762.6,800.5,121.2,No formal educational credential,1,2,34340,Moderate,,0.0,0.2
+35-3023,Fast Food and Counter Workers,,cool,0.24,Not exposed,0.164,0,5.8,3855.9,4079.1,827.4,No formal educational credential,1,2,31200,Moderate,,0.0,0.0
+35-3031,Waiters and Waitresses,Waiters,cool,0.28,Minimal,0.261,1,2.0,2284.4,2330.9,423.1,No formal educational credential,1,2,35230,Moderate,growing,0.0,0.0
+35-3041,"Food Servers, Nonrestaurant",,cool,0.25,Not exposed,0.117,0,4.5,296.3,309.6,48.8,No formal educational credential,1,2,35360,Moderate,,0.0,0.0
+35-9011,Dining Room and Cafeteria Attendants and Bartender Helpers,,cool,0.185,Not exposed,0.061,0,5.3,546.6,575.5,95.3,No formal educational credential,1,2,33980,Low,,0.0,0.0
+35-9021,Dishwashers,Dishwashers & kitchen helpers,other,0.13,Not exposed,0.018,0,-1.0,480.4,475.6,68.9,No formal educational credential,1,2,34810,Low,,0.0,0.0
+35-9031,"Hosts and Hostesses, Restaurant, Lounge, and Coffee Shop",,cool,0.21,Not exposed,0.305,1,3.4,444.2,459.5,107.1,No formal educational credential,1,2,31200,High,,0.0,0.0
+37-1011,First-Line Supervisors of Housekeeping and Janitorial Workers,,cool,0.21,Not exposed,0.158,0,3.2,265.2,273.6,30.8,High school diploma or equivalent,0,2,49100,High,,2.5,2.6
+37-1012,"First-Line Supervisors of Landscaping, Lawn Service, and Groundskeeping Workers",,cool,0.155,Not exposed,0.114,0,4.0,243.3,253.0,23.9,High school diploma or equivalent,0,3,58430,High,,9.1,12.6
+37-2011,"Janitors and Cleaners, Except Maids and Housekeeping Cleaners",Cleaners,cool,0.12,Not exposed,0.108,0,2.2,2432.6,2486.2,321.8,No formal educational credential,1,3,36840,Low,declining,0.0,0.0
+37-2012,Maids and Housekeeping Cleaners,,cool,0.13,Not exposed,0.008,0,0.6,1332.1,1339.5,175.5,No formal educational credential,1,2,35510,Low,,0.0,0.0
+37-2021,Pest Control Workers,,cool,0.13,Not exposed,0.115,0,5.5,108.7,114.7,13.7,High school diploma or equivalent,1,2,45250,Moderate,,2.0,8.3
+37-3011,Landscaping and Groundskeeping Workers,,cool,0.12,Not exposed,0.043,0,4.7,1188.6,1244.2,149.5,No formal educational credential,1,2,39150,Low,,0.0,0.0
+37-3012,"Pesticide Handlers, Sprayers, and Applicators, Vegetation",,cool,0.13,Not exposed,0.082,0,3.9,25.7,26.7,3.3,High school diploma or equivalent,1,2,46340,Low,,10.1,7.9
+37-3013,Tree Trimmers and Pruners,,cool,0.18,Not exposed,0.03,0,4.2,70.6,73.6,7.9,High school diploma or equivalent,1,2,50960,Low,,0.0,0.0
+39-1013,First-Line Supervisors of Gambling Services Workers,,cool,0.45,Moderate,0.26,1,3.5,27.2,28.1,2.6,High school diploma or equivalent,0,2,63820,High,,10.9,10.0
+39-1014,"First-Line Supervisors of Entertainment and Recreation Workers, Except Gambling Services",,cool,0.251,Not exposed,0.251,1,5.3,109.3,115.1,10.6,High school diploma or equivalent,0,2,48560,High,,2.3,4.5
+39-1022,First-Line Supervisors of Personal Service Workers,,cool,0.251,Not exposed,0.291,1,6.3,122.5,130.2,12.0,High school diploma or equivalent,0,3,48590,High,,8.1,2.1
+39-2011,Animal Trainers,,cool,0.14,Not exposed,0.058,0,4.2,47.8,49.7,6.5,High school diploma or equivalent,1,2,39990,Low,,0.0,0.0
+39-2021,Animal Caretakers,,cool,0.14,Not exposed,0.249,1,12.1,365.3,409.4,62.8,High school diploma or equivalent,1,2,35360,Moderate,,0.0,0.0
+39-3011,Gambling Dealers,,cool,0.45,Moderate,0.285,1,3.4,88.9,91.9,13.3,High school diploma or equivalent,1,2,34320,Moderate,,2.8,0.0
+39-3012,Gambling and Sports Book Writers and Runners,,cool,0.45,Moderate,0.249,1,1.8,9.6,9.8,1.4,High school diploma or equivalent,1,2,34980,High,,1.4,0.0
+39-3021,Motion Picture Projectionists,,other,0.29,Minimal,0.052,0,-6.2,1.5,1.4,0.3,No formal educational credential,1,2,38270,Low,,6.7,0.0
+39-3031,"Ushers, Lobby Attendants, and Ticket Takers",,cool,0.29,Minimal,0.221,1,0.9,124.5,125.6,27.3,No formal educational credential,1,2,32910,Moderate,,0.0,0.0
+39-3091,Amusement and Recreation Attendants,,cool,0.235,Not exposed,0.287,1,3.7,408.4,423.6,100.4,No formal educational credential,1,2,32150,High,,0.0,0.0
+39-3093,"Locker Room, Coatroom, and Dressing Room Attendants",,cool,0.29,Minimal,0.181,1,6.4,16.0,17.1,4.0,High school diploma or equivalent,1,2,36300,Moderate,,0.0,0.9
+39-4011,Embalmers,,cool,0.17,Not exposed,0.026,0,0.7,3.9,4.0,0.7,Associate's degree,1,3,58780,Low,,9.4,46.7
+39-4021,Funeral Attendants,,cool,0.17,Not exposed,0.181,1,2.6,31.3,32.1,5.4,High school diploma or equivalent,1,2,35680,Moderate,,0.0,0.0
+39-4031,"Morticians, Undertakers, and Funeral Arrangers",,cool,0.17,Not exposed,0.11,0,3.0,26.7,27.5,3.0,Associate's degree,1,3,55010,Moderate,,5.9,29.2
+39-5011,Barbers,,cool,0.17,Not exposed,0.095,0,3.3,75.8,78.3,6.9,Postsecondary nondegree award,1,3,38210,Moderate,,0.0,29.1
+39-5012,"Hairdressers, Hairstylists, and Cosmetologists",Hairdressers,cool,0.17,Not exposed,0.069,0,7.7,595.0,640.9,73.4,Postsecondary nondegree award,1,3,35790,Moderate,,0.1,0.0
+39-5091,"Makeup Artists, Theatrical and Performance",,cool,0.18,Not exposed,0.133,0,6.1,4.3,4.6,0.6,Postsecondary nondegree award,1,3,97150,Moderate,,0.1,0.0
+39-5092,Manicurists and Pedicurists,,cool,0.18,Not exposed,0.037,0,9.2,201.8,220.4,21.9,Postsecondary nondegree award,1,2,35760,Low,,0.0,0.0
+39-5093,Shampooers,,cool,0.18,Not exposed,0.092,0,5.6,15.4,16.2,2.2,No formal educational credential,1,2,32600,Low,,0.0,0.0
+39-5094,Skincare Specialists,,cool,0.18,Not exposed,0.084,0,8.8,104.2,113.3,14.2,Postsecondary nondegree award,1,3,45330,Moderate,,0.0,0.0
+39-6011,Baggage Porters and Bellhops,,heat,0.37,Moderate,0.196,1,-3.0,29.2,28.4,3.8,High school diploma or equivalent,1,2,37080,Moderate,,0.0,0.0
+39-6012,Concierges,,change,0.51,High,0.372,1,2.6,50.2,51.5,6.9,High school diploma or equivalent,1,2,38950,Very high,,0.5,0.0
+39-9011,Childcare Workers,,other,0.19,Not exposed,0.16,0,-2.0,1010.3,990.4,150.3,High school diploma or equivalent,1,2,34980,Moderate,,0.0,0.0
+39-9031,Exercise Trainers and Group Fitness Instructors,,cool,0.25,Not exposed,0.115,0,7.3,388.4,416.9,68.0,High school diploma or equivalent,1,3,47160,Moderate,,0.1,0.0
+39-9032,Recreation Workers,,cool,0.21,Not exposed,0.19,1,4.3,346.9,361.9,67.0,High school diploma or equivalent,1,4,36560,Moderate,,2.5,13.4
+39-9041,Residential Advisors,,cool,0.21,Not exposed,0.144,0,3.5,94.1,97.4,16.5,High school diploma or equivalent,1,3,42240,High,,2.2,2.4
+41-1011,First-Line Supervisors of Retail Sales Workers,,other,0.36,Minimal,0.13,0,-3.7,1419.8,1367.4,113.5,High school diploma or equivalent,0,2,48520,High,,8.3,8.2
+41-1012,First-Line Supervisors of Non-Retail Sales Workers,,cool,0.494,Moderate,0.169,0,0.5,311.9,313.6,21.7,High school diploma or equivalent,0,4,87520,Very high,,18.4,30.9
+41-2011,Cashiers,Cashiers,heat,0.39,Moderate,0.298,1,-6.5,3106.3,2905.7,521.3,No formal educational credential,1,2,32880,High,declining,0.0,0.0
+41-2012,Gambling Change Persons and Booth Cashiers,,heat,0.39,Moderate,0.143,0,-1.9,22.0,21.6,3.9,No formal educational credential,1,2,36220,Moderate,,0.0,7.3
+41-2022,Parts Salespersons,,cool,0.38,Moderate,0.244,1,3.0,273.3,281.6,30.0,No formal educational credential,1,2,38630,High,,13.3,0.4
+41-2031,Retail Salespersons,Shop salespersons,cool,0.38,Moderate,0.299,1,-0.3,3998.1,3984.1,520.6,No formal educational credential,1,2,35410,Very high,growing,0.1,0.0
+41-3011,Advertising Sales Agents,,heat,0.44,Moderate,0.353,1,-7.2,99.3,92.2,7.8,High school diploma or equivalent,1,3,64820,Very high,,21.1,18.6
+41-3021,Insurance Sales Agents,Insurance agents,change,0.53,High,0.228,1,3.3,572.6,591.4,43.1,High school diploma or equivalent,1,4,62280,Very high,,8.2,21.5
+41-3031,"Securities, Commodities, and Financial Services Sales Agents",Securities & finance dealers,change,0.63,High,0.232,1,1.4,531.0,538.5,35.1,Bachelor's degree,1,4,78660,Very high,,27.2,36.7
+41-3041,Travel Agents,Travel agents,heat,0.56,High,0.237,1,0.2,61.5,61.7,5.9,High school diploma or equivalent,1,3,50160,Very high,,6.9,1.0
+41-3091,"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",,cool,0.49,Moderate,0.449,1,2.7,1272.7,1306.7,115.7,High school diploma or equivalent,1,2,69990,Very high,,19.9,18.7
+41-4011,"Sales Representatives, Wholesale and Manufacturing, Technical and Scientific Products",,change,0.5,High,0.313,1,1.2,292.0,295.5,23.6,Bachelor's degree,1,4,104920,Very high,,11.9,5.5
+41-4012,"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",Sales representatives,cool,0.49,Moderate,0.305,1,-0.9,1279.4,1268.2,99.8,High school diploma or equivalent,1,4,72080,Very high,,4.2,1.0
+41-9011,Demonstrators and Product Promoters,,cool,0.42,Moderate,0.309,1,0.2,70.4,70.5,11.4,No formal educational credential,1,2,39320,High,,0.0,0.0
+41-9012,Models,,other,0.25,Not exposed,0.337,1,-2.1,4.2,4.1,0.7,No formal educational credential,1,2,48470,High,,0.0,0.0
+41-9021,Real Estate Brokers,,cool,0.35,Minimal,0.249,1,0.8,103.5,104.3,7.8,High school diploma or equivalent,0,4,73220,Very high,,16.2,54.4
+41-9022,Real Estate Sales Agents,Real estate agents,cool,0.35,Minimal,0.265,1,1.7,427.0,434.5,32.6,High school diploma or equivalent,1,2,52830,Very high,,14.0,47.5
+41-9031,Sales Engineers,,change,0.51,High,0.297,1,2.8,51.6,53.0,3.8,Bachelor's degree,1,4,124900,Very high,,58.1,21.4
+41-9041,Telemarketers,Telemarketers,burnt,0.61,High,0.404,1,-21.4,60.9,47.8,5.8,No formal educational credential,1,2,35450,Very high,declining,4.9,3.7
+41-9091,"Door-to-Door Sales Workers, News and Street Vendors, and Related Workers",,heat,0.307,Moderate,0.257,1,-10.4,50.9,45.6,4.8,No formal educational credential,1,2,41380,Very high,,0.0,0.0
+43-1011,First-Line Supervisors of Office and Administrative Support Workers,,cool,0.43,Moderate,0.245,1,0.1,1506.1,1507.0,127.4,High school diploma or equivalent,0,3,69500,Very high,,15.9,17.7
+43-2011,"Switchboard Operators, Including Answering Service",,burnt,0.54,High,0.298,1,-26.0,35.4,26.2,3.1,High school diploma or equivalent,1,2,38630,Very high,,0.4,0.0
+43-2021,Telephone Operators,,burnt,0.54,High,0.342,1,-27.6,3.5,2.5,0.2,High school diploma or equivalent,1,2,41740,High,,0.4,0.2
+43-3011,Bill and Account Collectors,,heat,0.43,Moderate,0.233,1,-10.4,160.2,143.4,11.2,High school diploma or equivalent,1,2,47030,Very high,,5.5,9.4
+43-3021,Billing and Posting Clerks,Billing & posting clerks,heat,0.64,High,0.223,1,-0.1,418.0,417.7,37.0,High school diploma or equivalent,1,2,48500,Very high,,16.8,13.0
+43-3031,"Bookkeeping, Accounting, and Auditing Clerks",Bookkeeping & accounting clerks,burnt,0.64,High,0.244,1,-5.6,1532.4,1446.8,144.1,"Some college, no degree",1,3,50670,Very high,declining,8.9,0.0
+43-3041,Gambling Cage Workers,,heat,0.45,Moderate,0.218,1,-3.1,15.0,14.6,1.2,High school diploma or equivalent,1,2,37580,High,,1.5,0.0
+43-3051,Payroll and Timekeeping Clerks,Payroll clerks,burnt,0.61,High,0.218,1,-15.9,159.6,134.3,11.4,High school diploma or equivalent,1,3,58260,Very high,declining,13.9,10.2
+43-3061,Procurement Clerks,,burnt,0.6,High,0.256,1,-8.1,56.9,52.3,3.7,High school diploma or equivalent,1,2,50580,Very high,,5.7,6.2
+43-3071,Tellers,Bank tellers,burnt,0.58,High,0.25,1,-13.2,339.2,294.5,26.8,High school diploma or equivalent,1,2,43030,High,declining,6.5,7.3
+43-4011,Brokerage Clerks,,burnt,0.64,High,0.35,1,-7.6,36.9,34.1,3.4,High school diploma or equivalent,1,3,65750,Very high,,11.3,11.9
+43-4021,Correspondence Clerks,,burnt,0.6,High,0.285,1,-5.6,4.8,4.5,0.5,High school diploma or equivalent,1,2,46800,Very high,,5.1,22.4
+43-4031,"Court, Municipal, and License Clerks",,cool,0.43,Moderate,0.248,1,3.4,187.0,193.3,17.1,High school diploma or equivalent,1,2,48700,Very high,,5.8,59.7
+43-4041,"Credit Authorizers, Checkers, and Clerks",,burnt,0.64,High,0.185,1,-7.4,12.2,11.3,0.9,High school diploma or equivalent,1,2,50080,Very high,,4.5,27.5
+43-4051,Customer Service Representatives,Customer service reps (contact centre),burnt,0.58,High,0.408,1,-5.3,2666.0,2524.1,289.5,High school diploma or equivalent,1,2,44770,Very high,declining,1.2,0.0
+43-4061,"Eligibility Interviewers, Government Programs",,cool,0.435,Moderate,0.283,1,1.6,162.8,165.3,12.7,High school diploma or equivalent,1,3,54210,Very high,,6.4,47.2
+43-4071,File Clerks,,heat,0.37,Moderate,0.25,1,-15.8,76.2,64.2,5.6,High school diploma or equivalent,1,2,43600,Very high,,10.5,29.0
+43-4081,"Hotel, Motel, and Resort Desk Clerks",,change,0.51,High,0.236,1,1.8,264.6,269.5,35.5,High school diploma or equivalent,1,2,35070,Very high,,0.8,0.0
+43-4111,"Interviewers, Except Eligibility and Loan",,burnt,0.55,High,0.232,1,-10.4,153.6,137.6,13.2,High school diploma or equivalent,1,3,45920,Very high,,17.3,38.4
+43-4121,"Library Assistants, Clerical",,heat,0.46,Moderate,0.15,0,-6.4,89.5,83.8,12.3,High school diploma or equivalent,1,2,36910,High,,0.4,0.0
+43-4131,Loan Interviewers and Clerks,,burnt,0.6,High,0.283,1,-2.4,169.1,165.0,10.5,High school diploma or equivalent,1,3,50020,Very high,,20.8,80.5
+43-4141,New Accounts Clerks,,burnt,0.64,High,0.306,1,-6.5,37.9,35.5,2.3,High school diploma or equivalent,1,3,47670,High,,8.3,3.0
+43-4151,Order Clerks,,burnt,0.63,High,0.321,1,-17.5,78.9,65.1,6.3,"Some college, no degree",1,2,46170,Very high,,27.4,3.0
+43-4161,"Human Resources Assistants, Except Payroll and Timekeeping",,burnt,0.6,High,0.217,1,-6.2,96.5,90.5,7.9,Associate's degree,1,3,50610,Very high,,10.2,30.8
+43-4171,Receptionists and Information Clerks,Receptionists,burnt,0.57,High,0.241,1,-1.7,947.5,931.6,105.1,High school diploma or equivalent,1,2,38010,Very high,,1.8,0.0
+43-4181,Reservation and Transportation Ticket Agents and Travel Clerks,,change,0.56,High,0.331,1,2.5,120.1,123.1,11.8,High school diploma or equivalent,1,2,44390,Very high,,5.9,26.4
+43-5011,Cargo and Freight Agents,,change,0.505,High,0.21,1,6.2,100.3,106.4,9.0,High school diploma or equivalent,1,2,52260,Very high,,0.0,31.4
+43-5021,Couriers and Messengers,,cool,0.31,Minimal,0.125,0,8.0,228.9,247.1,23.8,High school diploma or equivalent,1,2,39200,Moderate,,0.0,0.0
+43-5031,Public Safety Telecommunicators,,cool,0.2,Not exposed,0.346,1,3.7,105.6,109.5,9.0,High school diploma or equivalent,1,2,53040,Very high,,15.7,56.1
+43-5032,"Dispatchers, Except Police, Fire, and Ambulance",,heat,0.5,High,0.232,1,-0.7,203.5,202.1,16.0,High school diploma or equivalent,1,2,50340,Very high,,1.1,1.0
+43-5041,"Meter Readers, Utilities",,heat,0.38,Moderate,0.23,1,-10.5,19.7,17.6,1.4,High school diploma or equivalent,1,2,48150,Moderate,,0.3,0.0
+43-5051,Postal Service Clerks,Postal service clerks,cool,0.41,Moderate,0.219,1,-0.3,70.9,70.7,5.3,No formal educational credential,1,2,62130,High,declining,0.5,0.9
+43-5052,Postal Service Mail Carriers,,cool,0.41,Moderate,0.123,0,-0.3,316.4,315.5,19.6,No formal educational credential,1,2,60550,Moderate,,0.0,0.0
+43-5053,"Postal Service Mail Sorters, Processors, and Processing Machine Operators",,heat,0.41,Moderate,0.06,0,-5.3,101.2,95.9,7.3,No formal educational credential,1,2,58470,Low,,0.0,0.0
+43-5061,"Production, Planning, and Expediting Clerks",,heat,0.44,Moderate,0.258,1,-1.3,392.1,387.1,32.6,High school diploma or equivalent,1,2,59650,Very high,,5.6,0.2
+43-5071,"Shipping, Receiving, and Inventory Clerks",Stock & warehouse clerks,other,0.37,Minimal,0.184,1,-7.6,827.7,765.0,61.3,High school diploma or equivalent,1,2,45260,High,declining,0.0,0.0
+43-5111,"Weighers, Measurers, Checkers, and Samplers, Recordkeeping",,other,0.37,Minimal,0.089,0,-4.8,53.6,51.0,4.7,High school diploma or equivalent,1,2,46380,Moderate,,4.3,9.3
+43-6011,Executive Secretaries and Executive Administrative Assistants,,heat,0.54,High,0.261,1,0.0,489.3,489.2,43.3,High school diploma or equivalent,0,3,76590,Very high,,3.8,6.2
+43-6012,Legal Secretaries and Administrative Assistants,,burnt,0.55,High,0.207,1,-5.2,157.6,149.3,18.1,High school diploma or equivalent,1,3,55570,Very high,,7.0,49.7
+43-6013,Medical Secretaries and Administrative Assistants,,change,0.53,High,0.182,1,4.8,979.0,1026.1,89.2,High school diploma or equivalent,1,2,45930,Very high,,1.6,0.0
+43-6014,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",Secretaries & admin assistants,burnt,0.58,High,0.256,1,-6.0,1889.8,1775.7,163.9,High school diploma or equivalent,1,2,47540,Very high,declining,6.4,2.4
+43-9021,Data Entry Keyers,Data entry clerks,burnt,0.7,High,0.315,1,-25.5,131.8,98.2,7.7,High school diploma or equivalent,1,2,41340,Very high,declining,7.3,51.6
+43-9022,Word Processors and Typists,Typists & word processors,burnt,0.65,High,0.265,1,-34.4,40.4,26.5,1.9,High school diploma or equivalent,1,2,49280,Very high,,4.9,23.2
+43-9031,Desktop Publishers,,heat,0.38,Moderate,0.311,1,-14.5,4.6,4.0,0.3,Associate's degree,1,3,55290,Very high,,19.9,15.3
+43-9041,Insurance Claims and Policy Processing Clerks,Insurance claims & policy clerks,burnt,0.64,High,0.307,1,-1.9,239.1,234.7,17.5,High school diploma or equivalent,1,2,49230,Very high,declining,0.3,0.0
+43-9051,"Mail Clerks and Mail Machine Operators, Except Postal Service",,heat,0.41,Moderate,0.083,0,-7.2,57.8,53.6,4.7,High school diploma or equivalent,1,2,39280,Moderate,,0.0,0.0
+43-9061,"Office Clerks, General",General office clerks,burnt,0.6,High,0.242,1,-6.0,2600.0,2443.7,249.0,High school diploma or equivalent,1,2,45010,Very high,,0.0,0.0
+43-9071,"Office Machine Operators, Except Computer",,heat,0.37,Moderate,0.162,0,-14.9,25.8,21.9,2.1,High school diploma or equivalent,1,2,40960,High,,0.1,0.0
+43-9081,Proofreaders and Copy Markers,Proofreaders & coding clerks,heat,0.51,High,0.369,1,-0.9,8.5,8.5,1.1,Bachelor's degree,1,4,51120,Very high,,0.0,8.2
+43-9111,Statistical Assistants,,burnt,0.57,High,0.318,1,-1.8,5.1,5.0,0.5,Bachelor's degree,1,4,50330,Very high,,47.8,40.2
+45-1011,"First-Line Supervisors of Farming, Fishing, and Forestry Workers",,cool,0.175,Not exposed,0.055,0,3.8,57.6,59.8,7.2,High school diploma or equivalent,0,3,59320,Low,,11.7,5.3
+45-2011,Agricultural Inspectors,,cool,0.303,Minimal,0.089,0,2.3,17.8,18.2,2.5,Bachelor's degree,1,2,49940,Moderate,,15.3,60.0
+45-2021,Animal Breeders,,cool,0.198,Not exposed,0.169,0,3.0,6.9,7.1,1.0,High school diploma or equivalent,1,2,51130,Moderate,,8.4,0.0
+45-2041,"Graders and Sorters, Agricultural Products",,other,0.187,Not exposed,0.039,0,-3.4,45.4,43.8,5.8,No formal educational credential,1,2,35730,Low,,0.0,0.0
+45-2091,Agricultural Equipment Operators,,cool,0.168,Not exposed,0.081,0,8.6,66.9,72.6,10.1,No formal educational credential,1,2,41730,Low,,0.0,0.0
+45-2092,"Farmworkers and Laborers, Crop, Nursery, and Greenhouse",Farmworkers,other,0.09,Not exposed,0.048,0,-2.4,546.8,533.6,72.5,No formal educational credential,1,2,35660,Low,growing,0.0,0.0
+45-2093,"Farmworkers, Farm, Ranch, and Aquacultural Animals",,other,0.118,Not exposed,0.144,0,-3.2,202.1,195.7,26.6,No formal educational credential,1,2,36670,Moderate,,0.0,5.9
+45-4011,Forest and Conservation Workers,,other,0.105,Not exposed,0.074,0,-1.5,14.7,14.5,2.2,High school diploma or equivalent,1,2,43680,Low,,1.0,19.6
+45-4021,Fallers,,other,0.12,Not exposed,0.075,0,-9.9,4.3,3.9,0.5,High school diploma or equivalent,1,2,52100,Low,,0.0,0.0
+45-4022,Logging Equipment Operators,,other,0.12,Not exposed,0.005,0,-3.8,29.3,28.2,3.7,High school diploma or equivalent,1,2,49740,Low,,0.0,10.6
+45-4023,Log Graders and Scalers,,other,0.12,Not exposed,0.061,0,-2.2,4.4,4.3,0.6,High school diploma or equivalent,1,2,46330,Low,,0.9,0.0
+47-1011,First-Line Supervisors of Construction Trades and Extraction Workers,,cool,0.285,Not exposed,0.11,0,5.0,913.3,959.4,67.0,High school diploma or equivalent,0,3,79920,Moderate,,19.1,9.4
+47-2011,Boilermakers,,other,0.21,Not exposed,0.041,0,-1.8,10.2,10.1,0.7,High school diploma or equivalent,1,2,76410,Low,,2.7,0.0
+47-2021,Brickmasons and Blockmasons,,cool,0.09,Not exposed,0.098,0,1.1,62.4,63.1,4.1,High school diploma or equivalent,1,2,62120,Low,,11.7,1.5
+47-2022,Stonemasons,,other,0.11,Not exposed,0.03,0,-5.4,9.3,8.8,0.5,High school diploma or equivalent,1,2,57390,Low,,7.4,8.7
+47-2031,Carpenters,Carpenters,cool,0.13,Not exposed,0.056,0,3.9,889.7,924.7,62.8,High school diploma or equivalent,1,2,60580,Low,growing,18.6,0.2
+47-2041,Carpet Installers,,other,0.1,Not exposed,0.063,0,-16.4,17.4,14.5,0.7,No formal educational credential,1,2,50340,Low,,4.1,0.0
+47-2042,"Floor Layers, Except Carpet, Wood, and Hard Tiles",,cool,0.1,Not exposed,0.036,0,9.0,29.8,32.4,2.2,No formal educational credential,1,2,56460,Low,,2.8,0.0
+47-2043,Floor Sanders and Finishers,,cool,0.1,Not exposed,0.0,0,1.4,4.7,4.7,0.3,No formal educational credential,1,2,50440,Low,,2.8,0.0
+47-2044,Tile and Stone Setters,,cool,0.1,Not exposed,0.072,0,9.8,45.2,49.6,3.3,No formal educational credential,1,2,55690,Low,,2.5,0.0
+47-2051,Cement Masons and Concrete Finishers,,cool,0.1,Not exposed,0.015,0,1.6,204.8,208.1,13.6,No formal educational credential,1,2,57020,Low,,0.9,0.0
+47-2053,Terrazzo Workers and Finishers,,other,0.1,Not exposed,0.077,0,-13.0,1.2,1.0,0.1,High school diploma or equivalent,1,2,76170,Low,,1.0,0.0
+47-2061,Construction Laborers,,cool,0.09,Not exposed,0.03,0,7.3,1489.3,1598.6,120.0,No formal educational credential,1,2,47120,Low,,0.0,0.0
+47-2071,"Paving, Surfacing, and Tamping Equipment Operators",,cool,0.13,Not exposed,0.007,0,-0.9,42.3,41.9,3.1,High school diploma or equivalent,1,2,53340,Low,,4.5,0.0
+47-2072,Pile Driver Operators,,other,0.13,Not exposed,0.0,0,-5.7,2.3,2.2,0.2,High school diploma or equivalent,1,2,73300,Low,,16.4,0.0
+47-2073,Operating Engineers and Other Construction Equipment Operators,,cool,0.13,Not exposed,0.098,0,4.6,489.5,511.8,39.2,High school diploma or equivalent,1,2,59850,Low,,0.2,10.4
+47-2081,Drywall and Ceiling Tile Installers,,cool,0.11,Not exposed,0.042,0,2.5,102.2,104.7,6.6,No formal educational credential,1,2,58930,Low,,4.7,0.0
+47-2082,Tapers,,other,0.11,Not exposed,0.05,0,-1.6,15.8,15.5,0.9,No formal educational credential,1,2,68270,Low,,0.0,0.0
+47-2111,Electricians,Electricians,cool,0.19,Not exposed,0.151,0,9.2,821.0,896.9,72.7,High school diploma or equivalent,1,3,63190,Moderate,,15.4,1.0
+47-2121,Glaziers,,cool,0.14,Not exposed,0.053,0,1.9,59.2,60.3,3.9,High school diploma or equivalent,1,2,57080,Low,,5.1,0.0
+47-2131,"Insulation Workers, Floor, Ceiling, and Wall",,cool,0.13,Not exposed,0.074,0,2.4,45.1,46.2,3.0,No formal educational credential,1,2,49120,Low,,0.1,0.0
+47-2132,"Insulation Workers, Mechanical",,cool,0.13,Not exposed,0.14,0,5.1,26.7,28.1,1.8,High school diploma or equivalent,1,2,58340,Moderate,,5.9,0.0
+47-2141,"Painters, Construction and Maintenance",,cool,0.13,Not exposed,0.093,0,3.0,326.9,336.7,24.9,No formal educational credential,1,2,49400,Low,,0.0,0.0
+47-2142,Paperhangers,,cool,0.13,Not exposed,0.072,0,4.3,2.3,2.4,0.2,No formal educational credential,1,2,52140,Low,,5.1,0.0
+47-2151,Pipelayers,,other,0.18,Not exposed,0.042,0,-3.1,33.2,32.2,2.1,No formal educational credential,1,2,49000,Low,,4.4,0.0
+47-2152,"Plumbers, Pipefitters, and Steamfitters",Plumbers,cool,0.18,Not exposed,0.074,0,6.8,510.6,545.2,42.0,High school diploma or equivalent,1,3,63800,Moderate,,16.8,0.0
+47-2161,Plasterers and Stucco Masons,,cool,0.11,Not exposed,0.1,0,2.8,22.9,23.6,1.5,No formal educational credential,1,2,57660,Low,,0.0,0.0
+47-2171,Reinforcing Iron and Rebar Workers,,other,0.11,Not exposed,0.055,0,-5.3,16.6,15.7,1.0,High school diploma or equivalent,1,2,58970,Low,,16.6,0.0
+47-2181,Roofers,Roofers,cool,0.13,Not exposed,0.009,0,5.3,166.9,175.6,12.0,No formal educational credential,1,2,55440,Low,,9.9,12.4
+47-2211,Sheet Metal Workers,,cool,0.21,Not exposed,0.064,0,2.5,131.1,134.4,9.8,High school diploma or equivalent,1,2,61800,Low,,13.8,0.7
+47-2221,Structural Iron and Steel Workers,,cool,0.11,Not exposed,0.03,0,3.1,68.3,70.4,5.9,High school diploma or equivalent,1,2,62780,Low,,15.2,2.4
+47-2231,Solar Photovoltaic Installers,,cool,0.14,Not exposed,0.16,0,36.5,31.1,42.4,4.2,High school diploma or equivalent,1,2,53140,Moderate,,25.2,0.0
+47-3011,"Helpers--Brickmasons, Blockmasons, Stonemasons, and Tile and Marble Setters",,other,0.09,Not exposed,0.07,0,-11.7,14.1,12.5,1.1,No formal educational credential,1,2,47550,Low,,1.0,0.0
+47-3012,Helpers--Carpenters,,other,0.09,Not exposed,0.03,0,-1.7,21.9,21.5,2.0,No formal educational credential,1,2,43780,Low,,0.1,0.0
+47-3013,Helpers--Electricians,,cool,0.09,Not exposed,0.063,0,0.6,65.0,65.4,6.1,High school diploma or equivalent,1,2,42670,Low,,19.8,19.3
+47-3014,"Helpers--Painters, Paperhangers, Plasterers, and Stucco Masons",,cool,0.09,Not exposed,0.027,0,1.5,7.6,7.7,0.7,No formal educational credential,1,2,40470,Low,,0.0,0.0
+47-3015,"Helpers--Pipelayers, Plumbers, Pipefitters, and Steamfitters",,cool,0.09,Not exposed,0.06,0,2.4,45.3,46.4,4.4,High school diploma or equivalent,1,2,42360,Low,,2.4,6.6
+47-3016,Helpers--Roofers,,cool,0.09,Not exposed,0.01,0,-0.1,6.1,6.1,0.6,No formal educational credential,1,2,44160,Low,,16.5,8.5
+47-4011,Construction and Building Inspectors,,cool,0.28,Not exposed,0.118,0,0.0,153.9,153.9,14.8,High school diploma or equivalent,0,3,74690,High,,29.6,55.6
+47-4021,Elevator and Escalator Installers and Repairers,,cool,0.17,Not exposed,0.061,0,5.7,24.7,26.1,1.9,High school diploma or equivalent,1,3,109910,Low,,22.8,24.0
+47-4031,Fence Erectors,,cool,0.09,Not exposed,0.058,0,5.6,30.6,32.3,2.5,No formal educational credential,1,2,47980,Low,,7.4,0.0
+47-4041,Hazardous Materials Removal Workers,,cool,0.09,Not exposed,0.022,0,1.5,52.7,53.5,4.3,High school diploma or equivalent,1,2,49450,Low,,0.3,13.4
+47-4051,Highway Maintenance Workers,,cool,0.09,Not exposed,0.021,0,3.4,161.8,167.3,11.8,High school diploma or equivalent,1,2,50260,Low,,10.7,0.0
+47-4061,Rail-Track Laying and Maintenance Equipment Operators,,cool,0.09,Not exposed,0.0,0,1.5,17.4,17.7,1.2,High school diploma or equivalent,1,2,70070,Low,,19.9,12.4
+47-4071,Septic Tank Servicers and Sewer Pipe Cleaners,,cool,0.1,Not exposed,0.087,0,7.8,31.9,34.4,2.8,High school diploma or equivalent,1,2,49880,Low,,5.2,0.0
+47-5011,"Derrick Operators, Oil and Gas",,cool,0.19,Not exposed,0.052,0,1.6,10.7,10.9,0.9,No formal educational credential,0,2,58620,Low,,2.1,6.8
+47-5012,"Rotary Drill Operators, Oil and Gas",,cool,0.19,Not exposed,0.057,0,0.8,12.7,12.9,1.1,No formal educational credential,0,2,67890,Low,,3.0,8.3
+47-5013,"Service Unit Operators, Oil and Gas",,cool,0.19,Not exposed,0.059,0,1.1,43.8,44.3,3.8,No formal educational credential,0,2,58160,Low,,21.3,11.3
+47-5022,"Excavating and Loading Machine and Dragline Operators, Surface Mining",,cool,0.15,Not exposed,0.097,0,1.0,34.7,35.0,2.4,High school diploma or equivalent,0,2,57430,Low,,0.6,0.2
+47-5023,"Earth Drillers, Except Oil and Gas",,cool,0.18,Not exposed,0.046,0,3.6,19.5,20.2,1.4,High school diploma or equivalent,0,2,60190,Low,,7.1,13.1
+47-5032,"Explosives Workers, Ordnance Handling Experts, and Blasters",,cool,0.16,Not exposed,0.034,0,0.0,5.2,5.2,0.4,High school diploma or equivalent,0,2,61390,Low,,21.5,71.0
+47-5041,Continuous Mining Machine Operators,,cool,0.17,Not exposed,0.044,0,3.2,14.0,14.4,1.4,No formal educational credential,1,2,61810,Low,,2.8,25.7
+47-5043,"Roof Bolters, Mining",,other,0.17,Not exposed,0.05,0,-18.9,2.2,1.8,0.1,High school diploma or equivalent,1,2,78540,Low,,1.4,31.1
+47-5044,"Loading and Moving Machine Operators, Underground Mining",,other,0.185,Not exposed,0.048,0,-15.8,5.9,5.0,0.4,No formal educational credential,1,2,74500,Low,,1.9,9.4
+47-5051,"Rock Splitters, Quarry",,cool,0.17,Not exposed,0.029,0,5.8,3.5,3.7,0.4,No formal educational credential,1,2,48740,Low,,0.5,0.0
+47-5071,"Roustabouts, Oil and Gas",,cool,0.19,Not exposed,0.009,0,3.6,45.5,47.1,4.1,No formal educational credential,1,2,46960,Low,,1.0,0.0
+47-5081,Helpers--Extraction Workers,,cool,0.11,Not exposed,0.028,0,1.7,7.1,7.2,0.7,High school diploma or equivalent,1,2,47730,Low,,7.8,16.6
+49-1011,"First-Line Supervisors of Mechanics, Installers, and Repairers",,cool,0.185,Not exposed,0.126,0,4.1,629.0,654.5,48.9,High school diploma or equivalent,0,3,79860,High,,23.4,14.8
+49-2011,"Computer, Automated Teller, and Office Machine Repairers",,other,0.245,Not exposed,0.159,0,-3.0,72.1,69.9,6.1,"Some college, no degree",1,2,47810,High,,27.2,1.3
+49-2021,"Radio, Cellular, and Tower Equipment Installers and Repairers",,cool,0.24,Not exposed,0.119,0,1.2,11.3,11.4,1.0,Associate's degree,1,3,63520,Moderate,,31.7,6.1
+49-2022,"Telecommunications Equipment Installers and Repairers, Except Line Installers",,other,0.24,Not exposed,0.18,1,-3.3,143.1,138.4,11.3,Postsecondary nondegree award,1,3,63890,High,,32.6,2.8
+49-2091,Avionics Technicians,,cool,0.25,Not exposed,0.14,0,9.4,19.8,21.6,1.7,Postsecondary nondegree award,1,3,82280,Moderate,,47.4,30.8
+49-2092,"Electric Motor, Power Tool, and Related Repairers",,cool,0.17,Not exposed,0.104,0,4.4,16.1,16.8,1.4,High school diploma or equivalent,0,3,56210,Low,,12.2,0.9
+49-2093,"Electrical and Electronics Installers and Repairers, Transportation Equipment",,cool,0.22,Not exposed,0.122,0,5.4,6.6,6.9,0.5,Postsecondary nondegree award,1,3,84890,Moderate,,37.6,20.2
+49-2094,"Electrical and Electronics Repairers, Commercial and Industrial Equipment",,cool,0.21,Not exposed,0.206,1,0.3,65.5,65.7,4.7,Postsecondary nondegree award,1,3,74090,Moderate,,50.7,10.8
+49-2095,"Electrical and Electronics Repairers, Powerhouse, Substation, and Relay",,cool,0.21,Not exposed,0.169,0,9.7,20.9,22.9,1.8,Postsecondary nondegree award,0,3,103020,Moderate,,36.5,12.8
+49-2096,"Electronic Equipment Installers and Repairers, Motor Vehicles",,other,0.21,Not exposed,0.104,0,-14.5,8.6,7.4,0.4,High school diploma or equivalent,1,3,48420,Moderate,,24.1,0.0
+49-2097,Audiovisual Equipment Installers and Repairers,,cool,0.24,Not exposed,0.124,0,4.8,22.4,23.4,2.2,Postsecondary nondegree award,1,3,52600,Moderate,,20.1,0.0
+49-2098,Security and Fire Alarm Systems Installers,,cool,0.17,Not exposed,0.163,0,6.8,86.3,92.1,8.5,High school diploma or equivalent,1,3,60070,Moderate,,10.9,0.0
+49-3011,Aircraft Mechanics and Service Technicians,,cool,0.19,Not exposed,0.062,0,5.4,140.0,147.6,11.4,Postsecondary nondegree award,1,3,79870,Low,,33.1,56.1
+49-3021,Automotive Body and Related Repairers,,cool,0.18,Not exposed,0.087,0,3.7,163.2,169.3,12.6,High school diploma or equivalent,1,2,54890,Low,,5.4,0.0
+49-3022,Automotive Glass Installers and Repairers,,cool,0.18,Not exposed,0.025,0,5.7,22.6,23.9,1.3,High school diploma or equivalent,1,2,47630,Low,,0.0,0.0
+49-3023,Automotive Service Technicians and Mechanics,Mechanics,cool,0.18,Not exposed,0.124,0,5.0,825.8,866.7,66.2,Postsecondary nondegree award,1,3,50620,Moderate,,18.4,4.4
+49-3031,Bus and Truck Mechanics and Diesel Engine Specialists,,cool,0.18,Not exposed,0.099,0,3.6,316.0,327.4,24.4,High school diploma or equivalent,1,3,61770,Low,,7.2,0.0
+49-3041,Farm Equipment Mechanics and Service Technicians,,cool,0.17,Not exposed,0.119,0,10.7,41.9,46.4,3.7,High school diploma or equivalent,1,3,56550,Moderate,,23.9,4.3
+49-3042,"Mobile Heavy Equipment Mechanics, Except Engines",,cool,0.17,Not exposed,0.077,0,6.7,180.3,192.5,15.0,High school diploma or equivalent,1,3,65510,Low,,10.4,0.8
+49-3043,Rail Car Repairers,,cool,0.17,Not exposed,0.043,0,2.6,20.1,20.6,1.6,High school diploma or equivalent,1,2,67530,Low,,15.1,0.0
+49-3051,Motorboat Mechanics and Service Technicians,,cool,0.18,Not exposed,0.07,0,4.9,25.0,26.2,2.6,High school diploma or equivalent,1,3,57550,Low,,15.7,0.0
+49-3052,Motorcycle Mechanics,,cool,0.18,Not exposed,0.064,0,2.1,14.2,14.5,1.4,Postsecondary nondegree award,1,3,48580,Low,,6.0,0.0
+49-3053,Outdoor Power Equipment and Other Small Engine Mechanics,,cool,0.175,Not exposed,0.041,0,2.3,38.3,39.2,3.8,High school diploma or equivalent,1,2,47880,Low,,8.2,1.0
+49-3091,Bicycle Repairers,,other,0.13,Not exposed,0.122,0,-5.7,12.2,11.5,1.2,High school diploma or equivalent,1,2,42780,Moderate,,10.4,0.0
+49-3092,Recreational Vehicle Service Technicians,,cool,0.18,Not exposed,0.158,0,9.7,17.5,19.2,2.2,High school diploma or equivalent,1,2,52000,Moderate,,8.8,0.0
+49-3093,Tire Repairers and Changers,,cool,0.18,Not exposed,0.023,0,3.4,112.2,116.0,12.9,High school diploma or equivalent,1,2,37710,Low,,0.0,0.0
+49-9011,Mechanical Door Repairers,,cool,0.17,Not exposed,0.079,0,6.4,28.4,30.3,2.1,High school diploma or equivalent,1,2,55720,Low,,5.7,0.0
+49-9012,"Control and Valve Installers and Repairers, Except Mechanical Door",,cool,0.17,Not exposed,0.149,0,4.3,50.4,52.6,3.6,High school diploma or equivalent,1,3,74340,Moderate,,24.8,27.3
+49-9021,"Heating, Air Conditioning, and Refrigeration Mechanics and Installers",,cool,0.21,Not exposed,0.117,0,10.9,440.9,489.1,40.6,Postsecondary nondegree award,1,3,61010,Moderate,,24.8,13.2
+49-9031,Home Appliance Repairers,,cool,0.17,Not exposed,0.122,0,1.9,40.5,41.3,2.8,High school diploma or equivalent,1,2,50990,Moderate,,10.3,0.0
+49-9041,Industrial Machinery Mechanics,,cool,0.17,Not exposed,0.104,0,17.8,446.9,526.6,44.4,High school diploma or equivalent,1,3,64520,Moderate,,17.5,0.0
+49-9043,"Maintenance Workers, Machinery",,other,0.17,Not exposed,0.098,0,-1.9,59.7,58.6,4.4,High school diploma or equivalent,1,3,60850,Moderate,,4.1,0.0
+49-9044,Millwrights,,cool,0.17,Not exposed,0.063,0,0.9,40.7,41.0,3.2,High school diploma or equivalent,1,2,65700,Low,,26.0,29.7
+49-9045,"Refractory Materials Repairers, Except Brickmasons",,other,0.13,Not exposed,0.092,0,-13.7,1.1,0.9,0.1,High school diploma or equivalent,1,2,61290,Low,,0.0,0.0
+49-9051,Electrical Power-Line Installers and Repairers,,cool,0.15,Not exposed,0.112,0,10.3,131.9,145.5,10.9,High school diploma or equivalent,1,2,95320,Low,,14.1,0.0
+49-9052,Telecommunications Line Installers and Repairers,,other,0.24,Not exposed,0.166,0,-3.4,103.4,99.9,8.0,High school diploma or equivalent,1,2,74330,Moderate,,26.8,10.5
+49-9061,Camera and Photographic Equipment Repairers,,other,0.21,Not exposed,0.168,0,-15.5,1.8,1.5,0.1,High school diploma or equivalent,1,3,52720,Moderate,,19.6,0.0
+49-9062,Medical Equipment Repairers,,cool,0.21,Not exposed,0.155,0,12.6,71.8,80.9,8.2,Associate's degree,1,3,61660,Moderate,,27.1,8.2
+49-9063,Musical Instrument Repairers and Tuners,,cool,0.14,Not exposed,0.137,0,1.9,6.0,6.1,0.6,High school diploma or equivalent,1,3,46420,Low,,10.7,0.2
+49-9064,Watch and Clock Repairers,,cool,0.21,Not exposed,0.08,0,-0.3,1.4,1.4,0.1,High school diploma or equivalent,1,3,67230,Moderate,,8.8,0.0
+49-9071,"Maintenance and Repair Workers, General",,cool,0.11,Not exposed,0.076,0,4.2,1621.8,1690.5,148.7,High school diploma or equivalent,1,3,49590,Low,,4.6,4.3
+49-9081,Wind Turbine Service Technicians,,cool,0.17,Not exposed,0.125,0,29.5,11.8,15.3,1.5,Postsecondary nondegree award,1,3,64120,Moderate,,35.9,5.8
+49-9091,"Coin, Vending, and Amusement Machine Servicers and Repairers",,heat,0.38,Moderate,0.083,0,-3.4,34.7,33.5,3.8,High school diploma or equivalent,1,2,47450,Moderate,,6.2,0.0
+49-9092,Commercial Divers,,cool,0.16,Not exposed,0.084,0,4.8,4.0,4.2,0.4,Postsecondary nondegree award,1,3,72990,Low,,27.3,38.1
+49-9094,Locksmiths and Safe Repairers,,other,0.2,Not exposed,0.043,0,-11.7,18.7,16.5,1.2,High school diploma or equivalent,1,2,51320,Low,,7.5,16.9
+49-9095,Manufactured Building and Mobile Home Installers,,cool,0.09,Not exposed,0.121,0,5.8,3.5,3.7,0.3,High school diploma or equivalent,1,2,45990,Moderate,,21.7,66.4
+49-9096,Riggers,,cool,0.13,Not exposed,0.176,0,3.9,22.5,23.4,1.7,High school diploma or equivalent,1,2,62640,Moderate,,11.8,0.3
+49-9097,Signal and Track Switch Repairers,,cool,0.17,Not exposed,0.073,0,1.8,8.7,8.9,0.8,High school diploma or equivalent,1,3,92460,Low,,12.5,11.4
+49-9098,"Helpers--Installation, Maintenance, and Repair Workers",,cool,0.11,Not exposed,0.063,0,5.3,97.1,102.2,13.6,High school diploma or equivalent,1,2,39630,Low,,16.2,0.0
+49-9099,"Installation, Maintenance, and Repair Workers, All Other",,cool,0.115,Not exposed,0.121,0,2.6,205.2,210.6,18.3,High school diploma or equivalent,1,2,49230,Moderate,,32.6,14.8
+51-1011,First-Line Supervisors of Production and Operating Workers,,cool,0.3,Not exposed,0.25,1,1.8,679.9,692.3,61.0,High school diploma or equivalent,0,3,74450,High,,21.3,8.1
+51-2011,"Aircraft Structure, Surfaces, Rigging, and Systems Assemblers",,other,0.27,Minimal,0.054,0,-5.6,34.4,32.5,3.1,High school diploma or equivalent,1,2,65380,Moderate,,11.9,16.3
+51-2021,"Coil Winders, Tapers, and Finishers",,other,0.28,Minimal,0.075,0,-4.0,12.9,12.4,1.2,High school diploma or equivalent,1,2,48220,Low,,10.2,0.0
+51-2031,Engine and Other Machine Assemblers,,other,0.27,Minimal,0.117,0,-17.0,33.5,27.8,2.1,High school diploma or equivalent,1,2,53710,Low,,7.5,0.0
+51-2041,Structural Metal Fabricators and Fitters,,other,0.11,Not exposed,0.045,0,-6.2,52.3,49.0,4.8,High school diploma or equivalent,1,2,51330,Low,,0.0,0.0
+51-2051,Fiberglass Laminators and Fabricators,,cool,0.17,Not exposed,0.061,0,4.6,16.3,17.0,1.7,High school diploma or equivalent,1,2,46880,Low,,0.2,0.0
+51-2061,Timing Device Assemblers and Adjusters,,other,0.28,Minimal,0.029,0,-6.1,0.2,0.2,0.0,High school diploma or equivalent,1,2,62620,Moderate,,11.1,0.0
+51-3011,Bakers,,cool,0.17,Not exposed,0.091,0,5.5,262.4,276.9,36.5,No formal educational credential,1,2,37160,Moderate,,0.0,0.0
+51-3021,Butchers and Meat Cutters,,cool,0.13,Not exposed,0.194,1,2.4,138.4,141.7,15.1,No formal educational credential,1,2,40140,Moderate,,0.0,0.0
+51-3022,"Meat, Poultry, and Fish Cutters and Trimmers",,cool,0.13,Not exposed,0.177,0,5.7,149.8,158.3,17.0,No formal educational credential,1,2,38300,Moderate,,5.9,6.3
+51-3023,Slaughterers and Meat Packers,,cool,0.13,Not exposed,0.105,0,2.0,71.2,72.6,7.7,No formal educational credential,1,2,40130,Low,,0.0,0.2
+51-3091,"Food and Tobacco Roasting, Baking, and Drying Machine Operators and Tenders",,cool,0.14,Not exposed,0.064,0,0.4,21.6,21.7,2.5,No formal educational credential,1,2,44810,Low,,0.0,3.4
+51-3092,Food Batchmakers,,cool,0.185,Not exposed,0.073,0,6.5,176.8,188.2,23.1,High school diploma or equivalent,1,2,42290,Moderate,,5.1,4.9
+51-3093,Food Cooking Machine Operators and Tenders,,cool,0.15,Not exposed,0.093,0,-0.3,31.2,31.2,3.7,High school diploma or equivalent,1,2,41590,Low,,0.0,3.2
+51-4021,"Extruding and Drawing Machine Setters, Operators, and Tenders, Metal and Plastic",,cool,0.203,Not exposed,0.144,0,0.7,60.9,61.4,5.4,High school diploma or equivalent,1,2,47720,Moderate,,6.4,0.0
+51-4022,"Forging Machine Setters, Operators, and Tenders, Metal and Plastic",,other,0.173,Not exposed,0.115,0,-17.2,8.9,7.4,0.6,High school diploma or equivalent,1,2,49030,Low,,1.1,20.6
+51-4023,"Rolling Machine Setters, Operators, and Tenders, Metal and Plastic",,other,0.203,Not exposed,0.108,0,-8.3,25.3,23.2,1.9,High school diploma or equivalent,1,2,50140,Moderate,,1.6,9.7
+51-4031,"Cutting, Punching, and Press Machine Setters, Operators, and Tenders, Metal and Plastic",,other,0.175,Not exposed,0.081,0,-10.5,171.0,153.1,13.2,High school diploma or equivalent,1,2,46330,Low,,0.0,0.0
+51-4032,"Drilling and Boring Machine Tool Setters, Operators, and Tenders, Metal and Plastic",,other,0.175,Not exposed,0.095,0,-9.5,4.7,4.2,0.4,High school diploma or equivalent,1,2,49080,Low,,23.6,0.0
+51-4033,"Grinding, Lapping, Polishing, and Buffing Machine Tool Setters, Operators, and Tenders, Metal and Plastic",,other,0.175,Not exposed,0.105,0,-10.8,68.5,61.1,4.5,High school diploma or equivalent,1,2,46550,Low,,8.0,1.1
+51-4034,"Lathe and Turning Machine Tool Setters, Operators, and Tenders, Metal and Plastic",,other,0.175,Not exposed,0.146,0,-11.3,16.7,14.8,1.4,High school diploma or equivalent,1,2,50620,Moderate,,18.8,24.6
+51-4035,"Milling and Planing Machine Setters, Operators, and Tenders, Metal and Plastic",,other,0.175,Not exposed,0.125,0,-13.2,12.4,10.8,1.0,High school diploma or equivalent,1,2,52800,Moderate,,14.7,0.0
+51-4041,Machinists,,cool,0.18,Not exposed,0.157,0,1.0,288.3,291.2,26.1,High school diploma or equivalent,1,3,58750,Moderate,,11.0,0.0
+51-4051,Metal-Refining Furnace Operators and Tenders,,other,0.285,Minimal,0.075,0,-2.9,16.8,16.3,1.4,High school diploma or equivalent,1,2,54430,Low,,5.7,0.0
+51-4052,"Pourers and Casters, Metal",,other,0.26,Not exposed,0.064,0,-5.0,4.6,4.3,0.4,High school diploma or equivalent,1,2,51810,Low,,0.0,0.0
+51-4061,"Model Makers, Metal and Plastic",,other,0.2,Not exposed,0.068,0,-17.3,2.6,2.2,0.2,High school diploma or equivalent,1,3,63340,Low,,18.9,0.0
+51-4062,"Patternmakers, Metal and Plastic",,other,0.2,Not exposed,0.143,0,-22.8,1.5,1.1,0.1,High school diploma or equivalent,1,3,58000,Moderate,,30.6,18.0
+51-4071,Foundry Mold and Coremakers,,other,0.13,Not exposed,0.0,0,-23.0,12.7,9.8,0.8,High school diploma or equivalent,1,2,48110,Low,,7.7,0.0
+51-4072,"Molding, Coremaking, and Casting Machine Setters, Operators, and Tenders, Metal and Plastic",,other,0.15,Not exposed,0.071,0,-3.4,150.0,144.9,13.8,High school diploma or equivalent,1,2,44350,Low,,1.5,0.0
+51-4081,"Multiple Machine Tool Setters, Operators, and Tenders, Metal and Plastic",,cool,0.18,Not exposed,0.137,0,0.6,127.1,127.9,11.6,High school diploma or equivalent,1,2,47180,Moderate,,11.2,14.1
+51-4111,Tool and Die Makers,,other,0.2,Not exposed,0.086,0,-9.2,56.7,51.5,4.3,Postsecondary nondegree award,1,3,64050,Moderate,,18.7,0.0
+51-4121,"Welders, Cutters, Solderers, and Brazers",,cool,0.13,Not exposed,0.075,0,2.4,437.7,448.1,40.3,High school diploma or equivalent,1,2,53750,Low,,2.9,0.0
+51-4122,"Welding, Soldering, and Brazing Machine Setters, Operators, and Tenders",,other,0.13,Not exposed,0.08,0,-8.9,32.9,30.0,2.5,High school diploma or equivalent,1,2,47920,Low,,4.9,0.0
+51-4191,"Heat Treating Equipment Setters, Operators, and Tenders, Metal and Plastic",,other,0.215,Not exposed,0.138,0,-9.5,14.4,13.0,1.1,High school diploma or equivalent,1,2,48750,Moderate,,2.7,0.0
+51-4192,"Layout Workers, Metal and Plastic",,other,0.205,Not exposed,0.073,0,-3.4,6.2,5.9,0.5,High school diploma or equivalent,1,2,63870,Low,,20.9,4.3
+51-4193,"Plating Machine Setters, Operators, and Tenders, Metal and Plastic",,other,0.185,Not exposed,0.08,0,-9.7,33.3,30.1,2.5,High school diploma or equivalent,1,2,43960,Low,,10.5,0.0
+51-4194,"Tool Grinders, Filers, and Sharpeners",,other,0.17,Not exposed,0.096,0,-6.8,5.8,5.4,0.5,High school diploma or equivalent,1,2,50060,Low,,20.0,0.0
+51-5111,Prepress Technicians and Workers,,heat,0.38,Moderate,0.133,0,-15.3,24.7,20.9,2.1,Postsecondary nondegree award,1,3,48690,High,,11.3,0.0
+51-5112,Printing Press Operators,,other,0.25,Not exposed,0.117,0,-8.7,144.0,131.4,12.1,High school diploma or equivalent,1,2,45780,Moderate,,1.3,0.0
+51-5113,Print Binding and Finishing Workers,,other,0.22,Not exposed,0.042,0,-17.5,32.3,26.6,2.3,High school diploma or equivalent,1,2,42290,Low,,0.2,0.0
+51-6011,Laundry and Dry-Cleaning Workers,,cool,0.16,Not exposed,0.045,0,4.3,204.9,213.7,28.2,No formal educational credential,1,2,34890,Low,,0.0,0.0
+51-6021,"Pressers, Textile, Garment, and Related Materials",,other,0.14,Not exposed,0.054,0,-15.7,26.3,22.2,2.2,No formal educational credential,1,2,35060,Low,,0.0,0.0
+51-6031,Sewing Machine Operators,,other,0.15,Not exposed,0.041,0,-15.1,117.2,99.5,9.8,No formal educational credential,1,2,36670,Low,,0.0,0.0
+51-6041,Shoe and Leather Workers and Repairers,,other,0.14,Not exposed,0.047,0,-6.5,10.3,9.6,1.0,High school diploma or equivalent,1,2,37800,Low,,0.0,0.0
+51-6042,Shoe Machine Operators and Tenders,,other,0.16,Not exposed,0.05,0,-6.9,4.6,4.2,0.4,High school diploma or equivalent,1,2,35650,Low,,0.2,0.0
+51-6051,"Sewers, Hand",,other,0.12,Not exposed,0.074,0,-12.0,5.3,4.6,0.6,No formal educational credential,1,2,36480,Low,,0.0,0.0
+51-6052,"Tailors, Dressmakers, and Custom Sewers",,other,0.15,Not exposed,0.048,0,-8.8,33.2,30.3,3.7,No formal educational credential,1,2,41640,Moderate,,0.1,0.0
+51-6061,Textile Bleaching and Dyeing Machine Operators and Tenders,,other,0.21,Not exposed,0.104,0,-12.5,5.7,5.0,0.6,High school diploma or equivalent,1,2,38180,Moderate,,0.0,0.0
+51-6062,"Textile Cutting Machine Setters, Operators, and Tenders",,other,0.17,Not exposed,0.113,0,-13.6,9.4,8.2,0.9,High school diploma or equivalent,1,2,38760,Moderate,,0.0,0.0
+51-6063,"Textile Knitting and Weaving Machine Setters, Operators, and Tenders",,other,0.16,Not exposed,0.091,0,-13.7,13.9,12.0,1.3,High school diploma or equivalent,1,2,39530,Moderate,,0.0,0.0
+51-6064,"Textile Winding, Twisting, and Drawing Out Machine Setters, Operators, and Tenders",,other,0.15,Not exposed,0.055,0,-10.3,23.5,21.0,2.4,High school diploma or equivalent,1,2,38670,Low,,0.0,0.0
+51-6091,"Extruding and Forming Machine Setters, Operators, and Tenders, Synthetic and Glass Fibers",,other,0.17,Not exposed,0.044,0,-3.3,13.5,13.0,1.1,High school diploma or equivalent,1,2,46350,Low,,0.0,0.0
+51-6092,Fabric and Apparel Patternmakers,,other,0.17,Not exposed,0.089,0,-15.0,3.0,2.6,0.2,High school diploma or equivalent,1,3,62750,Moderate,,13.4,0.0
+51-6093,Upholsterers,,other,0.18,Not exposed,0.082,0,-2.3,22.7,22.2,1.7,High school diploma or equivalent,1,2,46340,Low,,1.6,0.0
+51-7011,Cabinetmakers and Bench Carpenters,,other,0.16,Not exposed,0.117,0,-2.9,81.8,79.4,6.9,High school diploma or equivalent,1,2,46680,Low,,3.5,0.0
+51-7021,Furniture Finishers,,other,0.16,Not exposed,0.079,0,-3.5,15.9,15.3,1.5,High school diploma or equivalent,1,2,44540,Low,,0.0,0.0
+51-7031,"Model Makers, Wood",,other,0.16,Not exposed,0.138,0,-3.3,0.7,0.7,0.1,High school diploma or equivalent,1,3,56550,Moderate,,16.9,0.0
+51-7032,"Patternmakers, Wood",,other,0.16,Not exposed,0.123,0,-2.0,0.6,0.6,0.1,High school diploma or equivalent,1,3,49630,Moderate,,23.5,0.0
+51-7041,"Sawing Machine Setters, Operators, and Tenders, Wood",,other,0.14,Not exposed,0.109,0,-1.0,41.2,40.8,4.5,High school diploma or equivalent,1,2,42770,Low,,0.0,0.0
+51-7042,"Woodworking Machine Setters, Operators, and Tenders, Except Sawing",,other,0.22,Not exposed,0.126,0,-2.5,60.9,59.4,5.3,High school diploma or equivalent,1,2,43380,Low,,2.1,0.0
+51-8011,Nuclear Power Reactor Operators,,other,0.28,Not exposed,0.076,0,-5.9,5.2,4.9,0.4,High school diploma or equivalent,1,3,122890,Moderate,,36.7,49.9
+51-8012,Power Distributors and Dispatchers,,cool,0.28,Not exposed,0.146,0,1.2,8.6,8.7,0.7,High school diploma or equivalent,1,3,106730,Moderate,,29.0,43.8
+51-8013,Power Plant Operators,,other,0.28,Not exposed,0.066,0,-5.1,29.8,28.3,2.3,High school diploma or equivalent,1,2,102040,Moderate,,6.3,6.4
+51-8021,Stationary Engineers and Boiler Operators,,cool,0.2,Not exposed,0.094,0,3.1,31.2,32.2,3.2,High school diploma or equivalent,1,3,78620,Moderate,,21.8,17.3
+51-8031,Water and Wastewater Treatment Plant and System Operators,,other,0.27,Not exposed,0.0,0,-5.7,131.0,123.5,10.0,High school diploma or equivalent,1,2,60020,Low,,31.3,53.0
+51-8091,Chemical Plant and System Operators,,other,0.29,Not exposed,0.046,0,-5.2,16.7,15.9,1.3,High school diploma or equivalent,1,2,78120,Low,,32.2,36.4
+51-8092,Gas Plant Operators,,other,0.29,Not exposed,0.102,0,-6.0,18.2,17.1,1.4,High school diploma or equivalent,1,2,87820,Moderate,,24.7,31.7
+51-8093,"Petroleum Pump System Operators, Refinery Operators, and Gaugers",,other,0.29,Not exposed,0.059,0,-1.9,32.9,32.3,2.7,High school diploma or equivalent,1,2,96710,Moderate,,6.7,1.7
+51-8099,"Plant and System Operators, All Other",,cool,0.25,Not exposed,0.026,0,2.3,14.3,14.6,1.2,High school diploma or equivalent,1,2,62470,Low,,20.2,8.4
+51-9011,Chemical Equipment Operators and Tenders,,cool,0.24,Not exposed,0.09,0,3.6,140.8,145.8,13.9,High school diploma or equivalent,1,2,58040,Moderate,,9.8,0.0
+51-9012,"Separating, Filtering, Clarifying, Precipitating, and Still Machine Setters, Operators, and Tenders",,other,0.23,Not exposed,0.103,0,-5.7,61.4,57.9,5.2,High school diploma or equivalent,1,2,51610,Moderate,,7.5,0.0
+51-9021,"Crushing, Grinding, and Polishing Machine Setters, Operators, and Tenders",,other,0.198,Not exposed,0.051,0,-1.7,26.6,26.1,2.3,High school diploma or equivalent,1,2,48540,Moderate,,0.4,0.0
+51-9022,"Grinding and Polishing Workers, Hand",,other,0.18,Not exposed,0.084,0,-19.2,10.8,8.7,0.7,No formal educational credential,1,2,42660,Low,,6.7,21.9
+51-9023,"Mixing and Blending Machine Setters, Operators, and Tenders",,other,0.2,Not exposed,0.078,0,-6.1,97.3,91.4,7.9,High school diploma or equivalent,1,2,48990,Low,,1.6,0.0
+51-9031,"Cutters and Trimmers, Hand",,other,0.18,Not exposed,0.053,0,-18.9,5.9,4.8,0.5,No formal educational credential,1,2,38020,Low,,0.0,0.0
+51-9032,"Cutting and Slicing Machine Setters, Operators, and Tenders",,cool,0.23,Not exposed,0.085,0,-0.9,45.9,45.5,5.4,High school diploma or equivalent,1,2,46570,Moderate,,15.7,0.0
+51-9041,"Extruding, Forming, Pressing, and Compacting Machine Setters, Operators, and Tenders",,cool,0.16,Not exposed,0.077,0,1.5,58.3,59.2,5.2,High school diploma or equivalent,1,2,45760,Low,,3.7,0.0
+51-9051,"Furnace, Kiln, Oven, Drier, and Kettle Operators and Tenders",,cool,0.19,Not exposed,0.122,0,2.6,14.5,14.9,1.8,High school diploma or equivalent,1,2,48040,Moderate,,0.3,0.0
+51-9061,"Inspectors, Testers, Sorters, Samplers, and Weighers",,cool,0.31,Minimal,0.093,0,2.5,602.0,617.2,66.7,High school diploma or equivalent,1,2,48570,Moderate,,3.5,5.9
+51-9071,Jewelers and Precious Stone and Metal Workers,,other,0.18,Not exposed,0.113,0,-3.2,32.8,31.8,3.7,High school diploma or equivalent,1,3,52540,Moderate,,17.2,7.4
+51-9081,Dental Laboratory Technicians,,other,0.18,Not exposed,0.04,0,-5.9,34.4,32.3,3.6,High school diploma or equivalent,1,2,49610,Low,,10.6,1.1
+51-9082,Medical Appliance Technicians,,cool,0.18,Not exposed,0.038,0,3.5,11.3,11.7,1.3,High school diploma or equivalent,1,2,48030,Low,,21.9,1.0
+51-9083,Ophthalmic Laboratory Technicians,,cool,0.14,Not exposed,0.062,0,2.2,18.6,19.0,2.2,High school diploma or equivalent,1,2,39460,Low,,2.4,0.0
+51-9111,Packaging and Filling Machine Operators and Tenders,,cool,0.22,Not exposed,0.02,0,4.1,377.7,393.3,41.4,High school diploma or equivalent,1,2,43220,Low,,0.0,0.0
+51-9123,"Painting, Coating, and Decorating Workers",,cool,0.18,Not exposed,0.087,0,1.3,8.2,8.3,0.7,No formal educational credential,1,2,41600,Low,,0.0,0.0
+51-9124,"Coating, Painting, and Spraying Machine Setters, Operators, and Tenders",,cool,0.16,Not exposed,0.051,0,2.5,164.8,168.9,15.3,High school diploma or equivalent,1,2,48250,Low,,0.0,0.0
+51-9151,Photographic Process Workers and Processing Machine Operators,,other,0.27,Not exposed,0.108,0,-5.6,5.3,5.0,0.6,High school diploma or equivalent,1,2,40610,Moderate,,8.7,0.0
+51-9161,Computer Numerically Controlled Tool Operators,,other,0.15,Not exposed,0.205,1,-9.4,170.0,154.1,12.5,High school diploma or equivalent,1,2,50690,High,,22.4,0.2
+51-9162,Computer Numerically Controlled Tool Programmers,,cool,0.16,Not exposed,0.419,1,5.9,28.6,30.3,2.7,Postsecondary nondegree award,1,2,68120,Very high,,49.3,0.0
+51-9191,Adhesive Bonding Machine Operators and Tenders,,cool,0.2,Not exposed,0.116,0,1.3,12.1,12.2,1.3,High school diploma or equivalent,1,2,46460,Low,,0.0,0.0
+51-9192,"Cleaning, Washing, and Metal Pickling Equipment Operators and Tenders",,cool,0.23,Not exposed,0.053,0,3.4,16.2,16.8,1.7,High school diploma or equivalent,1,2,43530,Low,,0.0,0.4
+51-9193,Cooling and Freezing Equipment Operators and Tenders,,cool,0.15,Not exposed,0.11,0,5.9,7.7,8.1,0.8,High school diploma or equivalent,1,2,41330,Low,,5.7,8.7
+51-9194,Etchers and Engravers,,cool,0.23,Not exposed,0.082,0,-0.7,8.9,8.8,0.8,High school diploma or equivalent,1,2,43310,Low,,7.3,0.0
+51-9195,"Molders, Shapers, and Casters, Except Metal and Plastic",,cool,0.183,Not exposed,0.093,0,5.8,43.0,45.5,5.1,High school diploma or equivalent,1,2,46170,Low,,1.3,0.0
+51-9196,"Paper Goods Machine Setters, Operators, and Tenders",,other,0.23,Not exposed,0.091,0,-3.6,96.1,92.6,9.0,High school diploma or equivalent,1,2,50270,Low,,0.0,0.0
+51-9197,Tire Builders,,cool,0.18,Not exposed,0.012,0,0.8,20.3,20.5,1.9,High school diploma or equivalent,1,2,57390,Low,,3.7,0.0
+51-9198,Helpers--Production Workers,,other,0.12,Not exposed,0.021,0,-8.2,167.4,153.6,20.9,High school diploma or equivalent,1,2,39070,Low,,0.3,1.9
+53-1041,Aircraft Cargo Handling Supervisors,,cool,0.14,Not exposed,0.078,0,9.2,9.7,10.6,0.9,High school diploma or equivalent,0,2,58170,Low,,10.7,37.7
+53-2011,"Airline Pilots, Copilots, and Flight Engineers",Pilots,cool,0.27,Not exposed,0.099,0,8.3,104.6,113.3,11.2,Bachelor's degree,0,4,232140,Moderate,,28.9,51.1
+53-2012,Commercial Pilots,,cool,0.27,Not exposed,0.157,0,5.2,50.4,53.0,5.2,Postsecondary nondegree award,1,3,123220,Moderate,,31.2,66.2
+53-2021,Air Traffic Controllers,,cool,0.31,Minimal,0.171,0,1.7,24.0,24.4,2.1,Associate's degree,1,3,148080,Moderate,,20.5,40.3
+53-2031,Flight Attendants,,cool,0.22,Not exposed,0.239,1,8.8,133.7,145.5,18.5,High school diploma or equivalent,0,2,63580,High,,1.8,30.1
+53-3011,"Ambulance Drivers and Attendants, Except Emergency Medical Technicians",,heat,0.28,Moderate,0.047,0,-1.3,14.3,14.1,1.4,High school diploma or equivalent,1,2,35450,Low,,1.1,19.2
+53-3031,Driver/Sales Workers,,cool,0.28,Moderate,0.07,0,7.9,442.9,478.1,45.5,High school diploma or equivalent,1,2,38770,Moderate,,0.0,0.0
+53-3032,Heavy and Tractor-Trailer Truck Drivers,Truck drivers,cool,0.24,Minimal,0.138,0,3.8,2221.2,2305.0,214.5,Postsecondary nondegree award,1,2,58640,Moderate,,0.0,6.8
+53-3033,Light Truck Drivers,Delivery drivers,cool,0.28,Moderate,0.119,0,6.3,1068.5,1136.4,107.2,High school diploma or equivalent,1,2,44860,Moderate,growing,0.0,5.0
+53-3051,"Bus Drivers, School",,cool,0.18,Not exposed,0.142,0,0.7,396.8,399.7,56.5,High school diploma or equivalent,1,2,47920,Moderate,,0.0,0.0
+53-3052,"Bus Drivers, Transit and Intercity",,cool,0.18,Not exposed,0.188,1,4.1,166.4,173.3,21.1,High school diploma or equivalent,1,2,59050,Moderate,,0.0,0.0
+53-3053,Shuttle Drivers and Chauffeurs,,cool,0.23,Moderate,0.131,0,7.1,251.5,269.4,35.5,No formal educational credential,1,2,37290,Moderate,,0.0,30.4
+53-4011,Locomotive Engineers,,cool,0.2,Not exposed,0.111,0,0.5,27.4,27.6,2.0,High school diploma or equivalent,0,2,81410,Moderate,,0.4,13.5
+53-4013,"Rail Yard Engineers, Dinkey Operators, and Hostlers",,cool,0.2,Not exposed,0.135,0,0.8,3.5,3.6,0.3,High school diploma or equivalent,1,2,60600,Moderate,,1.1,27.2
+53-4022,"Railroad Brake, Signal, and Switch Operators and Locomotive Firers",,cool,0.185,Not exposed,0.032,0,0.8,10.7,10.8,0.9,High school diploma or equivalent,1,2,68840,Low,,0.0,10.5
+53-4031,Railroad Conductors and Yardmasters,,cool,0.17,Not exposed,0.155,0,0.9,38.9,39.2,3.0,High school diploma or equivalent,1,2,78000,Moderate,,4.0,10.3
+53-4041,Subway and Streetcar Operators,,cool,0.19,Not exposed,0.126,0,3.7,10.5,10.9,0.9,High school diploma or equivalent,1,2,86380,Moderate,,0.0,4.2
+53-5011,Sailors and Marine Oilers,,cool,0.14,Not exposed,0.062,0,3.2,33.0,34.1,3.6,No formal educational credential,1,2,51520,Low,,0.9,6.4
+53-5021,"Captains, Mates, and Pilots of Water Vessels",,cool,0.29,Not exposed,0.131,0,4.0,41.3,42.9,3.8,Postsecondary nondegree award,0,3,92460,Moderate,,9.8,27.8
+53-5022,Motorboat Operators,,cool,0.14,Not exposed,0.003,0,4.9,2.8,2.9,0.3,Postsecondary nondegree award,0,2,47520,Low,,8.2,8.8
+53-5031,Ship Engineers,,cool,0.23,Not exposed,0.025,0,2.7,8.8,9.0,0.9,Postsecondary nondegree award,0,3,109530,Low,,15.2,6.6
+53-6011,Bridge and Lock Tenders,,other,0.18,Not exposed,0.0,0,-2.3,3.1,3.1,0.3,High school diploma or equivalent,1,2,57700,Low,,0.0,0.0
+53-6021,Parking Attendants,,cool,0.29,Minimal,0.137,0,2.0,139.2,142.0,16.4,No formal educational credential,1,2,35150,Moderate,,0.0,0.0
+53-6031,Automotive and Watercraft Service Attendants,,cool,0.24,Minimal,0.044,0,3.8,102.4,106.3,12.9,No formal educational credential,1,2,35670,Low,,11.7,0.0
+53-6032,Aircraft Service Attendants,,cool,0.17,Not exposed,0.078,0,5.6,31.2,32.9,4.0,High school diploma or equivalent,1,2,40450,Low,,0.0,21.8
+53-6041,Traffic Technicians,,cool,0.26,Not exposed,0.121,0,4.0,8.1,8.4,0.9,High school diploma or equivalent,1,3,59090,High,,52.8,49.7
+53-6051,Transportation Inspectors,,cool,0.24,Not exposed,0.134,0,2.2,25.1,25.6,2.3,High school diploma or equivalent,1,4,92100,Moderate,,19.8,48.7
+53-6061,Passenger Attendants,,cool,0.235,Not exposed,0.376,1,6.0,27.2,28.9,4.3,High school diploma or equivalent,1,2,37720,High,,0.0,0.0
+53-7021,Crane and Tower Operators,,cool,0.18,Not exposed,0.071,0,3.8,42.9,44.5,3.5,High school diploma or equivalent,0,3,68080,Low,,9.4,7.0
+53-7031,Dredge Operators,,cool,0.13,Not exposed,0.0,0,0.7,1.3,1.3,0.1,High school diploma or equivalent,1,2,49640,Low,,0.3,0.0
+53-7041,Hoist and Winch Operators,,cool,0.18,Not exposed,0.068,0,0.2,3.2,3.2,0.3,No formal educational credential,1,2,56450,Low,,1.3,0.0
+53-7051,Industrial Truck and Tractor Operators,,cool,0.2,Not exposed,0.013,0,1.5,765.2,776.3,64.7,No formal educational credential,1,2,46420,Low,,0.6,0.0
+53-7061,Cleaners of Vehicles and Equipment,,cool,0.105,Not exposed,0.039,0,3.9,419.5,435.8,51.5,No formal educational credential,1,2,35830,Low,,0.0,0.0
+53-7062,"Laborers and Freight, Stock, and Material Movers, Hand",,cool,0.117,Not exposed,0.054,0,1.8,2940.3,2991.9,340.5,No formal educational credential,1,2,40240,Low,,0.0,0.0
+53-7063,Machine Feeders and Offbearers,,other,0.12,Not exposed,0.019,0,-13.1,41.8,36.3,4.0,No formal educational credential,1,2,41220,Low,,0.0,0.0
+53-7064,"Packers and Packagers, Hand",,other,0.2,Not exposed,0.07,0,-5.0,555.5,528.0,61.8,No formal educational credential,1,2,36280,Low,,0.0,0.0
+53-7065,Stockers and Order Fillers,,cool,0.285,Minimal,0.11,0,8.9,2804.3,3055.0,430.7,No formal educational credential,1,2,37330,Moderate,,0.0,0.0
+53-7071,Gas Compressor and Gas Pumping Station Operators,,cool,0.29,Not exposed,0.01,0,2.1,3.5,3.6,0.3,High school diploma or equivalent,1,2,77320,Low,,15.8,14.5
+53-7072,"Pump Operators, Except Wellhead Pumpers",,cool,0.28,Not exposed,0.147,0,4.3,9.8,10.2,1.0,High school diploma or equivalent,1,2,61770,Moderate,,12.1,0.5
+53-7073,Wellhead Pumpers,,other,0.19,Not exposed,0.083,0,-2.0,18.4,18.0,1.7,High school diploma or equivalent,0,2,69960,Low,,3.8,3.4
+53-7081,Refuse and Recyclable Material Collectors,,cool,0.135,Not exposed,0.035,0,2.1,156.4,159.6,15.5,No formal educational credential,1,2,49690,Low,,0.0,0.0
+53-7121,"Tank Car, Truck, and Ship Loaders",,cool,0.14,Not exposed,0.08,0,2.8,12.8,13.2,1.3,No formal educational credential,1,2,58870,Low,,1.1,15.7

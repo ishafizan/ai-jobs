@@ -14,6 +14,7 @@ An open, source-checked analysis of which occupations are most exposed to AI too
 | AI readiness (II) | How close each job's current skills are to AI engineering (**II-Build**) and, as an experimental measure, to compliance and regulatory work, which AI governance draws on (**II-Assure**), from O*NET 31.1. Every score has a range. |
 | For students and parents | School subjects and the jobs that rely on them (712 US occupations: salary, exposure, and a two-subject picker). How far to study: salary, exposure and outlook by study level. Plan A and plan B for 44 courses: the jobs each leads to and the closest other jobs. All three also show AI readiness (II-Build and II-Assure), worked out for the 712 occupations. Fields of study (ISCED-F 2013), the graduate jobs they lead to, and, where a national tracer study exists, graduate employment by field. |
 | Countries | 175 countries on one map (ILO exposure levels applied to ILO modelled employment by occupation group, 2025), a searchable country picker, and five automatic takeaways per country. ASEAN countries add a comparison from detailed occupation groups. Malaysia adds national sources: TalentCorp, DOSM and the Ministry of Higher Education. Singapore adds the Ministry of Manpower's detailed occupation table and its survey of firms using AI, the finance jobs map for generative AI, and the joint graduate survey. |
+| Outlook | One chart that answers four widely shared questions about losing a job to AI: 712 US jobs sorted into five groups by AI exposure, chatbot use and the official job projection to 2035. Also openings, courses, ways out of shrinking jobs, and five dated predictions that can be checked later. |
 | Key takeaways | What the data shows, what it means and what to consider, for the world, Malaysia and Singapore. |
 | Data sources | How the analysis works, four widely shared "AI will take your job" posters checked against the data, and every source. |
 
@@ -121,6 +122,28 @@ The same subjects by closeness to AI engineering. Jobs that rely on maths and co
 
 ![Workforce changes reported by Singapore firms using AI](docs/img/singapore-firms.png)
 
+**Outlook: how burnt is your job?** 28 of 712 US jobs show all three signs of trouble: AI tools could do much of the work, people already use chatbots for it, and the number of jobs is expected to fall by 2035. They employ about 12.0 million people, and that is expected to fall by 6.2%. Exposure alone says almost nothing about shrinking: across the 712 jobs its rank correlation with the projection is 0.02.
+
+![712 US jobs by AI exposure and expected change to 2035](docs/img/outlook-burnt.png)
+
+**Where the openings are**, by the education level usually needed to get in:
+
+![US jobs with the most openings a year](docs/img/outlook-openings.png)
+
+**Courses: where their jobs are heading**
+
+![44 courses by the expected change of the jobs they lead to](docs/img/outlook-courses.png)
+
+**Ways out**: cooler jobs with skills close to those of the 28 burnt jobs.
+
+![Burnt jobs linked to cooler jobs with close skills](docs/img/outlook-ways-out.png)
+
+**Where the sources disagree**: employers and the official projection point in opposite directions for some jobs, such as accountants and programmers.
+
+![Employers' outlook against the official projection](docs/img/outlook-disagree.png)
+
+The projection covers the United States only and counts every cause, not only AI. No forecast is made for Malaysia or Singapore.
+
 ## View the dashboard on your computer
 
 The published dashboard runs on Claude's artifact platform. The `viewer/` folder runs the same page and data locally, with no build step and no internet connection needed.
@@ -148,6 +171,8 @@ python3 scripts/merge_us_pay.py      # adds US median salary to data/processed/w
 python3 scripts/nearest_jobs.py      # nearest jobs by skill -> data/processed/nearest_jobs.json
 python3 scripts/subjects.py          # subjects that jobs rely on -> data/processed/subjects.json
 python3 scripts/courses.py           # courses, plan A and plan B jobs (run subjects.py first) -> data/processed/courses.json
+python3 scripts/outlook.py           # Outlook groups, courses, ways out, checks -> data/processed/outlook*.json, data/history/
+python3 scripts/simulated_panel.py   # an experiment, not used in any score -> data/simulated/
 python3 scripts/role_ii.py           # II for TalentCorp's 84 roles
 python3 scripts/country_exposure.py  # 175 countries + world
 python3 scripts/asean_detailed.py    # ASEAN comparison from detailed occupations
@@ -171,6 +196,12 @@ This is version 2. Version 1 also gave points for exposure to AI tools and for c
 
 The full method, with known limits, is in [`data/ii/ii_method.txt`](data/ii/ii_method.txt).
 
+### An experiment: AI playing 20 kinds of worker
+
+`data/simulated/` holds answers written by one AI model (Claude Opus 5.6) on 26 December 2026. It took the viewpoint of 20 kinds of worker, each with about 3 and about 15 years of experience, and said which of 36 AI governance tasks are a core part of the work in that field. **These are not survey answers, and no score uses them.** They were made to test a questionnaire before real people see it, and they are published so that others can study the method and its failures.
+
+The most useful result is about the job data: 9 of the 36 tasks have no close match among O*NET's detailed work activities, including the one called core most often, "Decide where a person must make the final decision". The roles, the 36 tasks and their O*NET matches are all in the repository. Limits: one model, one session, no real experience, and less variation than real people would show.
+
 ## Tracking changes over time
 
 `data/history/` keeps a dated record of all 76 jobs: exposure, chatbot use, employers' outlook, US salary, and both AI readiness scores and ranks. The first record is 26 December 2026 (`2026-12-26`, II version 1); `2026-12-26-v2` is the same day with II version 2. After a data update, save a new record and compare the two:
@@ -179,6 +210,8 @@ The full method, with known limits, is in [`data/ii/ii_method.txt`](data/ii/ii_m
 python3 scripts/snapshot.py save
 python3 scripts/snapshot.py compare 2026-12-26-v2 <new date>
 ```
+
+`outlook-2026-12-26.csv` records the Outlook group and signals of all 712 US jobs, so that the dated predictions on the Outlook tab can be checked against later data.
 
 Scores move only when a source publishes new data or the method changes, so each record also stores its sources and weights.
 
@@ -195,13 +228,14 @@ docs/img/           chart snapshots used in this README
 scripts/            data preparation, II computation, country estimates, map (run from the repository root)
 data/processed/     the tables the dashboard reads
 data/history/       dated records of every job's scores, for tracking changes
+data/simulated/     answers written by an AI model to test a questionnaire (not evidence)
 data/ii/            O*NET extract, parameters, II scores with ranges, sensitivity results, method
 data/raw/microsoft/ Microsoft "Working with AI" applicability scores (CC BY 4.0)
 data/raw/ilostat/   ILOSTAT modelled employment by occupation, 2025, all countries
 data/raw/onet/      not included: download the O*NET 31.1 database (CSV, all files) from onetcenter.org/database.html as db_31_1_csv.zip to rerun nearest_jobs.py (the II scripts use the extract in data/ii/)
 data/raw/crosswalks/ not included: download ISCO_SOC_Crosswalk.xls and soc_2010_to_2018_crosswalk.xlsx from bls.gov/soc to rerun subjects.py, and CIP2020_SOC2018_Crosswalk.xlsx from nces.ed.gov/ipeds/cipcode to rerun courses.py
 data/raw/mom/       not included: download mrsd_69_Emp_Res_DetailedOcc_Sex.xlsx from stats.mom.gov.sg to rerun sg_workers.py
-data/raw/bls/       not included: download oesm25nat.zip (May 2025, National, XLSX) from bls.gov/oes/tables.htm to rerun merge_us_pay.py
+data/raw/bls/       not included: download oesm25nat.zip (May 2025, National, XLSX) from bls.gov/oes/tables.htm to rerun merge_us_pay.py, and ai-exposure-categories.xlsx (AI exposure categories and 2025-35 projections) from bls.gov/emp to rerun outlook.py
 data/raw/ilo-explorer/ not included: export "Employment by sex and occupation - ISCO level 2 (thousands)", annual, South-Eastern Asia, from the ILOSTAT data explorer to rerun asean_detailed.py
 ```
 
@@ -225,6 +259,9 @@ The dashboard page runs on Claude's artifact runtime (its `dash` API supplies da
 | O*NET 31.1 Database, National Center for O*NET Development | Skill, knowledge and work-activity ratings | CC BY 4.0 |
 | World Economic Forum, *Future of Jobs Report 2025* | Fastest-growing and declining job lists (membership only) | Quoted with citation |
 | US Bureau of Labor Statistics, *Occupational Employment and Wage Statistics*, May 2025 | US median salary by occupation | Public domain, cited |
+| US Bureau of Labor Statistics, *Employment Projections 2025-35* and AI exposure categories | Expected change in jobs, openings, usual education | Public domain, cited |
+| Stanford Digital Economy Lab, *Canaries in the Coal Mine?* (Brynjolfsson, Chandar and Chen) | Jobs of young workers in exposed occupations | Figures quoted with citation |
+| NIST, *AI Risk Management Framework 1.0*, and MOSTI, *National Guidelines on AI Governance and Ethics* (Malaysia, 2024) | Basis for the 36 tasks in data/simulated | Tasks are this project's wording |
 | ILOSTAT, *Employment by sex and occupation, ISCO level 2* | ASEAN comparison | Per ILOSTAT terms, cited |
 | TalentCorp, *Impact Study of AI, Digital and Green Economy on the Malaysian Workforce*, Phase 1 | Sector figures and flagged roles | Figures quoted with citation; the report is TalentCorp's |
 | DOSM, salaries and wages by occupation 2025 (open.dosm.gov.my) and ILOSTAT modelled estimates | Malaysian employment by occupation group | Per each publisher's open-data terms |

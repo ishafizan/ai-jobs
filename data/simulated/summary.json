@@ -1,0 +1,22 @@
+{
+ "profiles": 40,
+ "roles": 20,
+ "tasks": 36,
+ "no_onet_activity": 9,
+ "overlap_between_roles_median": 0.23,
+ "overlap_3_and_15_years_median": 0.46,
+ "gov_titles": [
+  "Chief Sustainability Officers",
+  "Compliance Managers",
+  "Credit Analysts",
+  "Credit Authorizers, Checkers, and Clerks",
+  "Database Architects",
+  "Financial Quantitative Analysts",
+  "General and Operations Managers",
+  "Political Scientists",
+  "Security Management Specialists",
+  "Training and Development Specialists"
+ ],
+ "tasks_auc": 0.82,
+ "ii_assure_auc": 0.76
+}

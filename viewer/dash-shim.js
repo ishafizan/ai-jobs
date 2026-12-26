@@ -8,7 +8,7 @@
     study_fields: '../data/processed/study_fields.json', country_exp: '../data/processed/country_exposure.json',
     world_paths: '../data/processed/world_paths.json', isco_shares: '../data/processed/isco_shares.json',
     asean_detailed: '../data/processed/asean_detailed.json', asean_groups: '../data/processed/asean_groups.json', us_pay_ref: '../data/processed/us_pay_ref.json', sg_workers: '../data/processed/sg_workers.json', sg_firms: '../data/processed/sg_firms.json', sg_fin_roles: '../data/processed/sg_fin_roles.json', sg_graduates: '../data/processed/sg_graduates.json',
-    ii_ranges: '../data/processed/ii_ranges.json', ii_axes: '../data/processed/ii_axes.json', nearest_jobs: '../data/processed/nearest_jobs.json', subjects: '../data/processed/subjects.json', courses: '../data/processed/courses.json'
+    ii_ranges: '../data/processed/ii_ranges.json', ii_axes: '../data/processed/ii_axes.json', nearest_jobs: '../data/processed/nearest_jobs.json', subjects: '../data/processed/subjects.json', courses: '../data/processed/courses.json', sim_tasks: '../data/simulated/tasks.json', outlook: '../data/processed/outlook.json', outlook_checks: '../data/processed/outlook_checks.json'
   };
   const src = {}, calcs = {}, draws = {}, onData = [];
   const run = (n) => document.querySelectorAll('[data-draw="' + n + '"]').forEach((el) => { try { draws[n](el); } catch (e) { console.error('draw', n, e); } });
@@ -29,7 +29,7 @@
     const html = await (await fetch('../dashboard/index.html')).text();
     const root = document.getElementById('dash-root');
     root.innerHTML = html.replace(/<script[^>]*><\/script>/g, '');
-    for (const f of ['core.js', 'charts.js', 'posters.js', 'edu.js', 'courses.js', 'countries.js', 'singapore.js', 'asean.js', 'readiness.js']) {
+    for (const f of ['core.js', 'charts.js', 'posters.js', 'edu.js', 'courses.js', 'countries.js', 'singapore.js', 'asean.js', 'readiness.js', 'outlook.js']) {
       const code = await (await fetch('../dashboard/' + f)).text();
       try { new Function(code)(); } catch (e) { console.error('load', f, e); }
     }

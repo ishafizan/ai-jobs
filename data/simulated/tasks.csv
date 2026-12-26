@@ -1,0 +1,37 @@
+group,function,task,core_of_40,core_of_20_at_3_years,core_of_20_at_15_years,sets_apart_of_40,onet_activity
+Rules and responsibility,govern,Write the organisation's rules for using AI,9,3,6,2,True
+Rules and responsibility,govern,Decide who is responsible for each AI system,11,0,11,2,False
+Rules and responsibility,govern,Keep a list of every AI system in use,11,9,2,2,True
+Rules and responsibility,govern,Work out what a new law or guideline means for the organisation,8,4,4,4,True
+Rules and responsibility,govern,Check whether an AI system meets a law or standard,12,6,6,4,True
+Rules and responsibility,govern,Review contracts with companies that supply AI,2,1,1,2,True
+Purpose and people,map,Decide whether AI should be used for a job at all,15,2,13,4,True
+Purpose and people,map,"Work out who an AI system could harm, and how",20,8,12,9,False
+Purpose and people,map,Rate how risky a planned use of AI is,14,3,11,6,True
+Purpose and people,map,Ask the people affected what worries them,16,8,8,5,True
+Purpose and people,map,Set limits on what a system must never be used for,15,4,11,6,False
+Purpose and people,map,Decide where a person must make the final decision,23,9,14,13,False
+Data and privacy,map,Check where the training data came from and whether it may be used,11,7,4,5,True
+Data and privacy,measure,Check that personal data is protected,12,7,5,3,True
+Data and privacy,measure,Check whether the data fairly represents the people it is about,4,3,1,1,True
+Data and privacy,govern,Decide what information staff may type into AI tools,11,7,4,3,True
+Data and privacy,manage,Answer people who ask what is held about them,5,4,1,2,False
+Data and privacy,measure,Control who can reach a system and its data,4,3,1,2,True
+Testing,measure,Test how often a system is wrong,10,6,4,4,True
+Testing,measure,Compare results between groups of people to find unfair treatment,10,6,4,4,True
+Testing,measure,Try to break or trick a system before others do,3,2,1,2,True
+Testing,measure,Judge whether test results are good enough to go ahead,11,6,5,4,True
+Testing,measure,Write code that tests or watches a system,3,2,1,1,True
+Testing,measure,Check that a system's answers can be explained,9,4,5,5,False
+Running and watching,manage,Approve or refuse the release of an AI system,11,2,9,5,False
+Running and watching,manage,Watch a system after launch for changes and errors,14,8,6,2,True
+Running and watching,manage,Find out what went wrong when AI has caused harm,14,6,8,3,True
+Running and watching,manage,Switch a system off and go back to another way of working,9,4,5,8,False
+Running and watching,manage,Deal with complaints about a decision made by AI,11,9,2,4,True
+Running and watching,manage,Check that problems were really fixed,10,6,4,5,False
+Records and people,govern,Write down how and why a decision about AI was made,20,16,4,3,True
+Records and people,govern,Report AI risks to senior managers or a board,8,1,7,3,True
+Records and people,govern,"Deal with regulators, auditors or inspectors",8,2,6,3,True
+Records and people,govern,Train staff to use AI safely,13,7,6,2,True
+Records and people,govern,Settle a disagreement between a business team and the risk team,10,0,10,1,True
+Records and people,manage,"Explain an AI decision in plain words to a customer, patient or student",14,7,7,8,True

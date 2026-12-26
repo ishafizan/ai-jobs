@@ -1,0 +1,1441 @@
+role,years,task,answer,sets_apart
+AI governance lead,15,Write the organisation's rules for using AI,core,0
+AI governance lead,15,Decide who is responsible for each AI system,core,1
+AI governance lead,15,Keep a list of every AI system in use,core,0
+AI governance lead,15,Work out what a new law or guideline means for the organisation,sometimes,0
+AI governance lead,15,Check whether an AI system meets a law or standard,core,0
+AI governance lead,15,Review contracts with companies that supply AI,sometimes,0
+AI governance lead,15,Decide whether AI should be used for a job at all,core,0
+AI governance lead,15,"Work out who an AI system could harm, and how",core,0
+AI governance lead,15,Rate how risky a planned use of AI is,core,1
+AI governance lead,15,Ask the people affected what worries them,sometimes,0
+AI governance lead,15,Set limits on what a system must never be used for,core,0
+AI governance lead,15,Decide where a person must make the final decision,core,1
+AI governance lead,15,Check where the training data came from and whether it may be used,sometimes,0
+AI governance lead,15,Check that personal data is protected,sometimes,0
+AI governance lead,15,Check whether the data fairly represents the people it is about,sometimes,0
+AI governance lead,15,Decide what information staff may type into AI tools,sometimes,0
+AI governance lead,15,Answer people who ask what is held about them,not part,0
+AI governance lead,15,Control who can reach a system and its data,sometimes,0
+AI governance lead,15,Test how often a system is wrong,sometimes,0
+AI governance lead,15,Compare results between groups of people to find unfair treatment,sometimes,0
+AI governance lead,15,Try to break or trick a system before others do,sometimes,0
+AI governance lead,15,Judge whether test results are good enough to go ahead,sometimes,0
+AI governance lead,15,Write code that tests or watches a system,not part,0
+AI governance lead,15,Check that a system's answers can be explained,sometimes,0
+AI governance lead,15,Approve or refuse the release of an AI system,core,1
+AI governance lead,15,Watch a system after launch for changes and errors,sometimes,0
+AI governance lead,15,Find out what went wrong when AI has caused harm,sometimes,0
+AI governance lead,15,Switch a system off and go back to another way of working,sometimes,0
+AI governance lead,15,Deal with complaints about a decision made by AI,sometimes,0
+AI governance lead,15,Check that problems were really fixed,sometimes,0
+AI governance lead,15,Write down how and why a decision about AI was made,core,0
+AI governance lead,15,Report AI risks to senior managers or a board,core,1
+AI governance lead,15,"Deal with regulators, auditors or inspectors",core,0
+AI governance lead,15,Train staff to use AI safely,core,0
+AI governance lead,15,Settle a disagreement between a business team and the risk team,core,0
+AI governance lead,15,"Explain an AI decision in plain words to a customer, patient or student",sometimes,0
+AI governance lead,3,Write the organisation's rules for using AI,core,0
+AI governance lead,3,Decide who is responsible for each AI system,sometimes,0
+AI governance lead,3,Keep a list of every AI system in use,core,1
+AI governance lead,3,Work out what a new law or guideline means for the organisation,sometimes,0
+AI governance lead,3,Check whether an AI system meets a law or standard,core,0
+AI governance lead,3,Review contracts with companies that supply AI,sometimes,0
+AI governance lead,3,Decide whether AI should be used for a job at all,sometimes,0
+AI governance lead,3,"Work out who an AI system could harm, and how",core,1
+AI governance lead,3,Rate how risky a planned use of AI is,core,1
+AI governance lead,3,Ask the people affected what worries them,core,0
+AI governance lead,3,Set limits on what a system must never be used for,sometimes,0
+AI governance lead,3,Decide where a person must make the final decision,core,0
+AI governance lead,3,Check where the training data came from and whether it may be used,sometimes,0
+AI governance lead,3,Check that personal data is protected,sometimes,0
+AI governance lead,3,Check whether the data fairly represents the people it is about,sometimes,0
+AI governance lead,3,Decide what information staff may type into AI tools,sometimes,0
+AI governance lead,3,Answer people who ask what is held about them,not part,0
+AI governance lead,3,Control who can reach a system and its data,sometimes,0
+AI governance lead,3,Test how often a system is wrong,sometimes,0
+AI governance lead,3,Compare results between groups of people to find unfair treatment,sometimes,0
+AI governance lead,3,Try to break or trick a system before others do,sometimes,0
+AI governance lead,3,Judge whether test results are good enough to go ahead,sometimes,0
+AI governance lead,3,Write code that tests or watches a system,not part,0
+AI governance lead,3,Check that a system's answers can be explained,sometimes,0
+AI governance lead,3,Approve or refuse the release of an AI system,core,0
+AI governance lead,3,Watch a system after launch for changes and errors,core,0
+AI governance lead,3,Find out what went wrong when AI has caused harm,core,0
+AI governance lead,3,Switch a system off and go back to another way of working,sometimes,0
+AI governance lead,3,Deal with complaints about a decision made by AI,sometimes,0
+AI governance lead,3,Check that problems were really fixed,sometimes,0
+AI governance lead,3,Write down how and why a decision about AI was made,core,1
+AI governance lead,3,Report AI risks to senior managers or a board,sometimes,0
+AI governance lead,3,"Deal with regulators, auditors or inspectors",sometimes,0
+AI governance lead,3,Train staff to use AI safely,core,0
+AI governance lead,3,Settle a disagreement between a business team and the risk team,sometimes,0
+AI governance lead,3,"Explain an AI decision in plain words to a customer, patient or student",sometimes,0
+Compliance officer in a bank,15,Write the organisation's rules for using AI,sometimes,0
+Compliance officer in a bank,15,Decide who is responsible for each AI system,core,0
+Compliance officer in a bank,15,Keep a list of every AI system in use,sometimes,0
+Compliance officer in a bank,15,Work out what a new law or guideline means for the organisation,core,0
+Compliance officer in a bank,15,Check whether an AI system meets a law or standard,core,1
+Compliance officer in a bank,15,Review contracts with companies that supply AI,sometimes,0
+Compliance officer in a bank,15,Decide whether AI should be used for a job at all,not part,0
+Compliance officer in a bank,15,"Work out who an AI system could harm, and how",sometimes,0
+Compliance officer in a bank,15,Rate how risky a planned use of AI is,core,0
+Compliance officer in a bank,15,Ask the people affected what worries them,not part,0
+Compliance officer in a bank,15,Set limits on what a system must never be used for,sometimes,0
+Compliance officer in a bank,15,Decide where a person must make the final decision,sometimes,0
+Compliance officer in a bank,15,Check where the training data came from and whether it may be used,sometimes,0
+Compliance officer in a bank,15,Check that personal data is protected,sometimes,0
+Compliance officer in a bank,15,Check whether the data fairly represents the people it is about,not part,0
+Compliance officer in a bank,15,Decide what information staff may type into AI tools,sometimes,0
+Compliance officer in a bank,15,Answer people who ask what is held about them,sometimes,0
+Compliance officer in a bank,15,Control who can reach a system and its data,sometimes,0
+Compliance officer in a bank,15,Test how often a system is wrong,not part,0
+Compliance officer in a bank,15,Compare results between groups of people to find unfair treatment,not part,0
+Compliance officer in a bank,15,Try to break or trick a system before others do,not part,0
+Compliance officer in a bank,15,Judge whether test results are good enough to go ahead,sometimes,0
+Compliance officer in a bank,15,Write code that tests or watches a system,not part,0
+Compliance officer in a bank,15,Check that a system's answers can be explained,sometimes,0
+Compliance officer in a bank,15,Approve or refuse the release of an AI system,core,0
+Compliance officer in a bank,15,Watch a system after launch for changes and errors,sometimes,0
+Compliance officer in a bank,15,Find out what went wrong when AI has caused harm,core,0
+Compliance officer in a bank,15,Switch a system off and go back to another way of working,sometimes,0
+Compliance officer in a bank,15,Deal with complaints about a decision made by AI,sometimes,0
+Compliance officer in a bank,15,Check that problems were really fixed,core,1
+Compliance officer in a bank,15,Write down how and why a decision about AI was made,core,0
+Compliance officer in a bank,15,Report AI risks to senior managers or a board,core,1
+Compliance officer in a bank,15,"Deal with regulators, auditors or inspectors",core,1
+Compliance officer in a bank,15,Train staff to use AI safely,sometimes,0
+Compliance officer in a bank,15,Settle a disagreement between a business team and the risk team,sometimes,0
+Compliance officer in a bank,15,"Explain an AI decision in plain words to a customer, patient or student",sometimes,0
+Compliance officer in a bank,3,Write the organisation's rules for using AI,sometimes,0
+Compliance officer in a bank,3,Decide who is responsible for each AI system,sometimes,0
+Compliance officer in a bank,3,Keep a list of every AI system in use,core,1
+Compliance officer in a bank,3,Work out what a new law or guideline means for the organisation,core,0
+Compliance officer in a bank,3,Check whether an AI system meets a law or standard,core,1
+Compliance officer in a bank,3,Review contracts with companies that supply AI,sometimes,0
+Compliance officer in a bank,3,Decide whether AI should be used for a job at all,not part,0
+Compliance officer in a bank,3,"Work out who an AI system could harm, and how",sometimes,0
+Compliance officer in a bank,3,Rate how risky a planned use of AI is,sometimes,0
+Compliance officer in a bank,3,Ask the people affected what worries them,not part,0
+Compliance officer in a bank,3,Set limits on what a system must never be used for,sometimes,0
+Compliance officer in a bank,3,Decide where a person must make the final decision,sometimes,0
+Compliance officer in a bank,3,Check where the training data came from and whether it may be used,sometimes,0
+Compliance officer in a bank,3,Check that personal data is protected,sometimes,0
+Compliance officer in a bank,3,Check whether the data fairly represents the people it is about,not part,0
+Compliance officer in a bank,3,Decide what information staff may type into AI tools,core,0
+Compliance officer in a bank,3,Answer people who ask what is held about them,sometimes,0
+Compliance officer in a bank,3,Control who can reach a system and its data,sometimes,0
+Compliance officer in a bank,3,Test how often a system is wrong,not part,0
+Compliance officer in a bank,3,Compare results between groups of people to find unfair treatment,not part,0
+Compliance officer in a bank,3,Try to break or trick a system before others do,not part,0
+Compliance officer in a bank,3,Judge whether test results are good enough to go ahead,sometimes,0
+Compliance officer in a bank,3,Write code that tests or watches a system,not part,0
+Compliance officer in a bank,3,Check that a system's answers can be explained,sometimes,0
+Compliance officer in a bank,3,Approve or refuse the release of an AI system,sometimes,0
+Compliance officer in a bank,3,Watch a system after launch for changes and errors,sometimes,0
+Compliance officer in a bank,3,Find out what went wrong when AI has caused harm,sometimes,0
+Compliance officer in a bank,3,Switch a system off and go back to another way of working,sometimes,0
+Compliance officer in a bank,3,Deal with complaints about a decision made by AI,sometimes,0
+Compliance officer in a bank,3,Check that problems were really fixed,core,0
+Compliance officer in a bank,3,Write down how and why a decision about AI was made,core,1
+Compliance officer in a bank,3,Report AI risks to senior managers or a board,sometimes,0
+Compliance officer in a bank,3,"Deal with regulators, auditors or inspectors",core,1
+Compliance officer in a bank,3,Train staff to use AI safely,core,0
+Compliance officer in a bank,3,Settle a disagreement between a business team and the risk team,sometimes,0
+Compliance officer in a bank,3,"Explain an AI decision in plain words to a customer, patient or student",sometimes,0
+Technology lawyer,15,Write the organisation's rules for using AI,sometimes,0
+Technology lawyer,15,Decide who is responsible for each AI system,sometimes,0
+Technology lawyer,15,Keep a list of every AI system in use,sometimes,0
+Technology lawyer,15,Work out what a new law or guideline means for the organisation,core,1
+Technology lawyer,15,Check whether an AI system meets a law or standard,core,0
+Technology lawyer,15,Review contracts with companies that supply AI,core,1
+Technology lawyer,15,Decide whether AI should be used for a job at all,sometimes,0
+Technology lawyer,15,"Work out who an AI system could harm, and how",core,0
+Technology lawyer,15,Rate how risky a planned use of AI is,sometimes,0
+Technology lawyer,15,Ask the people affected what worries them,not part,0
+Technology lawyer,15,Set limits on what a system must never be used for,core,0
+Technology lawyer,15,Decide where a person must make the final decision,core,1
+Technology lawyer,15,Check where the training data came from and whether it may be used,core,0
+Technology lawyer,15,Check that personal data is protected,core,0
+Technology lawyer,15,Check whether the data fairly represents the people it is about,not part,0
+Technology lawyer,15,Decide what information staff may type into AI tools,sometimes,0
+Technology lawyer,15,Answer people who ask what is held about them,sometimes,0
+Technology lawyer,15,Control who can reach a system and its data,not part,0
+Technology lawyer,15,Test how often a system is wrong,not part,0
+Technology lawyer,15,Compare results between groups of people to find unfair treatment,not part,0
+Technology lawyer,15,Try to break or trick a system before others do,not part,0
+Technology lawyer,15,Judge whether test results are good enough to go ahead,not part,0
+Technology lawyer,15,Write code that tests or watches a system,not part,0
+Technology lawyer,15,Check that a system's answers can be explained,sometimes,0
+Technology lawyer,15,Approve or refuse the release of an AI system,sometimes,0
+Technology lawyer,15,Watch a system after launch for changes and errors,not part,0
+Technology lawyer,15,Find out what went wrong when AI has caused harm,sometimes,0
+Technology lawyer,15,Switch a system off and go back to another way of working,sometimes,0
+Technology lawyer,15,Deal with complaints about a decision made by AI,sometimes,0
+Technology lawyer,15,Check that problems were really fixed,not part,0
+Technology lawyer,15,Write down how and why a decision about AI was made,sometimes,0
+Technology lawyer,15,Report AI risks to senior managers or a board,sometimes,0
+Technology lawyer,15,"Deal with regulators, auditors or inspectors",core,1
+Technology lawyer,15,Train staff to use AI safely,sometimes,0
+Technology lawyer,15,Settle a disagreement between a business team and the risk team,core,0
+Technology lawyer,15,"Explain an AI decision in plain words to a customer, patient or student",sometimes,0
+Technology lawyer,3,Write the organisation's rules for using AI,core,0
+Technology lawyer,3,Decide who is responsible for each AI system,sometimes,0
+Technology lawyer,3,Keep a list of every AI system in use,sometimes,0
+Technology lawyer,3,Work out what a new law or guideline means for the organisation,core,1
+Technology lawyer,3,Check whether an AI system meets a law or standard,core,0
+Technology lawyer,3,Review contracts with companies that supply AI,core,1
+Technology lawyer,3,Decide whether AI should be used for a job at all,sometimes,0
+Technology lawyer,3,"Work out who an AI system could harm, and how",sometimes,0
+Technology lawyer,3,Rate how risky a planned use of AI is,sometimes,0
+Technology lawyer,3,Ask the people affected what worries them,not part,0
+Technology lawyer,3,Set limits on what a system must never be used for,sometimes,0
+Technology lawyer,3,Decide where a person must make the final decision,sometimes,0
+Technology lawyer,3,Check where the training data came from and whether it may be used,core,1
+Technology lawyer,3,Check that personal data is protected,core,0
+Technology lawyer,3,Check whether the data fairly represents the people it is about,not part,0
+Technology lawyer,3,Decide what information staff may type into AI tools,sometimes,0
+Technology lawyer,3,Answer people who ask what is held about them,core,0
+Technology lawyer,3,Control who can reach a system and its data,not part,0
+Technology lawyer,3,Test how often a system is wrong,not part,0
+Technology lawyer,3,Compare results between groups of people to find unfair treatment,not part,0
+Technology lawyer,3,Try to break or trick a system before others do,not part,0
+Technology lawyer,3,Judge whether test results are good enough to go ahead,not part,0
+Technology lawyer,3,Write code that tests or watches a system,not part,0
+Technology lawyer,3,Check that a system's answers can be explained,sometimes,0
+Technology lawyer,3,Approve or refuse the release of an AI system,sometimes,0
+Technology lawyer,3,Watch a system after launch for changes and errors,not part,0
+Technology lawyer,3,Find out what went wrong when AI has caused harm,sometimes,0
+Technology lawyer,3,Switch a system off and go back to another way of working,sometimes,0
+Technology lawyer,3,Deal with complaints about a decision made by AI,sometimes,0
+Technology lawyer,3,Check that problems were really fixed,not part,0
+Technology lawyer,3,Write down how and why a decision about AI was made,core,0
+Technology lawyer,3,Report AI risks to senior managers or a board,sometimes,0
+Technology lawyer,3,"Deal with regulators, auditors or inspectors",sometimes,0
+Technology lawyer,3,Train staff to use AI safely,sometimes,0
+Technology lawyer,3,Settle a disagreement between a business team and the risk team,sometimes,0
+Technology lawyer,3,"Explain an AI decision in plain words to a customer, patient or student",sometimes,0
+Data protection officer,15,Write the organisation's rules for using AI,sometimes,0
+Data protection officer,15,Decide who is responsible for each AI system,core,0
+Data protection officer,15,Keep a list of every AI system in use,sometimes,0
+Data protection officer,15,Work out what a new law or guideline means for the organisation,core,0
+Data protection officer,15,Check whether an AI system meets a law or standard,core,0
+Data protection officer,15,Review contracts with companies that supply AI,sometimes,0
+Data protection officer,15,Decide whether AI should be used for a job at all,sometimes,0
+Data protection officer,15,"Work out who an AI system could harm, and how",core,1
+Data protection officer,15,Rate how risky a planned use of AI is,core,0
+Data protection officer,15,Ask the people affected what worries them,sometimes,0
+Data protection officer,15,Set limits on what a system must never be used for,sometimes,0
+Data protection officer,15,Decide where a person must make the final decision,sometimes,0
+Data protection officer,15,Check where the training data came from and whether it may be used,core,1
+Data protection officer,15,Check that personal data is protected,core,1
+Data protection officer,15,Check whether the data fairly represents the people it is about,sometimes,0
+Data protection officer,15,Decide what information staff may type into AI tools,core,0
+Data protection officer,15,Answer people who ask what is held about them,core,1
+Data protection officer,15,Control who can reach a system and its data,sometimes,0
+Data protection officer,15,Test how often a system is wrong,not part,0
+Data protection officer,15,Compare results between groups of people to find unfair treatment,not part,0
+Data protection officer,15,Try to break or trick a system before others do,not part,0
+Data protection officer,15,Judge whether test results are good enough to go ahead,not part,0
+Data protection officer,15,Write code that tests or watches a system,not part,0
+Data protection officer,15,Check that a system's answers can be explained,sometimes,0
+Data protection officer,15,Approve or refuse the release of an AI system,not part,0
+Data protection officer,15,Watch a system after launch for changes and errors,not part,0
+Data protection officer,15,Find out what went wrong when AI has caused harm,sometimes,0
+Data protection officer,15,Switch a system off and go back to another way of working,not part,0
+Data protection officer,15,Deal with complaints about a decision made by AI,sometimes,0
+Data protection officer,15,Check that problems were really fixed,sometimes,0
+Data protection officer,15,Write down how and why a decision about AI was made,sometimes,0
+Data protection officer,15,Report AI risks to senior managers or a board,core,0
+Data protection officer,15,"Deal with regulators, auditors or inspectors",core,0
+Data protection officer,15,Train staff to use AI safely,sometimes,0
+Data protection officer,15,Settle a disagreement between a business team and the risk team,not part,0
+Data protection officer,15,"Explain an AI decision in plain words to a customer, patient or student",sometimes,0
+Data protection officer,3,Write the organisation's rules for using AI,sometimes,0
+Data protection officer,3,Decide who is responsible for each AI system,sometimes,0
+Data protection officer,3,Keep a list of every AI system in use,core,0
+Data protection officer,3,Work out what a new law or guideline means for the organisation,core,0
+Data protection officer,3,Check whether an AI system meets a law or standard,core,0
+Data protection officer,3,Review contracts with companies that supply AI,sometimes,0
+Data protection officer,3,Decide whether AI should be used for a job at all,sometimes,0
+Data protection officer,3,"Work out who an AI system could harm, and how",sometimes,0
+Data protection officer,3,Rate how risky a planned use of AI is,sometimes,0
+Data protection officer,3,Ask the people affected what worries them,sometimes,0
+Data protection officer,3,Set limits on what a system must never be used for,sometimes,0
+Data protection officer,3,Decide where a person must make the final decision,sometimes,0
+Data protection officer,3,Check where the training data came from and whether it may be used,core,0
+Data protection officer,3,Check that personal data is protected,core,1
+Data protection officer,3,Check whether the data fairly represents the people it is about,sometimes,0
+Data protection officer,3,Decide what information staff may type into AI tools,core,1
+Data protection officer,3,Answer people who ask what is held about them,core,1
+Data protection officer,3,Control who can reach a system and its data,core,0
+Data protection officer,3,Test how often a system is wrong,not part,0
+Data protection officer,3,Compare results between groups of people to find unfair treatment,not part,0
+Data protection officer,3,Try to break or trick a system before others do,not part,0
+Data protection officer,3,Judge whether test results are good enough to go ahead,not part,0
+Data protection officer,3,Write code that tests or watches a system,not part,0
+Data protection officer,3,Check that a system's answers can be explained,sometimes,0
+Data protection officer,3,Approve or refuse the release of an AI system,not part,0
+Data protection officer,3,Watch a system after launch for changes and errors,not part,0
+Data protection officer,3,Find out what went wrong when AI has caused harm,sometimes,0
+Data protection officer,3,Switch a system off and go back to another way of working,not part,0
+Data protection officer,3,Deal with complaints about a decision made by AI,sometimes,0
+Data protection officer,3,Check that problems were really fixed,sometimes,0
+Data protection officer,3,Write down how and why a decision about AI was made,core,0
+Data protection officer,3,Report AI risks to senior managers or a board,sometimes,0
+Data protection officer,3,"Deal with regulators, auditors or inspectors",sometimes,0
+Data protection officer,3,Train staff to use AI safely,sometimes,0
+Data protection officer,3,Settle a disagreement between a business team and the risk team,not part,0
+Data protection officer,3,"Explain an AI decision in plain words to a customer, patient or student",sometimes,0
+Internal auditor,15,Write the organisation's rules for using AI,sometimes,0
+Internal auditor,15,Decide who is responsible for each AI system,core,1
+Internal auditor,15,Keep a list of every AI system in use,core,0
+Internal auditor,15,Work out what a new law or guideline means for the organisation,sometimes,0
+Internal auditor,15,Check whether an AI system meets a law or standard,core,1
+Internal auditor,15,Review contracts with companies that supply AI,sometimes,0
+Internal auditor,15,Decide whether AI should be used for a job at all,not part,0
+Internal auditor,15,"Work out who an AI system could harm, and how",sometimes,0
+Internal auditor,15,Rate how risky a planned use of AI is,core,0
+Internal auditor,15,Ask the people affected what worries them,not part,0
+Internal auditor,15,Set limits on what a system must never be used for,not part,0
+Internal auditor,15,Decide where a person must make the final decision,sometimes,0
+Internal auditor,15,Check where the training data came from and whether it may be used,sometimes,0
+Internal auditor,15,Check that personal data is protected,sometimes,0
+Internal auditor,15,Check whether the data fairly represents the people it is about,sometimes,0
+Internal auditor,15,Decide what information staff may type into AI tools,not part,0
+Internal auditor,15,Answer people who ask what is held about them,sometimes,0
+Internal auditor,15,Control who can reach a system and its data,sometimes,0
+Internal auditor,15,Test how often a system is wrong,sometimes,0
+Internal auditor,15,Compare results between groups of people to find unfair treatment,sometimes,0
+Internal auditor,15,Try to break or trick a system before others do,not part,0
+Internal auditor,15,Judge whether test results are good enough to go ahead,core,1
+Internal auditor,15,Write code that tests or watches a system,not part,0
+Internal auditor,15,Check that a system's answers can be explained,sometimes,0
+Internal auditor,15,Approve or refuse the release of an AI system,sometimes,0
+Internal auditor,15,Watch a system after launch for changes and errors,sometimes,0
+Internal auditor,15,Find out what went wrong when AI has caused harm,sometimes,0
+Internal auditor,15,Switch a system off and go back to another way of working,not part,0
+Internal auditor,15,Deal with complaints about a decision made by AI,not part,0
+Internal auditor,15,Check that problems were really fixed,core,1
+Internal auditor,15,Write down how and why a decision about AI was made,core,0
+Internal auditor,15,Report AI risks to senior managers or a board,core,0
+Internal auditor,15,"Deal with regulators, auditors or inspectors",sometimes,0
+Internal auditor,15,Train staff to use AI safely,not part,0
+Internal auditor,15,Settle a disagreement between a business team and the risk team,core,0
+Internal auditor,15,"Explain an AI decision in plain words to a customer, patient or student",not part,0
+Internal auditor,3,Write the organisation's rules for using AI,sometimes,0
+Internal auditor,3,Decide who is responsible for each AI system,sometimes,0
+Internal auditor,3,Keep a list of every AI system in use,core,0
+Internal auditor,3,Work out what a new law or guideline means for the organisation,sometimes,0
+Internal auditor,3,Check whether an AI system meets a law or standard,core,1
+Internal auditor,3,Review contracts with companies that supply AI,sometimes,0
+Internal auditor,3,Decide whether AI should be used for a job at all,not part,0
+Internal auditor,3,"Work out who an AI system could harm, and how",sometimes,0
+Internal auditor,3,Rate how risky a planned use of AI is,sometimes,0
+Internal auditor,3,Ask the people affected what worries them,not part,0
+Internal auditor,3,Set limits on what a system must never be used for,not part,0
+Internal auditor,3,Decide where a person must make the final decision,sometimes,0
+Internal auditor,3,Check where the training data came from and whether it may be used,core,0
+Internal auditor,3,Check that personal data is protected,sometimes,0
+Internal auditor,3,Check whether the data fairly represents the people it is about,sometimes,0
+Internal auditor,3,Decide what information staff may type into AI tools,not part,0
+Internal auditor,3,Answer people who ask what is held about them,sometimes,0
+Internal auditor,3,Control who can reach a system and its data,core,0
+Internal auditor,3,Test how often a system is wrong,core,0
+Internal auditor,3,Compare results between groups of people to find unfair treatment,sometimes,0
+Internal auditor,3,Try to break or trick a system before others do,not part,0
+Internal auditor,3,Judge whether test results are good enough to go ahead,core,0
+Internal auditor,3,Write code that tests or watches a system,not part,0
+Internal auditor,3,Check that a system's answers can be explained,sometimes,0
+Internal auditor,3,Approve or refuse the release of an AI system,sometimes,0
+Internal auditor,3,Watch a system after launch for changes and errors,sometimes,0
+Internal auditor,3,Find out what went wrong when AI has caused harm,sometimes,0
+Internal auditor,3,Switch a system off and go back to another way of working,not part,0
+Internal auditor,3,Deal with complaints about a decision made by AI,not part,0
+Internal auditor,3,Check that problems were really fixed,core,1
+Internal auditor,3,Write down how and why a decision about AI was made,core,1
+Internal auditor,3,Report AI risks to senior managers or a board,sometimes,0
+Internal auditor,3,"Deal with regulators, auditors or inspectors",sometimes,0
+Internal auditor,3,Train staff to use AI safely,not part,0
+Internal auditor,3,Settle a disagreement between a business team and the risk team,sometimes,0
+Internal auditor,3,"Explain an AI decision in plain words to a customer, patient or student",not part,0
+Risk manager,15,Write the organisation's rules for using AI,sometimes,0
+Risk manager,15,Decide who is responsible for each AI system,core,0
+Risk manager,15,Keep a list of every AI system in use,sometimes,0
+Risk manager,15,Work out what a new law or guideline means for the organisation,sometimes,0
+Risk manager,15,Check whether an AI system meets a law or standard,sometimes,0
+Risk manager,15,Review contracts with companies that supply AI,sometimes,0
+Risk manager,15,Decide whether AI should be used for a job at all,core,0
+Risk manager,15,"Work out who an AI system could harm, and how",core,0
+Risk manager,15,Rate how risky a planned use of AI is,core,1
+Risk manager,15,Ask the people affected what worries them,not part,0
+Risk manager,15,Set limits on what a system must never be used for,core,1
+Risk manager,15,Decide where a person must make the final decision,sometimes,0
+Risk manager,15,Check where the training data came from and whether it may be used,not part,0
+Risk manager,15,Check that personal data is protected,sometimes,0
+Risk manager,15,Check whether the data fairly represents the people it is about,not part,0
+Risk manager,15,Decide what information staff may type into AI tools,not part,0
+Risk manager,15,Answer people who ask what is held about them,not part,0
+Risk manager,15,Control who can reach a system and its data,sometimes,0
+Risk manager,15,Test how often a system is wrong,sometimes,0
+Risk manager,15,Compare results between groups of people to find unfair treatment,not part,0
+Risk manager,15,Try to break or trick a system before others do,sometimes,0
+Risk manager,15,Judge whether test results are good enough to go ahead,sometimes,0
+Risk manager,15,Write code that tests or watches a system,not part,0
+Risk manager,15,Check that a system's answers can be explained,sometimes,0
+Risk manager,15,Approve or refuse the release of an AI system,core,1
+Risk manager,15,Watch a system after launch for changes and errors,core,0
+Risk manager,15,Find out what went wrong when AI has caused harm,core,0
+Risk manager,15,Switch a system off and go back to another way of working,sometimes,0
+Risk manager,15,Deal with complaints about a decision made by AI,not part,0
+Risk manager,15,Check that problems were really fixed,sometimes,0
+Risk manager,15,Write down how and why a decision about AI was made,sometimes,0
+Risk manager,15,Report AI risks to senior managers or a board,core,1
+Risk manager,15,"Deal with regulators, auditors or inspectors",sometimes,0
+Risk manager,15,Train staff to use AI safely,sometimes,0
+Risk manager,15,Settle a disagreement between a business team and the risk team,core,0
+Risk manager,15,"Explain an AI decision in plain words to a customer, patient or student",not part,0
+Risk manager,3,Write the organisation's rules for using AI,sometimes,0
+Risk manager,3,Decide who is responsible for each AI system,sometimes,0
+Risk manager,3,Keep a list of every AI system in use,core,0
+Risk manager,3,Work out what a new law or guideline means for the organisation,sometimes,0
+Risk manager,3,Check whether an AI system meets a law or standard,sometimes,0
+Risk manager,3,Review contracts with companies that supply AI,sometimes,0
+Risk manager,3,Decide whether AI should be used for a job at all,sometimes,0
+Risk manager,3,"Work out who an AI system could harm, and how",core,1
+Risk manager,3,Rate how risky a planned use of AI is,core,1
+Risk manager,3,Ask the people affected what worries them,not part,0
+Risk manager,3,Set limits on what a system must never be used for,core,0
+Risk manager,3,Decide where a person must make the final decision,sometimes,0
+Risk manager,3,Check where the training data came from and whether it may be used,not part,0
+Risk manager,3,Check that personal data is protected,sometimes,0
+Risk manager,3,Check whether the data fairly represents the people it is about,not part,0
+Risk manager,3,Decide what information staff may type into AI tools,not part,0
+Risk manager,3,Answer people who ask what is held about them,not part,0
+Risk manager,3,Control who can reach a system and its data,sometimes,0
+Risk manager,3,Test how often a system is wrong,sometimes,0
+Risk manager,3,Compare results between groups of people to find unfair treatment,not part,0
+Risk manager,3,Try to break or trick a system before others do,sometimes,0
+Risk manager,3,Judge whether test results are good enough to go ahead,core,0
+Risk manager,3,Write code that tests or watches a system,not part,0
+Risk manager,3,Check that a system's answers can be explained,sometimes,0
+Risk manager,3,Approve or refuse the release of an AI system,sometimes,0
+Risk manager,3,Watch a system after launch for changes and errors,core,0
+Risk manager,3,Find out what went wrong when AI has caused harm,core,1
+Risk manager,3,Switch a system off and go back to another way of working,sometimes,0
+Risk manager,3,Deal with complaints about a decision made by AI,not part,0
+Risk manager,3,Check that problems were really fixed,sometimes,0
+Risk manager,3,Write down how and why a decision about AI was made,core,0
+Risk manager,3,Report AI risks to senior managers or a board,core,0
+Risk manager,3,"Deal with regulators, auditors or inspectors",sometimes,0
+Risk manager,3,Train staff to use AI safely,sometimes,0
+Risk manager,3,Settle a disagreement between a business team and the risk team,sometimes,0
+Risk manager,3,"Explain an AI decision in plain words to a customer, patient or student",not part,0
+Machine learning engineer,15,Write the organisation's rules for using AI,not part,0
+Machine learning engineer,15,Decide who is responsible for each AI system,not part,0
+Machine learning engineer,15,Keep a list of every AI system in use,sometimes,0
+Machine learning engineer,15,Work out what a new law or guideline means for the organisation,not part,0
+Machine learning engineer,15,Check whether an AI system meets a law or standard,sometimes,0
+Machine learning engineer,15,Review contracts with companies that supply AI,not part,0
+Machine learning engineer,15,Decide whether AI should be used for a job at all,core,0
+Machine learning engineer,15,"Work out who an AI system could harm, and how",sometimes,0
+Machine learning engineer,15,Rate how risky a planned use of AI is,core,0
+Machine learning engineer,15,Ask the people affected what worries them,not part,0
+Machine learning engineer,15,Set limits on what a system must never be used for,sometimes,0
+Machine learning engineer,15,Decide where a person must make the final decision,core,0
+Machine learning engineer,15,Check where the training data came from and whether it may be used,sometimes,0
+Machine learning engineer,15,Check that personal data is protected,sometimes,0
+Machine learning engineer,15,Check whether the data fairly represents the people it is about,sometimes,0
+Machine learning engineer,15,Decide what information staff may type into AI tools,sometimes,0
+Machine learning engineer,15,Answer people who ask what is held about them,not part,0
+Machine learning engineer,15,Control who can reach a system and its data,sometimes,0
+Machine learning engineer,15,Test how often a system is wrong,core,1
+Machine learning engineer,15,Compare results between groups of people to find unfair treatment,core,1
+Machine learning engineer,15,Try to break or trick a system before others do,sometimes,0
+Machine learning engineer,15,Judge whether test results are good enough to go ahead,core,1
+Machine learning engineer,15,Write code that tests or watches a system,core,0
+Machine learning engineer,15,Check that a system's answers can be explained,core,0
+Machine learning engineer,15,Approve or refuse the release of an AI system,core,0
+Machine learning engineer,15,Watch a system after launch for changes and errors,core,0
+Machine learning engineer,15,Find out what went wrong when AI has caused harm,sometimes,0
+Machine learning engineer,15,Switch a system off and go back to another way of working,core,1
+Machine learning engineer,15,Deal with complaints about a decision made by AI,not part,0
+Machine learning engineer,15,Check that problems were really fixed,sometimes,0
+Machine learning engineer,15,Write down how and why a decision about AI was made,sometimes,0
+Machine learning engineer,15,Report AI risks to senior managers or a board,not part,0
+Machine learning engineer,15,"Deal with regulators, auditors or inspectors",not part,0
+Machine learning engineer,15,Train staff to use AI safely,sometimes,0
+Machine learning engineer,15,Settle a disagreement between a business team and the risk team,not part,0
+Machine learning engineer,15,"Explain an AI decision in plain words to a customer, patient or student",sometimes,0
+Machine learning engineer,3,Write the organisation's rules for using AI,not part,0
+Machine learning engineer,3,Decide who is responsible for each AI system,not part,0
+Machine learning engineer,3,Keep a list of every AI system in use,sometimes,0
+Machine learning engineer,3,Work out what a new law or guideline means for the organisation,not part,0
+Machine learning engineer,3,Check whether an AI system meets a law or standard,sometimes,0
+Machine learning engineer,3,Review contracts with companies that supply AI,not part,0
+Machine learning engineer,3,Decide whether AI should be used for a job at all,sometimes,0
+Machine learning engineer,3,"Work out who an AI system could harm, and how",sometimes,0
+Machine learning engineer,3,Rate how risky a planned use of AI is,sometimes,0
+Machine learning engineer,3,Ask the people affected what worries them,not part,0
+Machine learning engineer,3,Set limits on what a system must never be used for,sometimes,0
+Machine learning engineer,3,Decide where a person must make the final decision,sometimes,0
+Machine learning engineer,3,Check where the training data came from and whether it may be used,core,0
+Machine learning engineer,3,Check that personal data is protected,sometimes,0
+Machine learning engineer,3,Check whether the data fairly represents the people it is about,core,0
+Machine learning engineer,3,Decide what information staff may type into AI tools,sometimes,0
+Machine learning engineer,3,Answer people who ask what is held about them,not part,0
+Machine learning engineer,3,Control who can reach a system and its data,sometimes,0
+Machine learning engineer,3,Test how often a system is wrong,core,1
+Machine learning engineer,3,Compare results between groups of people to find unfair treatment,core,1
+Machine learning engineer,3,Try to break or trick a system before others do,core,0
+Machine learning engineer,3,Judge whether test results are good enough to go ahead,core,0
+Machine learning engineer,3,Write code that tests or watches a system,core,1
+Machine learning engineer,3,Check that a system's answers can be explained,core,0
+Machine learning engineer,3,Approve or refuse the release of an AI system,sometimes,0
+Machine learning engineer,3,Watch a system after launch for changes and errors,core,0
+Machine learning engineer,3,Find out what went wrong when AI has caused harm,sometimes,0
+Machine learning engineer,3,Switch a system off and go back to another way of working,sometimes,0
+Machine learning engineer,3,Deal with complaints about a decision made by AI,not part,0
+Machine learning engineer,3,Check that problems were really fixed,sometimes,0
+Machine learning engineer,3,Write down how and why a decision about AI was made,sometimes,0
+Machine learning engineer,3,Report AI risks to senior managers or a board,not part,0
+Machine learning engineer,3,"Deal with regulators, auditors or inspectors",not part,0
+Machine learning engineer,3,Train staff to use AI safely,sometimes,0
+Machine learning engineer,3,Settle a disagreement between a business team and the risk team,not part,0
+Machine learning engineer,3,"Explain an AI decision in plain words to a customer, patient or student",sometimes,0
+Software product manager,15,Write the organisation's rules for using AI,sometimes,0
+Software product manager,15,Decide who is responsible for each AI system,core,0
+Software product manager,15,Keep a list of every AI system in use,sometimes,0
+Software product manager,15,Work out what a new law or guideline means for the organisation,sometimes,0
+Software product manager,15,Check whether an AI system meets a law or standard,sometimes,0
+Software product manager,15,Review contracts with companies that supply AI,sometimes,0
+Software product manager,15,Decide whether AI should be used for a job at all,core,1
+Software product manager,15,"Work out who an AI system could harm, and how",core,0
+Software product manager,15,Rate how risky a planned use of AI is,core,0
+Software product manager,15,Ask the people affected what worries them,core,0
+Software product manager,15,Set limits on what a system must never be used for,core,1
+Software product manager,15,Decide where a person must make the final decision,core,1
+Software product manager,15,Check where the training data came from and whether it may be used,not part,0
+Software product manager,15,Check that personal data is protected,sometimes,0
+Software product manager,15,Check whether the data fairly represents the people it is about,sometimes,0
+Software product manager,15,Decide what information staff may type into AI tools,not part,0
+Software product manager,15,Answer people who ask what is held about them,not part,0
+Software product manager,15,Control who can reach a system and its data,not part,0
+Software product manager,15,Test how often a system is wrong,sometimes,0
+Software product manager,15,Compare results between groups of people to find unfair treatment,sometimes,0
+Software product manager,15,Try to break or trick a system before others do,not part,0
+Software product manager,15,Judge whether test results are good enough to go ahead,sometimes,0
+Software product manager,15,Write code that tests or watches a system,not part,0
+Software product manager,15,Check that a system's answers can be explained,not part,0
+Software product manager,15,Approve or refuse the release of an AI system,core,1
+Software product manager,15,Watch a system after launch for changes and errors,sometimes,0
+Software product manager,15,Find out what went wrong when AI has caused harm,sometimes,0
+Software product manager,15,Switch a system off and go back to another way of working,sometimes,0
+Software product manager,15,Deal with complaints about a decision made by AI,sometimes,0
+Software product manager,15,Check that problems were really fixed,sometimes,0
+Software product manager,15,Write down how and why a decision about AI was made,sometimes,0
+Software product manager,15,Report AI risks to senior managers or a board,sometimes,0
+Software product manager,15,"Deal with regulators, auditors or inspectors",not part,0
+Software product manager,15,Train staff to use AI safely,sometimes,0
+Software product manager,15,Settle a disagreement between a business team and the risk team,core,0
+Software product manager,15,"Explain an AI decision in plain words to a customer, patient or student",core,0
+Software product manager,3,Write the organisation's rules for using AI,sometimes,0
+Software product manager,3,Decide who is responsible for each AI system,sometimes,0
+Software product manager,3,Keep a list of every AI system in use,core,0
+Software product manager,3,Work out what a new law or guideline means for the organisation,sometimes,0
+Software product manager,3,Check whether an AI system meets a law or standard,sometimes,0
+Software product manager,3,Review contracts with companies that supply AI,sometimes,0
+Software product manager,3,Decide whether AI should be used for a job at all,core,0
+Software product manager,3,"Work out who an AI system could harm, and how",core,1
+Software product manager,3,Rate how risky a planned use of AI is,sometimes,0
+Software product manager,3,Ask the people affected what worries them,core,1
+Software product manager,3,Set limits on what a system must never be used for,core,0
+Software product manager,3,Decide where a person must make the final decision,sometimes,0
+Software product manager,3,Check where the training data came from and whether it may be used,not part,0
+Software product manager,3,Check that personal data is protected,sometimes,0
+Software product manager,3,Check whether the data fairly represents the people it is about,sometimes,0
+Software product manager,3,Decide what information staff may type into AI tools,not part,0
+Software product manager,3,Answer people who ask what is held about them,not part,0
+Software product manager,3,Control who can reach a system and its data,not part,0
+Software product manager,3,Test how often a system is wrong,sometimes,0
+Software product manager,3,Compare results between groups of people to find unfair treatment,sometimes,0
+Software product manager,3,Try to break or trick a system before others do,not part,0
+Software product manager,3,Judge whether test results are good enough to go ahead,sometimes,0
+Software product manager,3,Write code that tests or watches a system,not part,0
+Software product manager,3,Check that a system's answers can be explained,not part,0
+Software product manager,3,Approve or refuse the release of an AI system,core,0
+Software product manager,3,Watch a system after launch for changes and errors,sometimes,0
+Software product manager,3,Find out what went wrong when AI has caused harm,sometimes,0
+Software product manager,3,Switch a system off and go back to another way of working,sometimes,0
+Software product manager,3,Deal with complaints about a decision made by AI,core,0
+Software product manager,3,Check that problems were really fixed,sometimes,0
+Software product manager,3,Write down how and why a decision about AI was made,core,0
+Software product manager,3,Report AI risks to senior managers or a board,sometimes,0
+Software product manager,3,"Deal with regulators, auditors or inspectors",not part,0
+Software product manager,3,Train staff to use AI safely,sometimes,0
+Software product manager,3,Settle a disagreement between a business team and the risk team,sometimes,0
+Software product manager,3,"Explain an AI decision in plain words to a customer, patient or student",core,1
+Cybersecurity analyst,15,Write the organisation's rules for using AI,sometimes,0
+Cybersecurity analyst,15,Decide who is responsible for each AI system,sometimes,0
+Cybersecurity analyst,15,Keep a list of every AI system in use,sometimes,0
+Cybersecurity analyst,15,Work out what a new law or guideline means for the organisation,not part,0
+Cybersecurity analyst,15,Check whether an AI system meets a law or standard,sometimes,0
+Cybersecurity analyst,15,Review contracts with companies that supply AI,sometimes,0
+Cybersecurity analyst,15,Decide whether AI should be used for a job at all,not part,0
+Cybersecurity analyst,15,"Work out who an AI system could harm, and how",not part,0
+Cybersecurity analyst,15,Rate how risky a planned use of AI is,core,0
+Cybersecurity analyst,15,Ask the people affected what worries them,not part,0
+Cybersecurity analyst,15,Set limits on what a system must never be used for,core,0
+Cybersecurity analyst,15,Decide where a person must make the final decision,sometimes,0
+Cybersecurity analyst,15,Check where the training data came from and whether it may be used,sometimes,0
+Cybersecurity analyst,15,Check that personal data is protected,core,0
+Cybersecurity analyst,15,Check whether the data fairly represents the people it is about,not part,0
+Cybersecurity analyst,15,Decide what information staff may type into AI tools,core,0
+Cybersecurity analyst,15,Answer people who ask what is held about them,sometimes,0
+Cybersecurity analyst,15,Control who can reach a system and its data,core,1
+Cybersecurity analyst,15,Test how often a system is wrong,sometimes,0
+Cybersecurity analyst,15,Compare results between groups of people to find unfair treatment,not part,0
+Cybersecurity analyst,15,Try to break or trick a system before others do,core,1
+Cybersecurity analyst,15,Judge whether test results are good enough to go ahead,sometimes,0
+Cybersecurity analyst,15,Write code that tests or watches a system,sometimes,0
+Cybersecurity analyst,15,Check that a system's answers can be explained,not part,0
+Cybersecurity analyst,15,Approve or refuse the release of an AI system,sometimes,0
+Cybersecurity analyst,15,Watch a system after launch for changes and errors,core,0
+Cybersecurity analyst,15,Find out what went wrong when AI has caused harm,core,0
+Cybersecurity analyst,15,Switch a system off and go back to another way of working,core,1
+Cybersecurity analyst,15,Deal with complaints about a decision made by AI,not part,0
+Cybersecurity analyst,15,Check that problems were really fixed,sometimes,0
+Cybersecurity analyst,15,Write down how and why a decision about AI was made,sometimes,0
+Cybersecurity analyst,15,Report AI risks to senior managers or a board,core,0
+Cybersecurity analyst,15,"Deal with regulators, auditors or inspectors",sometimes,0
+Cybersecurity analyst,15,Train staff to use AI safely,sometimes,0
+Cybersecurity analyst,15,Settle a disagreement between a business team and the risk team,not part,0
+Cybersecurity analyst,15,"Explain an AI decision in plain words to a customer, patient or student",not part,0
+Cybersecurity analyst,3,Write the organisation's rules for using AI,sometimes,0
+Cybersecurity analyst,3,Decide who is responsible for each AI system,sometimes,0
+Cybersecurity analyst,3,Keep a list of every AI system in use,core,0
+Cybersecurity analyst,3,Work out what a new law or guideline means for the organisation,not part,0
+Cybersecurity analyst,3,Check whether an AI system meets a law or standard,sometimes,0
+Cybersecurity analyst,3,Review contracts with companies that supply AI,sometimes,0
+Cybersecurity analyst,3,Decide whether AI should be used for a job at all,not part,0
+Cybersecurity analyst,3,"Work out who an AI system could harm, and how",not part,0
+Cybersecurity analyst,3,Rate how risky a planned use of AI is,sometimes,0
+Cybersecurity analyst,3,Ask the people affected what worries them,not part,0
+Cybersecurity analyst,3,Set limits on what a system must never be used for,sometimes,0
+Cybersecurity analyst,3,Decide where a person must make the final decision,sometimes,0
+Cybersecurity analyst,3,Check where the training data came from and whether it may be used,sometimes,0
+Cybersecurity analyst,3,Check that personal data is protected,core,0
+Cybersecurity analyst,3,Check whether the data fairly represents the people it is about,not part,0
+Cybersecurity analyst,3,Decide what information staff may type into AI tools,core,1
+Cybersecurity analyst,3,Answer people who ask what is held about them,sometimes,0
+Cybersecurity analyst,3,Control who can reach a system and its data,core,1
+Cybersecurity analyst,3,Test how often a system is wrong,core,0
+Cybersecurity analyst,3,Compare results between groups of people to find unfair treatment,not part,0
+Cybersecurity analyst,3,Try to break or trick a system before others do,core,1
+Cybersecurity analyst,3,Judge whether test results are good enough to go ahead,sometimes,0
+Cybersecurity analyst,3,Write code that tests or watches a system,sometimes,0
+Cybersecurity analyst,3,Check that a system's answers can be explained,not part,0
+Cybersecurity analyst,3,Approve or refuse the release of an AI system,sometimes,0
+Cybersecurity analyst,3,Watch a system after launch for changes and errors,core,0
+Cybersecurity analyst,3,Find out what went wrong when AI has caused harm,core,0
+Cybersecurity analyst,3,Switch a system off and go back to another way of working,sometimes,0
+Cybersecurity analyst,3,Deal with complaints about a decision made by AI,not part,0
+Cybersecurity analyst,3,Check that problems were really fixed,sometimes,0
+Cybersecurity analyst,3,Write down how and why a decision about AI was made,sometimes,0
+Cybersecurity analyst,3,Report AI risks to senior managers or a board,sometimes,0
+Cybersecurity analyst,3,"Deal with regulators, auditors or inspectors",sometimes,0
+Cybersecurity analyst,3,Train staff to use AI safely,core,0
+Cybersecurity analyst,3,Settle a disagreement between a business team and the risk team,not part,0
+Cybersecurity analyst,3,"Explain an AI decision in plain words to a customer, patient or student",not part,0
+Safety engineer,15,Write the organisation's rules for using AI,sometimes,0
+Safety engineer,15,Decide who is responsible for each AI system,sometimes,0
+Safety engineer,15,Keep a list of every AI system in use,sometimes,0
+Safety engineer,15,Work out what a new law or guideline means for the organisation,sometimes,0
+Safety engineer,15,Check whether an AI system meets a law or standard,sometimes,0
+Safety engineer,15,Review contracts with companies that supply AI,not part,0
+Safety engineer,15,Decide whether AI should be used for a job at all,sometimes,0
+Safety engineer,15,"Work out who an AI system could harm, and how",core,0
+Safety engineer,15,Rate how risky a planned use of AI is,core,1
+Safety engineer,15,Ask the people affected what worries them,not part,0
+Safety engineer,15,Set limits on what a system must never be used for,core,0
+Safety engineer,15,Decide where a person must make the final decision,core,1
+Safety engineer,15,Check where the training data came from and whether it may be used,not part,0
+Safety engineer,15,Check that personal data is protected,not part,0
+Safety engineer,15,Check whether the data fairly represents the people it is about,not part,0
+Safety engineer,15,Decide what information staff may type into AI tools,not part,0
+Safety engineer,15,Answer people who ask what is held about them,not part,0
+Safety engineer,15,Control who can reach a system and its data,sometimes,0
+Safety engineer,15,Test how often a system is wrong,core,0
+Safety engineer,15,Compare results between groups of people to find unfair treatment,sometimes,0
+Safety engineer,15,Try to break or trick a system before others do,sometimes,0
+Safety engineer,15,Judge whether test results are good enough to go ahead,core,0
+Safety engineer,15,Write code that tests or watches a system,not part,0
+Safety engineer,15,Check that a system's answers can be explained,sometimes,0
+Safety engineer,15,Approve or refuse the release of an AI system,core,1
+Safety engineer,15,Watch a system after launch for changes and errors,sometimes,0
+Safety engineer,15,Find out what went wrong when AI has caused harm,core,0
+Safety engineer,15,Switch a system off and go back to another way of working,core,1
+Safety engineer,15,Deal with complaints about a decision made by AI,not part,0
+Safety engineer,15,Check that problems were really fixed,core,0
+Safety engineer,15,Write down how and why a decision about AI was made,sometimes,0
+Safety engineer,15,Report AI risks to senior managers or a board,sometimes,0
+Safety engineer,15,"Deal with regulators, auditors or inspectors",core,0
+Safety engineer,15,Train staff to use AI safely,sometimes,0
+Safety engineer,15,Settle a disagreement between a business team and the risk team,sometimes,0
+Safety engineer,15,"Explain an AI decision in plain words to a customer, patient or student",not part,0
+Safety engineer,3,Write the organisation's rules for using AI,sometimes,0
+Safety engineer,3,Decide who is responsible for each AI system,sometimes,0
+Safety engineer,3,Keep a list of every AI system in use,core,0
+Safety engineer,3,Work out what a new law or guideline means for the organisation,sometimes,0
+Safety engineer,3,Check whether an AI system meets a law or standard,sometimes,0
+Safety engineer,3,Review contracts with companies that supply AI,not part,0
+Safety engineer,3,Decide whether AI should be used for a job at all,sometimes,0
+Safety engineer,3,"Work out who an AI system could harm, and how",core,0
+Safety engineer,3,Rate how risky a planned use of AI is,core,0
+Safety engineer,3,Ask the people affected what worries them,not part,0
+Safety engineer,3,Set limits on what a system must never be used for,sometimes,0
+Safety engineer,3,Decide where a person must make the final decision,sometimes,0
+Safety engineer,3,Check where the training data came from and whether it may be used,not part,0
+Safety engineer,3,Check that personal data is protected,not part,0
+Safety engineer,3,Check whether the data fairly represents the people it is about,not part,0
+Safety engineer,3,Decide what information staff may type into AI tools,not part,0
+Safety engineer,3,Answer people who ask what is held about them,not part,0
+Safety engineer,3,Control who can reach a system and its data,sometimes,0
+Safety engineer,3,Test how often a system is wrong,core,0
+Safety engineer,3,Compare results between groups of people to find unfair treatment,sometimes,0
+Safety engineer,3,Try to break or trick a system before others do,sometimes,0
+Safety engineer,3,Judge whether test results are good enough to go ahead,core,0
+Safety engineer,3,Write code that tests or watches a system,not part,0
+Safety engineer,3,Check that a system's answers can be explained,sometimes,0
+Safety engineer,3,Approve or refuse the release of an AI system,sometimes,0
+Safety engineer,3,Watch a system after launch for changes and errors,core,0
+Safety engineer,3,Find out what went wrong when AI has caused harm,core,1
+Safety engineer,3,Switch a system off and go back to another way of working,core,1
+Safety engineer,3,Deal with complaints about a decision made by AI,not part,0
+Safety engineer,3,Check that problems were really fixed,core,1
+Safety engineer,3,Write down how and why a decision about AI was made,core,0
+Safety engineer,3,Report AI risks to senior managers or a board,sometimes,0
+Safety engineer,3,"Deal with regulators, auditors or inspectors",sometimes,0
+Safety engineer,3,Train staff to use AI safely,sometimes,0
+Safety engineer,3,Settle a disagreement between a business team and the risk team,sometimes,0
+Safety engineer,3,"Explain an AI decision in plain words to a customer, patient or student",not part,0
+Doctor,15,Write the organisation's rules for using AI,sometimes,0
+Doctor,15,Decide who is responsible for each AI system,core,0
+Doctor,15,Keep a list of every AI system in use,not part,0
+Doctor,15,Work out what a new law or guideline means for the organisation,sometimes,0
+Doctor,15,Check whether an AI system meets a law or standard,sometimes,0
+Doctor,15,Review contracts with companies that supply AI,not part,0
+Doctor,15,Decide whether AI should be used for a job at all,core,0
+Doctor,15,"Work out who an AI system could harm, and how",core,1
+Doctor,15,Rate how risky a planned use of AI is,sometimes,0
+Doctor,15,Ask the people affected what worries them,sometimes,0
+Doctor,15,Set limits on what a system must never be used for,sometimes,0
+Doctor,15,Decide where a person must make the final decision,core,1
+Doctor,15,Check where the training data came from and whether it may be used,sometimes,0
+Doctor,15,Check that personal data is protected,sometimes,0
+Doctor,15,Check whether the data fairly represents the people it is about,sometimes,0
+Doctor,15,Decide what information staff may type into AI tools,sometimes,0
+Doctor,15,Answer people who ask what is held about them,sometimes,0
+Doctor,15,Control who can reach a system and its data,not part,0
+Doctor,15,Test how often a system is wrong,core,0
+Doctor,15,Compare results between groups of people to find unfair treatment,sometimes,0
+Doctor,15,Try to break or trick a system before others do,not part,0
+Doctor,15,Judge whether test results are good enough to go ahead,core,0
+Doctor,15,Write code that tests or watches a system,not part,0
+Doctor,15,Check that a system's answers can be explained,core,0
+Doctor,15,Approve or refuse the release of an AI system,core,1
+Doctor,15,Watch a system after launch for changes and errors,sometimes,0
+Doctor,15,Find out what went wrong when AI has caused harm,core,0
+Doctor,15,Switch a system off and go back to another way of working,sometimes,0
+Doctor,15,Deal with complaints about a decision made by AI,sometimes,0
+Doctor,15,Check that problems were really fixed,sometimes,0
+Doctor,15,Write down how and why a decision about AI was made,sometimes,0
+Doctor,15,Report AI risks to senior managers or a board,sometimes,0
+Doctor,15,"Deal with regulators, auditors or inspectors",not part,0
+Doctor,15,Train staff to use AI safely,sometimes,0
+Doctor,15,Settle a disagreement between a business team and the risk team,not part,0
+Doctor,15,"Explain an AI decision in plain words to a customer, patient or student",core,1
+Doctor,3,Write the organisation's rules for using AI,sometimes,0
+Doctor,3,Decide who is responsible for each AI system,sometimes,0
+Doctor,3,Keep a list of every AI system in use,not part,0
+Doctor,3,Work out what a new law or guideline means for the organisation,sometimes,0
+Doctor,3,Check whether an AI system meets a law or standard,sometimes,0
+Doctor,3,Review contracts with companies that supply AI,not part,0
+Doctor,3,Decide whether AI should be used for a job at all,sometimes,0
+Doctor,3,"Work out who an AI system could harm, and how",core,0
+Doctor,3,Rate how risky a planned use of AI is,sometimes,0
+Doctor,3,Ask the people affected what worries them,sometimes,0
+Doctor,3,Set limits on what a system must never be used for,sometimes,0
+Doctor,3,Decide where a person must make the final decision,core,1
+Doctor,3,Check where the training data came from and whether it may be used,sometimes,0
+Doctor,3,Check that personal data is protected,core,0
+Doctor,3,Check whether the data fairly represents the people it is about,sometimes,0
+Doctor,3,Decide what information staff may type into AI tools,sometimes,0
+Doctor,3,Answer people who ask what is held about them,sometimes,0
+Doctor,3,Control who can reach a system and its data,not part,0
+Doctor,3,Test how often a system is wrong,core,0
+Doctor,3,Compare results between groups of people to find unfair treatment,sometimes,0
+Doctor,3,Try to break or trick a system before others do,not part,0
+Doctor,3,Judge whether test results are good enough to go ahead,core,0
+Doctor,3,Write code that tests or watches a system,not part,0
+Doctor,3,Check that a system's answers can be explained,core,1
+Doctor,3,Approve or refuse the release of an AI system,sometimes,0
+Doctor,3,Watch a system after launch for changes and errors,sometimes,0
+Doctor,3,Find out what went wrong when AI has caused harm,sometimes,0
+Doctor,3,Switch a system off and go back to another way of working,core,0
+Doctor,3,Deal with complaints about a decision made by AI,core,0
+Doctor,3,Check that problems were really fixed,sometimes,0
+Doctor,3,Write down how and why a decision about AI was made,sometimes,0
+Doctor,3,Report AI risks to senior managers or a board,sometimes,0
+Doctor,3,"Deal with regulators, auditors or inspectors",not part,0
+Doctor,3,Train staff to use AI safely,sometimes,0
+Doctor,3,Settle a disagreement between a business team and the risk team,not part,0
+Doctor,3,"Explain an AI decision in plain words to a customer, patient or student",core,1
+Nurse,15,Write the organisation's rules for using AI,sometimes,0
+Nurse,15,Decide who is responsible for each AI system,sometimes,0
+Nurse,15,Keep a list of every AI system in use,not part,0
+Nurse,15,Work out what a new law or guideline means for the organisation,not part,0
+Nurse,15,Check whether an AI system meets a law or standard,sometimes,0
+Nurse,15,Review contracts with companies that supply AI,not part,0
+Nurse,15,Decide whether AI should be used for a job at all,sometimes,0
+Nurse,15,"Work out who an AI system could harm, and how",core,1
+Nurse,15,Rate how risky a planned use of AI is,sometimes,0
+Nurse,15,Ask the people affected what worries them,core,0
+Nurse,15,Set limits on what a system must never be used for,sometimes,0
+Nurse,15,Decide where a person must make the final decision,core,1
+Nurse,15,Check where the training data came from and whether it may be used,not part,0
+Nurse,15,Check that personal data is protected,core,0
+Nurse,15,Check whether the data fairly represents the people it is about,sometimes,0
+Nurse,15,Decide what information staff may type into AI tools,sometimes,0
+Nurse,15,Answer people who ask what is held about them,sometimes,0
+Nurse,15,Control who can reach a system and its data,not part,0
+Nurse,15,Test how often a system is wrong,sometimes,0
+Nurse,15,Compare results between groups of people to find unfair treatment,sometimes,0
+Nurse,15,Try to break or trick a system before others do,not part,0
+Nurse,15,Judge whether test results are good enough to go ahead,sometimes,0
+Nurse,15,Write code that tests or watches a system,not part,0
+Nurse,15,Check that a system's answers can be explained,sometimes,0
+Nurse,15,Approve or refuse the release of an AI system,sometimes,0
+Nurse,15,Watch a system after launch for changes and errors,core,0
+Nurse,15,Find out what went wrong when AI has caused harm,core,1
+Nurse,15,Switch a system off and go back to another way of working,core,1
+Nurse,15,Deal with complaints about a decision made by AI,sometimes,0
+Nurse,15,Check that problems were really fixed,sometimes,0
+Nurse,15,Write down how and why a decision about AI was made,sometimes,0
+Nurse,15,Report AI risks to senior managers or a board,sometimes,0
+Nurse,15,"Deal with regulators, auditors or inspectors",not part,0
+Nurse,15,Train staff to use AI safely,core,0
+Nurse,15,Settle a disagreement between a business team and the risk team,sometimes,0
+Nurse,15,"Explain an AI decision in plain words to a customer, patient or student",core,0
+Nurse,3,Write the organisation's rules for using AI,sometimes,0
+Nurse,3,Decide who is responsible for each AI system,sometimes,0
+Nurse,3,Keep a list of every AI system in use,not part,0
+Nurse,3,Work out what a new law or guideline means for the organisation,not part,0
+Nurse,3,Check whether an AI system meets a law or standard,sometimes,0
+Nurse,3,Review contracts with companies that supply AI,not part,0
+Nurse,3,Decide whether AI should be used for a job at all,sometimes,0
+Nurse,3,"Work out who an AI system could harm, and how",sometimes,0
+Nurse,3,Rate how risky a planned use of AI is,sometimes,0
+Nurse,3,Ask the people affected what worries them,core,1
+Nurse,3,Set limits on what a system must never be used for,sometimes,0
+Nurse,3,Decide where a person must make the final decision,core,0
+Nurse,3,Check where the training data came from and whether it may be used,not part,0
+Nurse,3,Check that personal data is protected,core,0
+Nurse,3,Check whether the data fairly represents the people it is about,sometimes,0
+Nurse,3,Decide what information staff may type into AI tools,core,0
+Nurse,3,Answer people who ask what is held about them,sometimes,0
+Nurse,3,Control who can reach a system and its data,not part,0
+Nurse,3,Test how often a system is wrong,sometimes,0
+Nurse,3,Compare results between groups of people to find unfair treatment,sometimes,0
+Nurse,3,Try to break or trick a system before others do,not part,0
+Nurse,3,Judge whether test results are good enough to go ahead,sometimes,0
+Nurse,3,Write code that tests or watches a system,not part,0
+Nurse,3,Check that a system's answers can be explained,sometimes,0
+Nurse,3,Approve or refuse the release of an AI system,sometimes,0
+Nurse,3,Watch a system after launch for changes and errors,sometimes,0
+Nurse,3,Find out what went wrong when AI has caused harm,core,0
+Nurse,3,Switch a system off and go back to another way of working,core,1
+Nurse,3,Deal with complaints about a decision made by AI,core,0
+Nurse,3,Check that problems were really fixed,sometimes,0
+Nurse,3,Write down how and why a decision about AI was made,core,0
+Nurse,3,Report AI risks to senior managers or a board,sometimes,0
+Nurse,3,"Deal with regulators, auditors or inspectors",not part,0
+Nurse,3,Train staff to use AI safely,sometimes,0
+Nurse,3,Settle a disagreement between a business team and the risk team,sometimes,0
+Nurse,3,"Explain an AI decision in plain words to a customer, patient or student",core,1
+Schoolteacher,15,Write the organisation's rules for using AI,core,0
+Schoolteacher,15,Decide who is responsible for each AI system,sometimes,0
+Schoolteacher,15,Keep a list of every AI system in use,not part,0
+Schoolteacher,15,Work out what a new law or guideline means for the organisation,sometimes,0
+Schoolteacher,15,Check whether an AI system meets a law or standard,sometimes,0
+Schoolteacher,15,Review contracts with companies that supply AI,sometimes,0
+Schoolteacher,15,Decide whether AI should be used for a job at all,core,1
+Schoolteacher,15,"Work out who an AI system could harm, and how",core,0
+Schoolteacher,15,Rate how risky a planned use of AI is,sometimes,0
+Schoolteacher,15,Ask the people affected what worries them,core,0
+Schoolteacher,15,Set limits on what a system must never be used for,core,1
+Schoolteacher,15,Decide where a person must make the final decision,core,1
+Schoolteacher,15,Check where the training data came from and whether it may be used,sometimes,0
+Schoolteacher,15,Check that personal data is protected,sometimes,0
+Schoolteacher,15,Check whether the data fairly represents the people it is about,sometimes,0
+Schoolteacher,15,Decide what information staff may type into AI tools,core,0
+Schoolteacher,15,Answer people who ask what is held about them,sometimes,0
+Schoolteacher,15,Control who can reach a system and its data,not part,0
+Schoolteacher,15,Test how often a system is wrong,not part,0
+Schoolteacher,15,Compare results between groups of people to find unfair treatment,sometimes,0
+Schoolteacher,15,Try to break or trick a system before others do,not part,0
+Schoolteacher,15,Judge whether test results are good enough to go ahead,not part,0
+Schoolteacher,15,Write code that tests or watches a system,not part,0
+Schoolteacher,15,Check that a system's answers can be explained,sometimes,0
+Schoolteacher,15,Approve or refuse the release of an AI system,sometimes,0
+Schoolteacher,15,Watch a system after launch for changes and errors,sometimes,0
+Schoolteacher,15,Find out what went wrong when AI has caused harm,sometimes,0
+Schoolteacher,15,Switch a system off and go back to another way of working,not part,0
+Schoolteacher,15,Deal with complaints about a decision made by AI,sometimes,0
+Schoolteacher,15,Check that problems were really fixed,not part,0
+Schoolteacher,15,Write down how and why a decision about AI was made,sometimes,0
+Schoolteacher,15,Report AI risks to senior managers or a board,not part,0
+Schoolteacher,15,"Deal with regulators, auditors or inspectors",not part,0
+Schoolteacher,15,Train staff to use AI safely,core,1
+Schoolteacher,15,Settle a disagreement between a business team and the risk team,sometimes,0
+Schoolteacher,15,"Explain an AI decision in plain words to a customer, patient or student",core,0
+Schoolteacher,3,Write the organisation's rules for using AI,sometimes,0
+Schoolteacher,3,Decide who is responsible for each AI system,sometimes,0
+Schoolteacher,3,Keep a list of every AI system in use,not part,0
+Schoolteacher,3,Work out what a new law or guideline means for the organisation,sometimes,0
+Schoolteacher,3,Check whether an AI system meets a law or standard,sometimes,0
+Schoolteacher,3,Review contracts with companies that supply AI,sometimes,0
+Schoolteacher,3,Decide whether AI should be used for a job at all,core,0
+Schoolteacher,3,"Work out who an AI system could harm, and how",sometimes,0
+Schoolteacher,3,Rate how risky a planned use of AI is,sometimes,0
+Schoolteacher,3,Ask the people affected what worries them,core,1
+Schoolteacher,3,Set limits on what a system must never be used for,sometimes,0
+Schoolteacher,3,Decide where a person must make the final decision,core,0
+Schoolteacher,3,Check where the training data came from and whether it may be used,sometimes,0
+Schoolteacher,3,Check that personal data is protected,core,0
+Schoolteacher,3,Check whether the data fairly represents the people it is about,sometimes,0
+Schoolteacher,3,Decide what information staff may type into AI tools,core,1
+Schoolteacher,3,Answer people who ask what is held about them,sometimes,0
+Schoolteacher,3,Control who can reach a system and its data,not part,0
+Schoolteacher,3,Test how often a system is wrong,not part,0
+Schoolteacher,3,Compare results between groups of people to find unfair treatment,core,0
+Schoolteacher,3,Try to break or trick a system before others do,not part,0
+Schoolteacher,3,Judge whether test results are good enough to go ahead,not part,0
+Schoolteacher,3,Write code that tests or watches a system,not part,0
+Schoolteacher,3,Check that a system's answers can be explained,sometimes,0
+Schoolteacher,3,Approve or refuse the release of an AI system,sometimes,0
+Schoolteacher,3,Watch a system after launch for changes and errors,sometimes,0
+Schoolteacher,3,Find out what went wrong when AI has caused harm,sometimes,0
+Schoolteacher,3,Switch a system off and go back to another way of working,not part,0
+Schoolteacher,3,Deal with complaints about a decision made by AI,core,0
+Schoolteacher,3,Check that problems were really fixed,not part,0
+Schoolteacher,3,Write down how and why a decision about AI was made,sometimes,0
+Schoolteacher,3,Report AI risks to senior managers or a board,not part,0
+Schoolteacher,3,"Deal with regulators, auditors or inspectors",not part,0
+Schoolteacher,3,Train staff to use AI safely,core,0
+Schoolteacher,3,Settle a disagreement between a business team and the risk team,sometimes,0
+Schoolteacher,3,"Explain an AI decision in plain words to a customer, patient or student",core,1
+Professor of ethics,15,Write the organisation's rules for using AI,core,0
+Professor of ethics,15,Decide who is responsible for each AI system,core,0
+Professor of ethics,15,Keep a list of every AI system in use,not part,0
+Professor of ethics,15,Work out what a new law or guideline means for the organisation,sometimes,0
+Professor of ethics,15,Check whether an AI system meets a law or standard,sometimes,0
+Professor of ethics,15,Review contracts with companies that supply AI,not part,0
+Professor of ethics,15,Decide whether AI should be used for a job at all,core,1
+Professor of ethics,15,"Work out who an AI system could harm, and how",core,1
+Professor of ethics,15,Rate how risky a planned use of AI is,sometimes,0
+Professor of ethics,15,Ask the people affected what worries them,core,0
+Professor of ethics,15,Set limits on what a system must never be used for,core,1
+Professor of ethics,15,Decide where a person must make the final decision,core,1
+Professor of ethics,15,Check where the training data came from and whether it may be used,sometimes,0
+Professor of ethics,15,Check that personal data is protected,sometimes,0
+Professor of ethics,15,Check whether the data fairly represents the people it is about,sometimes,0
+Professor of ethics,15,Decide what information staff may type into AI tools,not part,0
+Professor of ethics,15,Answer people who ask what is held about them,sometimes,0
+Professor of ethics,15,Control who can reach a system and its data,not part,0
+Professor of ethics,15,Test how often a system is wrong,not part,0
+Professor of ethics,15,Compare results between groups of people to find unfair treatment,core,0
+Professor of ethics,15,Try to break or trick a system before others do,not part,0
+Professor of ethics,15,Judge whether test results are good enough to go ahead,not part,0
+Professor of ethics,15,Write code that tests or watches a system,not part,0
+Professor of ethics,15,Check that a system's answers can be explained,core,0
+Professor of ethics,15,Approve or refuse the release of an AI system,sometimes,0
+Professor of ethics,15,Watch a system after launch for changes and errors,not part,0
+Professor of ethics,15,Find out what went wrong when AI has caused harm,sometimes,0
+Professor of ethics,15,Switch a system off and go back to another way of working,not part,0
+Professor of ethics,15,Deal with complaints about a decision made by AI,sometimes,0
+Professor of ethics,15,Check that problems were really fixed,sometimes,0
+Professor of ethics,15,Write down how and why a decision about AI was made,sometimes,0
+Professor of ethics,15,Report AI risks to senior managers or a board,sometimes,0
+Professor of ethics,15,"Deal with regulators, auditors or inspectors",sometimes,0
+Professor of ethics,15,Train staff to use AI safely,sometimes,0
+Professor of ethics,15,Settle a disagreement between a business team and the risk team,core,0
+Professor of ethics,15,"Explain an AI decision in plain words to a customer, patient or student",sometimes,0
+Professor of ethics,3,Write the organisation's rules for using AI,sometimes,0
+Professor of ethics,3,Decide who is responsible for each AI system,sometimes,0
+Professor of ethics,3,Keep a list of every AI system in use,not part,0
+Professor of ethics,3,Work out what a new law or guideline means for the organisation,sometimes,0
+Professor of ethics,3,Check whether an AI system meets a law or standard,sometimes,0
+Professor of ethics,3,Review contracts with companies that supply AI,not part,0
+Professor of ethics,3,Decide whether AI should be used for a job at all,sometimes,0
+Professor of ethics,3,"Work out who an AI system could harm, and how",core,1
+Professor of ethics,3,Rate how risky a planned use of AI is,sometimes,0
+Professor of ethics,3,Ask the people affected what worries them,core,1
+Professor of ethics,3,Set limits on what a system must never be used for,core,0
+Professor of ethics,3,Decide where a person must make the final decision,core,0
+Professor of ethics,3,Check where the training data came from and whether it may be used,core,0
+Professor of ethics,3,Check that personal data is protected,sometimes,0
+Professor of ethics,3,Check whether the data fairly represents the people it is about,core,0
+Professor of ethics,3,Decide what information staff may type into AI tools,not part,0
+Professor of ethics,3,Answer people who ask what is held about them,sometimes,0
+Professor of ethics,3,Control who can reach a system and its data,not part,0
+Professor of ethics,3,Test how often a system is wrong,not part,0
+Professor of ethics,3,Compare results between groups of people to find unfair treatment,core,0
+Professor of ethics,3,Try to break or trick a system before others do,not part,0
+Professor of ethics,3,Judge whether test results are good enough to go ahead,not part,0
+Professor of ethics,3,Write code that tests or watches a system,not part,0
+Professor of ethics,3,Check that a system's answers can be explained,core,1
+Professor of ethics,3,Approve or refuse the release of an AI system,sometimes,0
+Professor of ethics,3,Watch a system after launch for changes and errors,not part,0
+Professor of ethics,3,Find out what went wrong when AI has caused harm,sometimes,0
+Professor of ethics,3,Switch a system off and go back to another way of working,not part,0
+Professor of ethics,3,Deal with complaints about a decision made by AI,sometimes,0
+Professor of ethics,3,Check that problems were really fixed,sometimes,0
+Professor of ethics,3,Write down how and why a decision about AI was made,core,0
+Professor of ethics,3,Report AI risks to senior managers or a board,sometimes,0
+Professor of ethics,3,"Deal with regulators, auditors or inspectors",sometimes,0
+Professor of ethics,3,Train staff to use AI safely,sometimes,0
+Professor of ethics,3,Settle a disagreement between a business team and the risk team,sometimes,0
+Professor of ethics,3,"Explain an AI decision in plain words to a customer, patient or student",sometimes,0
+Laboratory scientist,15,Write the organisation's rules for using AI,not part,0
+Laboratory scientist,15,Decide who is responsible for each AI system,not part,0
+Laboratory scientist,15,Keep a list of every AI system in use,sometimes,0
+Laboratory scientist,15,Work out what a new law or guideline means for the organisation,not part,0
+Laboratory scientist,15,Check whether an AI system meets a law or standard,sometimes,0
+Laboratory scientist,15,Review contracts with companies that supply AI,not part,0
+Laboratory scientist,15,Decide whether AI should be used for a job at all,core,0
+Laboratory scientist,15,"Work out who an AI system could harm, and how",sometimes,0
+Laboratory scientist,15,Rate how risky a planned use of AI is,core,0
+Laboratory scientist,15,Ask the people affected what worries them,not part,0
+Laboratory scientist,15,Set limits on what a system must never be used for,sometimes,0
+Laboratory scientist,15,Decide where a person must make the final decision,sometimes,0
+Laboratory scientist,15,Check where the training data came from and whether it may be used,core,0
+Laboratory scientist,15,Check that personal data is protected,sometimes,0
+Laboratory scientist,15,Check whether the data fairly represents the people it is about,core,1
+Laboratory scientist,15,Decide what information staff may type into AI tools,sometimes,0
+Laboratory scientist,15,Answer people who ask what is held about them,not part,0
+Laboratory scientist,15,Control who can reach a system and its data,sometimes,0
+Laboratory scientist,15,Test how often a system is wrong,core,1
+Laboratory scientist,15,Compare results between groups of people to find unfair treatment,core,0
+Laboratory scientist,15,Try to break or trick a system before others do,sometimes,0
+Laboratory scientist,15,Judge whether test results are good enough to go ahead,core,1
+Laboratory scientist,15,Write code that tests or watches a system,sometimes,0
+Laboratory scientist,15,Check that a system's answers can be explained,core,1
+Laboratory scientist,15,Approve or refuse the release of an AI system,core,0
+Laboratory scientist,15,Watch a system after launch for changes and errors,sometimes,0
+Laboratory scientist,15,Find out what went wrong when AI has caused harm,sometimes,0
+Laboratory scientist,15,Switch a system off and go back to another way of working,not part,0
+Laboratory scientist,15,Deal with complaints about a decision made by AI,not part,0
+Laboratory scientist,15,Check that problems were really fixed,sometimes,0
+Laboratory scientist,15,Write down how and why a decision about AI was made,core,0
+Laboratory scientist,15,Report AI risks to senior managers or a board,not part,0
+Laboratory scientist,15,"Deal with regulators, auditors or inspectors",not part,0
+Laboratory scientist,15,Train staff to use AI safely,sometimes,0
+Laboratory scientist,15,Settle a disagreement between a business team and the risk team,not part,0
+Laboratory scientist,15,"Explain an AI decision in plain words to a customer, patient or student",sometimes,0
+Laboratory scientist,3,Write the organisation's rules for using AI,not part,0
+Laboratory scientist,3,Decide who is responsible for each AI system,not part,0
+Laboratory scientist,3,Keep a list of every AI system in use,sometimes,0
+Laboratory scientist,3,Work out what a new law or guideline means for the organisation,not part,0
+Laboratory scientist,3,Check whether an AI system meets a law or standard,sometimes,0
+Laboratory scientist,3,Review contracts with companies that supply AI,not part,0
+Laboratory scientist,3,Decide whether AI should be used for a job at all,sometimes,0
+Laboratory scientist,3,"Work out who an AI system could harm, and how",sometimes,0
+Laboratory scientist,3,Rate how risky a planned use of AI is,sometimes,0
+Laboratory scientist,3,Ask the people affected what worries them,not part,0
+Laboratory scientist,3,Set limits on what a system must never be used for,sometimes,0
+Laboratory scientist,3,Decide where a person must make the final decision,sometimes,0
+Laboratory scientist,3,Check where the training data came from and whether it may be used,core,1
+Laboratory scientist,3,Check that personal data is protected,sometimes,0
+Laboratory scientist,3,Check whether the data fairly represents the people it is about,core,0
+Laboratory scientist,3,Decide what information staff may type into AI tools,sometimes,0
+Laboratory scientist,3,Answer people who ask what is held about them,not part,0
+Laboratory scientist,3,Control who can reach a system and its data,sometimes,0
+Laboratory scientist,3,Test how often a system is wrong,core,1
+Laboratory scientist,3,Compare results between groups of people to find unfair treatment,core,0
+Laboratory scientist,3,Try to break or trick a system before others do,sometimes,0
+Laboratory scientist,3,Judge whether test results are good enough to go ahead,core,1
+Laboratory scientist,3,Write code that tests or watches a system,core,0
+Laboratory scientist,3,Check that a system's answers can be explained,sometimes,0
+Laboratory scientist,3,Approve or refuse the release of an AI system,sometimes,0
+Laboratory scientist,3,Watch a system after launch for changes and errors,core,0
+Laboratory scientist,3,Find out what went wrong when AI has caused harm,sometimes,0
+Laboratory scientist,3,Switch a system off and go back to another way of working,not part,0
+Laboratory scientist,3,Deal with complaints about a decision made by AI,not part,0
+Laboratory scientist,3,Check that problems were really fixed,core,0
+Laboratory scientist,3,Write down how and why a decision about AI was made,core,0
+Laboratory scientist,3,Report AI risks to senior managers or a board,not part,0
+Laboratory scientist,3,"Deal with regulators, auditors or inspectors",not part,0
+Laboratory scientist,3,Train staff to use AI safely,sometimes,0
+Laboratory scientist,3,Settle a disagreement between a business team and the risk team,not part,0
+Laboratory scientist,3,"Explain an AI decision in plain words to a customer, patient or student",sometimes,0
+Human resources manager,15,Write the organisation's rules for using AI,core,0
+Human resources manager,15,Decide who is responsible for each AI system,core,0
+Human resources manager,15,Keep a list of every AI system in use,not part,0
+Human resources manager,15,Work out what a new law or guideline means for the organisation,sometimes,0
+Human resources manager,15,Check whether an AI system meets a law or standard,core,0
+Human resources manager,15,Review contracts with companies that supply AI,sometimes,0
+Human resources manager,15,Decide whether AI should be used for a job at all,core,0
+Human resources manager,15,"Work out who an AI system could harm, and how",sometimes,0
+Human resources manager,15,Rate how risky a planned use of AI is,sometimes,0
+Human resources manager,15,Ask the people affected what worries them,core,0
+Human resources manager,15,Set limits on what a system must never be used for,sometimes,0
+Human resources manager,15,Decide where a person must make the final decision,core,1
+Human resources manager,15,Check where the training data came from and whether it may be used,not part,0
+Human resources manager,15,Check that personal data is protected,core,0
+Human resources manager,15,Check whether the data fairly represents the people it is about,sometimes,0
+Human resources manager,15,Decide what information staff may type into AI tools,sometimes,0
+Human resources manager,15,Answer people who ask what is held about them,sometimes,0
+Human resources manager,15,Control who can reach a system and its data,not part,0
+Human resources manager,15,Test how often a system is wrong,not part,0
+Human resources manager,15,Compare results between groups of people to find unfair treatment,core,1
+Human resources manager,15,Try to break or trick a system before others do,not part,0
+Human resources manager,15,Judge whether test results are good enough to go ahead,sometimes,0
+Human resources manager,15,Write code that tests or watches a system,not part,0
+Human resources manager,15,Check that a system's answers can be explained,sometimes,0
+Human resources manager,15,Approve or refuse the release of an AI system,sometimes,0
+Human resources manager,15,Watch a system after launch for changes and errors,not part,0
+Human resources manager,15,Find out what went wrong when AI has caused harm,sometimes,0
+Human resources manager,15,Switch a system off and go back to another way of working,not part,0
+Human resources manager,15,Deal with complaints about a decision made by AI,core,1
+Human resources manager,15,Check that problems were really fixed,sometimes,0
+Human resources manager,15,Write down how and why a decision about AI was made,sometimes,0
+Human resources manager,15,Report AI risks to senior managers or a board,sometimes,0
+Human resources manager,15,"Deal with regulators, auditors or inspectors",sometimes,0
+Human resources manager,15,Train staff to use AI safely,core,0
+Human resources manager,15,Settle a disagreement between a business team and the risk team,core,1
+Human resources manager,15,"Explain an AI decision in plain words to a customer, patient or student",core,0
+Human resources manager,3,Write the organisation's rules for using AI,sometimes,0
+Human resources manager,3,Decide who is responsible for each AI system,sometimes,0
+Human resources manager,3,Keep a list of every AI system in use,not part,0
+Human resources manager,3,Work out what a new law or guideline means for the organisation,sometimes,0
+Human resources manager,3,Check whether an AI system meets a law or standard,core,0
+Human resources manager,3,Review contracts with companies that supply AI,sometimes,0
+Human resources manager,3,Decide whether AI should be used for a job at all,sometimes,0
+Human resources manager,3,"Work out who an AI system could harm, and how",sometimes,0
+Human resources manager,3,Rate how risky a planned use of AI is,sometimes,0
+Human resources manager,3,Ask the people affected what worries them,sometimes,0
+Human resources manager,3,Set limits on what a system must never be used for,sometimes,0
+Human resources manager,3,Decide where a person must make the final decision,core,0
+Human resources manager,3,Check where the training data came from and whether it may be used,not part,0
+Human resources manager,3,Check that personal data is protected,core,1
+Human resources manager,3,Check whether the data fairly represents the people it is about,sometimes,0
+Human resources manager,3,Decide what information staff may type into AI tools,core,0
+Human resources manager,3,Answer people who ask what is held about them,core,0
+Human resources manager,3,Control who can reach a system and its data,not part,0
+Human resources manager,3,Test how often a system is wrong,not part,0
+Human resources manager,3,Compare results between groups of people to find unfair treatment,core,1
+Human resources manager,3,Try to break or trick a system before others do,not part,0
+Human resources manager,3,Judge whether test results are good enough to go ahead,sometimes,0
+Human resources manager,3,Write code that tests or watches a system,not part,0
+Human resources manager,3,Check that a system's answers can be explained,sometimes,0
+Human resources manager,3,Approve or refuse the release of an AI system,sometimes,0
+Human resources manager,3,Watch a system after launch for changes and errors,not part,0
+Human resources manager,3,Find out what went wrong when AI has caused harm,sometimes,0
+Human resources manager,3,Switch a system off and go back to another way of working,not part,0
+Human resources manager,3,Deal with complaints about a decision made by AI,core,1
+Human resources manager,3,Check that problems were really fixed,sometimes,0
+Human resources manager,3,Write down how and why a decision about AI was made,core,0
+Human resources manager,3,Report AI risks to senior managers or a board,sometimes,0
+Human resources manager,3,"Deal with regulators, auditors or inspectors",sometimes,0
+Human resources manager,3,Train staff to use AI safely,core,0
+Human resources manager,3,Settle a disagreement between a business team and the risk team,sometimes,0
+Human resources manager,3,"Explain an AI decision in plain words to a customer, patient or student",core,0
+Civil servant writing rules,15,Write the organisation's rules for using AI,core,1
+Civil servant writing rules,15,Decide who is responsible for each AI system,core,0
+Civil servant writing rules,15,Keep a list of every AI system in use,sometimes,0
+Civil servant writing rules,15,Work out what a new law or guideline means for the organisation,core,1
+Civil servant writing rules,15,Check whether an AI system meets a law or standard,sometimes,0
+Civil servant writing rules,15,Review contracts with companies that supply AI,sometimes,0
+Civil servant writing rules,15,Decide whether AI should be used for a job at all,core,0
+Civil servant writing rules,15,"Work out who an AI system could harm, and how",core,0
+Civil servant writing rules,15,Rate how risky a planned use of AI is,sometimes,0
+Civil servant writing rules,15,Ask the people affected what worries them,core,0
+Civil servant writing rules,15,Set limits on what a system must never be used for,core,1
+Civil servant writing rules,15,Decide where a person must make the final decision,core,1
+Civil servant writing rules,15,Check where the training data came from and whether it may be used,sometimes,0
+Civil servant writing rules,15,Check that personal data is protected,sometimes,0
+Civil servant writing rules,15,Check whether the data fairly represents the people it is about,not part,0
+Civil servant writing rules,15,Decide what information staff may type into AI tools,sometimes,0
+Civil servant writing rules,15,Answer people who ask what is held about them,sometimes,0
+Civil servant writing rules,15,Control who can reach a system and its data,not part,0
+Civil servant writing rules,15,Test how often a system is wrong,not part,0
+Civil servant writing rules,15,Compare results between groups of people to find unfair treatment,sometimes,0
+Civil servant writing rules,15,Try to break or trick a system before others do,not part,0
+Civil servant writing rules,15,Judge whether test results are good enough to go ahead,not part,0
+Civil servant writing rules,15,Write code that tests or watches a system,not part,0
+Civil servant writing rules,15,Check that a system's answers can be explained,sometimes,0
+Civil servant writing rules,15,Approve or refuse the release of an AI system,sometimes,0
+Civil servant writing rules,15,Watch a system after launch for changes and errors,not part,0
+Civil servant writing rules,15,Find out what went wrong when AI has caused harm,sometimes,0
+Civil servant writing rules,15,Switch a system off and go back to another way of working,not part,0
+Civil servant writing rules,15,Deal with complaints about a decision made by AI,sometimes,0
+Civil servant writing rules,15,Check that problems were really fixed,sometimes,0
+Civil servant writing rules,15,Write down how and why a decision about AI was made,sometimes,0
+Civil servant writing rules,15,Report AI risks to senior managers or a board,core,0
+Civil servant writing rules,15,"Deal with regulators, auditors or inspectors",core,0
+Civil servant writing rules,15,Train staff to use AI safely,sometimes,0
+Civil servant writing rules,15,Settle a disagreement between a business team and the risk team,core,0
+Civil servant writing rules,15,"Explain an AI decision in plain words to a customer, patient or student",sometimes,0
+Civil servant writing rules,3,Write the organisation's rules for using AI,core,1
+Civil servant writing rules,3,Decide who is responsible for each AI system,sometimes,0
+Civil servant writing rules,3,Keep a list of every AI system in use,core,0
+Civil servant writing rules,3,Work out what a new law or guideline means for the organisation,core,1
+Civil servant writing rules,3,Check whether an AI system meets a law or standard,sometimes,0
+Civil servant writing rules,3,Review contracts with companies that supply AI,sometimes,0
+Civil servant writing rules,3,Decide whether AI should be used for a job at all,sometimes,0
+Civil servant writing rules,3,"Work out who an AI system could harm, and how",core,0
+Civil servant writing rules,3,Rate how risky a planned use of AI is,sometimes,0
+Civil servant writing rules,3,Ask the people affected what worries them,core,1
+Civil servant writing rules,3,Set limits on what a system must never be used for,core,0
+Civil servant writing rules,3,Decide where a person must make the final decision,sometimes,0
+Civil servant writing rules,3,Check where the training data came from and whether it may be used,sometimes,0
+Civil servant writing rules,3,Check that personal data is protected,sometimes,0
+Civil servant writing rules,3,Check whether the data fairly represents the people it is about,not part,0
+Civil servant writing rules,3,Decide what information staff may type into AI tools,sometimes,0
+Civil servant writing rules,3,Answer people who ask what is held about them,sometimes,0
+Civil servant writing rules,3,Control who can reach a system and its data,not part,0
+Civil servant writing rules,3,Test how often a system is wrong,not part,0
+Civil servant writing rules,3,Compare results between groups of people to find unfair treatment,sometimes,0
+Civil servant writing rules,3,Try to break or trick a system before others do,not part,0
+Civil servant writing rules,3,Judge whether test results are good enough to go ahead,not part,0
+Civil servant writing rules,3,Write code that tests or watches a system,not part,0
+Civil servant writing rules,3,Check that a system's answers can be explained,sometimes,0
+Civil servant writing rules,3,Approve or refuse the release of an AI system,sometimes,0
+Civil servant writing rules,3,Watch a system after launch for changes and errors,not part,0
+Civil servant writing rules,3,Find out what went wrong when AI has caused harm,sometimes,0
+Civil servant writing rules,3,Switch a system off and go back to another way of working,not part,0
+Civil servant writing rules,3,Deal with complaints about a decision made by AI,core,0
+Civil servant writing rules,3,Check that problems were really fixed,sometimes,0
+Civil servant writing rules,3,Write down how and why a decision about AI was made,core,0
+Civil servant writing rules,3,Report AI risks to senior managers or a board,sometimes,0
+Civil servant writing rules,3,"Deal with regulators, auditors or inspectors",core,0
+Civil servant writing rules,3,Train staff to use AI safely,sometimes,0
+Civil servant writing rules,3,Settle a disagreement between a business team and the risk team,sometimes,0
+Civil servant writing rules,3,"Explain an AI decision in plain words to a customer, patient or student",sometimes,0
+Journalist,15,Write the organisation's rules for using AI,core,0
+Journalist,15,Decide who is responsible for each AI system,sometimes,0
+Journalist,15,Keep a list of every AI system in use,not part,0
+Journalist,15,Work out what a new law or guideline means for the organisation,sometimes,0
+Journalist,15,Check whether an AI system meets a law or standard,sometimes,0
+Journalist,15,Review contracts with companies that supply AI,not part,0
+Journalist,15,Decide whether AI should be used for a job at all,core,0
+Journalist,15,"Work out who an AI system could harm, and how",core,1
+Journalist,15,Rate how risky a planned use of AI is,not part,0
+Journalist,15,Ask the people affected what worries them,core,0
+Journalist,15,Set limits on what a system must never be used for,core,1
+Journalist,15,Decide where a person must make the final decision,core,0
+Journalist,15,Check where the training data came from and whether it may be used,core,1
+Journalist,15,Check that personal data is protected,sometimes,0
+Journalist,15,Check whether the data fairly represents the people it is about,sometimes,0
+Journalist,15,Decide what information staff may type into AI tools,sometimes,0
+Journalist,15,Answer people who ask what is held about them,sometimes,0
+Journalist,15,Control who can reach a system and its data,not part,0
+Journalist,15,Test how often a system is wrong,not part,0
+Journalist,15,Compare results between groups of people to find unfair treatment,sometimes,0
+Journalist,15,Try to break or trick a system before others do,not part,0
+Journalist,15,Judge whether test results are good enough to go ahead,sometimes,0
+Journalist,15,Write code that tests or watches a system,not part,0
+Journalist,15,Check that a system's answers can be explained,core,1
+Journalist,15,Approve or refuse the release of an AI system,not part,0
+Journalist,15,Watch a system after launch for changes and errors,not part,0
+Journalist,15,Find out what went wrong when AI has caused harm,core,0
+Journalist,15,Switch a system off and go back to another way of working,not part,0
+Journalist,15,Deal with complaints about a decision made by AI,sometimes,0
+Journalist,15,Check that problems were really fixed,sometimes,0
+Journalist,15,Write down how and why a decision about AI was made,sometimes,0
+Journalist,15,Report AI risks to senior managers or a board,sometimes,0
+Journalist,15,"Deal with regulators, auditors or inspectors",sometimes,0
+Journalist,15,Train staff to use AI safely,sometimes,0
+Journalist,15,Settle a disagreement between a business team and the risk team,not part,0
+Journalist,15,"Explain an AI decision in plain words to a customer, patient or student",core,0
+Journalist,3,Write the organisation's rules for using AI,sometimes,0
+Journalist,3,Decide who is responsible for each AI system,sometimes,0
+Journalist,3,Keep a list of every AI system in use,not part,0
+Journalist,3,Work out what a new law or guideline means for the organisation,sometimes,0
+Journalist,3,Check whether an AI system meets a law or standard,sometimes,0
+Journalist,3,Review contracts with companies that supply AI,not part,0
+Journalist,3,Decide whether AI should be used for a job at all,sometimes,0
+Journalist,3,"Work out who an AI system could harm, and how",core,0
+Journalist,3,Rate how risky a planned use of AI is,not part,0
+Journalist,3,Ask the people affected what worries them,core,0
+Journalist,3,Set limits on what a system must never be used for,sometimes,0
+Journalist,3,Decide where a person must make the final decision,core,0
+Journalist,3,Check where the training data came from and whether it may be used,core,1
+Journalist,3,Check that personal data is protected,sometimes,0
+Journalist,3,Check whether the data fairly represents the people it is about,sometimes,0
+Journalist,3,Decide what information staff may type into AI tools,sometimes,0
+Journalist,3,Answer people who ask what is held about them,sometimes,0
+Journalist,3,Control who can reach a system and its data,not part,0
+Journalist,3,Test how often a system is wrong,not part,0
+Journalist,3,Compare results between groups of people to find unfair treatment,core,0
+Journalist,3,Try to break or trick a system before others do,not part,0
+Journalist,3,Judge whether test results are good enough to go ahead,sometimes,0
+Journalist,3,Write code that tests or watches a system,not part,0
+Journalist,3,Check that a system's answers can be explained,core,1
+Journalist,3,Approve or refuse the release of an AI system,not part,0
+Journalist,3,Watch a system after launch for changes and errors,not part,0
+Journalist,3,Find out what went wrong when AI has caused harm,sometimes,0
+Journalist,3,Switch a system off and go back to another way of working,not part,0
+Journalist,3,Deal with complaints about a decision made by AI,core,0
+Journalist,3,Check that problems were really fixed,sometimes,0
+Journalist,3,Write down how and why a decision about AI was made,core,0
+Journalist,3,Report AI risks to senior managers or a board,sometimes,0
+Journalist,3,"Deal with regulators, auditors or inspectors",sometimes,0
+Journalist,3,Train staff to use AI safely,sometimes,0
+Journalist,3,Settle a disagreement between a business team and the risk team,not part,0
+Journalist,3,"Explain an AI decision in plain words to a customer, patient or student",core,1
+Factory supervisor,15,Write the organisation's rules for using AI,sometimes,0
+Factory supervisor,15,Decide who is responsible for each AI system,sometimes,0
+Factory supervisor,15,Keep a list of every AI system in use,sometimes,0
+Factory supervisor,15,Work out what a new law or guideline means for the organisation,not part,0
+Factory supervisor,15,Check whether an AI system meets a law or standard,sometimes,0
+Factory supervisor,15,Review contracts with companies that supply AI,not part,0
+Factory supervisor,15,Decide whether AI should be used for a job at all,core,0
+Factory supervisor,15,"Work out who an AI system could harm, and how",sometimes,0
+Factory supervisor,15,Rate how risky a planned use of AI is,core,1
+Factory supervisor,15,Ask the people affected what worries them,sometimes,0
+Factory supervisor,15,Set limits on what a system must never be used for,sometimes,0
+Factory supervisor,15,Decide where a person must make the final decision,core,1
+Factory supervisor,15,Check where the training data came from and whether it may be used,not part,0
+Factory supervisor,15,Check that personal data is protected,not part,0
+Factory supervisor,15,Check whether the data fairly represents the people it is about,not part,0
+Factory supervisor,15,Decide what information staff may type into AI tools,not part,0
+Factory supervisor,15,Answer people who ask what is held about them,not part,0
+Factory supervisor,15,Control who can reach a system and its data,sometimes,0
+Factory supervisor,15,Test how often a system is wrong,sometimes,0
+Factory supervisor,15,Compare results between groups of people to find unfair treatment,not part,0
+Factory supervisor,15,Try to break or trick a system before others do,not part,0
+Factory supervisor,15,Judge whether test results are good enough to go ahead,sometimes,0
+Factory supervisor,15,Write code that tests or watches a system,not part,0
+Factory supervisor,15,Check that a system's answers can be explained,not part,0
+Factory supervisor,15,Approve or refuse the release of an AI system,core,0
+Factory supervisor,15,Watch a system after launch for changes and errors,core,0
+Factory supervisor,15,Find out what went wrong when AI has caused harm,core,0
+Factory supervisor,15,Switch a system off and go back to another way of working,core,1
+Factory supervisor,15,Deal with complaints about a decision made by AI,sometimes,0
+Factory supervisor,15,Check that problems were really fixed,core,1
+Factory supervisor,15,Write down how and why a decision about AI was made,sometimes,0
+Factory supervisor,15,Report AI risks to senior managers or a board,sometimes,0
+Factory supervisor,15,"Deal with regulators, auditors or inspectors",sometimes,0
+Factory supervisor,15,Train staff to use AI safely,core,0
+Factory supervisor,15,Settle a disagreement between a business team and the risk team,core,0
+Factory supervisor,15,"Explain an AI decision in plain words to a customer, patient or student",sometimes,0
+Factory supervisor,3,Write the organisation's rules for using AI,sometimes,0
+Factory supervisor,3,Decide who is responsible for each AI system,sometimes,0
+Factory supervisor,3,Keep a list of every AI system in use,sometimes,0
+Factory supervisor,3,Work out what a new law or guideline means for the organisation,not part,0
+Factory supervisor,3,Check whether an AI system meets a law or standard,sometimes,0
+Factory supervisor,3,Review contracts with companies that supply AI,not part,0
+Factory supervisor,3,Decide whether AI should be used for a job at all,sometimes,0
+Factory supervisor,3,"Work out who an AI system could harm, and how",sometimes,0
+Factory supervisor,3,Rate how risky a planned use of AI is,sometimes,0
+Factory supervisor,3,Ask the people affected what worries them,core,0
+Factory supervisor,3,Set limits on what a system must never be used for,sometimes,0
+Factory supervisor,3,Decide where a person must make the final decision,core,0
+Factory supervisor,3,Check where the training data came from and whether it may be used,not part,0
+Factory supervisor,3,Check that personal data is protected,not part,0
+Factory supervisor,3,Check whether the data fairly represents the people it is about,not part,0
+Factory supervisor,3,Decide what information staff may type into AI tools,not part,0
+Factory supervisor,3,Answer people who ask what is held about them,not part,0
+Factory supervisor,3,Control who can reach a system and its data,sometimes,0
+Factory supervisor,3,Test how often a system is wrong,sometimes,0
+Factory supervisor,3,Compare results between groups of people to find unfair treatment,not part,0
+Factory supervisor,3,Try to break or trick a system before others do,not part,0
+Factory supervisor,3,Judge whether test results are good enough to go ahead,sometimes,0
+Factory supervisor,3,Write code that tests or watches a system,not part,0
+Factory supervisor,3,Check that a system's answers can be explained,not part,0
+Factory supervisor,3,Approve or refuse the release of an AI system,sometimes,0
+Factory supervisor,3,Watch a system after launch for changes and errors,core,1
+Factory supervisor,3,Find out what went wrong when AI has caused harm,core,0
+Factory supervisor,3,Switch a system off and go back to another way of working,core,1
+Factory supervisor,3,Deal with complaints about a decision made by AI,core,0
+Factory supervisor,3,Check that problems were really fixed,core,0
+Factory supervisor,3,Write down how and why a decision about AI was made,core,0
+Factory supervisor,3,Report AI risks to senior managers or a board,sometimes,0
+Factory supervisor,3,"Deal with regulators, auditors or inspectors",sometimes,0
+Factory supervisor,3,Train staff to use AI safely,core,1
+Factory supervisor,3,Settle a disagreement between a business team and the risk team,sometimes,0
+Factory supervisor,3,"Explain an AI decision in plain words to a customer, patient or student",sometimes,0
+Customer service manager,15,Write the organisation's rules for using AI,sometimes,0
+Customer service manager,15,Decide who is responsible for each AI system,core,0
+Customer service manager,15,Keep a list of every AI system in use,not part,0
+Customer service manager,15,Work out what a new law or guideline means for the organisation,sometimes,0
+Customer service manager,15,Check whether an AI system meets a law or standard,sometimes,0
+Customer service manager,15,Review contracts with companies that supply AI,not part,0
+Customer service manager,15,Decide whether AI should be used for a job at all,core,1
+Customer service manager,15,"Work out who an AI system could harm, and how",sometimes,0
+Customer service manager,15,Rate how risky a planned use of AI is,sometimes,0
+Customer service manager,15,Ask the people affected what worries them,core,0
+Customer service manager,15,Set limits on what a system must never be used for,core,0
+Customer service manager,15,Decide where a person must make the final decision,core,1
+Customer service manager,15,Check where the training data came from and whether it may be used,not part,0
+Customer service manager,15,Check that personal data is protected,sometimes,0
+Customer service manager,15,Check whether the data fairly represents the people it is about,not part,0
+Customer service manager,15,Decide what information staff may type into AI tools,core,0
+Customer service manager,15,Answer people who ask what is held about them,sometimes,0
+Customer service manager,15,Control who can reach a system and its data,sometimes,0
+Customer service manager,15,Test how often a system is wrong,sometimes,0
+Customer service manager,15,Compare results between groups of people to find unfair treatment,sometimes,0
+Customer service manager,15,Try to break or trick a system before others do,not part,0
+Customer service manager,15,Judge whether test results are good enough to go ahead,sometimes,0
+Customer service manager,15,Write code that tests or watches a system,not part,0
+Customer service manager,15,Check that a system's answers can be explained,sometimes,0
+Customer service manager,15,Approve or refuse the release of an AI system,sometimes,0
+Customer service manager,15,Watch a system after launch for changes and errors,core,0
+Customer service manager,15,Find out what went wrong when AI has caused harm,sometimes,0
+Customer service manager,15,Switch a system off and go back to another way of working,sometimes,0
+Customer service manager,15,Deal with complaints about a decision made by AI,core,1
+Customer service manager,15,Check that problems were really fixed,sometimes,0
+Customer service manager,15,Write down how and why a decision about AI was made,sometimes,0
+Customer service manager,15,Report AI risks to senior managers or a board,sometimes,0
+Customer service manager,15,"Deal with regulators, auditors or inspectors",not part,0
+Customer service manager,15,Train staff to use AI safely,core,0
+Customer service manager,15,Settle a disagreement between a business team and the risk team,core,0
+Customer service manager,15,"Explain an AI decision in plain words to a customer, patient or student",core,1
+Customer service manager,3,Write the organisation's rules for using AI,sometimes,0
+Customer service manager,3,Decide who is responsible for each AI system,sometimes,0
+Customer service manager,3,Keep a list of every AI system in use,not part,0
+Customer service manager,3,Work out what a new law or guideline means for the organisation,sometimes,0
+Customer service manager,3,Check whether an AI system meets a law or standard,sometimes,0
+Customer service manager,3,Review contracts with companies that supply AI,not part,0
+Customer service manager,3,Decide whether AI should be used for a job at all,sometimes,0
+Customer service manager,3,"Work out who an AI system could harm, and how",sometimes,0
+Customer service manager,3,Rate how risky a planned use of AI is,sometimes,0
+Customer service manager,3,Ask the people affected what worries them,sometimes,0
+Customer service manager,3,Set limits on what a system must never be used for,sometimes,0
+Customer service manager,3,Decide where a person must make the final decision,core,0
+Customer service manager,3,Check where the training data came from and whether it may be used,not part,0
+Customer service manager,3,Check that personal data is protected,sometimes,0
+Customer service manager,3,Check whether the data fairly represents the people it is about,not part,0
+Customer service manager,3,Decide what information staff may type into AI tools,core,0
+Customer service manager,3,Answer people who ask what is held about them,core,0
+Customer service manager,3,Control who can reach a system and its data,sometimes,0
+Customer service manager,3,Test how often a system is wrong,sometimes,0
+Customer service manager,3,Compare results between groups of people to find unfair treatment,sometimes,0
+Customer service manager,3,Try to break or trick a system before others do,not part,0
+Customer service manager,3,Judge whether test results are good enough to go ahead,sometimes,0
+Customer service manager,3,Write code that tests or watches a system,not part,0
+Customer service manager,3,Check that a system's answers can be explained,sometimes,0
+Customer service manager,3,Approve or refuse the release of an AI system,sometimes,0
+Customer service manager,3,Watch a system after launch for changes and errors,core,1
+Customer service manager,3,Find out what went wrong when AI has caused harm,sometimes,0
+Customer service manager,3,Switch a system off and go back to another way of working,sometimes,0
+Customer service manager,3,Deal with complaints about a decision made by AI,core,1
+Customer service manager,3,Check that problems were really fixed,core,0
+Customer service manager,3,Write down how and why a decision about AI was made,core,0
+Customer service manager,3,Report AI risks to senior managers or a board,sometimes,0
+Customer service manager,3,"Deal with regulators, auditors or inspectors",not part,0
+Customer service manager,3,Train staff to use AI safely,core,0
+Customer service manager,3,Settle a disagreement between a business team and the risk team,sometimes,0
+Customer service manager,3,"Explain an AI decision in plain words to a customer, patient or student",core,1

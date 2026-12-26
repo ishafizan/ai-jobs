@@ -1,0 +1,328 @@
+{
+"rows": [
+{
+"task": "Write the organisation's rules for using AI",
+"group": "Rules and responsibility",
+"core": 9,
+"y3": 3,
+"y15": 6,
+"apart": 2,
+"match": 1
+},
+{
+"task": "Decide who is responsible for each AI system",
+"group": "Rules and responsibility",
+"core": 11,
+"y3": 0,
+"y15": 11,
+"apart": 2,
+"match": 0
+},
+{
+"task": "Keep a list of every AI system in use",
+"group": "Rules and responsibility",
+"core": 11,
+"y3": 9,
+"y15": 2,
+"apart": 2,
+"match": 1
+},
+{
+"task": "Work out what a new law or guideline means for the organisation",
+"group": "Rules and responsibility",
+"core": 8,
+"y3": 4,
+"y15": 4,
+"apart": 4,
+"match": 1
+},
+{
+"task": "Check whether an AI system meets a law or standard",
+"group": "Rules and responsibility",
+"core": 12,
+"y3": 6,
+"y15": 6,
+"apart": 4,
+"match": 1
+},
+{
+"task": "Review contracts with companies that supply AI",
+"group": "Rules and responsibility",
+"core": 2,
+"y3": 1,
+"y15": 1,
+"apart": 2,
+"match": 1
+},
+{
+"task": "Decide whether AI should be used for a job at all",
+"group": "Purpose and people",
+"core": 15,
+"y3": 2,
+"y15": 13,
+"apart": 4,
+"match": 1
+},
+{
+"task": "Work out who an AI system could harm, and how",
+"group": "Purpose and people",
+"core": 20,
+"y3": 8,
+"y15": 12,
+"apart": 9,
+"match": 0
+},
+{
+"task": "Rate how risky a planned use of AI is",
+"group": "Purpose and people",
+"core": 14,
+"y3": 3,
+"y15": 11,
+"apart": 6,
+"match": 1
+},
+{
+"task": "Ask the people affected what worries them",
+"group": "Purpose and people",
+"core": 16,
+"y3": 8,
+"y15": 8,
+"apart": 5,
+"match": 1
+},
+{
+"task": "Set limits on what a system must never be used for",
+"group": "Purpose and people",
+"core": 15,
+"y3": 4,
+"y15": 11,
+"apart": 6,
+"match": 0
+},
+{
+"task": "Decide where a person must make the final decision",
+"group": "Purpose and people",
+"core": 23,
+"y3": 9,
+"y15": 14,
+"apart": 13,
+"match": 0
+},
+{
+"task": "Check where the training data came from and whether it may be used",
+"group": "Data and privacy",
+"core": 11,
+"y3": 7,
+"y15": 4,
+"apart": 5,
+"match": 1
+},
+{
+"task": "Check that personal data is protected",
+"group": "Data and privacy",
+"core": 12,
+"y3": 7,
+"y15": 5,
+"apart": 3,
+"match": 1
+},
+{
+"task": "Check whether the data fairly represents the people it is about",
+"group": "Data and privacy",
+"core": 4,
+"y3": 3,
+"y15": 1,
+"apart": 1,
+"match": 1
+},
+{
+"task": "Decide what information staff may type into AI tools",
+"group": "Data and privacy",
+"core": 11,
+"y3": 7,
+"y15": 4,
+"apart": 3,
+"match": 1
+},
+{
+"task": "Answer people who ask what is held about them",
+"group": "Data and privacy",
+"core": 5,
+"y3": 4,
+"y15": 1,
+"apart": 2,
+"match": 0
+},
+{
+"task": "Control who can reach a system and its data",
+"group": "Data and privacy",
+"core": 4,
+"y3": 3,
+"y15": 1,
+"apart": 2,
+"match": 1
+},
+{
+"task": "Test how often a system is wrong",
+"group": "Testing",
+"core": 10,
+"y3": 6,
+"y15": 4,
+"apart": 4,
+"match": 1
+},
+{
+"task": "Compare results between groups of people to find unfair treatment",
+"group": "Testing",
+"core": 10,
+"y3": 6,
+"y15": 4,
+"apart": 4,
+"match": 1
+},
+{
+"task": "Try to break or trick a system before others do",
+"group": "Testing",
+"core": 3,
+"y3": 2,
+"y15": 1,
+"apart": 2,
+"match": 1
+},
+{
+"task": "Judge whether test results are good enough to go ahead",
+"group": "Testing",
+"core": 11,
+"y3": 6,
+"y15": 5,
+"apart": 4,
+"match": 1
+},
+{
+"task": "Write code that tests or watches a system",
+"group": "Testing",
+"core": 3,
+"y3": 2,
+"y15": 1,
+"apart": 1,
+"match": 1
+},
+{
+"task": "Check that a system's answers can be explained",
+"group": "Testing",
+"core": 9,
+"y3": 4,
+"y15": 5,
+"apart": 5,
+"match": 0
+},
+{
+"task": "Approve or refuse the release of an AI system",
+"group": "Running and watching",
+"core": 11,
+"y3": 2,
+"y15": 9,
+"apart": 5,
+"match": 0
+},
+{
+"task": "Watch a system after launch for changes and errors",
+"group": "Running and watching",
+"core": 14,
+"y3": 8,
+"y15": 6,
+"apart": 2,
+"match": 1
+},
+{
+"task": "Find out what went wrong when AI has caused harm",
+"group": "Running and watching",
+"core": 14,
+"y3": 6,
+"y15": 8,
+"apart": 3,
+"match": 1
+},
+{
+"task": "Switch a system off and go back to another way of working",
+"group": "Running and watching",
+"core": 9,
+"y3": 4,
+"y15": 5,
+"apart": 8,
+"match": 0
+},
+{
+"task": "Deal with complaints about a decision made by AI",
+"group": "Running and watching",
+"core": 11,
+"y3": 9,
+"y15": 2,
+"apart": 4,
+"match": 1
+},
+{
+"task": "Check that problems were really fixed",
+"group": "Running and watching",
+"core": 10,
+"y3": 6,
+"y15": 4,
+"apart": 5,
+"match": 0
+},
+{
+"task": "Write down how and why a decision about AI was made",
+"group": "Records and people",
+"core": 20,
+"y3": 16,
+"y15": 4,
+"apart": 3,
+"match": 1
+},
+{
+"task": "Report AI risks to senior managers or a board",
+"group": "Records and people",
+"core": 8,
+"y3": 1,
+"y15": 7,
+"apart": 3,
+"match": 1
+},
+{
+"task": "Deal with regulators, auditors or inspectors",
+"group": "Records and people",
+"core": 8,
+"y3": 2,
+"y15": 6,
+"apart": 3,
+"match": 1
+},
+{
+"task": "Train staff to use AI safely",
+"group": "Records and people",
+"core": 13,
+"y3": 7,
+"y15": 6,
+"apart": 2,
+"match": 1
+},
+{
+"task": "Settle a disagreement between a business team and the risk team",
+"group": "Records and people",
+"core": 10,
+"y3": 0,
+"y15": 10,
+"apart": 1,
+"match": 1
+},
+{
+"task": "Explain an AI decision in plain words to a customer, patient or student",
+"group": "Records and people",
+"core": 14,
+"y3": 7,
+"y15": 7,
+"apart": 8,
+"match": 1
+}
+]
+}

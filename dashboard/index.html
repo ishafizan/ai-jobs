@@ -126,6 +126,7 @@
 .aj .give figure{margin:0;display:flex;flex-direction:column;gap:var(--cds-gap-sm)}
 .aj .give img{width:200px;height:200px;image-rendering:pixelated;background:#fff;padding:8px;border:1px solid var(--color-border-line);border-radius:4px}
 .aj .give code{font-size:var(--cds-font-size-caption);word-break:break-all;user-select:all}
+.aj .ocard{max-width:var(--tw);margin-top:var(--cds-gap-sm)}.aj .ocard .otext{flex:1;min-width:0;display:flex;flex-direction:column;gap:var(--cds-gap-xs)}.aj .ocard td{white-space:normal}.aj .ocard thead{display:none}
 .aj td.top,.aj .top{color:var(--color-ok);font-weight:600}
 .aj .heatkey{display:inline-block;width:120px;height:10px;border-radius:2px;vertical-align:middle;margin:0 6px;background:linear-gradient(90deg,color-mix(in oklab,var(--color-bad) 45%,var(--color-bg)),color-mix(in oklab,var(--cds-chart-muted) 45%,var(--color-bg)),color-mix(in oklab,var(--color-ok) 45%,var(--color-bg)))}
 .aj table.heat td.cell{text-align:center;min-width:3.2em}
@@ -148,6 +149,7 @@
     <button class="tab" role="tab" data-tab="ii" aria-selected="false">AI readiness (II)</button>
     <button class="tab" role="tab" data-tab="edu" aria-selected="false">For students and parents</button>
     <button class="tab" role="tab" data-tab="countries" aria-selected="false">Countries</button>
+    <button class="tab" role="tab" data-tab="outlook" aria-selected="false">Outlook</button>
     <button class="tab" role="tab" data-tab="takeaways" aria-selected="false"><svg class="ico bulb" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1a4.5 4.5 0 0 0-2.6 8.2c.4.3.6.7.6 1.2V11h4v-.6c0-.5.2-.9.6-1.2A4.5 4.5 0 0 0 8 1zM6 12.5h4V13a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1z"/></svg>Key takeaways</button>
     <button class="tab" role="tab" data-tab="method" aria-selected="false">Data sources</button>
     <button class="tab" role="tab" data-tab="support" aria-selected="false">Support this work</button>
@@ -1007,6 +1009,21 @@
         <p class="note"><b>Sources.</b> O*NET 31.1 Database, National Center for O*NET Development (CC BY 4.0). The scoring code and every score with its range are in the public repository.</p>
         </div>
       </details>
+      <details id="ii-sim"><summary>An experiment in method: AI playing 20 kinds of worker</summary>
+        <div data-read lang="en">
+        <p class="note"><b>Not a survey, and not used in any score.</b> Every answer below was made up by an AI model asked to take a viewpoint. It is shown because the way it was done, and where it fails, may be useful to other researchers.</p>
+        <p class="note"><b>Why.</b> II-Assure is the weaker half of the index, and only people who look after AI at work can repair it. Before asking them, the questions were tested on simulated answers. A first form listed 109 general skills, and 16 simulated roles agreed only on skills that nearly every job needs, such as critical thinking. The form was then rebuilt around 36 tasks, written from the NIST AI Risk Management Framework and Malaysia's National Guidelines on AI Governance and Ethics.</p>
+        <p class="note"><b>How.</b> One AI model (Claude Opus 5.6, by Anthropic) answered the new form 40 times on 26 December 2026: as 20 kinds of worker, from compliance officer to nurse, teacher and factory supervisor, each with about 3 and about 15 years of experience. For each task it said whether it is a core part of making sure AI is used lawfully, safely and fairly in that field. All answers came from one session and are published in full.</p>
+        <p class="note"><b>What came out.</b> No task was core for everyone. The top one, deciding where a person must make the final decision, was core for 23 of 40. Two roles typically shared 23% of their core tasks. Experience changed the answers: at 3 years, records, lists and complaints came first; at 15 years, responsibility, limits and settling disagreements. Most useful of all, 9 of the 36 tasks have no close match among the work activities recorded for US jobs, and the top one is among them. That helps to explain why II-Assure is weak: the job data does not describe this work.</p>
+        </div>
+        <div class="chart" data-draw="simtasks" data-source="sim_tasks" role="img" aria-label="36 AI governance tasks by how many simulated roles called them core, at 3 and 15 years of experience"></div>
+        <p class="note">The 18 tasks called core most often, out of 20 simulated roles. Hollow dot: about 3 years of experience. Full dot: about 15 years. One dot means no difference. A star marks a task with no close match in the US job data.</p>
+        <div data-read lang="en">
+        <p class="note"><b>A first trial.</b> Ranking US jobs by these tasks puts clinical research coordinators, penetration testers and regulatory affairs specialists near the top. Ranking them by II-Assure's skills puts judges, fraud examiners and detectives there. The task list looks closer to the real work, but the check rests on only 10 comparison jobs, so it is a lead, not a result.</p>
+        <p class="note"><b>What it cannot show.</b> The model has never worked anywhere; "15 years" is only a viewpoint. All 40 profiles share one source, so their agreement is not agreement between people. Research on this method points the same way: AI answers can resemble group averages (Argyle and others, 2023), but they vary less than real answers and can mislead statistics (Bisbee and others, 2024, both in Political Analysis). Different wording or another model could give other answers; that was not tested.</p>
+        <p class="note"><b>What comes next.</b> Real people answer the same form. Their answers are kept apart from these, and the simulation is then checked against them, task by task. Tasks, answers and code are in the public repository (data/simulated, scripts/simulated_panel.py).</p>
+        </div>
+      </details>
     </div>
   </section>
 
@@ -1337,6 +1354,149 @@
     </div>
   </section>
 
+  <!-- ============ OUTLOOK ============ -->
+  <section id="outlook" role="tabpanel" hidden>
+    <p class="lede" data-read lang="en">Four viral posters asked how likely AI is to take your job. Each gave one number, and none could really answer. This tab puts three separate kinds of evidence side by side: what AI tools could do, what people already use them for, and where the number of jobs is heading by 2035. Only when all three point the same way is a job called <b>most likely to get burnt</b>.</p>
+    <div class="controls">
+      <div class="seg" role="group" aria-label="Choose a view">
+        <button data-oview="burnt" aria-pressed="true">How burnt is your job?</button>
+        <button data-oview="open" aria-pressed="false">Openings</button>
+        <button data-oview="course" aria-pressed="false">Courses</button>
+        <button data-oview="ways" aria-pressed="false">Ways out</button>
+        <button data-oview="score" aria-pressed="false">Scorecard</button>
+      </div>
+    </div>
+
+    <div class="block" id="out-means">
+      <details class="kt" open><summary><svg class="ico bulb" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1a4.5 4.5 0 0 0-2.6 8.2c.4.3.6.7.6 1.2V11h4v-.6c0-.5.2-.9.6-1.2A4.5 4.5 0 0 0 8 1zM6 12.5h4V13a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1z"/></svg>Key takeaways <span class="ktv" data-out-note="burnt">How burnt is your job?</span><span class="ktv" data-out-note="open" hidden>Openings</span><span class="ktv" data-out-note="course" hidden>Courses</span><span class="ktv" data-out-note="ways" hidden>Ways out</span><span class="ktv" data-out-note="score" hidden>Scorecard</span></summary>
+      <div data-out-note="burnt">
+      <h2 class="headline">28 of 712 US jobs are most likely to get burnt. Being exposed to AI is not enough to be one of them</h2>
+      <div class="three" data-read lang="en">
+        <div class="col data"><h3>What the data shows</h3><ul><li><b><span data-draw="o-b" data-source="out_tk" data-field="burnt_n" data-row="0">—</span> of <span data-draw="o-n" data-source="out_tk" data-field="n" data-row="0">—</span></b> jobs show all three signals of trouble. They employ <span data-draw="o-be" data-source="out_tk" data-field="burnt_e" data-row="0">—</span> people in the US, and that is expected to fall by <span data-draw="o-loss" data-source="out_tk" data-field="loss" data-row="0">—</span> by 2035 (<span data-draw="o-bg" data-source="out_tk" data-field="burnt_g" data-row="0">—</span>).</li><li>The largest are customer service representatives, general office clerks, secretaries and bookkeeping clerks.</li><li>Of the <span data-draw="o-h" data-source="out_tk" data-field="hi" data-row="0">—</span> highly exposed jobs, <b><span data-draw="o-hsh" data-source="out_tk" data-field="hi_sh" data-row="0">—</span></b> are expected to shrink and <b><span data-draw="o-hgr" data-source="out_tk" data-field="hi_gr" data-row="0">—</span></b> to grow.</li><li><span data-draw="o-c" data-source="out_tk" data-field="change_n" data-row="0">—</span> highly exposed jobs are changing but still growing, among them software developers, data scientists and accountants.</li><li><span data-draw="o-ot" data-source="out_tk" data-field="other_n" data-row="0">—</span> jobs are shrinking although AI tools can do little of the work, such as retail supervisors, childcare workers and hand packers.</li></ul></div>
+        <div class="col"><h3>What it means for you</h3><ul><li>"Burnt" describes a kind of job, not a person. Most of these jobs will still exist in 2035, with fewer people in them.</li><li>The projection counts every cause, not only AI. It cannot say how much of a fall comes from AI.</li><li>Close titles can land on opposite sides: programmers are expected to shrink, software developers to grow.</li><li>So far the squeeze shows up in hiring more than in layoffs, and it falls on young workers first.</li><li>Cooler does not mean safe for ever. The evidence is about the AI tools of today.</li></ul></div>
+        <div class="col act"><h3>What to consider</h3><ul><li>Find your job below and read every signal, not only the heading.</li><li>If it is likely to get burnt, open "Ways out" to see cooler jobs with close skills.</li><li>List the parts of your work that need trust, judgement or responsibility, and take on more of them.</li><li>If your job is changing but growing, learn the tools now, while the job is still hiring.</li><li>Check your own country too. The projection is for the United States.</li></ul></div>
+      </div>
+      </div>
+      <div data-out-note="open" hidden>
+      <h2 class="headline">Jobs that are shrinking still hire, but most openings are in cooler ones</h2>
+      <div class="three" data-read lang="en">
+        <div class="col data"><h3>What the data shows</h3><ul><li>The <span data-draw="o-n" data-source="out_tk" data-field="n" data-row="0">—</span> jobs have about <b><span data-draw="o-open" data-source="out_tk" data-field="open" data-row="0">—</span></b> openings a year. <span data-draw="o-opensh" data-source="out_tk" data-field="open_sh" data-row="0">—</span> of them are in jobs that are shrinking, mostly to replace people who leave.</li><li>Jobs most likely to get burnt still have <b><span data-draw="o-bo" data-source="out_tk" data-field="burnt_o" data-row="0">—</span></b> openings a year.</li><li>Among jobs that usually need a first degree, <b><span data-draw="o-degc" data-source="out_tk" data-field="deg_change" data-row="0">—</span>%</b> of openings are in work that AI is changing but that still grows, and <span data-draw="o-degb" data-source="out_tk" data-field="deg_burnt" data-row="0">—</span>% in jobs most likely to get burnt.</li><li>Below a degree, the burnt share is higher: <span data-draw="o-dipb" data-source="out_tk" data-field="dip_burnt" data-row="0">—</span>% of openings at diploma level and <span data-draw="o-noneb" data-source="out_tk" data-field="none_burnt" data-row="0">—</span>% where no study after school is needed.</li><li>Among first-degree jobs that ask for no experience, registered nurses, accountants and software developers have some of the most openings.</li></ul></div>
+        <div class="col"><h3>What it means for job seekers and graduates</h3><ul><li>A shrinking job is not a closed door. People leave and retire from every job.</li><li>A burnt job can be a first step. It is a weaker plan for a whole career.</li><li>Newcomers feel it first. In US payroll data, workers aged 22 to 25 in highly exposed jobs are about 19% behind those in less exposed jobs.</li><li>The same data shows no such gap for experienced workers, so early experience is worth a lot.</li><li>Openings say how many places there are, not how many people want them.</li></ul></div>
+        <div class="col act"><h3>What to consider</h3><ul><li>Keep "No experience needed" ticked if this is your first job.</li><li>Compare the bar with the figure beside it. Many openings and a growing job is the best mix.</li><li>Look at blue bars as well as green ones. Those jobs are exposed to AI, and they still grow.</li><li>In interviews, ask which tasks new staff still do themselves and which tools the team uses.</li><li>If you take a burnt job, choose one that lets you learn something that leads out of it.</li></ul></div>
+      </div>
+      </div>
+      <div data-out-note="course" hidden>
+      <h2 class="headline">Most courses lead to jobs that grow. Journalism and accounting deserve a second look</h2>
+      <div class="three" data-read lang="en">
+        <div class="col data"><h3>What the data shows</h3><ul><li>For <b><span data-draw="oc-up" data-source="out_ctk" data-field="up" data-row="0">—</span> of <span data-draw="oc-n" data-source="out_ctk" data-field="n" data-row="0">—</span></b> courses, the jobs they lead to are expected to grow, taken together. The other <span data-draw="oc-down" data-source="out_ctk" data-field="down" data-row="0">—</span> are flat or shrink: journalism, accounting and secondary teaching.</li><li>Accounting comes out at <span data-draw="oc-acc" data-source="out_ctk" data-field="acc" data-row="0">—</span> because <span data-draw="oc-accb" data-source="out_ctk" data-field="acc_b" data-row="0">—</span> of its <span data-draw="oc-accn" data-source="out_ctk" data-field="acc_n" data-row="0">—</span> jobs are likely to get burnt, such as bookkeeping and payroll clerks. Accountants themselves are expected to grow.</li><li>Mathematics (<span data-draw="oc-mat" data-source="out_ctk" data-field="mat" data-row="0">—</span>) and statistics grow fastest, mainly because both lead to data science.</li><li>Computer science grows (<span data-draw="oc-cs" data-source="out_ctk" data-field="cs" data-row="0">—</span>) although programmers are on the burnt list. Other jobs from the course more than make up for it.</li><li>No health course leads to a job under heat. Nursing jobs change by <span data-draw="oc-nur" data-source="out_ctk" data-field="nur" data-row="0">—</span>.</li></ul></div>
+        <div class="col"><h3>What it means for students</h3><ul><li>The job you aim for matters more than the name of the course. One course can lead to both a burnt job and a growing one.</li><li>In accounting, aim for work that needs judgement, such as audit and advice, not only record keeping.</li><li>A fast-growing course can rest on one job. Look at the dots, not only at the black line.</li><li>Flat is not bad. Secondary teaching still has many openings every year.</li><li>Pick what you like first. Then use this to choose where to aim within it.</li></ul></div>
+        <div class="col act"><h3>What it means for parents</h3><ul><li>No course here is a dead end, so there is no need to forbid one.</li><li>Ask which job your child has in mind, and look at that dot.</li><li>Ten-year projections are often wrong in size. Trust the direction more than the number.</li><li>These are US jobs. Ask local employers and recent graduates what they see.</li><li>A second skill, such as data, writing or a language, protects against a wrong guess.</li></ul></div>
+      </div>
+      </div>
+      <div data-out-note="ways" hidden>
+      <h2 class="headline">Most burnt jobs have a cooler neighbour, and it often pays more</h2>
+      <div class="three" data-read lang="en">
+        <div class="col data"><h3>What the data shows</h3><ul><li><b><span data-draw="o-ways" data-source="out_tk" data-field="ways" data-row="0">—</span> of <span data-draw="o-b2" data-source="out_tk" data-field="burnt_n" data-row="0">—</span></b> burnt jobs have at least one cooler job with close skills.</li><li>The other <span data-draw="o-noway" data-source="out_tk" data-field="noway" data-row="0">—</span> have none close enough: data entry keyers, bank tellers, order clerks, procurement clerks, and telephone and switchboard operators.</li><li>For <b><span data-draw="o-better" data-source="out_tk" data-field="better" data-row="0">—</span></b> of them, the closest cooler job has a higher median salary. For <span data-draw="o-more" data-source="out_tk" data-field="more" data-row="0">—</span>, it usually needs more study.</li><li>The most common ways out lead to checking who qualifies for public programmes, paralegal work, tax preparation, and court or licence clerk work.</li><li>The middle burnt job pays <span data-draw="o-pay" data-source="out_tk" data-field="pay" data-row="0">—</span> a year in the US, against <span data-draw="o-payall" data-source="out_tk" data-field="pay_all" data-row="0">—</span> for all jobs here.</li></ul></div>
+        <div class="col"><h3>What it means for workers</h3><ul><li>You may be closer to a cooler job than you think. Much of what you do already counts.</li><li>Work that applies rules to real cases is the most common step away from pure paperwork.</li><li>If your job has no close neighbour, plan for training, and start before you have to.</li><li>Ask first about moves with your present employer. You already know its customers and systems.</li><li>Close skills open the door. Some of these jobs also need a licence or a qualification.</li></ul></div>
+        <div class="col act"><h3>What it means for employers</h3><ul><li>Look at tasks before roles. Most burnt jobs have parts that AI does badly.</li><li>People in these roles know your customers, records and exceptions. That is worth moving, not losing.</li><li>If AI takes the simple tasks, plan how new staff will learn the hard ones.</li><li>Use the lines below as a shortlist for retraining, then test it with the people concerned.</li><li>Say early what will change. It gives people time to move.</li></ul></div>
+      </div>
+      </div>
+      <div data-out-note="score" hidden>
+      <h2 class="headline">The sources mostly agree on what shrinks. Later data will show who was right</h2>
+      <div class="three" data-read lang="en">
+        <div class="col data"><h3>What the data shows</h3><ul><li>A survey lists <span data-draw="o-wn" data-source="out_tk" data-field="w_n" data-row="0">—</span> of these jobs as shrinking for employers. The official projection agrees on <b><span data-draw="o-wok" data-source="out_tk" data-field="w_ok" data-row="0">—</span></b> of them.</li><li>It lists <span data-draw="o-wg" data-source="out_tk" data-field="w_g" data-row="0">—</span> as growing. The projection agrees on <b><span data-draw="o-wgok" data-source="out_tk" data-field="w_gok" data-row="0">—</span></b>.</li><li>Accountants are the clearest clash: employers expect fewer, the projection expects 5% more.</li><li>Programmers are the reverse. The employer survey does not separate them from software developers, who are expected to grow.</li><li>The two look at different things: employers worldwide up to 2030, and US jobs up to 2035.</li></ul></div>
+        <div class="col"><h3>What it means for you</h3><ul><li>When two good sources disagree, nobody knows yet. Treat that job as open.</li><li>Agreement makes a prediction stronger, but both could still be wrong.</li><li>A prediction you cannot check is only an opinion. The five below can be checked.</li><li>Being wrong is useful too. It shows which signal to trust less next time.</li><li>None of this says what will happen to one person or one company.</li></ul></div>
+        <div class="col act"><h3>What to consider</h3><ul><li>Be careful with any list that gives one number per job and no source.</li><li>Look for a date and a way to check. Most viral posters have neither.</li><li>If your job is in amber, follow news about it more closely than others.</li><li>Come back when the next figures are out and see how the scorecard did.</li><li>If you quote a prediction from here, quote its date as well.</li></ul></div>
+      </div>
+      </div>
+      <p class="note">The first column is data. The other two are interpretation, not tested advice.</p>
+      </details>
+    </div>
+
+    <div class="block" id="out-burnt" data-out-note="burnt" data-embeddable>
+      <h2>How burnt is your job? 712 US jobs, one chart</h2>
+      <div data-draw="ojob" data-source="outlook"></div>
+      <p class="note">Each dot is a job, and its size is the number of people in it. Higher up, AI tools could do more of the work. Further left, the number of US jobs is expected to fall more by 2035. Red needs one more thing: people already use a chatbot for this kind of work more than for two thirds of all jobs. Click a dot to see its signals.</p>
+      <ul class="legend"><li><span class="sw" data-lv="burnt"></span>Most likely to get burnt</li><li><span class="sw" data-lv="heat"></span>Feeling the heat</li><li><span class="sw" data-lv="change"></span>Changing, still growing</li><li><span class="sw" data-lv="other"></span>Shrinking for other reasons</li><li><span class="sw" data-lv="cool"></span>Cooler for now</li></ul>
+      <div class="chart" data-draw="oburnt" data-source="outlook" role="img" aria-label="712 US jobs by what AI tools could do and the projected change in jobs to 2035"></div>
+      <details class="howto"><summary>How to read this chart</summary><p class="note">Start in the upper left corner, then move right along the top: every job up there is highly exposed to AI tools, but the ones on the right are expected to grow. That is why exposure alone cannot answer the question. The lower left holds jobs that shrink for reasons other than AI tools that read and write, such as other machines, imports or changing habits. The scale is stretched around zero, because most jobs change by only a few per cent. A job counts as shrinking at −1% or lower and as growing at +1% or higher.</p></details>
+      <h3>Four viral questions, one answer</h3>
+      <div class="tablewrap"><table>
+        <thead><tr><th>The poster asked</th><th>What its number was</th><th class="num">Link with the projection</th><th>What the chart above adds</th></tr></thead>
+        <tbody>
+          <tr><td>"Top 50 Workforce Reduction Risks, 2027–2035"</td><td>A score made by an AI, with no method</td><td class="num"><span data-draw="o-p1" data-source="out_tk" data-field="p1" data-row="0">—</span> (<span data-draw="o-n1" data-source="out_tk" data-field="n1" data-row="0">—</span> jobs)</td><td>A published projection of jobs lost or gained, to the same year, 2035</td></tr>
+          <tr><td>"How cooked is your job by AI?"</td><td>How much people use a chatbot for the work</td><td class="num"><span data-draw="o-p2" data-source="out_tk" data-field="p2" data-row="0">—</span> (<span data-draw="o-n2" data-source="out_tk" data-field="n2" data-row="0">—</span> jobs)</td><td>Use counts as one signal of three, not as the verdict</td></tr>
+          <tr><td>"The chance AI replaces most of your job in 5 years"</td><td>The average guess of seven chatbots</td><td class="num"><span data-draw="o-p3" data-source="out_tk" data-field="p3" data-row="0">—</span> (<span data-draw="o-n3" data-source="out_tk" data-field="n3" data-row="0">—</span> jobs)</td><td>Measured evidence in place of guesses, and every rule is written down</td></tr>
+          <tr><td>"How replaceable is your job by AI in 2027?"</td><td>The same chatbot-use score, beside salary</td><td class="num"><span data-draw="o-p4" data-source="out_tk" data-field="p4" data-row="0">—</span> (<span data-draw="o-n4" data-source="out_tk" data-field="n4" data-row="0">—</span> jobs)</td><td>A direction for the job, not only today's use</td></tr>
+        </tbody></table></div>
+      <p class="note">The link is a rank correlation with the projected change in US jobs: −1 would mean that a higher score always goes with a bigger fall, and 0 means no link. The posters do fairly well on the jobs they picked, and the chatbots' guesses do best. But across all <span data-draw="o-n" data-source="out_tk" data-field="n" data-row="0">—</span> jobs the link disappears: <span data-draw="o-x" data-source="out_tk" data-field="x" data-row="0">—</span> for exposure and <span data-draw="o-u" data-source="out_tk" data-field="u" data-row="0">—</span> for chatbot use. Hand-picked lists make the pattern look much stronger than it is.</p>
+      <h3>The jobs most likely to get burnt</h3>
+      <div class="tablewrap" data-draw="oblist" data-source="outlook"></div>
+      <p class="note">Sorted by the expected fall. The list depends on where the lines are drawn: with stricter or looser rules it holds between <span data-draw="o-lo" data-source="out_tk" data-field="lo" data-row="0">—</span> and <span data-draw="o-hin" data-source="out_tk" data-field="hi_n" data-row="0">—</span> jobs. "Not listed" means the job is on neither of the employer survey's lists, or could not be matched to one.</p>
+    </div>
+
+    <div class="block" id="out-open" data-out-note="open" data-embeddable hidden>
+      <h2>Where the openings are</h2>
+      <div class="controls">
+        <div class="seg" role="group" aria-label="Usual entry education">
+          <button data-oedu="none" aria-pressed="false">School or less</button>
+          <button data-oedu="dip" aria-pressed="false">Certificate or diploma</button>
+          <button data-oedu="deg" aria-pressed="true">First degree</button>
+          <button data-oedu="pg" aria-pressed="false">Postgraduate</button>
+        </div>
+        <label class="ctl"><input type="checkbox" id="o-entry" checked> No experience needed</label>
+      </div>
+      <p class="note">The 20 jobs with the most US openings a year, at the education level that people usually need to get in. Openings come from growth and from people leaving. The figure beside each bar is the expected change in the number of jobs by 2035.</p>
+      <ul class="legend"><li><span class="sw" data-lv="burnt"></span>Most likely to get burnt</li><li><span class="sw" data-lv="heat"></span>Feeling the heat</li><li><span class="sw" data-lv="change"></span>Changing, still growing</li><li><span class="sw" data-lv="other"></span>Shrinking for other reasons</li><li><span class="sw" data-lv="cool"></span>Cooler for now</li></ul>
+      <div class="chart" data-draw="oopen" data-source="outlook" role="img" aria-label="US jobs with the most openings a year, coloured by outlook"></div>
+      <details class="howto"><summary>How to read this chart</summary><p class="note">A long green or blue bar is a job with many openings that is not expected to shrink. A long red bar still hires, mostly to replace people who leave. Education is the level that the projection's authors list as typical for entry; many people in a job have more or less. "No experience needed" keeps the jobs where no earlier work in a related job is listed.</p></details>
+    </div>
+
+    <div class="block" id="out-course" data-out-note="course" data-embeddable hidden>
+      <h2>Courses: where their jobs are heading</h2>
+      <p class="note">Each row is a course, and each dot is a job it leads to, sized by the number of people in it. Further right means more US jobs by 2035. The black line is all of the course's jobs taken together. Courses and jobs are those of plan A on the tab for students and parents.</p>
+      <ul class="legend"><li><span class="sw" data-lv="burnt"></span>Most likely to get burnt</li><li><span class="sw" data-lv="heat"></span>Feeling the heat</li><li><span class="sw" data-lv="change"></span>Changing, still growing</li><li><span class="sw" data-lv="other"></span>Shrinking for other reasons</li><li><span class="sw" data-lv="cool"></span>Cooler for now</li></ul>
+      <div class="chart" data-draw="ocourse" data-source="out_courses" role="img" aria-label="44 courses by the projected change of the jobs they lead to"></div>
+      <details class="howto"><summary>How to read this chart</summary><p class="note">Look at how far the dots of one course spread. A course with dots on both sides of zero gives a choice between shrinking and growing jobs. Some rows have only one dot, because the official table links the course to one job; their line says nothing about variety. A large job pulls the black line towards itself. The scale is stretched around zero.</p></details>
+    </div>
+
+    <div class="block" id="out-ways" data-out-note="ways" data-embeddable hidden>
+      <h2>Ways out: from burnt jobs to cooler ones</h2>
+      <p class="note">Left: the jobs most likely to get burnt, the steepest fall at the top. Right: up to three jobs with close skills that are cooler, or changing but growing. A thicker line is a closer match. Point at a job to follow its lines.</p>
+      <ul class="legend"><li><span class="sw" data-lv="burnt"></span>Most likely to get burnt</li><li><span class="sw" data-lv="change"></span>Changing, still growing</li><li><span class="sw" data-lv="cool"></span>Cooler for now</li></ul>
+      <div class="chart" data-draw="oways" data-source="outlook" role="img" aria-label="Jobs most likely to get burnt and their closest cooler jobs by skill"></div>
+      <details class="howto"><summary>How to read this chart</summary><p class="note">Closeness compares 161 ratings of skills, knowledge, abilities and work activities, as in the Nearest jobs chart on the AI readiness tab. Jobs on the right need at most one more level of study. Management, supervisor and teaching jobs, and jobs with their own professional degree, are left out. A job on the left with no line has no cooler job that is close enough. On a small screen, only the closest match is drawn.</p></details>
+    </div>
+
+    <div class="block" id="out-score" data-out-note="score" data-embeddable hidden>
+      <h2>Where the sources disagree</h2>
+      <p class="note">The jobs on the employer survey's lists. The triangle is what employers expect by 2030: ▲ grow, ▼ shrink. The bar is the official projection to 2035. Dark bars agree with employers, amber bars point the other way, and pale bars are about flat.</p>
+      <div class="chart" data-draw="odis" data-source="outlook" role="img" aria-label="Projected change in US jobs for the jobs on employers' lists"></div>
+      <h2>Scorecard: five predictions that can be checked</h2>
+      <div class="tablewrap"><table>
+        <thead><tr><th>Prediction made on 26 December 2026</th><th>How it will be checked</th><th>When</th><th>Result</th></tr></thead>
+        <tbody>
+          <tr><td>The <span data-draw="o-b3" data-source="out_tk" data-field="burnt_n" data-row="0">—</span> jobs most likely to get burnt employ fewer people in total in May 2027 than in May 2025.</td><td>US employment survey, same jobs in both years</td><td>Spring 2028</td><td>Not due yet</td></tr>
+          <tr><td>At least two thirds of the <span data-draw="o-b4" data-source="out_tk" data-field="burnt_n" data-row="0">—</span> have fewer people than in May 2025.</td><td>Same survey, job by job</td><td>Spring 2028</td><td>Not due yet</td></tr>
+          <tr><td>The <span data-draw="o-c2" data-source="out_tk" data-field="change_n" data-row="0">—</span> jobs called "changing, still growing" employ more people in total than in May 2025.</td><td>Same survey</td><td>Spring 2028</td><td>Not due yet</td></tr>
+          <tr><td>Exposure alone still says little: across all jobs, its rank correlation with the change in employment stays between −0.3 and +0.3.</td><td>Same survey</td><td>Spring 2028</td><td>Not due yet</td></tr>
+          <tr><td>At least 20 of the <span data-draw="o-b5" data-source="out_tk" data-field="burnt_n" data-row="0">—</span> are still on the list when the next ten-year projection is used.</td><td>Next official projection, same rules</td><td>Autumn 2027</td><td>Not due yet</td></tr>
+        </tbody></table></div>
+      <p class="note">The full list behind these predictions is saved with its date in the public repository, so it cannot be changed afterwards without a trace. The US survey is not built to measure small changes from year to year, so a small miss will be called unclear, not right or wrong.</p>
+    </div>
+
+    <div class="block">
+      <details><summary>Limits and sources for this tab</summary>
+        <p class="note"><b>The rule.</b> A job is most likely to get burnt when its exposure level is High, its chatbot-use score is in the top third of the <span data-draw="o-n" data-source="out_tk" data-field="n" data-row="0">—</span> jobs, and the projection falls by 1% or more. It is feeling the heat when it is highly exposed and shrinks or stays flat without meeting all three, or is moderately exposed and shrinks. It is changing when it is highly exposed and grows by 1% or more. The rule was chosen by judgement, and it was written after seeing the data, which is why the scorecard starts now and not in the past.</p>
+        <p class="note"><b>The projection.</b> Employment projections 2025 to 2035 from the US Bureau of Labor Statistics, published in August 2026. They cover every cause of change, among them population, trade and technology. The authors ask readers to look at direction and relative size, not at exact figures. The same file sorts jobs into four AI exposure categories and warns that these are not forecasts of job loss. They are not used in the rule, because they are partly built on the same chatbot-use data; <span data-draw="o-b6" data-source="out_tk" data-field="burnt_n" data-row="0">—</span> of the burnt jobs are in its two highest categories.</p>
+        <p class="note"><b>Exposure and use.</b> Exposure scores (ILO, 2025) are carried over to US jobs with official code tables, as on the tab for students and parents. The use score comes from a Microsoft study of US chatbot conversations. Exposure and use are related, so they are not fully independent.</p>
+        <p class="note"><b>Young workers.</b> The 19% gap is from a Stanford University study of US payroll records up to June 2026. Its authors call it a pattern, not proof that AI is the cause, and the gap is smaller once education is taken into account.</p>
+        <p class="note"><b>Other countries.</b> No forecast is made for Malaysia or Singapore, because this dashboard has no official projection by occupation for them. A US percentage should not be applied to another country's workers.</p>
+        <p class="note"><b>Not covered.</b> University lecturers, and jobs without a published US median salary or an exposure score, are left out.</p>
+      </details>
+    </div>
+  </section>
+
   <!-- ============ TAKEAWAYS ============ -->
   <section id="takeaways" role="tabpanel" hidden>
     <p class="lede" data-read lang="en">What the data supports, so everyone reading this starts from the same page.</p>
@@ -1358,6 +1518,7 @@
           <li>None of the <b><span data-draw="k-hand" data-source="tk" data-field="hands_n" data-row="0">—</span></b> jobs in trades, food and personal service, and education and health is highly exposed.</li>
           <li><b><span data-draw="k-hb" data-source="ii_sum" data-field="high_b50" data-row="0">—</span> of the <span data-draw="k-hn" data-source="ii_sum" data-field="high_n" data-row="0">—</span></b> highly exposed jobs with skill ratings score halfway or more on readiness for AI engineering.</li>
           <li><b><span data-draw="k-dip" data-source="lv_tk" data-field="up" data-row="0">—</span> of <span data-draw="k-dipn" data-source="lv_tk" data-field="z3n" data-row="0">—</span></b> US jobs that usually need a diploma or training pay at least as much as the typical first-degree job, and AI tools reach little of the work in <span data-draw="k-diplow" data-source="lv_tk" data-field="uplow" data-row="0">—</span> of them.</li>
+          <li><b><span data-draw="k-out" data-source="out_tk" data-field="burnt_n" data-row="0">—</span> of <span data-draw="o-n" data-source="out_tk" data-field="n" data-row="0">—</span></b> US jobs, with <span data-draw="k-oute" data-source="out_tk" data-field="burnt_e" data-row="0">—</span> people in them, are most likely to get burnt by 2035. The Outlook tab lists them, with cooler jobs close by.</li>
         </ul></div>
         <div class="col"><h3>What it means</h3><ul>
           <li><b>Workers:</b> exposed means the tasks can change. It does not mean the job goes.</li>
@@ -1612,6 +1773,10 @@
         <p class="note">Bureau of Labor Statistics, Occupational Employment and Wage Statistics, May 2025: median annual wage for the US occupation matched to each job. Employees only, before tax; the self-employed are left out. For jobs paid by the hour, the yearly figure assumes full-time work all year. Loan officers and clerks combine two occupations, so their figure is an employment-weighted average of two medians. Source: bls.gov/oes.</p></details>
       <details><summary>WEF Future of Jobs Report 2025 (employer outlook on every tab)</summary>
         <p class="note">Survey of over 1,000 employers on expected growth and decline 2025–2030. An occupation is marked declining or growing only if its WEF category is in Figure 2.2 (15 fastest) or Figure 2.4 (15 largest). Some matches are approximate: insurance clerks use "Claims Adjusters", care assistants "Personal Care Aides", carpenters "Building Framers, Finishers".</p></details>
+      <details><summary>US employment projections, 2025 to 2035 (Outlook tab)</summary>
+        <p class="note">US Bureau of Labor Statistics, Employment Projections program: "AI exposure categories and 2025–35 employment projections", released August 2026. Used here: employment in 2025 and 2035, openings a year, and usual entry education and experience. The AI exposure categories are shown only as a comparison. Source: bls.gov/emp.</p></details>
+      <details><summary>Young workers in exposed jobs (Outlook tab)</summary>
+        <p class="note">Brynjolfsson, Chandar and Chen, "Canaries in the Coal Mine?", Stanford Digital Economy Lab, updated August 2026: payroll records of a large US provider up to June 2026. Descriptive, not causal. Source: digitaleconomy.stanford.edu.</p></details>
       <details><summary>TalentCorp Impact Study, Phase 1 (Malaysia)</summary>
         <p class="note">Impact Study of AI, Digital and Green Economy on the Malaysian Workforce: Volume 1 overview and 10 sector volumes (2024–25). Sector figures here are from Volume 1. Several sector volumes print figures that disagree with it (Aerospace 3,500 vs 397; Chemical 20% vs 12%; Food 11% vs 28%; Wholesale and Retail 24,500 vs 245,817), and Global Business Services' three bands add to 252,000 against a stated 276,000. Two ICT roles (Associate UI Designer, Cloud Administrator) appear only on its career-pathway pages. A later Phase 2 volume on communications and multimedia is not included.</p></details>
       <details><summary>DOSM and ILO employment (Malaysia estimate)</summary>
@@ -1672,3 +1837,4 @@
 <script src="singapore.js"></script>
 <script src="asean.js"></script>
 <script src="readiness.js"></script>
+<script src="outlook.js"></script>

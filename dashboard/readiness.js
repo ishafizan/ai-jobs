@@ -244,6 +244,24 @@ AJ.useGap = (el, rows) => {
   svg.append('line').attr('x1', x(0)).attr('x2', x(0)).attr('y1', top - 6).attr('y2', H - 22).style('stroke', 'var(--color-fg)');
 };
 
+// ---------- the simulated panel (methodology; not used in any score) ----------
+dash.draw('simtasks', (el) => {
+  if (!ready(el, ['sim_tasks'])) return;
+  el.replaceChildren();
+  const q = dash.data('sim_tasks').data.slice().sort((a, b) => b.core - a.core).slice(0, 18), W = Math.max(320, el.clientWidth), small = W < 700, rowH = small ? 40 : 26, top = 24, H = top + q.length * rowH + 26, svg = d3.select(el).append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('height', H);
+  const lab = (r) => r.task + (+r.match ? '' : ' *'), lw = small ? 4 : Math.min(AJ.measure(svg, q.map(lab)), W * 0.56), x = d3.scaleLinear().domain([0, 20]).range([lw + 16, W - 14]), y = (i) => top + i * rowH + (small ? 28 : rowH / 2), tip = AJ.tip(el);
+  svg.append('g').attr('class', 'grid').selectAll('line').data([0, 5, 10, 15, 20]).join('line').attr('x1', x).attr('x2', x).attr('y1', top - 4).attr('y2', H - 22);
+  svg.append('g').attr('class', 'axis').selectAll('text').data([0, 5, 10, 15, 20]).join('text').attr('x', x).attr('y', 14).attr('text-anchor', 'middle').text(String);
+  const g = svg.append('g').selectAll('g').data(q).join('g').on('mousemove', (ev, r) => AJ.tipShow(el, tip, ev, [L('b', r.task), L('span', 'Core for ' + r.y3 + ' of 20 simulated roles at 3 years, ' + r.y15 + ' at 15 years'), L('span', +r.match ? 'Has a close match in the US job data' : 'No close match in the US job data')])).on('mouseleave', () => { tip.hidden = true; });
+  g.append('rect').attr('x', 0).attr('width', W).attr('y', (r, i) => top + i * rowH).attr('height', rowH).style('fill', 'transparent');
+  AJ.fit(g.append('text').attr('x', small ? 0 : lw).attr('y', (r, i) => small ? top + i * rowH + 14 : y(i) + 4).attr('text-anchor', small ? 'start' : 'end').text(lab), small ? W - 4 : lw);
+  g.append('line').attr('x1', (r) => x(+r.y3)).attr('x2', (r) => x(+r.y15)).attr('y1', (r, i) => y(i)).attr('y2', (r, i) => y(i)).style('stroke', 'var(--cds-chart-axis)').style('stroke-width', 2);
+  g.append('circle').attr('cx', (r) => x(+r.y15)).attr('cy', (r, i) => y(i)).attr('r', 5.5).style('fill', '#4a7fc1');
+  g.append('circle').attr('cx', (r) => x(+r.y3)).attr('cy', (r, i) => y(i)).attr('r', 4.5).style('fill', 'var(--color-bg)').style('stroke', '#4a7fc1').style('stroke-width', 2);
+  svg.append('text').attr('class', 'muted').attr('x', W - 4).attr('y', H - 6).attr('text-anchor', 'end').text('Simulated roles, of 20, that call the task core');
+});
+document.querySelectorAll('#ii-sim').forEach((d) => d.addEventListener('toggle', () => { if (d.open) dash.draw('simtasks'); }));
+
 // ---------- figures for the takeaways ----------
 dash.calc('trk_tk', {
   title: 'AI readiness: key takeaways for each chart, by track',
