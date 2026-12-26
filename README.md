@@ -20,7 +20,7 @@ An open, source-checked analysis of which occupations are most exposed to AI too
 | AI readiness (II) | How close each job's current skills are to AI engineering (**II-Build**) and, as an experimental measure, to compliance and regulatory work, which AI governance draws on (**II-Assure**), from O*NET 31.1. Every score has a range. |
 | For students and parents | School subjects and the jobs that rely on them (712 US occupations: salary, exposure, and a two-subject picker). How far to study: salary, exposure and outlook by study level. Plan A and plan B for 44 courses: the jobs each leads to and the closest other jobs. All three also show AI readiness (II-Build and II-Assure), worked out for the 712 occupations. Fields of study (ISCED-F 2013), the graduate jobs they lead to, and, where a national tracer study exists, graduate employment by field. |
 | Jobs Outlook | A prediction for 2035. One chart that answers four widely shared questions about losing a job to AI: 712 US jobs sorted into five groups by AI exposure, chatbot use and the official job projection to 2035. Also openings, courses, ways out of shrinking jobs, and five dated predictions that can be checked later. |
-| Countries | 175 countries on one map (ILO exposure levels applied to ILO modelled employment by occupation group, 2025), a searchable country picker, and five automatic takeaways per country. ASEAN countries add a comparison from detailed occupation groups. Malaysia adds national sources: TalentCorp, DOSM and the Ministry of Higher Education. Singapore adds the Ministry of Manpower's detailed occupation table and its survey of firms using AI, the finance jobs map for generative AI, and the joint graduate survey. China adds the 2020 census (73 occupation groups, 31 provinces, age), pay by kind of job, and what studies of job adverts show. For people looking for work, "Working in ..." shows any of 76 jobs in the selected country: pay, shortage list, work pass and, for China, the Chinese job title. |
+| Countries | 175 countries on one map (ILO exposure levels applied to ILO modelled employment by occupation group, 2025), a searchable country picker, and takeaways for every country in three cards: what the data shows, what it means, and what to consider. ASEAN countries add a comparison from detailed occupation groups. Malaysia adds national sources: TalentCorp, DOSM and the Ministry of Higher Education. Singapore adds the Ministry of Manpower's detailed occupation table and its survey of firms using AI, the finance jobs map for generative AI, and the joint graduate survey. China adds the 2020 census (73 occupation groups, 31 provinces, age), pay by kind of job, and what studies of job adverts show. For people looking for work, "Working in ..." shows any of 76 jobs in the selected country: pay, shortage list, work pass and, for China, the Chinese job title. |
 | Key takeaways | What the data shows, what it means and what to consider, for the world, Malaysia, Singapore and China. |
 | Data sources | How the analysis works, four widely shared "AI will take your job" posters checked against the data, and every source. |
 
@@ -104,7 +104,7 @@ The same subjects by closeness to AI engineering. Jobs that rely on maths and co
 
 ![Fields of study by AI readiness of their graduate jobs](docs/img/students-fields.png)
 
-**Top five takeaways, generated for every country**
+**Key takeaways for each of the 175 countries**, written by the same rules, with national data added where there is any
 
 ![Country takeaways](docs/img/countries-takeaways.png)
 

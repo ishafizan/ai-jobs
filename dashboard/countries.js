@@ -198,35 +198,52 @@ dash.draw('cgroups', (el) => {
   });
 });
 
-dash.draw('tkc-h', (el) => { const r = AJ.countryRow(); el.textContent = r ? 'Top 5 takeaways for ' + r.name : '—'; });
-dash.draw('csel', (el) => { const r = AJ.countryRow(); el.textContent = r ? r.name : 'the selected country'; });
+dash.draw('tkc-h', (el) => { const r = AJ.countryRow(); el.textContent = r ? r.name : '—'; });
+// ---------- key takeaways for the selected country: three cards, written by the same rules for all 175 ----------
+const BY_TOP = { // the occupation group that holds the largest share of the highly exposed workers
+  '2': ['A degree or a professional title does not lower exposure. Much professional work is reading, writing and analysis.', 'Professionals: take on more of the work that needs judgement, and check what AI tools produce.'],
+  '3': ['Technical and associate jobs are mixed. Those built on records and documents are exposed, and those done on site are not.', 'Technicians and associates: keep the hands-on part of the job strong, and learn the AI tools for the paperwork.'],
+  '4': ['Clerical work is where AI tools reach furthest: records, billing, scheduling and customer messages.', 'Office workers: practise checking and correcting what AI tools produce, and learn the work next to yours.'],
+  '5': ['In service and sales, the exposed jobs are the ones done by phone or on screen, not the ones done face to face.', 'Service workers: build the skills that need a person in the room, and learn the systems used at work.'] };
+const first = (n) => { const d = dash.data(n); return d.status === 'ok' && d.data ? d.data[0] : null; };
+const NATIONAL_POINTS = { // [data], [meaning], [action]: added when the country has national data
+  MYS: () => { const a = first('tk_my'), b = first('tk'); return a && b && [[b.cler_share_pct + '% of the citizen employees in highly exposed jobs are clerical (national data).', a.rf_pct + '% of the employees that a national study counts as highly impacted work in retail and food.'],
+    [a.roles_low + ' of the ' + a.roles_n + ' roles flagged by the national study have little or no exposure to AI tools. For them, machines and digital systems matter more.'], ['Shop, food and warehouse workers: look for training on the machines and systems used at work, not only on AI tools.']]; },
+  SGP: () => { const a = first('sg_work'), f = dash.data('sg_firms'), c = f.status === 'ok' && f.data.find((x) => x.measure === 'Reduced headcount'); return a && c && [[d3.format('.1f')(a.high_pct) + '% of employed residents are in highly exposed jobs in the detailed national table. It uses finer groups than the map and leaves out foreign workers.', 'In that table, professionals make up ' + a.prof_pct + '% of the highly exposed workers and clerks ' + a.cler_pct + '%.', d3.format('.1f')(c.q3) + '% of firms using AI said they had cut headcount by the third quarter of 2026, up from ' + d3.format('.1f')(c.q1) + '% in the first.'],
+    ['Firms still report redesigning jobs more often than cutting them.'], ['Workers: ask how the role is being redesigned, and which new tasks come with it.']]; },
+  CHN: () => { const s = first('china_sum'), d = dash.data('china_age'), a = d.status === 'ok' && d.data.find((x) => x.age === '25-29'); return s && a && [[d3.format('.1f')(s.high_pct) + '% of workers were in highly exposed jobs in the 2020 census (range ' + d3.format('.1f')(s.lo) + '% to ' + d3.format('.1f')(s.hi) + '%). It uses finer groups than the map, and another year.', 'In the census, workers aged 25 to 29 were the most exposed, at ' + d3.format('.1f')(a.high_pct) + '%.'],
+    ['Farming and factory work keep the national figure low. In Beijing and Shanghai the share is far higher.'], ['Compare provinces and regions as well as jobs. They differ more than the national figure suggests.']]; } };
 dash.draw('tkc', (el) => {
   const r = AJ.countryRow(), w = AJ.worldRow();
-  el.replaceChildren();
   if (!r || !w || dash.data('isco_shares').status !== 'ok') return;
-  const n = AJ.countryRows().length, rank = AJ.cRank(r);
-  const fp = (v) => d3.format('.1f')(v) + '%';
-  const people = (k) => k >= 1000 ? d3.format(',.1f')(k / 1000) + ' million' : d3.format(',.0f')(Math.round(k / 10) * 10) + ' thousand';
-  const g = AJ.groupHigh(r).sort((a, b) => b.vals[0] - a.vals[0]);
-  const tot = d3.sum(g, (x) => x.vals[0]);
-  const top = g[0], share = tot ? Math.round(top.vals[0] / tot * 100) : 0;
-  const phys = ['7', '8', '96'].reduce((a, k) => a + (+r['g' + k] || 0), 0), physPct = Math.round(phys / r.emp_k * 100);
-  const near = String(r.near || '').split(',').map((k) => AJ.countryRow(k)).filter(Boolean);
-  const grp = [r, ...near].sort((a, b) => (+b.high_pct) - (+a.high_pct)), pos = grp.indexOf(r) + 1;
-  const ratio = (+r.high_pct) / (+w.high_pct);
-  const items = [
-    [(+r.high_pct > +w.high_pct ? 'More' : 'Less') + ' exposed than the world as a whole.',
-      fp(r.high_pct) + ' of workers are in highly exposed occupations, ' + (ratio >= 1.05 ? 'about ' + d3.format('.1f')(ratio) + ' times' : ratio < 0.6 ? 'well below' : ratio <= 0.95 ? 'below' : 'about the same as') + ' the world figure of ' + fp(w.high_pct) + '. That ranks ' + r.name + ' ' + rank + ' of ' + n + ' countries.'],
-    ['About ' + people(r.emp_High) + ' workers are in highly exposed jobs.',
-      'Counting moderate exposure too, ' + fp(r.exposed_pct) + ' of the workforce (' + people(r.emp_High + r.emp_Moderate) + ' people) have work that AI tools could partly do.'],
-    [top.name + (share > 50 ? ' carry most of the high exposure.' : ' carry the largest share of the high exposure.'),
-      'They account for about ' + share + '% of the workers in highly exposed occupations, which makes them the group where retraining matters most.'],
-    ['Among nearby countries, it ranks ' + pos + ' of ' + grp.length + '.',
-      'Ranked with its nearest neighbours: ' + grp.map((x) => x.name + ' ' + fp(x.high_pct)).join(', ') + '. Click any of them on the map to compare.'],
-    [physPct + '% of workers are in mostly physical work.',
-      'Crafts, machine operation, farming and elementary jobs are barely exposed to AI tools that read and write, so countries with more of this work show lower figures. Robots and other automation are a separate question this measure does not cover.']
-  ];
-  items.forEach(([h, p]) => { const li = document.createElement('li'); const h3 = document.createElement('h3'); h3.textContent = h; const pp = document.createElement('p'); pp.className = 'note'; pp.textContent = p; li.append(h3, pp); el.appendChild(li); });
+  const fp = (v) => d3.format('.1f')(v) + '%', n = AJ.countryRows().length, rank = AJ.cRank(r), people = (k) => k >= 1000 ? d3.format(',.1f')(k / 1000) + ' million' : k < 1 ? 'fewer than 1,000' : d3.format(',.0f')(k < 100 ? k : Math.round(k / 10) * 10) + ',000';
+  const g = AJ.groupHigh(r).sort((a, b) => b.vals[0] - a.vals[0]), tot = d3.sum(g, (x) => x.vals[0]), top = g[0], share = tot ? Math.round(top.vals[0] / tot * 100) : 0, lead = r.iso3 === 'SGP' ? '2' : String(top.group), by = BY_TOP[lead] || BY_TOP['4']; // Singapore's own table puts professionals first
+  const phys = Math.round(['7', '8', '96'].reduce((a, k) => a + (+r['g' + k] || 0), 0) / r.emp_k * 100), ratio = +r.high_pct / +w.high_pct, side = ratio >= 1.05 ? 1 : ratio <= 0.95 ? -1 : 0;
+  const near = [r, ...String(r.near || '').split(',').map((k) => AJ.countryRow(k)).filter(Boolean)].sort((a, b) => +b.high_pct - +a.high_pct), pos = near.indexOf(r) + 1;
+  const nat = (NATIONAL_POINTS[r.iso3] && NATIONAL_POINTS[r.iso3]()) || [[], [], []], own = !!NATIONAL[r.iso3];
+  const word = top.name.replace(/^./, (c) => c.toLowerCase());
+  const bold = (t) => { const li = document.createElement('li'), m = t.match(/\d[\d.,]*(%| of (the )?\d+)/); if (!m) { li.textContent = t; return li; } const b = L('b', m[0]); li.append(t.slice(0, m.index), b, t.slice(m.index + m[0].length)); return li; };
+  const col = (cls, title, items) => { const d = document.createElement('div'), u = document.createElement('ul'); d.className = 'col ' + cls; u.append(...items.map((t) => cls === 'data' ? bold(t) : L('li', t))); d.append(L('h3', title), u); return d; };
+  const cards = document.createElement('div'); cards.className = 'three';
+  cards.append(
+    col('data', 'What the data shows', [
+      fp(r.high_pct) + ' of workers are in highly exposed jobs, about ' + people(r.emp_High) + ' people. The world figure is ' + fp(w.high_pct) + '.',
+      'It ranks ' + rank + ' of ' + n + ' countries' + (near.length > 1 ? ', and ' + pos + ' of ' + near.length + ' among its nearest neighbours: ' + near.map((x) => x.name + ' ' + fp(x.high_pct)).join('; ') + '.' : '.'),
+      'Counting moderate exposure too, AI tools could do part of the work of ' + fp(r.exposed_pct) + ' of workers.',
+      (own ? 'By the map\'s broad groups, ' + word + ' make up about ' : top.name + ' make up about ') + share + '% of the highly exposed workers.',
+      phys + '% of workers do mostly physical work, such as farming, building, making things and operating machines.', ...nat[0]]),
+    col('', 'What it means', [
+      side > 0 ? 'More of the work here is done at a desk than in most of the world, so AI tools reach more of it.' : side < 0 ? 'Less of the work here is done at a desk than in the world as a whole, so AI tools reach less of it. Each office job is still as exposed as elsewhere.' : 'The mix of desk work and physical work is close to that of the world as a whole.',
+      by[0], 'High exposure means that many tasks could change. It does not mean that the job goes.',
+      phys >= 50 ? 'For most workers here, AI tools that read and write touch little of the daily work. Robots and other machines are a separate question.' : 'Physical work is barely exposed to AI tools that read and write. Robots and other machines are a separate question.',
+      'The map uses 8 broad groups of jobs. It is good for comparing countries, not for counting jobs.', ...nat[1]]),
+    col('act', 'What to consider', [
+      'Look up your own job in the World tab. The job matters more than the country.', by[1],
+      'Students and parents: compare courses by the jobs they lead to, in the tab for students and parents.',
+      near.length > 1 ? 'Thinking of working nearby? Click a neighbour on the map to compare.' : 'Click other countries on the map to compare.',
+      own ? 'Read the national data for ' + r.name + ' further down before you decide anything.' : 'Look for a national study before you decide anything. None is included here for ' + r.name + ' yet.', ...nat[2]]));
+  const head = L('h2', r.name + (side > 0 ? ' is more exposed to AI tools than the world as a whole' : side < 0 ? ' is less exposed to AI tools than the world as a whole' : ' is about as exposed to AI tools as the world as a whole') + (r.iso3 === 'SGP' ? ', and its national data puts professionals ahead of clerks' : share > 50 ? ', and ' + word + ' carry most of it' : ', and ' + word + ' carry the largest share')); head.className = 'headline';
+  el.replaceChildren(head, cards);
 });
 
 AJ.applyCountry();
