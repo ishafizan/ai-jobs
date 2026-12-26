@@ -80,13 +80,16 @@ AJ.iiLand = (el) => {
   const rows = AJ.iiRows().map((r) => Object.assign({}, r, { ii_build: +r.ii_build, ii_assure: +r.ii_assure })), sel = AJ.state.isel;
   const W = Math.max(320, el.clientWidth), small = W < 560, H = small ? 380 : Math.min(640, W * 0.56);
   const grid = d3.range(N + 1).map((i) => d3.range(N + 1).map((j) => density(rows, i / N * 100, j / N * 100)));
-  const top = d3.max(grid.flat()), S = Math.min(W * 0.6, H * 0.94), tilt = 0.62;
-  const svg = d3.select(el).append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('height', H).style('cursor', 'grab').style('touch-action', 'pan-y');
+  const top = d3.max(grid.flat()), view = AJ.state.iiland || 'both', flat = view === 'above';
+  const tilt = { both: 0.5, build: 0.32, assure: 0.32, above: 1 }[view], turn = { both: -135, build: 0, assure: -90, above: 0 }[view], hh = flat ? 0 : H * (view === 'both' ? 0.34 : 0.5), foot = view === 'both' ? 26 : 46;
+  // the widest the floor can be so that neither the hill nor the floor leaves the frame at any angle
+  const S = Math.min(W * (view === 'both' ? 0.6 : small ? 0.86 : flat ? 0.72 : 0.78), (H - hh - foot - 16) / ((view === 'both' ? 1.415 : 1) * tilt)), y0 = H - foot - (view === 'both' ? 0.7075 : 0.5) * S * tilt;
+  const svg = d3.select(el).append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('height', H).style('cursor', view === 'both' ? 'grab' : 'default').style('touch-action', 'pan-y');
   const tip = AJ.tip(el), holder = svg.append('g');
   const paint = () => {
-    const slider = document.querySelector('#ii-rot'), q = ((slider ? +slider.value : 0) + (AJ.state.iidrag || 0)) * Math.PI / 180, c = Math.cos(q), s = Math.sin(q);
+    const q = (turn + (view === 'both' ? AJ.state.iidrag || 0 : 0)) * Math.PI / 180, c = Math.cos(q), s = Math.sin(q);
     // floor point (a, b) on 0-100 and height h on 0-1 to screen; d is the distance from the viewer
-    const P = (a, b, h) => { const u = a / 100 - 0.5, v = b / 100 - 0.5, X = u * c - v * s, Y = u * s + v * c; return { x: W / 2 + X * S, y: H * 0.57 - Y * S * tilt - h * H * 0.42, d: Y }; };
+    const P = (a, b, h) => { const u = a / 100 - 0.5, v = b / 100 - 0.5, X = u * c - v * s, Y = u * s + v * c; return { x: W / 2 + X * S, y: y0 - Y * S * tilt - h * hh, d: Y }; };
     holder.selectAll('*').remove();
     const line = (pts) => 'M' + pts.map((p) => p.x.toFixed(1) + ',' + p.y.toFixed(1)).join('L');
     const floor = holder.append('g').attr('fill', 'none').style('stroke', 'var(--cds-chart-axis)');
@@ -106,19 +109,49 @@ AJ.iiLand = (el) => {
     holder.append('g').selectAll('circle').data(pts).join('circle').attr('class', 'clickable').attr('cx', (p) => p.x).attr('cy', (p) => p.y).attr('r', (p) => hit(p.row) ? 7 : 4)
       .style('fill', (p) => AJ.bandColor(p.row.band)).style('stroke', (p) => hit(p.row) ? 'var(--color-fg)' : 'var(--color-bg)').style('stroke-width', (p) => hit(p.row) ? 2 : 0.8).style('opacity', (p) => !sel || hit(p.row) ? 1 : 0.35)
       .on('mousemove', (ev, p) => { if (!ev.buttons) AJ.tipShow(el, tip, ev, iiTip(p.row)); }).on('mouseleave', () => { tip.hidden = true; }).on('click', (ev, p) => AJ.selIi({ occupation: p.row.occupation }));
-    const ends = [{ ...P(100, 50, 0), t: 'II-Build →' }, { ...P(50, 100, 0), t: 'II-Assure →' }, { ...P(0, 0, 0), t: '0' }, { ...P(100, 100, 0), t: '100 on both' }];
-    const cap = holder.append('g').style('pointer-events', 'none');
-    ends.forEach((e) => { const out = e.x > W / 2 ? 1 : -1; cap.append('text').attr('class', 'muted halo').attr('x', Math.max(4, Math.min(W - 4, e.x + out * 8))).attr('y', e.y + (e.d < 0 ? 14 : -4)).attr('text-anchor', out > 0 ? (e.x > W - 90 ? 'end' : 'start') : (e.x < 90 ? 'start' : 'end')).text(e.t); });
+    const cap = holder.append('g').style('pointer-events', 'none'), put = (x, y, s, anchor) => cap.append('text').attr('class', 'muted halo').attr('x', x).attr('y', y).attr('text-anchor', anchor).text(s);
+    if (view === 'both') [{ ...P(100, 50, 0), t: 'II-Build →' }, { ...P(50, 100, 0), t: 'II-Assure →' }, { ...P(100, 100, 0), t: '100 on both' }].forEach((e) => {
+      const out = e.x > W / 2 ? 1 : -1; put(Math.max(4, Math.min(W - 4, e.x + out * 8)), e.y + (e.d < 0 ? 14 : -4), e.t, out > 0 ? (e.x > W - 90 ? 'end' : 'start') : (e.x < 90 ? 'start' : 'end')); });
+    else {
+      const front = (v) => view === 'assure' ? P(100, v, 0) : P(v, 0, 0), y1 = front(0).y;
+      [0, 50, 100].forEach((v) => put(front(v).x, y1 + 16, v, 'middle'));
+      put(front(100).x, y1 + 36, view === 'assure' ? 'II-Assure: closeness to compliance work →' : 'II-Build: closeness to AI engineering →', 'end');
+      if (flat) put(front(0).x, P(0, 100, 0).y - 6, '↑ II-Assure: closeness to compliance work', 'start');
+    }
     const lead = new Set([...AJ.iiTop(rows, 'ii_build', small ? 2 : 6), ...AJ.iiTop(rows, 'ii_assure', small ? 3 : 7)]);
     const named = pts.filter((p) => (hit(p.row) && sel.occupation) || lead.has(p.row.occupation));
     AJ.placeLabels(holder, named.map((p) => ({ x: p.x, y: p.y, r: 4, dot: p, text: p.row.occupation })), pts, [2, 2, W - 2, H - 2], cap.selectAll('text').nodes());
   };
+  if (view !== 'both') {
+    paint(); // these views do not turn, so the empty sky above them can go
+    const sky = Math.max(0, d3.min(holder.selectAll('path,circle,text').nodes(), (n) => n.getBBox().y) - 6), h1 = H - sky;
+    svg.attr('viewBox', `0 ${sky} ${W} ${h1}`).attr('height', h1); return;
+  }
   let from = null;
   svg.on('pointerdown', (ev) => { from = { x: ev.clientX, a: AJ.state.iidrag || 0 }; }).on('pointermove', (ev) => { if (!from || !ev.buttons) return; AJ.state.iidrag = from.a - (ev.clientX - from.x) * 0.5; tip.hidden = true; paint(); })
     .on('pointerup', () => { from = null; }).on('pointerleave', () => { from = null; });
   paint();
 };
-document.querySelectorAll('#ii-rot').forEach((s) => s.addEventListener('input', () => { AJ.state.iidrag = 0; dash.draw('iiquad'); }));
+document.querySelectorAll('.aj [data-land]').forEach((b) => b.addEventListener('click', () => {
+  AJ.state.iiland = b.dataset.land; AJ.state.iidrag = 0;
+  document.querySelectorAll('.aj [data-land]').forEach((x) => x.setAttribute('aria-pressed', x === b ? 'true' : 'false'));
+  document.querySelectorAll('.aj [data-land-note]').forEach((n) => { n.hidden = n.dataset.landNote !== AJ.state.iiland; });
+  dash.draw('iiquad');
+}));
+// pick a job and read what surrounds it
+dash.draw('landpick', (el) => {
+  if (!ready(el, ['world_occ'])) return;
+  el.replaceChildren();
+  const rows = AJ.iiRows(), me = AJ.state.isel && AJ.state.isel.occupation && rows.find((r) => r.occupation === AJ.state.isel.occupation);
+  const lab = document.createElement('label'), s = document.createElement('select'); lab.className = 'ctl'; s.className = 'dash-select'; s.setAttribute('aria-label', 'Find a job on the landscape');
+  s.appendChild(new Option('Choose a job', '')); rows.map((r) => r.occupation).sort((a, b) => a.localeCompare(b)).forEach((n) => s.appendChild(new Option(n, n, false, !!me && n === me.occupation)));
+  s.addEventListener('change', () => AJ.selIi(s.value ? { occupation: s.value } : null)); lab.append(L('span', 'Find a job'), s); el.appendChild(lab);
+  if (!me) return;
+  const near = rows.filter((r) => r !== me && Math.abs(r.ii_build - me.ii_build) <= 10 && Math.abs(r.ii_assure - me.ii_assure) <= 10), ahead = (k) => rows.filter((r) => +r[k] > +me[k]).length;
+  const p = document.createElement('p'); p.className = 'note'; p.setAttribute('data-source', 'world_occ');
+  p.textContent = me.occupation + ': ' + AJ.iiText(me) + '. ' + (near.length ? near.length + (near.length === 1 ? ' other job is' : ' other jobs are') + ' within 10 points on both scores' + (near.length <= 6 ? ': ' + near.map((r) => r.occupation).join(', ') : ', so this is a crowded spot') : 'No other job is within 10 points on both scores, so this spot is nearly empty') + '. ' + ahead('ii_build') + ' of ' + rows.length + ' jobs ' + (ahead('ii_build') === 1 ? 'is' : 'are') + ' closer to AI engineering and ' + ahead('ii_assure') + (ahead('ii_assure') === 1 ? ' is' : ' are') + ' closer to compliance work.';
+  el.appendChild(p);
+});
 
 // ---------- nearest jobs by skill ----------
 const CLOSE = 0.6;

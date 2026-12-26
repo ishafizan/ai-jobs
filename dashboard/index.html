@@ -67,7 +67,8 @@
 .aj details.kt .seg{margin:var(--cds-gap-xs) 0 0}
 .aj .controls .seg,.aj .kt .seg{flex-wrap:wrap}
 .aj td.sub{font-weight:var(--cds-font-weight-medium);color:var(--color-fg-muted);padding-top:14px}
-.aj #ii-rot{width:min(320px,60vw)}
+.aj [data-land-note],.aj [data-draw=landpick]{margin-top:var(--cds-gap-xs)}
+.aj [data-draw=landpick] .note{margin-top:var(--cds-gap-xs)}
 .aj .ktv{font-size:var(--cds-font-size-caption);font-weight:400;color:var(--color-fg-muted);margin-left:8px}
 .aj details.kt .headline{margin-top:var(--cds-gap-md)}
 .aj .headline{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title);line-height:1.25;max-width:var(--tw)}
@@ -813,8 +814,8 @@
           <li>The slopes are drawn by smoothing between dots. Trust the dots, and treat the shape as a guide.</li>
         </ul></div>
         <div class="col act"><h3>What to consider</h3><ul>
-          <li>Turn the chart until II-Build runs left to right, then look for the thin slope.</li>
-          <li>Find your dot, and see whether it is on the hill or already on the far side.</li>
+          <li>Choose "Building side" and look for the thin slope between the hill and the tech jobs.</li>
+          <li>Pick your job under "Find a job" to see whether it is on the hill or already on the far side.</li>
           <li>If you want to cross it, plan for a course or a project, not a quick switch.</li>
           <li>Look at management consultants and IT and technical support, the jobs just below halfway, to see what one more step involves.</li>
           <li>Use the scatterplot to read exact scores. A 3D view is good for shape and poor for measuring.</li>
@@ -839,7 +840,7 @@
           <li>The slopes are drawn by smoothing between dots. Trust the dots, and treat the shape as a guide.</li>
         </ul></div>
         <div class="col act"><h3>What to consider</h3><ul>
-          <li>Turn the chart until II-Assure runs left to right, and see how the jobs are spread along it.</li>
+          <li>Choose "Compliance side" and see how the jobs are spread along the way.</li>
           <li>Look for jobs a little further along than yours. They may be your next step.</li>
           <li>If you are strong here, adding some data skills takes you where few jobs are today.</li>
           <li>Use the Sankey to see which job groups make up the main hill.</li>
@@ -927,10 +928,22 @@
       </div>
       <p class="note" data-iiview-note="ranges" hidden>The 25 highest-scoring jobs on the chosen track. The dot is the score; the bar is where 95% of 2,000 scores land when the skill ratings, target roles and weights are all varied. The dashed line is halfway to the target roles. Click a job to show it in the table below.</p>
       <p class="note" data-iiview-note="map" hidden>Jobs with similar AI-related skills sit close together. The arrows show which way each of the eight skills pulls. Colour is exposure to AI tools. The axes have no units: only distance and direction matter. Click a dot to show the job in the table below.</p>
-      <p class="note" data-iiview-note="land" hidden>The same two scores as the scatterplot, seen as a landscape. Hills are where many jobs have similar scores. Each dot is a job, coloured by its exposure to AI tools. Drag sideways or use the slider to turn it.</p>
+      <p class="note" data-iiview-note="land" hidden>The same two scores as the scatterplot, seen as a landscape. Each dot is a job, coloured by its exposure to AI tools. The ground is higher where many jobs have similar scores.</p>
       <p class="note" data-iiview-note="near" hidden>Two jobs are joined when they ask for much the same skills, knowledge, abilities and work activities. Thicker lines mean a closer match; a dashed line is the best match of a job that has no close one. Colour is exposure to AI tools, and a green ring marks jobs at 50 or more on the chosen track. Pick a job or click a dot to see its closest matches below the chart.</p>
       <div data-iiview-note="near" data-draw="nearpick" data-source="nearest_jobs" hidden></div>
-      <label class="ctl" data-iiview-note="land" hidden>Turn <input type="range" id="ii-rot" min="-180" max="180" value="-28" step="2"></label>
+      <div data-iiview-note="land" hidden>
+        <div class="controls"><div class="seg" role="group" aria-label="Where to look from">
+          <button data-land="both" aria-pressed="true">Both tracks</button>
+          <button data-land="build" aria-pressed="false">Building side</button>
+          <button data-land="assure" aria-pressed="false">Compliance side</button>
+          <button data-land="above" aria-pressed="false">From above</button>
+        </div></div>
+        <p class="note" data-land-note="both">Most jobs crowd on the hill at the back, where both scores are near 0. Forward and to the left is closer to AI engineering, forward and to the right is closer to compliance work, and the front corner is close to both. Drag sideways to turn the view; turning changes only where you stand, never the scores.</p>
+        <p class="note" data-land-note="build" hidden>Left to right is closeness to AI engineering. Look for the big hill on the left, the thin slope in the middle, and the small group on the right.</p>
+        <p class="note" data-land-note="assure" hidden>Left to right is closeness to compliance and regulatory work (experimental). The ground falls more slowly here, so more jobs are partway along.</p>
+        <p class="note" data-land-note="above" hidden>The same ground seen from above, like a map. Darker blue is where more jobs crowd together. This is the easiest view for finding one job.</p>
+        <div data-draw="landpick" data-source="world_occ"></div>
+      </div>
       <ul class="legend" data-iiview-note="ranges" hidden>
         <li><span class="sw" style="background:var(--color-ok)"></span>Halfway or more in nearly every run</li>
         <li><span class="sw" style="background:#e0a526"></span>Too close to halfway to call</li>

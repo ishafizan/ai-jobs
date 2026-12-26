@@ -74,7 +74,7 @@ AJ.selMy = (sel) => {
 AJ.selIi = (sel) => {
   AJ.state.isel = sel;
   document.querySelectorAll('[data-clear="ii"]').forEach((b) => { b.disabled = !sel; });
-  ['iisel', 'iiquad', 'iiheat', 'nearpick', 'neartab'].forEach((n) => dash.draw(n));
+  ['iisel', 'iiquad', 'iiheat', 'nearpick', 'neartab', 'landpick'].forEach((n) => dash.draw(n));
 };
 AJ.match = (row, sel) => !sel || Object.keys(sel).every((k) => row[k] === sel[k]);
 AJ.selText = (sel) => !sel ? '' : Object.values(sel).join(', ');
