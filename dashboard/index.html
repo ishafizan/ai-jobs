@@ -396,6 +396,7 @@
     <div class="block" id="c-map" data-embeddable>
       <div class="headrow"><h2>Share of workers in highly exposed jobs, by country</h2><div data-draw="cpick" data-source="country_exp"></div></div>
       <p class="note">Each country is shaded by the share of its workers in occupations rated highly exposed to AI tools that read, write and summarise. Small island and city states are shown as dots. Click a country, or pick one from the list, to see its breakdown below.</p>
+      <div class="controls" data-draw="cnpick" data-source="country_exp"></div>
       <div class="chart" data-draw="cmap" data-source="world_paths country_exp" role="img" aria-label="World map of the share of workers in highly exposed occupations"></div>
       <details class="howto"><summary>How to read this map</summary><p class="note">Darker red means a larger share of the country's workers are in occupations where AI tools could already do much of the work. Richer, office-heavy economies sit at the top; economies where most people farm or do manual work sit at the bottom, because those jobs are barely exposed. Grey countries have no employment estimate for 2025. The figures are estimates: occupation exposure levels are applied to modelled employment for 8 broad occupation groups, so read them as an order of magnitude and compare countries rather than quoting exact counts.</p></details>
       <p class="note" data-draw="cnat" data-source="country_exp">—</p>
@@ -434,11 +435,7 @@
       <div class="chart" data-draw="aseang" data-source="asean_groups" role="img" aria-label="Detailed occupation groups with the most highly exposed workers in the selected country" style="min-height:40px"></div>
     </div>
 
-    <div class="block" id="wthere" data-country="MYS,SGP,CHN">
-      <h2>Working there: one job in three countries</h2>
-      <p class="note">For anyone looking for a job in Malaysia, Singapore or China. The figures describe the group that holds the job, not the job alone, and each country measures pay in its own way. Checked on 26 December 2026.</p>
-      <div data-draw="wthere" data-source="work_there world_occ"></div>
-    </div>
+    <div class="block" id="wthere" data-country="MYS,SGP,CHN"><div data-draw="wthere" data-source="work_there world_occ"></div></div>
 
     <div class="national" data-country="MYS">
       <h2 class="nat-h">Malaysia: national sources</h2>

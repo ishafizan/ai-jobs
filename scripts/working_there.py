@@ -1,4 +1,4 @@
-"""The "Working there" cards: one row for each of the 76 jobs, with what Malaysia, Singapore and China publish about it.
+"""The "Working in ..." cards: one row for each of the 76 jobs, with what Malaysia, Singapore and China publish about it.
 
 Every figure is about the occupation GROUP that holds the job, because no country here publishes all of it for single jobs. Groups differ in
 size between countries (9 in Malaysia, about 40 in Singapore, 73 in China), and pay is measured differently, so nothing is converted or ranked.

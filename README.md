@@ -20,7 +20,7 @@ An open, source-checked analysis of which occupations are most exposed to AI too
 | AI readiness (II) | How close each job's current skills are to AI engineering (**II-Build**) and, as an experimental measure, to compliance and regulatory work, which AI governance draws on (**II-Assure**), from O*NET 31.1. Every score has a range. |
 | For students and parents | School subjects and the jobs that rely on them (712 US occupations: salary, exposure, and a two-subject picker). How far to study: salary, exposure and outlook by study level. Plan A and plan B for 44 courses: the jobs each leads to and the closest other jobs. All three also show AI readiness (II-Build and II-Assure), worked out for the 712 occupations. Fields of study (ISCED-F 2013), the graduate jobs they lead to, and, where a national tracer study exists, graduate employment by field. |
 | Jobs Outlook | A prediction for 2035. One chart that answers four widely shared questions about losing a job to AI: 712 US jobs sorted into five groups by AI exposure, chatbot use and the official job projection to 2035. Also openings, courses, ways out of shrinking jobs, and five dated predictions that can be checked later. |
-| Countries | 175 countries on one map (ILO exposure levels applied to ILO modelled employment by occupation group, 2025), a searchable country picker, and five automatic takeaways per country. ASEAN countries add a comparison from detailed occupation groups. Malaysia adds national sources: TalentCorp, DOSM and the Ministry of Higher Education. Singapore adds the Ministry of Manpower's detailed occupation table and its survey of firms using AI, the finance jobs map for generative AI, and the joint graduate survey. China adds the 2020 census (73 occupation groups, 31 provinces, age), pay by kind of job, and what studies of job adverts show. "Working there" compares 76 jobs in Malaysia, Singapore and China for people looking for work: pay, shortage lists, work passes, and the Chinese job title. |
+| Countries | 175 countries on one map (ILO exposure levels applied to ILO modelled employment by occupation group, 2025), a searchable country picker, and five automatic takeaways per country. ASEAN countries add a comparison from detailed occupation groups. Malaysia adds national sources: TalentCorp, DOSM and the Ministry of Higher Education. Singapore adds the Ministry of Manpower's detailed occupation table and its survey of firms using AI, the finance jobs map for generative AI, and the joint graduate survey. China adds the 2020 census (73 occupation groups, 31 provinces, age), pay by kind of job, and what studies of job adverts show. For people looking for work, "Working in ..." shows any of 76 jobs in the selected country: pay, shortage list, work pass and, for China, the Chinese job title. |
 | Key takeaways | What the data shows, what it means and what to consider, for the world, Malaysia, Singapore and China. |
 | Data sources | How the analysis works, four widely shared "AI will take your job" posters checked against the data, and every source. |
 
@@ -150,9 +150,9 @@ The same subjects by closeness to AI engineering. Jobs that rely on maths and co
 
 The projection covers the United States only and counts every cause, not only AI. No forecast is made for Malaysia or Singapore.
 
-**Working there**: one job in three countries, for people looking for work abroad.
+**Working in Malaysia, Singapore or China**: look up any of 76 jobs in the selected country. Countries with national data are outlined in amber on the map.
 
-![Software developers in Malaysia, Singapore and China](docs/img/working-there.png)
+![Software developers in China: how common, pay, shortage list and work pass](docs/img/working-there.png)
 
 **China: workers by occupation group and exposure**, from the 2020 census. About 8.9% of workers were in highly exposed jobs. The range is 6.3% to 12.5%, because the census does not say how many people do each job inside a group.
 
@@ -197,7 +197,7 @@ python3 scripts/asean_detailed.py    # ASEAN comparison from detailed occupation
 python3 scripts/sg_national.py       # Singapore: firm survey, finance roles, graduates
 python3 scripts/sg_workers.py        # Singapore: residents by detailed occupation
 python3 scripts/china.py             # China: 2020 census by occupation, age and province -> data/processed/china_*.json
-python3 scripts/working_there.py     # "Working there" cards (run china.py first) -> data/processed/work_there.json
+python3 scripts/working_there.py     # "Working in ..." cards (run china.py first) -> data/processed/work_there.json
 python3 scripts/poster4.py           # Poster 4's scores against the source data
 npm install && node scripts/map_paths.mjs   # world map shapes, map positions, nearest neighbours
 python3 scripts/snapshot.py save     # dated record of every job's scores -> data/history/
@@ -292,7 +292,7 @@ The dashboard page runs on Claude's artifact runtime (its `dash` API supplies da
 | MAS and IBF, *Generative AI Jobs Transformation Map* for financial services (2025) | Finance job titles and impact groups | Titles quoted with citation; functions and occupation matches are this project's |
 | National Bureau of Statistics of China, *China Population Census Yearbook 2020* (tables 4-6 and 4-7) and average pay 2025 (15 May 2026) | China: workers by occupation, pay | Figures quoted with citation |
 | PwC, Bloomberg News, ShanghaiTech University (job adverts), MyCOS (graduates), all 2026 | China: published findings | Findings quoted with citation |
-| DOSM *Salaries & Wages Survey Report 2025*, TalentCorp *MyCOL 2024/2025*, Expatriate Services Division; Ministry of Manpower, Singapore (pay 2025, shortage occupation list for 2027, Employment Pass) | "Working there" cards | Figures quoted with citation |
+| DOSM *Salaries & Wages Survey Report 2025*, TalentCorp *MyCOL 2024/2025*, Expatriate Services Division; Ministry of Manpower, Singapore (pay 2025, shortage occupation list for 2027, Employment Pass) | "Working in ..." cards | Figures quoted with citation |
 | *Joint Autonomous Universities Graduate Employment Survey 2025*, Singapore | Graduate employment and pay by course cluster | Figures quoted with citation |
 
 The posters are third-party content and are not included here; `data/processed/poster3.*` and `poster4*` hold only the numbers typed from two of them, for checking.

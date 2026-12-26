@@ -23,7 +23,7 @@ AJ.selCountry = (iso) => {
   if (!iso) return;
   AJ.state.country = iso; AJ.state.msel = null; AJ.state.gsel = null;
   AJ.applyCountry();
-  ['cmap', 'cpick', 'clede', 'cgroups', 'crank', 'tkc', 'fieldstrip', 'tkc-h', 'cnat', 'csel', 'asean', 'asean-h', 'aseang', 'wthere'].forEach((n) => dash.draw(n));
+  ['cmap', 'cnpick', 'cpick', 'clede', 'cgroups', 'crank', 'tkc', 'fieldstrip', 'tkc-h', 'cnat', 'csel', 'asean', 'asean-h', 'aseang', 'wthere'].forEach((n) => dash.draw(n));
   // charts in the country's own section were hidden until now: draw them at the right width
   [...new Set([...document.querySelectorAll('.national[data-country="' + iso + '"] [data-draw]')].map((e) => e.dataset.draw))].forEach((n) => dash.draw(n));
 };
@@ -69,9 +69,19 @@ dash.draw('clede', (el) => {
     d3.format('.1f')(w.high_pct) + '% and ' + d3.format('.1f')(w.exposed_pct) + '%.');
 });
 
+// ---------- countries with national data: buttons above the map, amber outlines on it ----------
+const MARK = '#d99a1c';
+dash.draw('cnpick', (el) => {
+  if (!AJ.countryRows().length) return;
+  const note = document.createElement('span'); note.className = 'note'; note.textContent = 'Outlined in amber: countries with their own national data. Click one here or on the map.';
+  const seg = document.createElement('div'); seg.className = 'seg'; seg.setAttribute('role', 'group'); seg.setAttribute('aria-label', 'Countries with national data');
+  seg.append(...Object.keys(NATIONAL).map((iso) => { const b = document.createElement('button'); b.type = 'button'; b.dataset.nat = iso; b.textContent = AJ.countryRow(iso)?.name || iso; b.setAttribute('aria-pressed', AJ.state.country === iso ? 'true' : 'false'); b.addEventListener('click', () => { AJ.selCountry(iso); document.querySelector('[data-nat="' + iso + '"]')?.focus(); }); return b; }));
+  el.replaceChildren(seg, note);
+});
 dash.draw('cnat', (el) => {
   const r = AJ.countryRow();
   el.textContent = r ? (NATIONAL[r.iso3] ? r.name + ' also has national sources (' + NATIONAL[r.iso3] + '), shown below the core estimate.' : 'No national study is included for ' + r.name + ' yet, so only the core estimate is shown. Suggestions for official national sources are welcome on the project\'s GitHub page.') : '';
+  if (r && NATIONAL[r.iso3]) { const b = document.createElement('button'); b.type = 'button'; b.className = 'lnk'; b.textContent = 'Go to the national data for ' + r.name; b.addEventListener('click', () => document.getElementById('wthere')?.scrollIntoView({ block: 'start' })); el.append(' ', b); }
 });
 
 dash.draw('cmap', (el) => {
@@ -83,7 +93,7 @@ dash.draw('cmap', (el) => {
   const svg = d3.select(el).append('svg').attr('viewBox', `0 0 ${VW} ${VH + legH}`).style('max-height', '560px');
   const tip = AJ.tip(el);
   const sel = AJ.state.country;
-  const show = (ev, iso, name) => { const r = by.get(iso); AJ.tipShow(el, tip, ev, r ? [L('b', r.name), L('span', d3.format('.1f')(r.high_pct) + '% of workers in highly exposed jobs'), L('span', d3.format('.1f')(r.exposed_pct) + '% with some exposure'), L('span', d3.format(',.1f')(r.emp_k / 1000) + ' million workers')] : [L('b', name), L('span', 'No estimate for 2025')]); };
+  const show = (ev, iso, name) => { const r = by.get(iso); AJ.tipShow(el, tip, ev, r ? [L('b', r.name), L('span', d3.format('.1f')(r.high_pct) + '% of workers in highly exposed jobs'), L('span', d3.format('.1f')(r.exposed_pct) + '% with some exposure'), L('span', d3.format(',.1f')(r.emp_k / 1000) + ' million workers'), ...(NATIONAL[iso] ? [L('span', 'Has national data. Click to see it.')] : [])] : [L('b', name), L('span', 'No estimate for 2025')]); };
   const rows = g.data.filter((f) => f.iso3 !== '_SPHERE');
   const sph = g.data.find((f) => f.iso3 === '_SPHERE');
   if (sph) svg.append('path').attr('d', sph.d).style('fill', 'none').style('stroke', 'var(--color-border-line)');
@@ -97,6 +107,9 @@ dash.draw('cmap', (el) => {
   svg.append('g').selectAll('circle').data(small).join('circle').attr('class', 'clickable').attr('cx', (r) => +r.sx).attr('cy', (r) => +r.sy).attr('r', 3.5)
     .style('fill', (r) => AJ.expColor(r.high_pct)).style('stroke', 'var(--color-fg-muted)').style('stroke-width', 0.6)
     .on('mousemove', (ev, r) => show(ev, r.iso3, r.name)).on('mouseleave', () => { tip.hidden = true; }).on('click', (ev, r) => AJ.selCountry(r.iso3));
+  Object.keys(NATIONAL).filter((iso) => iso !== sel).forEach((iso) => { const f = rows.find((x) => x.iso3 === iso), r = by.get(iso);
+    if (f) svg.append('path').attr('d', f.d).style('fill', 'none').style('stroke', MARK).style('stroke-width', 1.6).style('pointer-events', 'none');
+    else if (r && r.sx != null) svg.append('circle').attr('cx', +r.sx).attr('cy', +r.sy).attr('r', 6.5).style('fill', 'none').style('stroke', MARK).style('stroke-width', 1.8).style('pointer-events', 'none'); });
   const sf = rows.find((f) => f.iso3 === sel), sr = by.get(sel);
   let c = null;
   if (sf) { svg.append('path').attr('d', sf.d).style('fill', 'none').style('stroke', 'var(--color-fg)').style('stroke-width', 1.8).style('pointer-events', 'none'); c = [+sf.cx, +sf.cy]; }
@@ -111,6 +124,8 @@ dash.draw('cmap', (el) => {
   lg.append('text').attr('class', 'muted').attr('x', 5 * 44).attr('y', 26).style('font-size', '12px').text('20%+');
   lg.append('rect').attr('x', 6 * 44 + 24).attr('y', 0).attr('width', 14).attr('height', 10).style('fill', 'var(--color-border-line)');
   lg.append('text').attr('class', 'muted').attr('x', 6 * 44 + 44).attr('y', 10).style('font-size', '12px').text('No estimate');
+  lg.append('rect').attr('x', 6 * 44 + 124).attr('y', 0).attr('width', 14).attr('height', 10).style('fill', 'none').style('stroke', MARK).style('stroke-width', 1.6);
+  lg.append('text').attr('class', 'muted').attr('x', 6 * 44 + 144).attr('y', 10).style('font-size', '12px').text('National data');
 });
 
 dash.draw('crank', (el) => {

@@ -23,7 +23,7 @@
     }
   };
   window.dashBoot = async function () {
-    await Promise.all(Object.entries(FILES).map(async ([id, f]) => {
+    const load = () => Promise.all(Object.entries(FILES).map(async ([id, f]) => {
       try { src[id] = f.endsWith('.csv') ? await d3.csv(f) : (await (await fetch(f)).json()).rows; } catch (e) { console.warn('missing', f); src[id] = []; }
     }));
     const html = await (await fetch('../dashboard/index.html')).text();
@@ -33,6 +33,8 @@
       const code = await (await fetch('../dashboard/' + f)).text();
       try { new Function(code)(); } catch (e) { console.error('load', f, e); }
     }
+    Object.keys(draws).forEach(run); // first with no data yet, as on the hosted page
+    await load();
     onData.forEach((fn) => fn());
     Object.keys(draws).forEach(run);
   };
