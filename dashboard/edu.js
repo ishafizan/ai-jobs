@@ -43,8 +43,6 @@ dash.calc('edu_tk', {
 });
 AJ.val('s-bh', 'edu_tk', 'biz_high'); AJ.val('s-bn', 'edu_tk', 'biz_n');
 AJ.val('s-lo', 'edu_tk', 'ge_lo', (v) => d3.format('.1f')(v)); AJ.val('s-hi', 'edu_tk', 'ge_hi', (v) => d3.format('.1f')(v));
-AJ.val('e-lo', 'edu_tk', 'ge_lo', (v) => d3.format('.1f')(v));
-AJ.val('e-hi', 'edu_tk', 'ge_hi', (v) => d3.format('.1f')(v));
 AJ.val('e-lof', 'edu_tk', 'ge_lo_f', (v) => v.toLowerCase());
 AJ.val('e-hif', 'edu_tk', 'ge_hi_f', (v) => v.toLowerCase());
 
@@ -121,7 +119,6 @@ dash.draw('fieldtable', (tb) => {
 });
 
 (function () {
-  document.querySelectorAll('.aj [data-goto]').forEach((b) => b.addEventListener('click', () => document.querySelectorAll('#' + b.dataset.goto).forEach((x) => x.scrollIntoView({ block: 'start' }))));
   document.querySelectorAll('.aj [data-strack]').forEach((b) => b.addEventListener('click', () => {
     AJ.state.strack = b.dataset.strack;
     document.querySelectorAll('.aj [data-strack]').forEach((x) => x.setAttribute('aria-pressed', x === b ? 'true' : 'false'));
@@ -129,4 +126,144 @@ dash.draw('fieldtable', (tb) => {
   }));
   document.querySelectorAll('[data-clear="edu"]').forEach((b) => b.addEventListener('click', () => AJ.selField(null)));
 })();
+
+// ---------- school subjects ----------
+const MIN = 10, SCI = ['Physics', 'Chemistry', 'Biology'];
+const SCHOOL = new Set(['Mathematics', 'Physics', 'Chemistry', 'Biology', 'Computing & electronics', 'Economics & accounting', 'Geography', 'History', 'English', 'Foreign languages', 'Fine arts', 'Design']);
+const money = (v) => '$' + d3.format(',')(Math.round(v)), num = d3.format(','), f2 = d3.format('.2f');
+const uses = (r, s) => ('|' + r.subjects + '|').includes('|' + s + '|');
+const f0 = d3.format('.0f');
+AJ.ACROSS = { // what the horizontal axis can show, shared by the charts of this tab
+  exposure: { f: 'exposure', fmt: f2, name: 'exposure', lo: 'less exposed', hi: 'more exposed', axis: 'More of the work AI tools could do →' },
+  build: { f: 'ii_build', fmt: f0, name: 'II-Build', lo: 'further from AI engineering', hi: 'closer to AI engineering', axis: 'Closer to AI engineering (II-Build, 0 to 100) →' },
+  assure: { f: 'ii_assure', fmt: f0, name: 'II-Assure', lo: 'further from AI compliance', hi: 'closer to AI compliance', axis: 'Closer to AI compliance (II-Assure, 0 to 100) →' }
+};
+const LV = { deg: (r) => +r.zone >= 4, non: (r) => +r.zone < 4 };
+Object.assign(AJ.state, { slevel: 'deg', sx: 'exposure', s1: null, s2: null, sall: false });
+const subjReady = (el) => { const d = dash.data('subjects'); if (d.status !== 'ok' || !d.data.length) { AJ.fail(el, d, 'the subject data'); return false; } return true; };
+dash.calc('subj_sum', {
+  title: 'Subjects: jobs, median salary and average AI exposure',
+  description: 'For each study level and subject, the US jobs that rate the subject 3.5 or more out of 5 for importance: how many, their median salary, average exposure score, average II-Build and II-Assure, and the three best-paid. The row named "All jobs" is the typical job at that level.',
+  inputs: ['subjects'],
+  fn: (jobs) => ['deg', 'non'].flatMap((lv) => {
+    const g = jobs.filter(LV[lv]), names = [...new Set(g.flatMap((r) => r.subjects ? r.subjects.split('|') : []))].sort();
+    const row = (s, a) => ({ level: lv, subject: s, jobs: a.length, pay: d3.median(a, (r) => +r.pay), exposure: d3.mean(a, (r) => +r.exposure), ii_build: d3.mean(a, (r) => +r.ii_build), ii_assure: d3.mean(a, (r) => +r.ii_assure), top: a.slice().sort((p, q) => q.pay - p.pay).slice(0, 3).map((r) => r.job).join('; ') });
+    return [row('All jobs', g), ...names.map((s) => row(s, g.filter((r) => uses(r, s))))];
+  })
+});
+dash.calc('subj_tk', {
+  title: 'School subjects: key takeaways',
+  description: 'Median salaries of jobs that rely on maths with and without a science, for all degree jobs and for those where a first degree is usual; subjects above typical pay and below typical exposure; use of English; and jobs by study level.',
+  inputs: ['subjects', 'subj_sum'],
+  fn: (jobs, sum) => {
+    const D = jobs.filter(LV.deg), N = jobs.filter(LV.non), med = (a) => d3.median(a, (r) => +r.pay), sci = (r) => SCI.some((s) => uses(r, s)), M = D.filter((r) => uses(r, 'Mathematics'));
+    const first = (a) => a.filter((r) => +r.zone === 4), S = sum.filter((r) => r.level === 'deg'), all = S.find((r) => r.subject === 'All jobs'), on = S.filter((r) => r !== all && r.jobs >= MIN);
+    const avg = (a, k) => d3.mean(a, (r) => +r[k]), comp = (r) => uses(r, 'Computing & electronics'), one = (s) => S.find((r) => r.subject === s) || {};
+    const mech = N.filter((r) => uses(r, 'Mechanical'));
+    return [{ n: jobs.length, deg: D.length, non: N.length, ms: med(M.filter(sci)), m: med(M.filter((r) => !sci(r))), ms4: med(first(M).filter(sci)), m4: med(first(M).filter((r) => !sci(r))),
+      subj_n: on.length, good_n: on.filter((r) => r.pay > all.pay && r.exposure < all.exposure).length, eng: D.filter((r) => uses(r, 'English')).length,
+      deg_pay: all.pay, non_pay: med(N), deg_ex: all.exposure, non_ex: d3.mean(N, (r) => +r.exposure), mech: mech.length, mech_pay: med(mech),
+      mc: avg(M.filter(comp), 'ii_build'), mnc: avg(M.filter((r) => !comp(r)), 'ii_build'), cnm: avg(D.filter((r) => comp(r) && !uses(r, 'Mathematics')), 'ii_build'), phys_b: one('Physics').ii_build, eng_b: one('Engineering & technology').ii_build, law_a: one('Law & government').ii_assure, all_b: all.ii_build, all_a: all.ii_assure }];
+  }
+});
+[['j-ms', 'ms', num], ['j-m', 'm', num], ['j-ms4', 'ms4', num], ['j-m4', 'm4', num], ['j-good_n', 'good_n'], ['j-subj_n', 'subj_n'], ['j-eng', 'eng'], ['j-deg', 'deg'], ['j-dp', 'deg_pay', num],
+ ['j-np', 'non_pay', num], ['j-de', 'deg_ex', f2], ['j-ne', 'non_ex', f2], ['j-mech', 'mech'], ['j-non', 'non'], ['j-mechp', 'mech_pay', num], ['j-all', 'n'], ['j-mc', 'mc', f0], ['j-mnc', 'mnc', f0], ['j-cnm', 'cnm', f0], ['j-phb', 'phys_b', f0], ['j-enb', 'eng_b', f0], ['j-lawa', 'law_a', f0], ['j-allb', 'all_b', f0], ['j-alla', 'all_a', f0]].forEach(([n, f, m]) => AJ.val(n, 'subj_tk', f, m));
+
+const picked = () => [AJ.state.s1, AJ.state.s2].filter(Boolean);
+AJ.selSubj = (a, b) => {
+  AJ.state.s1 = a || b || null; AJ.state.s2 = a && b && a !== b ? b : null; AJ.state.sall = false;
+  document.querySelectorAll('[data-clear="subj"]').forEach((x) => { x.disabled = !AJ.state.s1; });
+  ['subjmap', 'subjpick', 'subjline', 'subjtab'].forEach((n) => dash.draw(n));
+};
+const both = () => dash.data('subjects').data.filter((r) => LV[AJ.state.slevel](r) && picked().every((s) => uses(r, s)));
+
+dash.draw('subjmap', (el) => {
+  const d = dash.data('subj_sum');
+  if (d.status !== 'ok' || !subjReady(el)) { AJ.fail(el, d, 'the subject data'); return; }
+  el.replaceChildren();
+  const X = AJ.ACROSS[AJ.state.sx], k = X.f, xf = (r) => +r[k];
+  const lv = d.data.filter((r) => r.level === AJ.state.slevel), all = lv[0], rows = lv.slice(1).filter((r) => r.jobs >= MIN).sort((a, b) => b.jobs - a.jobs), sel = picked();
+  const W = Math.max(320, el.clientWidth), small = W < 560, H = small ? 460 : Math.min(620, W * 0.56), m = { l: small ? 44 : 58, r: 14, t: 30, b: 44 };
+  const svg = d3.select(el).append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('height', H);
+  const pair = sel.length === 2 ? both() : [], pp = pair.length ? { pay: d3.median(pair, (r) => +r.pay), [k]: d3.mean(pair, xf) } : null, ext = pp ? [...rows, pp] : rows;
+  const xe = d3.extent(ext, xf), ye = d3.extent(ext, (r) => r.pay), xp = (xe[1] - xe[0]) * 0.1, yp = (ye[1] - ye[0]) * 0.12;
+  const x = d3.scaleLinear().domain([xe[0] - xp, xe[1] + xp]).range([m.l, W - m.r]), y = d3.scaleLinear().domain([ye[0] - yp, ye[1] + yp]).range([H - m.b, m.t]), rr = d3.scaleSqrt().domain([0, 240]).range([2, small ? 17 : 24]);
+  const xt = x.ticks(small ? 4 : 7), yt = y.ticks(6);
+  const gr = svg.append('g').attr('class', 'grid'); gr.selectAll('.x').data(xt).join('line').attr('x1', x).attr('x2', x).attr('y1', m.t).attr('y2', H - m.b); gr.selectAll('.y').data(yt).join('line').attr('x1', m.l).attr('x2', W - m.r).attr('y1', y).attr('y2', y);
+  const ax = svg.append('g').attr('class', 'axis'); ax.selectAll('.x').data(xt).join('text').attr('x', x).attr('y', H - m.b + 16).attr('text-anchor', 'middle').text(X.fmt); ax.selectAll('.y').data(yt).join('text').attr('x', m.l - 6).attr('y', (v) => y(v) + 4).attr('text-anchor', 'end').text((v) => '$' + v / 1000 + 'k');
+  const mid = svg.append('g').style('stroke', 'var(--color-fg)').style('stroke-dasharray', '4 3').style('stroke-opacity', 0.6);
+  mid.append('line').attr('x1', x(all[k])).attr('x2', x(all[k])).attr('y1', m.t).attr('y2', H - m.b); mid.append('line').attr('x1', m.l).attr('x2', W - m.r).attr('y1', y(all.pay)).attr('y2', y(all.pay));
+  const cap = svg.append('g'), c = (tx, ty, an, s) => cap.append('text').attr('class', 'muted').attr('x', tx).attr('y', ty).attr('text-anchor', an).style('font-size', '11px').text(s);
+  c(0, 12, 'start', '↑ Median US salary'); c(W - m.r, H - 6, 'end', X.axis);
+  c(m.l + 6, m.t + 13, 'start', 'Pays more, ' + X.lo); if (!small) { c(W - m.r - 6, m.t + 13, 'end', 'Pays more, ' + X.hi); c(m.l + 6, H - m.b - 8, 'start', 'Pays less, ' + X.lo); } c(W - m.r - 6, H - m.b - 8, 'end', 'Pays less, ' + X.hi);
+  const nm = (s) => small ? s.split(' & ')[0] : s; // short names on a phone
+  const tip = AJ.tip(el), pts = rows.map((r) => ({ row: r, x: x(r[k]), y: y(r.pay), r: rr(r.jobs) })), hit = (p) => sel.includes(p.row.subject);
+  svg.append('g').selectAll('circle').data(pts).join('circle').attr('class', 'clickable').attr('cx', (p) => p.x).attr('cy', (p) => p.y).attr('r', (p) => p.r)
+    .style('fill', (p) => SCHOOL.has(p.row.subject) ? '#4a7fc1' : 'var(--color-bg)').style('fill-opacity', (p) => SCHOOL.has(p.row.subject) ? 0.75 : 0.35).style('stroke', (p) => hit(p) ? 'var(--color-fg)' : '#4a7fc1').style('stroke-width', (p) => hit(p) ? 3 : 2).style('opacity', (p) => !sel.length || hit(p) ? 1 : 0.35)
+    .on('mousemove', (ev, p) => AJ.tipShow(el, tip, ev, [L('b', p.row.subject), L('span', p.row.jobs + ' of ' + all.jobs + ' jobs rely on it'), L('span', 'Median salary: ' + money(p.row.pay) + ' (typical job ' + money(all.pay) + ')'), L('span', 'Average exposure: ' + f2(p.row.exposure) + ' (typical job ' + f2(all.exposure) + ')'), L('span', 'Average AI readiness: II-Build ' + f0(p.row.ii_build) + ', II-Assure ' + f0(p.row.ii_assure)), L('span', 'Best paid: ' + p.row.top)]))
+    .on('mouseleave', () => { tip.hidden = true; })
+    .on('click', (ev, p) => { const s = p.row.subject; if (hit(p)) AJ.selSubj(...sel.filter((q) => q !== s)); else AJ.selSubj(sel[0] || s, sel[0] ? s : null); });
+  const lab = pts.slice().sort((a, b) => hit(b) - hit(a) || SCHOOL.has(b.row.subject) - SCHOOL.has(a.row.subject) || a.r - b.r).map((p) => ({ x: p.x, y: p.y, r: p.r, dot: p, text: nm(p.row.subject) }));
+  if (pp) {
+    const q = { x: x(pp[k]), y: y(pp.pay), r: 8 }, link = svg.append('g').style('stroke', 'var(--color-fg)').style('stroke-width', 1.2);
+    pts.filter(hit).forEach((p) => link.append('line').attr('x1', p.x).attr('y1', p.y).attr('x2', q.x).attr('y2', q.y));
+    svg.append('path').attr('d', d3.symbol(d3.symbolDiamond, 190)()).attr('transform', `translate(${q.x},${q.y})`).style('fill', 'var(--color-fg)');
+    pts.push(q); lab.unshift({ ...q, dot: q, text: 'Both together' });
+  }
+  AJ.placeLabels(svg, lab, pts, [m.l + 2, m.t + 16, W - 2, H - m.b - 18], cap.selectAll('text').nodes());
+  svg.selectAll('text.halo').style('font-size', small ? '10.5px' : '11px').style('opacity', function () { return !sel.length || sel.map(nm).includes(this.textContent) || this.textContent === 'Both together' ? 1 : 0.35; });
+});
+dash.draw('subjwhy', (el) => {
+  el.hidden = AJ.state.slevel !== 'non';
+  el.textContent = el.hidden ? '' : 'These jobs use the subject at work, but usually ask for a diploma, an apprenticeship or training on the job instead of a degree. The physics dot, for example, stands for jobs such as radiation therapist and nuclear technician. It does not mean becoming a physicist without a degree.';
+});
+dash.draw('subjfew', (el) => {
+  const d = dash.data('subj_sum'); if (d.status !== 'ok') { el.textContent = '—'; return; }
+  const few = d.data.filter((r) => r.level === AJ.state.slevel && r.jobs < MIN);
+  el.textContent = few.length ? 'Too few jobs to place: ' + few.map((r) => r.subject + ' (' + r.jobs + ')').join(', ') + '.' : '';
+});
+dash.draw('subjpick', (el) => {
+  const d = dash.data('subj_sum'); el.replaceChildren(); if (d.status !== 'ok') return;
+  el.className = 'controls';
+  const names = d.data.filter((r) => r.level === AJ.state.slevel && r.subject !== 'All jobs').map((r) => r.subject);
+  const box = (label, val, first, fn) => {
+    const lab = document.createElement('label'), s = document.createElement('select'); lab.className = 'ctl'; s.className = 'dash-select'; s.setAttribute('aria-label', label);
+    ['', ...names].forEach((n) => { const o = document.createElement('option'); o.value = n; o.textContent = n || first; o.selected = n === (val || ''); s.appendChild(o); });
+    s.addEventListener('change', () => fn(s.value || null)); lab.append(L('span', label), s); el.appendChild(lab);
+  };
+  box('First subject', AJ.state.s1, 'Any subject', (v) => AJ.selSubj(v, AJ.state.s2)); box('and', AJ.state.s2, 'No second subject', (v) => AJ.selSubj(AJ.state.s1, v));
+  const ex = AJ.state.slevel === 'deg' ? [['Mathematics', 'Physics'], ['Biology', 'Computing & electronics'], ['Economics & accounting', 'Mathematics'], ['Design', 'Computing & electronics']] : [['Mechanical', 'Computing & electronics'], ['Design', 'Engineering & technology'], ['English', 'Psychology']];
+  const wrap = document.createElement('span'); wrap.className = 'note'; wrap.append('Try: ');
+  ex.forEach((q, i) => { const b = document.createElement('button'); b.className = 'lnk'; b.textContent = q.join(' + '); b.addEventListener('click', () => AJ.selSubj(...q)); if (i) wrap.append(' · '); wrap.append(b); });
+  el.appendChild(wrap);
+});
+dash.draw('subjline', (el) => {
+  const d = dash.data('subjects'), s = dash.data('subj_sum'); if (d.status !== 'ok' || s.status !== 'ok') { el.textContent = '—'; return; }
+  if (!picked().length) { el.textContent = 'Pick one or two subjects to list the jobs that rely on them, or try one of the examples.'; return; }
+  const a = both(), all = s.data.find((r) => r.level === AJ.state.slevel && r.subject === 'All jobs'), p = picked();
+  const who = p.join(' and ') + (p.length > 1 ? ', used together' : '');
+  if (!a.length) { el.textContent = who + ': no job on this list relies on both at this study level.'; return; }
+  const n = a.length + (a.length === 1 ? ' job' : ' jobs');
+  el.textContent = who + ': ' + n + ', median US salary ' + money(d3.median(a, (r) => +r.pay)) + ', average exposure ' + f2(d3.mean(a, (r) => +r.exposure)) + ', average II-Build ' + f0(d3.mean(a, (r) => +r.ii_build)) + ' and II-Assure ' + f0(d3.mean(a, (r) => +r.ii_assure)) + '. The typical job at this level: ' + money(all.pay) + ', ' + f2(all.exposure) + ', ' + f0(all.ii_build) + ' and ' + f0(all.ii_assure) + '.' + (a.length < MIN ? ' With so few jobs, treat the figures as examples.' : '');
+});
+dash.draw('subjtab', (el) => {
+  if (!subjReady(el)) return;
+  el.replaceChildren(); if (!picked().length) return;
+  const a = both().sort((p, q) => q.pay - p.pay), show = AJ.state.sall ? a : a.slice(0, 12), t = document.createElement('table'); if (!a.length) return;
+  t.setAttribute('data-source', 'subjects'); t.setAttribute('data-row-key', 'job');
+  const hr = t.createTHead().insertRow(); [['Job (US title), highest salary first'], ['US median salary', 1], ['Exposure score', 1], ['II-Build', 1], ['II-Assure', 1], ['Usual study level'], ['Other subjects it relies on']].forEach(([s, n]) => { const th = document.createElement('th'); th.textContent = s; if (n) th.className = 'num'; hr.appendChild(th); });
+  const tb = t.createTBody(), Z = { 5: 'Postgraduate', 4: 'First degree', 3: 'Diploma or training', 2: 'School leaver', 1: 'School leaver' };
+  show.forEach((r) => { const tr = tb.insertRow(), c = (v, k) => { const td = tr.insertCell(); td.textContent = v; if (k) td.className = k; }; c(r.job); c(money(r.pay), 'num'); c(f2(r.exposure), 'num'); c(f0(r.ii_build), 'num' + (+r.ii_build >= 50 ? ' top' : '')); c(f0(r.ii_assure), 'num' + (+r.ii_assure >= 50 ? ' top' : '')); c(Z[r.zone]); c(r.subjects.split('|').filter((s) => s && !picked().includes(s)).join(', ') || '—'); });
+  el.appendChild(t);
+  if (a.length > 12) { const b = document.createElement('button'); b.className = 'btn'; b.textContent = AJ.state.sall ? 'Show the first 12' : 'Show all ' + a.length + ' jobs'; b.addEventListener('click', () => { AJ.state.sall = !AJ.state.sall; dash.draw('subjtab'); }); el.appendChild(b); }
+});
+document.querySelectorAll('[data-clear="subj"]').forEach((b) => b.addEventListener('click', () => AJ.selSubj(null, null)));
+document.querySelectorAll('.aj [data-slevel]').forEach((b) => b.addEventListener('click', () => {
+  AJ.state.slevel = b.dataset.slevel; AJ.state.sall = false;
+  document.querySelectorAll('.aj [data-slevel]').forEach((x) => x.setAttribute('aria-pressed', x.dataset.slevel === b.dataset.slevel ? 'true' : 'false'));
+  ['subjmap', 'subjwhy', 'subjfew', 'subjpick', 'subjline', 'subjtab'].forEach((n) => dash.draw(n));
+}));
+document.querySelectorAll('.aj [data-sx]').forEach((b) => b.addEventListener('click', () => {
+  AJ.state.sx = b.dataset.sx; document.querySelectorAll('.aj [data-sx]').forEach((x) => x.setAttribute('aria-pressed', x === b ? 'true' : 'false')); dash.draw('subjmap');
+}));
 })();

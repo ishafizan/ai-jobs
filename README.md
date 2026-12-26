@@ -12,7 +12,7 @@ An open, source-checked analysis of which occupations are most exposed to AI too
 |---|---|
 | World | How exposed 76 common occupations are to AI tools that read, write and summarise (ILO 2025), set beside actual chatbot use (Microsoft), employers' outlook to 2030 (WEF) and US median salary (BLS). |
 | AI readiness (II) | How close each job's current skills are to AI engineering (**II-Build**) and to AI compliance and governance (**II-Assure**), from O*NET 31.1. |
-| For students and parents | Fields of study (ISCED-F 2013), the graduate jobs they lead to, and, where a national tracer study exists, graduate employment by field. |
+| For students and parents | School subjects and the jobs that rely on them (712 US occupations: salary, exposure, and a two-subject picker). How far to study: salary, exposure and outlook by study level. Plan A and plan B for 44 courses: the jobs each leads to and the closest other jobs. All three also show AI readiness (II-Build and II-Assure), worked out for the 712 occupations. Fields of study (ISCED-F 2013), the graduate jobs they lead to, and, where a national tracer study exists, graduate employment by field. |
 | Countries | 175 countries on one map (ILO exposure levels applied to ILO modelled employment by occupation group, 2025), a searchable country picker, and five automatic takeaways per country. ASEAN countries add a comparison from detailed occupation groups. Malaysia adds national sources: TalentCorp, DOSM and the Ministry of Higher Education. Singapore adds the Ministry of Manpower's detailed occupation table and its survey of firms using AI, the finance jobs map for generative AI, and the joint graduate survey. |
 | Key takeaways | What the data shows, what it means and what to consider, for the world, Malaysia and Singapore. |
 | Data sources | How the analysis works, four widely shared "AI will take your job" posters checked against the data, and every source. |
@@ -73,7 +73,27 @@ Salaries are US medians for employees (Bureau of Labor Statistics, May 2025). Th
 
 ![Criterion heat table](docs/img/ii-drivers.png)
 
-**For students and parents: fields of study and the jobs they lead to**
+**For students and parents: school subjects and the jobs that use them** (712 US occupations; dot size is the number of jobs). Among jobs that usually need a degree, those that rely on maths and a science have a median salary of $109,370, against $96,015 for maths without a science.
+
+![Subjects by salary and AI exposure of the jobs that rely on them](docs/img/students-subjects.png)
+
+The same subjects by closeness to AI engineering. Jobs that rely on maths and computing together average 64 on II-Build; with only one of the two, the average is 40 or less.
+
+![Subjects by salary and II-Build of the jobs that rely on them](docs/img/students-subjects-ii.png)
+
+**How far to study**: a diploma can beat a degree. 24 of 164 diploma-level jobs (dark outlines) pay at least as much as the typical first-degree job, and AI tools reach little of the work in 20 of them. Most diploma-level jobs still pay less than most degree jobs.
+
+![US jobs by usual study level and salary](docs/img/students-levels.png)
+
+**Plan A, plan B**: the jobs a course leads to, and the closest other jobs that need no longer study. A green ring marks jobs halfway or more on either AI readiness track.
+
+![Mechanical engineering: plan A and plan B jobs](docs/img/students-plans.png)
+
+**How many doors does each course leave open?** Health courses sit low partly by design: jobs that need their own professional degree or licence are not counted as open doors.
+
+![Courses by number of close other jobs and AI exposure](docs/img/students-doors.png)
+
+**Fields of study and the graduate jobs they lead to**
 
 ![Fields of study by AI readiness of their graduate jobs](docs/img/students-fields.png)
 
@@ -128,6 +148,8 @@ python3 scripts/ii_ranges.py         # score ranges and skills map -> data/proce
 python3 scripts/merge_ii.py          # adds II to data/processed/world_occupations.*
 python3 scripts/merge_us_pay.py      # adds US median salary to data/processed/world_occupations.*
 python3 scripts/nearest_jobs.py      # nearest jobs by skill -> data/processed/nearest_jobs.json
+python3 scripts/subjects.py          # subjects that jobs rely on -> data/processed/subjects.json
+python3 scripts/courses.py           # courses, plan A and plan B jobs (run subjects.py first) -> data/processed/courses.json
 python3 scripts/role_ii.py           # II for TalentCorp's 84 roles
 python3 scripts/country_exposure.py  # 175 countries + world
 python3 scripts/asean_detailed.py    # ASEAN comparison from detailed occupations
@@ -176,6 +198,7 @@ data/ii/            O*NET extracts, averages, parameters, II scores, sensitivity
 data/raw/microsoft/ Microsoft "Working with AI" applicability scores (CC BY 4.0)
 data/raw/ilostat/   ILOSTAT modelled employment by occupation, 2025, all countries
 data/raw/onet/      not included: download the O*NET 31.1 database (CSV, all files) from onetcenter.org/database.html as db_31_1_csv.zip to rerun nearest_jobs.py
+data/raw/crosswalks/ not included: download ISCO_SOC_Crosswalk.xls and soc_2010_to_2018_crosswalk.xlsx from bls.gov/soc to rerun subjects.py, and CIP2020_SOC2018_Crosswalk.xlsx from nces.ed.gov/ipeds/cipcode to rerun courses.py
 data/raw/mom/       not included: download mrsd_69_Emp_Res_DetailedOcc_Sex.xlsx from stats.mom.gov.sg to rerun sg_workers.py
 data/raw/bls/       not included: download oesm25nat.zip (May 2025, National, XLSX) from bls.gov/oes/tables.htm to rerun merge_us_pay.py
 data/raw/ilo-explorer/ not included: export "Employment by sex and occupation - ISCO level 2 (thousands)", annual, South-Eastern Asia, from the ILOSTAT data explorer to rerun asean_detailed.py

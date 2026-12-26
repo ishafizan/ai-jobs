@@ -1001,10 +1001,282 @@
 
   <!-- ============ STUDENTS AND PARENTS ============ -->
   <section id="edu" role="tabpanel" hidden>
-    <p class="lede" data-read lang="en">Choosing a course after secondary school is a bet on jobs that will look different by the time today's school leavers graduate. This tab links fields of study to the graduate jobs in this dashboard: how exposed those jobs are to AI tools, how close their skills are to AI work, and whether employers expect them to grow.</p>
-    <p class="note">The key takeaways for students and parents are at the end of this page. <button class="lnk" data-goto="edu-means">Go to the key takeaways</button></p>
+    <p class="lede" data-read lang="en">Choosing a course after secondary school is a bet on jobs that will look different by the time today's school leavers graduate. This tab starts from what a student knows best, the subjects, and shows the jobs that use them. It then links fields of study to graduate jobs: how exposed those jobs are to AI tools, how close their skills are to AI work, and whether employers expect them to grow.</p>
 
-    <div class="block" id="edu-fields" data-embeddable>
+    <div class="controls">
+      <div class="seg" role="group" aria-label="Choose a chart">
+        <button data-eduview="subjects" aria-pressed="true">School subjects</button>
+        <button data-eduview="levels" aria-pressed="false">How far to study</button>
+        <button data-eduview="courses" aria-pressed="false">Plan A, plan B</button>
+        <button data-eduview="fields" aria-pressed="false">Fields of study</button>
+      </div>
+    </div>
+
+    <div class="block" id="edu-means">
+      <details class="kt" open><summary><svg class="ico bulb" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1a4.5 4.5 0 0 0-2.6 8.2c.4.3.6.7.6 1.2V11h4v-.6c0-.5.2-.9.6-1.2A4.5 4.5 0 0 0 8 1zM6 12.5h4V13a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1z"/></svg>Key takeaways <span class="ktv" data-edu-note="subjects">for school subjects</span><span class="ktv" data-edu-note="levels" hidden>for how far to study</span><span class="ktv" data-edu-note="courses" hidden>for plan A, plan B</span><span class="ktv" data-edu-note="fields" hidden>for fields of study</span></summary>
+      <div data-edu-note="subjects">
+      <h2 class="headline">Maths pays more when it comes with a science</h2>
+      <div class="three" data-read lang="en">
+        <div class="col data"><h3>What the data shows</h3><ul>
+          <li>Among jobs that usually need a degree, those that rely on maths and a science have a median salary of <b>$<span data-draw="j-ms" data-source="subj_tk" data-field="ms" data-row="0">—</span></b>. Those that rely on maths without a science: <b>$<span data-draw="j-m" data-source="subj_tk" data-field="m" data-row="0">—</span></b>.</li>
+          <li>The gap is not only about longer study. Where a first degree is the usual requirement, it is still <b>$<span data-draw="j-ms4" data-source="subj_tk" data-field="ms4" data-row="0">—</span></b> against <b>$<span data-draw="j-m4" data-source="subj_tk" data-field="m4" data-row="0">—</span></b>.</li>
+          <li><b><span data-draw="j-good_n" data-source="subj_tk" data-field="good_n" data-row="0">—</span> of <span data-draw="j-subj_n" data-source="subj_tk" data-field="subj_n" data-row="0">—</span></b> subjects on the chart sit in the upper left: their jobs pay more than the typical degree job and are less exposed. Physics, chemistry and biology are among them; business management only just.</li>
+          <li>Economics and accounting, sales and marketing, media and communication, and geography sit in the lower right: more exposed, with pay below the typical degree job.</li>
+          <li><b><span data-draw="j-eng" data-source="subj_tk" data-field="eng" data-row="0">—</span> of <span data-draw="j-deg" data-source="subj_tk" data-field="deg" data-row="0">—</span></b> degree jobs rely on English. It is needed almost everywhere, so it does not set jobs apart.</li>
+          <li>Degree jobs pay more than other jobs (<b>$<span data-draw="j-dp" data-source="subj_tk" data-field="deg_pay" data-row="0">—</span></b> against <b>$<span data-draw="j-np" data-source="subj_tk" data-field="non_pay" data-row="0">—</span></b>) but are more exposed to AI tools (average score <span data-draw="j-de" data-source="subj_tk" data-field="deg_ex" data-row="0">—</span> against <span data-draw="j-ne" data-source="subj_tk" data-field="non_ex" data-row="0">—</span>).</li>
+          <li>On the AI readiness index, degree jobs that rely on maths and computing together average <b><span data-draw="j-mc" data-source="subj_tk" data-field="mc" data-row="0">—</span></b> for AI engineering (II-Build). With maths but not computing the average is <span data-draw="j-mnc" data-source="subj_tk" data-field="mnc" data-row="0">—</span>, and with computing but not maths <span data-draw="j-cnm" data-source="subj_tk" data-field="cnm" data-row="0">—</span>.</li>
+          <li>Physics (<span data-draw="j-phb" data-source="subj_tk" data-field="phys_b" data-row="0">—</span>) and engineering (<span data-draw="j-enb" data-source="subj_tk" data-field="eng_b" data-row="0">—</span>) lead to the jobs closest to AI engineering. Law and government leads for AI compliance (II-Assure <span data-draw="j-lawa" data-source="subj_tk" data-field="law_a" data-row="0">—</span>, against <span data-draw="j-alla" data-source="subj_tk" data-field="all_a" data-row="0">—</span> for all degree jobs).</li>
+          <li>Without a degree, mechanical knowledge is used in <b><span data-draw="j-mech" data-source="subj_tk" data-field="mech" data-row="0">—</span> of <span data-draw="j-non" data-source="subj_tk" data-field="non" data-row="0">—</span></b> jobs. Those jobs pay $<span data-draw="j-mechp" data-source="subj_tk" data-field="mech_pay" data-row="0">—</span> and are among the least exposed.</li>
+        </ul></div>
+        <div class="col"><h3>What it means for students</h3><ul>
+          <li>Maths goes with better-paid, less exposed jobs when physics, chemistry or biology comes with it.</li>
+          <li>Good English is expected in nearly every degree job. Treat it as the base, not the thing that makes you different.</li>
+          <li>Science subjects lead to fewer jobs than computing or business, but those jobs pay well and AI tools reach less of the work.</li>
+          <li>To work on building AI, take maths and computing together. One without the other gets you only part of the way.</li>
+          <li>A subject in the lower right is not a wrong choice. It means AI skills and a second subject matter more there.</li>
+          <li>Not going to university is a real path. Mechanical and engineering skills lead to jobs where AI tools reach much less of the work.</li>
+          </ul><h4>What to consider</h4><ul>
+          <li>Keep maths and at least one science for as long as you can manage both.</li>
+          <li>Use the two lists above the chart to try your own pair of subjects and see the jobs that use both.</li>
+          <li>If you prefer economics, business or media, add maths, data or computing to it.</li>
+          <li>Look at the jobs, not only the dots. Ask yourself which of them you would want to do.</li>
+          <li>Check the entry rules for courses you like before dropping a subject.</li>
+        </ul></div>
+        <div class="col"><h3>What it means for parents</h3><ul>
+          <li>Subject choices in upper secondary school decide which courses stay open, so they deserve as much attention as the course itself.</li>
+          <li>The pair matters more than any one subject. A strong maths grade on its own points to a wide mix of jobs, some of them highly exposed.</li>
+          <li>A higher salary for a subject does not mean the subject causes it. Many science jobs also ask for longer study and licences.</li>
+          <li>A child who does well in hands-on work has options that are well paid for their level and little exposed to AI tools.</li>
+          <li>The salaries are from the US. Read them as a ranking of jobs, not as pay to expect at home.</li>
+          </ul><h4>What to consider</h4><ul>
+          <li>Try the subjects your child already does well in, one pair at a time, and look at the list of jobs together.</li>
+          <li>Ask the school which subject combinations keep science, computing and business courses open.</li>
+          <li>Weigh the length and cost of study as well as the salary, above all for medicine.</li>
+          <li>Look into technical and vocational routes with the same care as a degree.</li>
+          <li>Do not push a subject your child struggles with because of a dot on a chart.</li>
+        </ul></div>
+      </div>
+      </div>
+      <div data-edu-note="levels" hidden>
+      <h2 class="headline">Some diplomas beat a degree, and AI exposure peaks at the first degree</h2>
+      <div class="three" data-read lang="en">
+        <div class="col data"><h3>What the data shows</h3><ul>
+          <li><b>A diploma can beat a degree.</b> <span data-draw="l-up" data-source="lv_tk" data-field="up" data-row="0">—</span> of <span data-draw="l-n3b" data-source="lv_tk" data-field="z3n" data-row="0">—</span> diploma-level jobs pay at least as much as the typical first-degree job. AI tools reach little of the work in <span data-draw="l-uplow" data-source="lv_tk" data-field="uplow" data-row="0">—</span> of them, such as lift installers, dental hygienists and ship engineers.</li>
+          <li>On the whole, the typical US salary still rises with each level of study: <b>$<span data-draw="l-p2" data-source="lv_tk" data-field="z2p" data-row="0">—</span></b> for school leavers, <b>$<span data-draw="l-p3" data-source="lv_tk" data-field="z3p" data-row="0">—</span></b> with a diploma or training, <b>$<span data-draw="l-p4" data-source="lv_tk" data-field="z4p" data-row="0">—</span></b> with a first degree and <b>$<span data-draw="l-p5" data-source="lv_tk" data-field="z5p" data-row="0">—</span></b> after postgraduate study.</li>
+          <li>Exposure to AI tools does not. It is highest for first-degree jobs (average score <b><span data-draw="l-e4" data-source="lv_tk" data-field="z4e" data-row="0">—</span></b>), and lower both below them (<span data-draw="l-e3" data-source="lv_tk" data-field="z3e" data-row="0">—</span> with a diploma, <span data-draw="l-e2" data-source="lv_tk" data-field="z2e" data-row="0">—</span> for school leavers) and above them (<span data-draw="l-e5" data-source="lv_tk" data-field="z5e" data-row="0">—</span>).</li>
+          <li><b><span data-draw="l-h4" data-source="lv_tk" data-field="z4h" data-row="0">—</span> of <span data-draw="l-n4" data-source="lv_tk" data-field="z4n" data-row="0">—</span></b> first-degree jobs are highly exposed, against <span data-draw="l-h3" data-source="lv_tk" data-field="z3h" data-row="0">—</span> of <span data-draw="l-n3" data-source="lv_tk" data-field="z3n" data-row="0">—</span> at diploma level.</li>
+          <li><b><span data-draw="l-pgless" data-source="lv_tk" data-field="pgless" data-row="0">—</span> of <span data-draw="l-n5" data-source="lv_tk" data-field="z5n" data-row="0">—</span></b> postgraduate-level jobs pay less than the typical first-degree job.</li>
+          <li>AI engineering work mostly sits behind a degree: <span data-draw="l-b4" data-source="lv_tk" data-field="z4b" data-row="0">—</span> of <span data-draw="l-n4b" data-source="lv_tk" data-field="z4n" data-row="0">—</span> first-degree jobs are halfway or more on II-Build, against <span data-draw="l-b3" data-source="lv_tk" data-field="z3b" data-row="0">—</span> at diploma level and <span data-draw="l-b2" data-source="lv_tk" data-field="z2b" data-row="0">—</span> for school leavers. AI compliance opens a little earlier: <span data-draw="l-a3" data-source="lv_tk" data-field="z3a" data-row="0">—</span> of <span data-draw="l-n3c" data-source="lv_tk" data-field="z3n" data-row="0">—</span> diploma-level jobs are halfway or more on II-Assure.</li>
+          <li>Employers expect jobs to shrink mostly at the lowest level: <span data-draw="l-d2" data-source="lv_tk" data-field="z2d" data-row="0">—</span> of <span data-draw="l-w2" data-source="lv_tk" data-field="z2w" data-row="0">—</span> of this dashboard's school-leaver jobs, against <span data-draw="l-d4" data-source="lv_tk" data-field="z4d" data-row="0">—</span> of <span data-draw="l-w4" data-source="lv_tk" data-field="z4w" data-row="0">—</span> first-degree jobs.</li>
+        </ul></div>
+        <div class="col"><h3>What it means for students</h3><ul>
+          <li>More exposed is not the same as more at risk. First-degree jobs are the most exposed, yet few of them are expected to shrink.</li>
+          <li>In a degree-level job, using AI tools well is likely to be part of the work.</li>
+          <li>A diploma or apprenticeship can lead to good pay in technical work that AI tools barely reach.</li>
+          <li>The levels overlap a lot. Which job you study for can matter as much as how long you study.</li>
+          <li>Postgraduate study pays off most where a profession requires it. It is not a raise by itself.</li>
+          </ul><h4>What to consider</h4><ul>
+          <li>Compare the job you want at each level before deciding how far to study.</li>
+          <li>If you go for a first degree, build the parts of the work that AI tools do poorly: judgement, people, and checking results.</li>
+          <li>Look at technical diplomas as a first choice, not only as a fallback.</li>
+          <li>Before a master's degree, check whether the job you want asks for one.</li>
+          <li>Ask people in the job how they got there. Many routes start at one level and move up later.</li>
+        </ul></div>
+        <div class="col"><h3>What it means for parents</h3><ul>
+          <li>A degree still goes with higher pay, but it is not a shield against AI.</li>
+          <li>Vocational does not mean low paid. Some of these jobs pay more than most degree jobs.</li>
+          <li>Postgraduate study costs years and fees, and a third of those jobs pay less than the typical first-degree job.</li>
+          <li>The school-leaver level carries the clearest warning: that is where employers expect the most jobs to shrink.</li>
+          <li>These are US salaries. The order of the levels is more useful than the amounts.</li>
+          </ul><h4>What to consider</h4><ul>
+          <li>Add up fees, living costs and years without a salary before comparing levels.</li>
+          <li>Visit a technical college as well as a university.</li>
+          <li>Ask whether a diploma can be topped up to a degree later. That keeps both routes open.</li>
+          <li>Ask what share of a programme's graduates work in jobs that needed that level of study.</li>
+          <li>Plan for training after graduation too. Most jobs will change more than once.</li>
+        </ul></div>
+      </div>
+      </div>
+      <div data-edu-note="courses" hidden>
+      <h2 class="headline">Some courses lead through one door, others open twenty</h2>
+      <div class="three" data-read lang="en">
+        <div class="col data"><h3>What the data shows</h3><ul>
+          <li>Statistics (<b><span data-draw="p-stat" data-source="crs_tk" data-field="stat" data-row="0">—</span></b>) and data science (<b><span data-draw="p-data" data-source="crs_tk" data-field="data" data-row="0">—</span></b>) leave the most doors open. That is the number of other jobs with close skills that need no longer study.</li>
+          <li><b><span data-draw="p-one" data-source="crs_tk" data-field="one" data-row="0">—</span> of <span data-draw="p-n" data-source="crs_tk" data-field="n" data-row="0">—</span></b> courses have one close other job or none. They include medicine, pharmacy, dentistry, nursing, languages and pilot training.</li>
+          <li>More doors often come with more exposure. The typical number of close other jobs is <b><span data-draw="p-lo" data-source="crs_tk" data-field="lo" data-row="0">—</span></b> for courses whose jobs are less exposed than the average degree-level job, and <b><span data-draw="p-hi" data-source="crs_tk" data-field="hi" data-row="0">—</span></b> for the more exposed ones.</li>
+          <li>Engineering is the exception. Mechanical, electrical and chemical engineering each have <b><span data-draw="p-el" data-source="crs_tk" data-field="eng_lo" data-row="0">—</span> to <span data-draw="p-eh" data-source="crs_tk" data-field="eng_hi" data-row="0">—</span></b> close other jobs without high exposure.</li>
+          <li>The same engineering courses also lead to jobs close to building AI (average II-Build <span data-draw="p-eb1" data-source="crs_tk" data-field="eb_lo" data-row="0">—</span> to <span data-draw="p-eb2" data-source="crs_tk" data-field="eb_hi" data-row="0">—</span>). For AI compliance, architecture (<span data-draw="p-arca" data-source="crs_tk" data-field="arc_a" data-row="0">—</span>), law (<span data-draw="p-lawa" data-source="crs_tk" data-field="law_a" data-row="0">—</span>) and pharmacy (<span data-draw="p-phaa" data-source="crs_tk" data-field="pha_a" data-row="0">—</span>) have the highest II-Assure averages.</li>
+          <li>For finance and banking, <b><span data-draw="p-finl" data-source="crs_tk" data-field="fin_l" data-row="0">—</span> of <span data-draw="p-fin" data-source="crs_tk" data-field="fin" data-row="0">—</span></b> plan B jobs are less exposed than the average plan A job.</li>
+          <li>For accounting, the <span data-draw="p-acc" data-source="crs_tk" data-field="acc" data-row="0">—</span> plan B jobs, such as actuary and personal financial adviser, have a median salary of <b>$<span data-draw="p-accb" data-source="crs_tk" data-field="acc_b" data-row="0">—</span></b>, against $<span data-draw="p-acca" data-source="crs_tk" data-field="acc_a" data-row="0">—</span> for plan A.</li>
+        </ul></div>
+        <div class="col"><h3>What it means for students</h3><ul>
+          <li>A course is not one job. It is a set of skills that several jobs can use.</li>
+          <li>A specialised course suits you if you are sure of the job. A broad one suits you if you are not.</li>
+          <li>One door is not a weakness when the job is steady and little exposed, as in most health courses.</li>
+          <li>In a highly exposed course, plan B matters more. Know the neighbouring jobs before you graduate.</li>
+          <li>Numbers skills travel furthest. They link finance, computing, economics and research.</li>
+          </ul><h4>What to consider</h4><ul>
+          <li>Pick your course below and read plan B before you apply.</li>
+          <li>Choose electives and internships that point to a plan B you would enjoy.</li>
+          <li>If you are undecided, look at courses in the upper part of the second chart.</li>
+          <li>If your course has one door, look closely at entry rules, places and licences.</li>
+          <li>Look up what a plan B job asks for. Close skills do not replace a licence or a conversion course.</li>
+        </ul></div>
+        <div class="col"><h3>What it means for parents</h3><ul>
+          <li>Asking "what if this does not work out?" is fair, and the answer differs a lot between courses.</li>
+          <li>The courses that look safest from AI are often the hardest to switch out of.</li>
+          <li>A course with many doors gives a child who is still unsure more time to decide.</li>
+          <li>A plan B can be a step up. For some courses, those jobs pay more or are less exposed.</li>
+          <li>The links between courses and jobs are from the US. Local rules and job titles can differ.</li>
+          </ul><h4>What to consider</h4><ul>
+          <li>Go through plan A and plan B together, and ask which jobs sound interesting.</li>
+          <li>For health, law, architecture and aviation, ask early about licences and the cost of changing course.</li>
+          <li>Ask universities how easy it is to change major after the first year.</li>
+          <li>Encourage one skill that travels, such as statistics, programming or clear writing.</li>
+          <li>Do not rule out a course because it has few doors. Weigh it with interest and ability.</li>
+        </ul></div>
+      </div>
+      </div>
+      <div data-edu-note="fields" hidden>
+      <h2 class="headline">The subjects behind a course matter more than the job title it leads to</h2>
+      <div class="three" data-read lang="en">
+        <div class="col data"><h3>What the data shows</h3><ul>
+          <li><b><span data-draw="s-te" data-source="tk" data-field="tech_high" data-row="0">—</span> of <span data-draw="s-ten" data-source="tk" data-field="tech_n" data-row="0">—</span></b> tech jobs are highly exposed. Three of them, programmers, software developers and data scientists, are also on employers' lists of jobs expected to grow.</li>
+          <li>The five highest scores for AI engineering all belong to jobs from computing, mathematics and statistics courses: programmers, data scientists, database administrators, software testers and software developers.</li>
+          <li>Civil engineers and architects are halfway or more on both AI readiness tracks, and neither job is highly exposed.</li>
+          <li><b><span data-draw="s-bh" data-source="edu_tk" data-field="biz_high" data-row="0">—</span> of <span data-draw="s-bn" data-source="edu_tk" data-field="biz_n" data-row="0">—</span></b> jobs that business, administration and law lead to are highly exposed.</li>
+          <li>Lawyers, accountants and auditors, tax preparers and management consultants are all in the top 10 for AI compliance.</li>
+          <li>Doctors, dentists and nurses are rated Not exposed, and nursing is on employers' lists of jobs expected to grow.</li>
+          <li>None of the <b><span data-draw="s-hand" data-source="tk" data-field="hands_n" data-row="0">—</span></b> jobs in trades, food and personal service, and education and health is highly exposed.</li>
+          <li data-country="MYS">In Malaysia, the share of graduates in work in 2024 ranged from <b><span data-draw="s-lo" data-source="edu_tk" data-field="ge_lo" data-row="0">—</span>%</b> (<span data-draw="e-lof" data-source="edu_tk" data-field="ge_lo_f" data-row="0">—</span>) to <b><span data-draw="s-hi" data-source="edu_tk" data-field="ge_hi" data-row="0">—</span>%</b> (<span data-draw="e-hif" data-source="edu_tk" data-field="ge_hi_f" data-row="0">—</span>).</li>
+        </ul></div>
+        <div class="col"><h3>What it means for students</h3><ul>
+          <li>A highly exposed field can still be a growing one. In tech, the work is changing more than it is disappearing.</li>
+          <li>Engineering suits both kinds of AI work, because it uses maths and technical design as well as codes and standards.</li>
+          <li>In business and law, routine work is the part AI tools reach most. Judgement, regulation and advice carry over better.</li>
+          <li>Health is among the least exposed choices, but its skills are far from building AI.</li>
+          <li>Clerical work is where AI tools reach furthest, so it is worth asking how those jobs are changing.</li>
+          </ul><h4>What to consider</h4><ul>
+          <li>Choose subjects that carry over, such as mathematics, statistics, computing, law or accounting.</li>
+          <li>Pair a business or accounting course with data skills.</li>
+          <li>Expect to use AI tools in most degree-level jobs, and learn to check what they produce.</li>
+          <li>Look for internships and projects that show judgement, not only finished documents.</li>
+          <li>Compare options you already like. Do not pick a subject you dislike because of a score.</li>
+        </ul></div>
+        <div class="col"><h3>What it means for parents</h3><ul>
+          <li>A desk job is not automatically the safer choice.</li>
+          <li>Exposed means the tasks can change. It does not mean the job goes.</li>
+          <li>Low exposure does not mean low status or low pay. Doctors, dentists and civil engineers are all examples.</li>
+          <li>The course name says less than the skills it builds. Two business courses can lead to very different jobs.</li>
+          <li data-country="MYS">In Malaysia, the field of study changes the chance of being in work only a little, so it should not decide the choice alone.</li>
+          </ul><h4>What to consider</h4><ul>
+          <li>Ask what a course teaches, not only which job title it leads to.</li>
+          <li>Compare graduate results over several years, not one.</li>
+          <li>Ask the university for results from that specific programme, not only the national average for the field.</li>
+          <li>Ask whether the course can be combined with maths, data or programming.</li>
+          <li>Use the questions at the end of this page to talk it through together.</li>
+        </ul></div>
+      </div>
+      </div>
+      <p class="note">The first column is data. The other two are interpretation, not tested advice.</p>
+      </details>
+    </div>
+
+    <div class="block" id="edu-pick" data-edu-note="subjects">
+      <div class="headrow"><h2>Which jobs use your subjects?</h2><button class="btn clear" data-clear="subj" disabled><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13zm2.9 8.3-1.1 1.1L8 9.1l-1.8 1.8-1.1-1.1L6.9 8 5.1 6.2l1.1-1.1L8 6.9l1.8-1.8 1.1 1.1L9.1 8z"/></svg>Clear selection</button></div>
+      <div class="controls">
+        <div class="seg" role="group" aria-label="Study level">
+          <button data-slevel="deg" aria-pressed="true">Jobs that usually need a degree</button>
+          <button data-slevel="non" aria-pressed="false">Jobs reached through a diploma or training</button>
+        </div>
+      </div>
+      <div data-draw="subjpick" data-source="subj_sum"></div>
+      <p class="note" data-draw="subjwhy" data-source="subjects" hidden>—</p>
+      <p class="note" data-draw="subjline" data-source="subjects">—</p>
+      <div class="tablewrap" data-draw="subjtab" data-source="subjects"></div>
+    </div>
+
+    <div class="block" id="edu-subjects" data-edu-note="subjects" data-embeddable>
+      <div class="headrow"><h2>What the subjects you study are used for at work</h2><button class="btn clear" data-clear="subj" disabled><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13zm2.9 8.3-1.1 1.1L8 9.1l-1.8 1.8-1.1-1.1L6.9 8 5.1 6.2l1.1-1.1L8 6.9l1.8-1.8 1.1 1.1L9.1 8z"/></svg>Clear selection</button></div>
+      <div class="controls">
+        <div class="seg" role="group" aria-label="Study level">
+          <button data-slevel="deg" aria-pressed="true">Jobs that usually need a degree</button>
+          <button data-slevel="non" aria-pressed="false">Jobs reached through a diploma or training</button>
+        </div>
+        <div class="seg" role="group" aria-label="Across the chart">
+          <button data-sx="exposure" aria-pressed="true">AI exposure</button>
+          <button data-sx="build" aria-pressed="false">AI engineering (II-Build)</button>
+          <button data-sx="assure" aria-pressed="false">AI compliance (II-Assure)</button>
+        </div>
+      </div>
+      <p class="note">Each dot is a subject, placed by the jobs that rely on it: higher up means those jobs pay more. Further right means they are more exposed to AI tools or, with the other buttons, closer to AI engineering or AI compliance work on the AI readiness index. Dot size is the number of jobs. The dashed lines mark the typical job at this study level. Click a dot, or pick subjects above the chart, to see the jobs that use them.</p>
+      <ul class="legend">
+        <li><span class="sw" style="background:#4a7fc1;border-radius:50%"></span>Usually taught at school</li>
+        <li><span class="sw" style="background:none;border:2px solid #4a7fc1;border-radius:50%;box-sizing:border-box"></span>Usually studied later</li>
+      </ul>
+      <div class="chart" data-draw="subjmap" data-source="subj_sum" role="img" aria-label="Subjects by the median salary and average AI exposure of the jobs that rely on them"></div>
+      <p class="note" data-draw="subjfew" data-source="subj_sum">—</p>
+      <details class="howto"><summary>How to read this chart</summary><p class="note">Start in the upper left: jobs that use these subjects pay more than the typical job at the same study level, and AI tools can do less of their work. The lower right is the opposite. A job counts for a subject when US ratings of the job put that knowledge between "important" and "very important" or higher (3.5 or more out of 5), so most jobs count for several subjects. The chart shows which subjects go together with which jobs. It does not show that taking a subject raises pay: jobs that use science often ask for longer study, and people who take these subjects differ in other ways. Subjects used by fewer than 10 jobs are not placed, because one or two jobs would move them a long way.</p></details>
+    </div>
+
+    <div class="block" id="edu-levels" data-edu-note="levels" data-embeddable hidden>
+      <h2>How far to study: salary, AI exposure and AI readiness at each level</h2>
+      <div class="controls">
+        <div class="seg" role="group" aria-label="Show">
+          <button data-lvx="pay" aria-pressed="true">Salary</button>
+          <button data-lvx="exposure" aria-pressed="false">AI exposure</button>
+          <button data-lvx="build" aria-pressed="false">AI engineering (II-Build)</button>
+          <button data-lvx="assure" aria-pressed="false">AI compliance (II-Assure)</button>
+        </div>
+      </div>
+      <p class="note">Each dot is a job, in the row of the study level it usually needs. The black line is the median salary, or the average score, at that level. Colour is exposure to AI tools. On the two AI readiness views the dashed line is halfway to the target roles. On the salary view, in the chosen row, dots with a dark outline pay at least as much as the typical job one level up. Click a row to list its jobs below.</p>
+      <ul class="legend">
+        <li><span class="sw" data-band="High"></span>High exposure</li>
+        <li><span class="sw" data-band="Moderate"></span>Moderate</li>
+        <li><span class="sw" data-band="Minimal"></span>Minimal</li>
+        <li><span class="sw" data-band="Not exposed"></span>Not exposed</li>
+      </ul>
+      <div class="chart" data-draw="lvchart" data-source="subjects lv_sum" role="img" aria-label="US jobs by usual study level, placed by salary or by exposure to AI tools"></div>
+      <div class="tablewrap" data-draw="lvsum" data-source="lv_sum"></div>
+      <p class="note">II-Build 50+ and II-Assure 50+ count the jobs that are halfway or more to AI engineering and AI compliance work. * Employers' outlook to 2030, for the 75 jobs in this dashboard that have a study level. The other columns cover all 712 US occupations.</p>
+      <details class="howto"><summary>How to read this chart</summary><p class="note">Read down the black lines to see what each extra level of study goes with. Then look at how far the rows overlap: a dot far to the right in a lower row is a job that pays more than many jobs needing longer study. The salary scale is stretched so that each step to the right is a percentage rise, not a fixed amount; otherwise a few medical specialists would squeeze everyone else to the left. Switch to AI exposure to see where AI tools reach furthest, or to the AI readiness scores to see which levels lead to AI work. The chart does not show the cost of studying, and it cannot say that more study causes higher pay.</p></details>
+      <h3>Jobs at each level</h3>
+      <div data-draw="lvpick" data-source="lv_sum"></div>
+      <div class="tablewrap" data-draw="lvtab" data-source="subjects"></div>
+    </div>
+
+    <div class="block" id="edu-plans" data-edu-note="courses" data-embeddable hidden>
+      <h2>Pick a course: its plan A and plan B</h2>
+      <div data-draw="abpick" data-source="crs_sum"></div>
+      <p class="note" data-draw="abline" data-source="crs_sum">—</p>
+      <ul class="legend">
+        <li><span class="sw" data-band="High"></span>High exposure</li>
+        <li><span class="sw" data-band="Moderate"></span>Moderate</li>
+        <li><span class="sw" data-band="Minimal"></span>Minimal</li>
+        <li><span class="sw" data-band="Not exposed"></span>Not exposed</li>
+        <li><span class="sw" style="background:none;border:2px solid var(--color-ok);border-radius:50%;box-sizing:border-box"></span>Halfway or more on AI readiness (either track)</li>
+      </ul>
+      <div class="chart" data-draw="abnet" data-source="courses" role="img" aria-label="Jobs the chosen course leads to, joined to other jobs with close skills"></div>
+      <p class="note">Plan A is where the course usually leads. Plan B jobs are outside the course but use close skills, and usually need no longer study. A thicker line is a closer match; a dashed line is a weak one. Point at a job to follow its lines.</p>
+      <details class="howto"><summary>How to read this chart</summary><p class="note">Start on the left with the jobs the course leads to, then follow the lines to the right. A plan B dot that is paler than its plan A dot is less exposed to AI tools. Closeness compares 161 ratings of skills, knowledge, abilities and work activities, the same way as the Nearest jobs chart on the AI readiness tab, with a stricter cut-off (0.7 or more) because many more jobs are compared here. About three in four plan B jobs are also on O*NET's own list of related jobs. Close skills are a starting point, not a promise: some of these jobs need a licence, a conversion course or experience. Management jobs are left out, since people reach them later. School teaching is left out too, except for teaching courses, because nearly every subject can lead to it with teacher training.</p></details>
+      <div class="tablewrap" data-draw="abtab" data-source="courses"></div>
+    </div>
+
+    <div class="block" id="edu-doors" data-edu-note="courses" data-embeddable hidden>
+      <h2>How many doors does each course leave open?</h2>
+      <div class="controls">
+        <div class="seg" role="group" aria-label="Across the chart">
+          <button data-abx="exposure" aria-pressed="true">AI exposure</button>
+          <button data-abx="build" aria-pressed="false">AI engineering (II-Build)</button>
+          <button data-abx="assure" aria-pressed="false">AI compliance (II-Assure)</button>
+        </div>
+      </div>
+      <p class="note">Each dot is a course. Higher up means more close other jobs (plan B). Further right means the jobs it leads to are more exposed to AI tools or, with the other buttons, closer to AI engineering or AI compliance work. The dashed line is the average degree-level job. Click a dot to see that course above.</p>
+      <div class="chart" data-draw="abmap" data-source="crs_sum" role="img" aria-label="Courses by number of close other jobs and the average AI exposure of the jobs they lead to"></div>
+      <details class="howto"><summary>How to read this chart</summary><p class="note">On the exposure view, the upper left is the comfortable corner: several ways to change direction, and work that AI tools reach less. On the two AI readiness views it is the upper right: several ways to change direction, and skills close to AI work. The lower left holds specialised courses with one clear job. Health courses sit low partly by design: another health job, or law, architecture and flying, needs its own professional degree or licence, so it is not counted as an open door. The number depends on where "close" is cut off, but the order of the courses changes little when the cut-off moves from 0.7 to 0.65 or 0.75.</p></details>
+    </div>
+
+    <div class="block" id="edu-fields" data-edu-note="fields" data-embeddable hidden>
       <div class="headrow"><h2>Fields of study and the jobs they lead to</h2><button class="btn clear" data-clear="edu" disabled><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13zm2.9 8.3-1.1 1.1L8 9.1l-1.8 1.8-1.1-1.1L6.9 8 5.1 6.2l1.1-1.1L8 6.9l1.8-1.8 1.1 1.1L9.1 8z"/></svg>Clear selection</button></div>
       <div class="controls">
         <div class="seg" role="group" aria-label="Track">
@@ -1042,51 +1314,13 @@
       </ol>
     </div>
 
-    <div class="block" id="edu-means">
-      <p class="note">Key takeaways for students and parents</p>
-      <h2 class="headline">The subjects behind a course matter more than the job title it leads to</h2>
-      <div class="three" data-read lang="en">
-        <div class="col data"><h3>What the data shows</h3><ul>
-          <li><b><span data-draw="s-te" data-source="tk" data-field="tech_high" data-row="0">—</span> of <span data-draw="s-ten" data-source="tk" data-field="tech_n" data-row="0">—</span></b> tech jobs are highly exposed, yet employers list several among their fastest-growing.</li>
-          <li><b><span data-draw="s-bh" data-source="edu_tk" data-field="biz_high" data-row="0">—</span> of <span data-draw="s-bn" data-source="edu_tk" data-field="biz_n" data-row="0">—</span></b> jobs that business, administration and law lead to are highly exposed.</li>
-          <li>None of the <b><span data-draw="s-hand" data-source="tk" data-field="hands_n" data-row="0">—</span></b> jobs in trades, food and personal service, and education and health is highly exposed.</li>
-          <li data-country="MYS">In Malaysia, graduates in work ranged from <b><span data-draw="s-lo" data-source="edu_tk" data-field="ge_lo" data-row="0">—</span>%</b> to <b><span data-draw="s-hi" data-source="edu_tk" data-field="ge_hi" data-row="0">—</span>%</b> across fields of study in 2024.</li>
-        </ul></div>
-        <div class="col"><h3>What it means for students</h3><ul>
-          <li>A highly exposed field can still be a growing one.</li>
-          <li>Clerical work is where AI tools reach furthest, so it is worth asking how those jobs are changing.</li>
-          </ul><h4>What to consider</h4><ul>
-          <li>Choose subjects that carry over, such as mathematics, statistics, computing, law or accounting.</li>
-          <li>Pair a business or accounting course with data skills.</li>
-          <li>Look for internships and projects that show judgement, not only finished documents.</li>
-        </ul></div>
-        <div class="col"><h3>What it means for parents</h3><ul>
-          <li>A desk job is not automatically the safer choice.</li>
-          <li>Exposed means the tasks can change. It does not mean the job goes.</li>
-          </ul><h4>What to consider</h4><ul>
-          <li>Ask what a course teaches, not only which job title it leads to.</li>
-          <li>Compare graduate results over several years, not one.</li>
-        </ul></div>
-      </div>
-      <p class="note">The first column is data. The other two are interpretation, not tested advice.</p>
-      <details><summary>The evidence behind each point</summary>
-      <ol class="takeaways" data-read lang="en">
-        <li><h3>Mathematics, statistics and computing lead to the jobs closest to building AI.</h3>
-          <p class="note">Data scientists, programmers, database administrators and software developers have the highest II-Build scores of all 76 jobs, and three of them are on employers' lists of the jobs expected to grow most. They are also highly exposed to AI tools: the work is changing, not disappearing, and graduates will be expected to use AI daily.</p></li>
-        <li><h3>Engineering and architecture score well on both tracks.</h3>
-          <p class="note">Civil engineers and architects combine maths and technical design with codes, standards and documentation, so they sit high on AI engineering and AI compliance alike, while AI tools reach little of their work today.</p></li>
-        <li><h3>Business, accounting and law lead to the jobs closest to AI compliance work, but many of them are highly exposed.</h3>
-          <p class="note">Lawyers, accountants and auditors, tax preparers and management consultants are among the 10 highest II-Assure scores. Half of the business, administration and law jobs here sit in the High exposure level, so routine work in these fields is the most likely to shrink; judgement, regulation and advice are the parts that carry over.</p></li>
-        <li><h3>Health careers are barely exposed and still growing, though far from AI work.</h3>
-          <p class="note">Doctors, dentists and nurses are rated not exposed, and employers expect nursing to grow. Their II-Assure scores are moderate because clinical work involves rules and documentation; their II-Build scores are low.</p></li>
-        <li data-country="MYS"><h3>In Malaysia, the field of study changes graduate employment rates only a little.</h3>
-          <p class="note">In the Ministry of Higher Education's 2024 tracer study, the share of graduates in work ranged from <span data-draw="e-lo" data-source="edu_tk" data-field="ge_lo" data-row="0">—</span>% (<span data-draw="e-lof" data-source="edu_tk" data-field="ge_lo_f" data-row="0">—</span>) to <span data-draw="e-hi" data-source="edu_tk" data-field="ge_hi" data-row="0">—</span>% (<span data-draw="e-hif" data-source="edu_tk" data-field="ge_hi_f" data-row="0">—</span>). What a graduate can do, and how well, matters more than the name of the field.</p></li>
-      </ol>
-      </details>
-    </div>
-
     <div class="block">
       <details><summary>Limits and sources for this tab</summary>
+        <p class="note"><b>School subjects.</b> Covers <span data-draw="j-all" data-source="subj_tk" data-field="n" data-row="0">—</span> US occupations that have O*NET 31.1 knowledge ratings, a median salary from the Bureau of Labor Statistics (May 2025) and an exposure score. Exposure is the ILO task-based score, carried over to US occupations with the official code tables (ISCO-08 to SOC 2010 to SOC 2018); where one job links to several, the scores are averaged. The code tables are not exact, so read the scores as approximate. "Usually need a degree" means O*NET job zones 4 and 5. The 37 university lecturer jobs are left out, because each one mirrors its own subject. Every occupation counts once, however many people work in it. Science means physics, chemistry or biology. The subject names are shortened from O*NET, and which ones count as school subjects was set by hand.</p>
+        <p class="note"><b>AI readiness scores.</b> II-Build and II-Assure are worked out for all 712 occupations with the criteria, weights and target roles explained on the AI readiness tab. For the jobs scored there, the scores are the same. Averages count every job once. The scores describe the skills a job uses today, not what a course teaches.</p>
+        <p class="note"><b>How far to study.</b> Same 712 occupations. The levels are O*NET job zones: 1 and 2 (little or some preparation, shown as school leaver), 3 (medium: vocational training, an apprenticeship or a diploma), 4 (considerable: usually a first degree) and 5 (extensive: usually postgraduate). They describe what a job usually asks for, not what every worker has. University lecturers are left out here as well; counting all 37 would lower the typical postgraduate salary. Jobs that also appear on the World tab keep the exposure score and level shown there. For the others, the level is that of the linked international occupation whose score is closest to the average.</p>
+        <p class="note"><b>Plan A, plan B.</b> Plan A comes from the official US table that links study programmes to occupations (CIP 2020 to SOC 2018, National Center for Education Statistics and Bureau of Labor Statistics). It is a judgement about content, not a count of where graduates went. Some courses have only one linked job after the exclusions, so their averages rest on that job. Courses without a US equivalent are not covered.</p>
+        <p class="note"><b>Fields of study.</b></p>
         <p class="note">Fields follow the international ISCED-F 2013 broad fields that the Ministry of Higher Education uses. Each job in this dashboard was matched by hand to the field or fields that most commonly lead to it; real careers are more varied, and data scientists, for example, come from both computing and mathematics. Only graduate-level jobs are included, so some fields have few jobs here (mathematics and statistics has one scored job, and agriculture none), and their medians rest on very few points. AI readiness and exposure describe jobs as they are today, measured on US (O*NET) and international data. The graduate employment rate is from the Ministry of Higher Education's Graduate Tracer Study 2024 (Statistik Pendidikan Tinggi 2024, chapter 7, table 7.4: 231,841 Malaysian graduates); it counts graduates in work around convocation and says nothing about pay or whether the job matches the degree. Employers' outlook is from a global employer survey to 2030.</p>
       </details>
     </div>
@@ -1112,11 +1346,12 @@
           <li><b><span data-draw="k-te" data-source="tk" data-field="tech_high" data-row="0">—</span> of <span data-draw="k-ten" data-source="tk" data-field="tech_n" data-row="0">—</span></b> tech jobs are too, yet employers list several among their fastest-growing.</li>
           <li>None of the <b><span data-draw="k-hand" data-source="tk" data-field="hands_n" data-row="0">—</span></b> jobs in trades, food and personal service, and education and health is highly exposed.</li>
           <li><b><span data-draw="k-hb" data-source="ii_sum" data-field="high_b50" data-row="0">—</span> of the <span data-draw="k-hn" data-source="ii_sum" data-field="high_n" data-row="0">—</span></b> highly exposed jobs with skill ratings score halfway or more on readiness for AI engineering.</li>
+          <li><b><span data-draw="k-dip" data-source="lv_tk" data-field="up" data-row="0">—</span> of <span data-draw="k-dipn" data-source="lv_tk" data-field="z3n" data-row="0">—</span></b> US jobs that usually need a diploma or training pay at least as much as the typical first-degree job, and AI tools reach little of the work in <span data-draw="k-diplow" data-source="lv_tk" data-field="uplow" data-row="0">—</span> of them.</li>
         </ul></div>
         <div class="col"><h3>What it means</h3><ul>
           <li><b>Workers:</b> exposed means the tasks can change. It does not mean the job goes.</li>
           <li><b>Students:</b> a highly exposed field can still be a growing one.</li>
-          <li><b>Parents:</b> a desk job is not automatically the safer choice.</li>
+          <li><b>Parents:</b> a desk job is not automatically the safer choice, and a diploma can beat a degree.</li>
         </ul></div>
         <div class="col act"><h3>What to consider</h3><ul>
           <li><b>Workers:</b> list the tasks that turn one document into another. Those are likely to change first.</li>
@@ -1138,6 +1373,8 @@
         <p class="note">Only <span data-draw="i-hb2" data-source="ii_sum" data-field="high_b50" data-row="0">—</span> of the <span data-draw="i-hn2" data-source="ii_sum" data-field="high_n" data-row="0">—</span> highly exposed jobs are halfway or more to AI engineering on the AI readiness index, and all are already tech or analysis jobs. Clerical jobs, among the most exposed, average <span data-draw="i-clb" data-source="ii_sum" data-field="cler_b" data-row="0">—</span> out of 100 for AI engineering and <span data-draw="i-cla" data-source="ii_sum" data-field="cler_a" data-row="0">—</span> for AI compliance work: moving those workers into AI roles would mean substantial retraining.</p></li>
       <li><h3>For students choosing what to study, the index points to subjects, not job titles.</h3>
         <p class="note">Most of II-Build's weight sits on mathematics, computing knowledge, data work and programming; most of II-Assure's sits on law and regulation, checking work against standards, and clear writing. Courses that build those foundations, such as mathematics, statistics, computer science and engineering, or law and accounting, lead to the jobs that score highest on either track, and those jobs combine more than one of them. The index measures today's jobs, so it shows which foundations transfer, not which job will be in demand in ten years.</p></li>
+      <li><h3>A diploma can beat a degree.</h3>
+        <p class="note">Among 712 US occupations, <span data-draw="t-dip" data-source="lv_tk" data-field="up" data-row="0">—</span> of the <span data-draw="t-dipn" data-source="lv_tk" data-field="z3n" data-row="0">—</span> that usually need a diploma, an apprenticeship or vocational training pay at least as much as the typical first-degree job. AI tools reach little of the work in <span data-draw="t-diplow" data-source="lv_tk" data-field="uplow" data-row="0">—</span> of them, such as lift installers, dental hygienists and ship engineers. At the other end, <span data-draw="t-pg" data-source="lv_tk" data-field="pgless" data-row="0">—</span> of <span data-draw="t-pgn" data-source="lv_tk" data-field="z5n" data-row="0">—</span> postgraduate-level jobs pay less than the typical first-degree job. Most diploma-level jobs still pay less than most degree jobs, so which one matters. More on the tab for students and parents.</p></li>
       <li><h3>Trust the posters' order, not their numbers.</h3>
         <p class="note">All four put desk work near the top and trades at the bottom, as the research does. But their numbers are invented, mislabelled or guessed by chatbots, and none of them measures job losses.</p></li>
       </ol>
@@ -1419,6 +1656,7 @@
 <script src="charts.js"></script>
 <script src="posters.js"></script>
 <script src="edu.js"></script>
+<script src="courses.js"></script>
 <script src="countries.js"></script>
 <script src="singapore.js"></script>
 <script src="asean.js"></script>
