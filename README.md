@@ -8,7 +8,7 @@ It started at home. My daughter was thinking about her future, and most of what 
 
 An open, source-checked analysis of which occupations are most exposed to AI tools, what that means for each country's workforce, and how close each job's skills are to AI engineering and to compliance work, using **Ishafizan's Index of AI readiness (II)**. Everything here comes from public data, and every figure can be rerun from this repository.
 
-**Live dashboard:** _add the public link here_ · **Run it locally:** see [View the dashboard on your computer](#view-the-dashboard-on-your-computer)
+**Live dashboard: [ishafizan.github.io/ai-jobs](https://ishafizan.github.io/ai-jobs/)** · **Run it locally:** see [View the dashboard on your computer](#view-the-dashboard-on-your-computer)
 
 ![World map: share of workers in highly exposed jobs, 175 countries](docs/img/countries-map.png)
 
@@ -216,7 +216,7 @@ The projection covers the United States only and counts every cause, not only AI
 
 ## View the dashboard on your computer
 
-The published dashboard runs on Claude's artifact platform. The `viewer/` folder runs the same page and data locally, with no build step and no internet connection needed.
+The [public page](https://ishafizan.github.io/ai-jobs/) runs from this repository. You can run the same page and data on your own computer, with no build step and no internet connection needed.
 
 1. Get the code:
    ```bash
@@ -227,9 +227,11 @@ The published dashboard runs on Claude's artifact platform. The `viewer/` folder
    ```bash
    python3 -m http.server 8000
    ```
-3. Open <http://localhost:8000/viewer/> in your browser. Opening `viewer/index.html` directly as a file will not work, because browsers block file-to-file data loading.
+3. Open <http://localhost:8000/> in your browser. Opening `index.html` directly as a file will not work, because browsers block file-to-file data loading.
 
-Poster screenshots and the donation QR codes are not part of this repository, so those images show as empty boxes in the local viewer.
+The screenshots of the four posters are not part of this repository, because they belong to other people. The page describes them instead.
+
+After changing anything in `dashboard/`, `data/` or `viewer/`, run `python3 scripts/stamp_site.py` before you push. It makes browsers fetch the new files.
 
 ### Rebuild the data
 
@@ -301,7 +303,9 @@ The world view and the AI readiness index are country-neutral. A country view ne
 
 ```
 dashboard/          page source (HTML + scripts) as published
-viewer/             runs the dashboard locally (stand-in for the hosted runtime, bundled d3)
+index.html          the public page (GitHub Pages)
+viewer/             what the public page and the local copy run on (stand-in for the hosted runtime, bundled d3)
+support/            QR codes of the Donate tab
 docs/img/           chart snapshots used in this README
 scripts/            data preparation, II computation, country estimates, map (run from the repository root)
 data/processed/     the tables the dashboard reads
@@ -329,7 +333,7 @@ python scripts/ii_sensitivity.py  # weights alone -> data/ii/ii_sensitivity.json
 python scripts/role_ii.py         # TalentCorp's 84 roles
 ```
 
-The dashboard page runs on Claude's artifact runtime (its `dash` API supplies data and charts), so `dashboard/` is published for transparency rather than as a standalone site.
+The page in `dashboard/` was written for Claude's artifact runtime, whose `dash` API supplies data and charts. `viewer/dash-shim.js` does that job on the public page and on your computer.
 
 ## Sources and licences
 
@@ -382,7 +386,7 @@ What a contribution really buys is time, and time is how the next country gets a
 
 Contributions are voluntary and do not buy access, features or influence over the analysis.
 
-**From Malaysia:** a DuitNow QR code for Malaysian banks and e-wallets is in the *Donate* tab of the dashboard. On a phone, take a screenshot of it and upload it from your gallery on the scan screen of your app.
+**From Malaysia:** a DuitNow QR code for Malaysian banks and e-wallets is in the [*Donate* tab](https://ishafizan.github.io/ai-jobs/#donate) of the dashboard. On a phone, take a screenshot of it and upload it from your gallery on the scan screen of your app.
 
 **PayPal:** [open the PayPal page](https://www.paypal.com/qrcodes/p2pqrc/2HJV9V8899ZCJ). The payment goes to Ishafizan bin Ishak.
 
