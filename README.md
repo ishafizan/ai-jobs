@@ -8,7 +8,7 @@ It started at home. My daughter was thinking about her future, and most of what 
 
 An open, source-checked analysis of which occupations are most exposed to AI tools, what that means for each country's workforce, and how close each job's skills are to AI engineering and to compliance work, using **Ishafizan's Index of AI readiness (II)**. Everything here comes from public data, and every figure can be rerun from this repository.
 
-**Live dashboard: [ishafizan.github.io/ai-jobs](https://ishafizan.github.io/ai-jobs/)** · **Run it locally:** see [View the dashboard on your computer](#view-the-dashboard-on-your-computer)
+**Live dashboard: [main version on Claude](https://claude.ai/artifact/EdWjQQvNJ1tbs3mAFwDVte)** · **Backup, no account needed:** [ishafizan.github.io/ai-jobs](https://ishafizan.github.io/ai-jobs/) · **Run it locally:** see [View the dashboard on your computer](#view-the-dashboard-on-your-computer)
 
 ![World map: share of workers in highly exposed jobs, 175 countries](docs/img/countries-map.png)
 
@@ -216,7 +216,7 @@ The projection covers the United States only and counts every cause, not only AI
 
 ## View the dashboard on your computer
 
-The [public page](https://ishafizan.github.io/ai-jobs/) runs from this repository. You can run the same page and data on your own computer, with no build step and no internet connection needed.
+The [backup version](https://ishafizan.github.io/ai-jobs/) of the dashboard runs from this repository on GitHub Pages. You can run the same page and data on your own computer, with no build step and no internet connection needed.
 
 1. Get the code:
    ```bash
@@ -230,6 +230,8 @@ The [public page](https://ishafizan.github.io/ai-jobs/) runs from this repositor
 3. Open <http://localhost:8000/> in your browser. Opening `index.html` directly as a file will not work, because browsers block file-to-file data loading.
 
 The screenshots of the four posters are not part of this repository, because they belong to other people. The page describes them instead.
+
+The backup version counts visits, to see which posts bring readers. It uses no cookies and stores no personal data, and the numbers are private (`viewer/counter.js`). Copies on other addresses and on your own computer are not counted.
 
 After changing anything in `dashboard/`, `data/` or `viewer/`, run `python3 scripts/stamp_site.py` before you push. It makes browsers fetch the new files.
 
@@ -303,7 +305,7 @@ The world view and the AI readiness index are country-neutral. A country view ne
 
 ```
 dashboard/          page source (HTML + scripts) as published
-index.html          the public page (GitHub Pages)
+index.html          the backup version (GitHub Pages)
 viewer/             what the public page and the local copy run on (stand-in for the hosted runtime, bundled d3)
 support/            QR codes of the Donate tab
 docs/img/           chart snapshots used in this README

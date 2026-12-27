@@ -16,7 +16,7 @@
   window.dash = {
     calc: (id, c) => { calcs[id] = c; },
     draw: (n, fn) => { if (fn) draws[n] = fn; else if (draws[n]) run(n); },
-    onData: (fn) => onData.push(fn), setLink: (id) => history.replaceState(null, '', location.pathname + location.search + '#' + id), // the address follows the open tab, so a link to it can be shared
+    onData: (fn) => onData.push(fn), setLink: (id) => { history.replaceState(null, '', location.pathname + location.search + '#' + id); window.dispatchEvent(new CustomEvent('tabopen', { detail: id })); }, // the address follows the open tab, so a link to it can be shared
     data: (id) => {
       if (src[id]) return { status: 'ok', data: src[id] };
       if (calcs[id]) { const c = calcs[id]; const ins = c.inputs.map((i) => window.dash.data(i)); if (ins.some((d) => d.status !== 'ok')) return { status: 'loading', data: [] }; return { status: 'ok', data: c.fn(...ins.map((d) => d.data)) }; }

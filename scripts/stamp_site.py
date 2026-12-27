@@ -8,8 +8,8 @@ import hashlib, re
 from pathlib import Path
 
 SHIM = Path('viewer/dash-shim.js').read_text(encoding='utf-8')
-files = sorted({f'data/{p}' for p in re.findall(r"'\.\./data/([^']+)'", SHIM)} | {p.as_posix() for p in Path('dashboard').iterdir() if p.suffix in ('.js', '.html')} | {'viewer/dash-shim.js', 'viewer/theme.css', 'viewer/vendor/d3.min.js'})
+files = sorted({f'data/{p}' for p in re.findall(r"'\.\./data/([^']+)'", SHIM)} | {p.as_posix() for p in Path('dashboard').iterdir() if p.suffix in ('.js', '.html')} | {'viewer/dash-shim.js', 'viewer/counter.js', 'viewer/theme.css', 'viewer/vendor/d3.min.js', 'viewer/vendor/goatcounter-count.js'})
 code = hashlib.sha256(b''.join(Path(f).read_bytes().replace(b'\r\n', b'\n') for f in files)).hexdigest()[:8]
 for page in ('index.html', 'viewer/index.html'):
-    p = Path(page); s = p.read_text(encoding='utf-8'); new, n = re.subn(r'\?v=\w+', '?v=' + code, s); assert n == 3, (page, n); p.write_text(new, encoding='utf-8')
+    p = Path(page); s = p.read_text(encoding='utf-8'); new, n = re.subn(r'\?v=\w+', '?v=' + code, s); assert n == (4 if page == 'index.html' else 3), (page, n); p.write_text(new, encoding='utf-8')
 print(code, len(files), 'files')
