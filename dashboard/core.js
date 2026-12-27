@@ -308,6 +308,7 @@ dash.draw('iisel', (el) => {
     if (sec) [...new Set([...sec.querySelectorAll('.chart[data-draw]')].map((e) => e.dataset.draw))].forEach((n) => dash.draw(n));
   };
   tabs.forEach((t) => t.addEventListener('click', () => show(t.dataset.tab)));
+  document.querySelector('.aj .tea').addEventListener('click', () => { show('donate'); document.getElementById('donate').scrollIntoView({block: 'start'}); }); // the Carrot Susu button
   const h = (location.hash || '').slice(1);
   const hh = h === 'malaysia' ? 'countries' : h === 'posters' ? 'method' : h; // old links to tabs that have moved
   if (['world', 'countries', 'ii', 'edu', 'outlook', 'takeaways', 'method', 'support', 'donate'].includes(hh)) show(hh);

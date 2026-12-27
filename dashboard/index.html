@@ -137,12 +137,17 @@
 .aj .method-ii p+p{margin-top:var(--cds-gap-sm)}
 .aj .method-ii table{max-width:46rem}
 @media (max-width:560px){.aj .poster{grid-template-columns:1fr}.aj .poster figure{max-width:260px}}
-@media print{.aj section[hidden]{display:flex!important;break-before:page}.aj .tabs,.aj .enlarge{display:none}}
+.aj #top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:var(--cds-gap-md) var(--cds-gap-xl)}
+.aj .tea{display:inline-flex;align-items:center;gap:12px;padding:7px 16px 7px 10px;text-align:left;font:inherit;line-height:1.35;color:var(--color-fg);background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);cursor:pointer}.aj .tea:hover{border-color:var(--color-fg)}
+.aj .tea b{display:block;font-weight:600}.aj .tea small{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}.aj .tea svg{flex:none}.aj .tea .ln{fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.aj .tea .fill{transition:transform .7s ease-out}.aj .tea:hover .fill,.aj .tea:focus-visible .fill{transform:translateY(-18px)}@media (prefers-reduced-motion:reduce){.aj .tea .fill{transition:none}}
+@media print{.aj section[hidden]{display:flex!important;break-before:page}.aj .tabs,.aj .enlarge,.aj .tea{display:none}}
 </style>
 
 <div class="aj">
   <header id="top">
     <h1>Which jobs is AI really coming for?</h1>
+    <button type="button" class="tea"><svg viewBox="5 0 34 54" width="33" height="52" aria-hidden="true"><clipPath id="teaglass"><path d="M9 9h26l-3 39a3 3 0 0 1-3 3H15a3 3 0 0 1-3-3z"/></clipPath><g clip-path="url(#teaglass)"><g class="fill"><path fill="#f08a2c" d="M6 36h34v50H6z"/><path fill="#fbdcb4" d="M6 37v-3q3-4 6-1 3-4 6-1 4-4 7 0 3-3 6 0 4-3 9 1v4z"/></g></g><path class="ln" d="M9 9h26l-3 39a3 3 0 0 1-3 3H15a3 3 0 0 1-3-3zM22 30 27 3h7"/></svg><span><b>Buy me a Carrot Susu</b><small>Only if this helped. No pressure.</small></span></button>
   </header>
 
   <nav class="tabs" role="tablist" aria-label="Views">
@@ -1807,7 +1812,7 @@
 
   <!-- ============ DONATE ============ -->
   <section id="donate" role="tabpanel" hidden>
-    <p class="lede" data-read lang="en">I am a small-time data scientist in Malaysia, and I count things for food. Everything here comes from public data, and it stays free whether you give or not. You don't owe me anything. Really. If you found it useful, you are welcome to buy me lunch. Teh tarik counts too.</p>
+    <p class="lede" data-read lang="en">I am a small-time data scientist in Malaysia, and I count things for food. Everything here comes from public data, and it stays free whether you give or not. You don't owe me anything. Really. If you found it useful, you are welcome to buy me lunch. Carrot susu counts too.</p>
     <div class="block" id="give">
       <h2>Donate</h2>
       <div class="give">
