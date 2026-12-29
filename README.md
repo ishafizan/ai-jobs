@@ -10,7 +10,9 @@ An open, source-checked analysis of which occupations are most exposed to AI too
 
 **Live dashboard: [main version on Claude](https://claude.ai/artifact/EdWjQQvNJ1tbs3mAFwDVte)** · **Backup, no account needed:** [ishafizan.github.io/ai-jobs](https://ishafizan.github.io/ai-jobs/) · **Run it locally:** see [View the dashboard on your computer](#view-the-dashboard-on-your-computer)
 
-The main version on Claude needs a Claude account: signed out, it shows only a sign-in message. Signed in, you can ask Claude questions about the charts as you read. The backup version has the same data and opens for everyone, but has no assistant.
+**If you have a Claude account, you can also ask the dashboard about your own job:** https://claude.ai/artifact/EdWjQQvNJ1tbs3mAFwDVte
+
+Signed out, the Claude version shows only a sign-in message. The backup version has the same data and opens for everyone, but has no assistant.
 
 ![World map: share of workers in highly exposed jobs, 175 countries](docs/img/countries-map.png)
 
