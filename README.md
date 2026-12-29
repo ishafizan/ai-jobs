@@ -10,6 +10,8 @@ An open, source-checked analysis of which occupations are most exposed to AI too
 
 **Live dashboard: [main version on Claude](https://claude.ai/artifact/EdWjQQvNJ1tbs3mAFwDVte)** · **Backup, no account needed:** [ishafizan.github.io/ai-jobs](https://ishafizan.github.io/ai-jobs/) · **Run it locally:** see [View the dashboard on your computer](#view-the-dashboard-on-your-computer)
 
+The main version on Claude needs a Claude account: signed out, it shows only a sign-in message. Signed in, you can ask Claude questions about the charts as you read. The backup version has the same data and opens for everyone, but has no assistant.
+
 ![World map: share of workers in highly exposed jobs, 175 countries](docs/img/countries-map.png)
 
 ## What's inside
@@ -19,7 +21,7 @@ An open, source-checked analysis of which occupations are most exposed to AI too
 | World | How exposed 76 common occupations are to AI tools that read, write and summarise (ILO 2025), set beside actual chatbot use (Microsoft), employers' outlook to 2030 (WEF) and US median salary (BLS). |
 | AI readiness (II) | How close each job's current skills are to AI engineering (**II-Build**) and, as an experimental measure, to compliance and regulatory work, which AI governance draws on (**II-Assure**), from O*NET 31.1. Every score has a range. |
 | For students and parents | School subjects and the jobs that rely on them (712 US occupations: salary, exposure, and a two-subject picker). How far to study: salary, exposure and outlook by study level. Plan A and plan B for 44 courses: the jobs each leads to and the closest other jobs. All three also show AI readiness (II-Build and II-Assure), worked out for the 712 occupations. Fields of study (ISCED-F 2013), the graduate jobs they lead to, and, where a national tracer study exists, graduate employment by field. |
-| Jobs Outlook | A prediction for 2035. One chart that answers four widely shared questions about losing a job to AI: 712 US jobs sorted into five groups by AI exposure, chatbot use and the official job projection to 2035. Also cooler jobs for people whose job is burnt, openings and jobs growing fast now, courses, ten jobs not yet on the US job list (predictions from an AI model, each with a chance and a check), how the chances of all sixteen predictions were set, what eight other AI models said about them, where unlike jobs already share titles and six pairs that could converge next, and dated predictions that can be checked later. |
+| Jobs Outlook | A prediction for 2035. One chart that answers four widely shared questions about losing a job to AI: 712 US jobs sorted into six groups by AI exposure, chatbot use, what robots can do, and the official job projection to 2035. Also cooler jobs for people whose job is burnt, openings and jobs growing fast now, courses, ten jobs not yet on the US job list (predictions from an AI model, each with a chance and a check), how the chances of all sixteen predictions were set, what eight other AI models said about them, where unlike jobs already share titles and six pairs that could converge next, and dated predictions that can be checked later. |
 | Countries | 175 countries on one map (ILO exposure levels applied to ILO modelled employment by occupation group, 2025), a searchable country picker, and takeaways for every country in three cards: what the data shows, what it means, and what to consider. ASEAN countries add a comparison from detailed occupation groups. Malaysia adds national sources: TalentCorp, DOSM and the Ministry of Higher Education. Singapore adds the Ministry of Manpower's detailed occupation table and its survey of firms using AI, the finance jobs map for generative AI, and the joint graduate survey. China adds the 2020 census (73 occupation groups, 31 provinces, age), pay by kind of job, and what studies of job adverts show. The United States adds 820 occupations counted one by one, all 50 states, entry education, the official projection to 2035 and the Census Bureau's survey of firms. For people looking for work, "Working in ..." shows any of 76 jobs in the selected country: pay, shortage list, work pass and, for China, the Chinese job title. |
 | Key takeaways | What the data shows, what it means and what to consider, for the world, Malaysia, Singapore, China and the United States. |
 | Data sources | How the analysis works, four widely shared "AI will take your job" posters checked against the data, and every source. |
@@ -128,9 +130,13 @@ The same subjects by closeness to AI engineering. Jobs that rely on maths and co
 
 ![Workforce changes reported by Singapore firms using AI](docs/img/singapore-firms.png)
 
-**Jobs Outlook: how burnt is your job?** 28 of 712 US jobs show all three signs of trouble: AI tools could do much of the work, people already use chatbots for it, and the number of jobs is expected to fall by 2035. They employ about 12.0 million people, and that is expected to fall by 6.2%. Exposure alone says almost nothing about shrinking: across the 712 jobs its rank correlation with the projection is 0.02.
+**Jobs Outlook: how burnt is your job?** 28 of 712 US jobs show all three signs of trouble: AI tools could do much of the work, people already use chatbots for it, and the number of jobs is expected to fall by 2035. They employ about 12.0 million people, and that is expected to fall by 6.2%. Exposure alone says almost nothing about shrinking: across the 712 jobs its rank correlation with the projection is 0.02. In this chart, 129 jobs are under heat, 34 are changing but growing, robots could change 142 more, 37 shrink for other reasons, and 342 are cooler for now.
 
 ![712 US jobs by AI exposure and expected change to 2035](docs/img/outlook-burnt.png)
+
+**Robots and manual work.** Robots run on AI too. Rule version 2 (28 December 2026) adds a robot exposure index: 84 shrinking jobs moved to "feeling the heat", such as hand packers and sewing machine operators, and 142 jobs that are not expected to shrink are marked "robots could change it", such as truck drivers and machinists. The 28 burnt jobs stayed the same. The rank correlation between the robot score and the projection is −0.27. The scores were made by an AI model, and they say what robots can do, not what employers buy.
+
+![712 US jobs by what robots can do and expected change to 2035](docs/img/outlook-robots.png)
 
 **If your job is burnt**: cooler jobs with skills close to those of the 28 burnt jobs.
 
@@ -246,6 +252,7 @@ python3 scripts/nearest_jobs.py      # nearest jobs by skill -> data/processed/n
 python3 scripts/subjects.py          # subjects that jobs rely on -> data/processed/subjects.json
 python3 scripts/courses.py           # courses, plan A and plan B jobs (run subjects.py first) -> data/processed/courses.json
 python3 scripts/outlook.py           # Jobs Outlook groups, courses, cooler jobs, checks -> data/processed/outlook*.json, data/history/
+python3 scripts/outlook_extra.py     # cards for surgeons and cardiologists (outside the 712 jobs) and SEO specialists (inside a wider group) -> data/processed/outlook_extra.json
 python3 scripts/simulated_panel.py   # an experiment, not used in any score -> data/simulated/
 python3 scripts/role_ii.py           # II for TalentCorp's 84 roles
 python3 scripts/country_exposure.py  # 175 countries + world
@@ -293,7 +300,7 @@ python3 scripts/snapshot.py save
 python3 scripts/snapshot.py compare 2026-12-26-v2 <new date>
 ```
 
-`outlook-2026-12-26.csv` records the Outlook group and signals of all 712 US jobs, so that the dated predictions on the Jobs Outlook tab can be checked against later data. `new-jobs-2026-12-26.csv` and `converge-2026-12-26.csv` are the first drafts of the sixteen predictions. Their chances were judgement alone and mostly higher: they are kept so that the change can be seen, and they will not be scored. The final records are written on the day that is set as `FIXED` in `new_jobs.py` and `converge.py`, planned for 1 January 2027. After that, do not rerun these scripts over them with changed text or chances.
+`outlook-2026-12-26.csv` records the Outlook group and signals of all 712 US jobs, so that the dated predictions on the Jobs Outlook tab can be checked against later data. `outlook-2026-12-28.csv` is the record after robots were added (rule version 2); the two groups that the predictions of 26 December are about are identical in both. `new-jobs-2026-12-26.csv` and `converge-2026-12-26.csv` are the first drafts of the sixteen predictions. Their chances were judgement alone and mostly higher: they are kept so that the change can be seen, and they will not be scored. The final records are written on the day that is set as `FIXED` in `new_jobs.py` and `converge.py`, planned for 1 January 2027. After that, do not rerun these scripts over them with changed text or chances.
 
 Scores move only when a source publishes new data or the method changes, so each record also stores its sources and weights.
 
@@ -316,6 +323,7 @@ data/china/         two occupation tables of the 2020 population census, as publ
 data/usa/           employees and median pay by state and occupation, May 2025: columns taken from the state file (oesm25st.zip) of bls.gov/oes/tables.htm
 data/future-jobs/   three questions on future jobs and the raw answers of nine AI models (opinions, not evidence)
 data/simulated/     answers written by an AI model to test a questionnaire (not evidence)
+data/robots/        robot exposure index for 923 US occupations, Legate-Yang and Massenkoff 2026 (CC BY 4.0)
 data/ii/            O*NET extract, parameters, II scores with ranges, sensitivity results, method
 data/raw/microsoft/ Microsoft "Working with AI" applicability scores (CC BY 4.0)
 data/raw/ilostat/   ILOSTAT modelled employment by occupation, 2025, all countries
@@ -343,6 +351,7 @@ The page in `dashboard/` was written for Claude's artifact runtime, whose `dash`
 |---|---|---|
 | ILO Working Paper 140, Gmyrek et al. (2025), github.com/pgmyrek/2025_GenAI_scores_ISCO08 | Exposure scores and levels | CC BY 4.0 |
 | Microsoft Research, *Working with AI* (Tomlinson et al., 2025), github.com/microsoft/working-with-ai | AI applicability scores | CC BY 4.0 |
+| Legate-Yang and Massenkoff, *What work can robots do?*, Anthropic (2026), huggingface.co/datasets/Anthropic/EconomicIndex | Robot exposure index, 0 to 3, rated by an AI model | CC BY 4.0 |
 | O*NET 31.1 Database, National Center for O*NET Development | Skill, knowledge and work-activity ratings | CC BY 4.0 |
 | World Economic Forum, *Future of Jobs Report 2025* | Fastest-growing and declining job lists (membership only) | Quoted with citation |
 | US Bureau of Labor Statistics, *Occupational Employment and Wage Statistics*, May 2025, national and state files; first counts of four jobs from May 2012 and May 2021 | US median salary by occupation; employees by state; four jobs that were once new | Public domain, cited |

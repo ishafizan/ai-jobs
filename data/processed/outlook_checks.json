@@ -31,6 +31,11 @@
 "rho": 0.04
 },
 {
+"what": "robots",
+"n": 712,
+"rho": -0.27
+},
+{
 "what": "rule base",
 "n": 28,
 "rho": null
@@ -59,6 +64,34 @@
 "what": "rule shrinks: 5% or more",
 "n": 22,
 "rho": null
+},
+{
+"what": "robots: top third",
+"n": 129,
+"rho": null,
+"cut": 0.69,
+"robot": 142
+},
+{
+"what": "robots: top half",
+"n": 146,
+"rho": null,
+"cut": 0.24,
+"robot": 232
+},
+{
+"what": "robots: top quarter",
+"n": 114,
+"rho": null,
+"cut": 0.87,
+"robot": 99
+},
+{
+"what": "robots: score 1 or more",
+"n": 86,
+"rho": null,
+"cut": 1.0,
+"robot": 62
 }
 ]
 }
