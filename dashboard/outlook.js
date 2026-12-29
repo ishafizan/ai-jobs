@@ -92,14 +92,26 @@ const extraCard = (el, all) => {
   if (S.oxtra === 'Surgeons') d.appendChild(L('p', 'More under Courses: "What about robot surgeons?"'));
   box.appendChild(d); el.appendChild(box);
 };
+// the search: once near the top of the view, where a result brings the reader down to the card and the chart, and once right above the card
+const finder = (el, id, done) => {
+  const all = rows(), box = document.createElement('div'), i = document.createElement('input'), dl = document.createElement('datalist'), go = document.createElement('button'), msg = document.createElement('span'); box.className = 'frow'; dl.id = id;
+  all.forEach((q) => { dl.appendChild(new Option('', q.job)); if (q.own && q.own !== q.job) dl.appendChild(new Option('', q.own)); }); new Set(extras().map((q) => q.group)).forEach((g) => dl.appendChild(new Option('', g)));
+  i.type = 'search'; i.setAttribute('list', id); i.placeholder = 'Type a job, for example nurse'; i.setAttribute('aria-label', 'Find your job'); go.type = 'button'; go.className = 'btn primary'; go.textContent = 'Look it up'; msg.className = 'note'; msg.setAttribute('role', 'status');
+  let last = ''; const find = (v) => { const t = v.trim().toLowerCase(); if (!t) { i.focus(); return; } msg.textContent = '';
+    const x = OTHER[t], e = x && extras().find((q) => q.group === x); if (e) { if (e.parent) pick(e.parent); S.oxtra = x; dash.draw('ojob'); done(); return; }
+    const hit = all.find((q) => q.job.toLowerCase() === t || q.own.toLowerCase() === t) || all.filter((q) => (q.job + ' ' + q.own).toLowerCase().includes(t)).sort((a, b) => b.e25 - a.e25)[0]; if (hit) { pick(hit.job); done(); } else msg.textContent = 'No job with that name. Try a shorter word.'; };
+  i.addEventListener('change', () => { last = i.value; find(i.value); }); go.addEventListener('click', () => { if (i.value !== last || !i.value.trim()) find(i.value); else done(); }); box.append(i, dl, go); el.append(box, msg); return find;
+};
+const toCard = () => { const b = document.getElementById('out-burnt'); if (b) b.scrollIntoView({ behavior: 'smooth', block: 'start' }); };
+dash.draw('ofind', (el) => {
+  if (!ok(el, ['outlook'])) return;
+  el.replaceChildren(); const find = finder(el, 'ojobs-top', toCard), row = document.createElement('div'); row.className = 'frow'; row.append(L('span', 'Or try:'));
+  ['Nurse', 'Accountant', 'Truck driver', 'SEO'].forEach((t) => { const b = document.createElement('button'); b.type = 'button'; b.className = 'btn'; b.textContent = t; b.addEventListener('click', () => find(t)); row.append(b); }); el.append(row);
+});
 dash.draw('ojob', (el) => {
   if (!ok(el, ['outlook'])) return;
   el.replaceChildren();
-  const all = rows(), r = all.find((q) => q.job === S.ojob) || all[0], lab = document.createElement('label'), i = document.createElement('input'), dl = document.createElement('datalist'); lab.className = 'ctl csearch'; dl.id = 'ojobs';
-  all.forEach((q) => { dl.appendChild(new Option('', q.job)); if (q.own && q.own !== q.job) dl.appendChild(new Option('', q.own)); }); new Set(extras().map((q) => q.group)).forEach((g) => dl.appendChild(new Option('', g)));
-  i.type = 'search'; i.setAttribute('list', 'ojobs'); i.placeholder = 'Type a job, for example nurse'; i.setAttribute('aria-label', 'Find your job'); const msg = document.createElement('span'); msg.className = 'note'; msg.setAttribute('role', 'status');
-  const find = () => { const t = i.value.trim().toLowerCase(); if (!t) return; const x = OTHER[t], e = x && extras().find((q) => q.group === x); if (e) { if (e.parent) pick(e.parent); S.oxtra = x; dash.draw('ojob'); return; } const hit = all.find((q) => q.job.toLowerCase() === t || q.own.toLowerCase() === t) || all.filter((q) => (q.job + ' ' + q.own).toLowerCase().includes(t)).sort((a, b) => b.e25 - a.e25)[0]; if (hit) pick(hit.job); else msg.textContent = 'No job with that name. Try a shorter word.'; };
-  i.addEventListener('change', find); lab.append(L('span', 'Find your job'), i, dl); el.append(lab, msg);
+  const all = rows(), r = all.find((q) => q.job === S.ojob) || all[0]; finder(el, 'ojobs', () => {});
   const sub = extras().find((q) => q.group === S.oxtra && q.parent && q.parent === r.job); // a job counted inside a wider group
   if (S.oxtra && extras().length && !sub) { extraCard(el, all); return; }
   const box = document.createElement('div'); box.className = 'callout ocard'; box.style.borderLeft = '6px solid ' + LV[r.level].color; const d = document.createElement('div'); d.className = 'otext';

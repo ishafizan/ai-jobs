@@ -127,6 +127,7 @@
 .aj .give img{width:200px;height:200px;image-rendering:pixelated;background:#fff;padding:8px;border:1px solid var(--color-border-line);border-radius:4px}
 .aj .copyrow{display:flex;align-items:center;gap:8px}.aj .copy{flex:none;width:36px;height:36px;display:grid;place-items:center;color:inherit;background:none;border:1px solid var(--color-border-line);border-radius:6px;cursor:pointer}.aj .copy:hover{background:color-mix(in oklab,var(--color-fg) 8%,transparent)}
 .aj .give code{font-size:var(--cds-font-size-caption);word-break:break-all;user-select:all}
+.aj .finder{max-width:var(--tw);box-sizing:border-box;padding:var(--cds-pad-lg);border:2px solid var(--color-fg);border-radius:var(--cds-radius);background:color-mix(in oklab,var(--color-fg) 6%,var(--color-bg));display:flex;flex-direction:column;gap:var(--cds-gap-sm)}.aj .frow{display:flex;gap:var(--cds-gap-sm);flex-wrap:wrap;align-items:center}.aj .frow input{font:inherit;font-size:16px;flex:1 1 14rem;min-width:0;max-width:34rem;padding:11px 14px;border:2px solid var(--color-fg);border-radius:var(--cds-radius);background:var(--color-bg);color:var(--color-fg)}.aj .frow input::placeholder{color:var(--color-fg-muted);opacity:1}.aj .frow .primary{font-size:15px;font-weight:600;padding:12px 18px}.aj #out-burnt{scroll-margin-top:72px}
 .aj .ocard{max-width:var(--tw);margin-top:var(--cds-gap-sm)}.aj .ocard .otext{flex:1;min-width:0;display:flex;flex-direction:column;gap:var(--cds-gap-xs)}.aj .ocard td{white-space:normal}.aj .ocard thead{display:none}
 .aj td.top,.aj .top{color:var(--color-ok);font-weight:600}
 .aj .heatkey{display:inline-block;width:120px;height:10px;border-radius:2px;vertical-align:middle;margin:0 6px;background:linear-gradient(90deg,color-mix(in oklab,var(--color-bad) 45%,var(--color-bg)),color-mix(in oklab,var(--cds-chart-muted) 45%,var(--color-bg)),color-mix(in oklab,var(--color-ok) 45%,var(--color-bg)))}
@@ -1381,6 +1382,7 @@
         <button data-oview="score" aria-pressed="false">Scorecard</button>
       </div>
     </div>
+    <div class="finder" id="out-find" data-out-note="burnt"><h2>Find your job</h2><div data-draw="ofind" data-source="outlook outlook_extra"></div></div>
     <p class="lede" data-read lang="en" data-draw="ointro" data-source="out_tk"></p>
 
     <div class="block" id="out-means">
