@@ -70,13 +70,13 @@ dash.draw('clede', (el) => {
     d3.format('.1f')(w.high_pct) + '% and ' + d3.format('.1f')(w.exposed_pct) + '%.');
 });
 
-// ---------- countries with national data: buttons above the map, amber outlines on it ----------
-const MARK = '#d99a1c';
+// ---------- countries with national data: buttons above the map for four of them, amber outlines on it for all ----------
+const MARK = '#d99a1c', BUTTONS = ['MYS', 'SGP', 'CHN', 'USA']; // the others are reached from the map or the search box
 dash.draw('cnpick', (el) => {
   if (!AJ.countryRows().length) return;
-  const note = document.createElement('span'); note.className = 'note'; note.textContent = 'Outlined in amber: countries with their own national data. Click one here or on the map.';
+  const note = document.createElement('span'); note.className = 'note'; note.textContent = 'Outlined in amber: countries with their own national data. Click one on the map, or search for it.';
   const seg = document.createElement('div'); seg.className = 'seg'; seg.setAttribute('role', 'group'); seg.setAttribute('aria-label', 'Countries with national data');
-  seg.append(...Object.keys(NATIONAL).map((iso) => { const b = document.createElement('button'); b.type = 'button'; b.dataset.nat = iso; b.textContent = (AJ.countryRow(iso)?.name || iso).replace(' of America', ''); b.setAttribute('aria-pressed', AJ.state.country === iso ? 'true' : 'false'); b.addEventListener('click', () => { AJ.selCountry(iso); document.querySelector('[data-nat="' + iso + '"]')?.focus(); }); return b; }));
+  seg.append(...BUTTONS.map((iso) => { const b = document.createElement('button'); b.type = 'button'; b.dataset.nat = iso; b.textContent = (AJ.countryRow(iso)?.name || iso).replace(' of America', ''); b.setAttribute('aria-pressed', AJ.state.country === iso ? 'true' : 'false'); b.addEventListener('click', () => { AJ.selCountry(iso); document.querySelector('[data-nat="' + iso + '"]')?.focus(); }); return b; }));
   el.replaceChildren(seg, note);
 });
 dash.draw('cnat', (el) => {
