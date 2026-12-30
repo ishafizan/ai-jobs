@@ -156,7 +156,7 @@ The same subjects by closeness to AI engineering. Jobs that rely on maths and co
 
 ![44 courses by the expected change of the jobs they lead to](docs/img/outlook-courses.png)
 
-**Ten jobs not yet on the US job list: predictions from an AI model.** They are a draft until 1 January 2027, when the searches are run again and the chances are fixed. Each is the chance that a job with this meaning is on O*NET's list of job titles by the end of 2030. Today a search for each finds none.
+**Ten jobs not yet on the US job list: predictions from an AI model.** They are stated as of 1 January 2027. The searches were run again and the chances set on 30 December 2026, and they will not be edited. Each is the chance that a job with this meaning is on O*NET's list of job titles by the end of 2030. Today a search for each finds none.
 
 ![Family tree: two jobs of today join into each future job, and the branch length is its chance](docs/img/outlook-family-tree.png)
 
@@ -305,7 +305,7 @@ python3 scripts/snapshot.py save
 python3 scripts/snapshot.py compare 2026-12-26-v2 <new date>
 ```
 
-`outlook-2026-12-26.csv` records the Outlook group and signals of all 712 US jobs, so that the dated predictions on the Jobs Outlook tab can be checked against later data. `outlook-2026-12-28.csv` is the record after robots were added (rule version 2); the two groups that the predictions of 26 December are about are identical in both. `new-jobs-2026-12-26.csv` and `converge-2026-12-26.csv` are the first drafts of the sixteen predictions. Their chances were judgement alone and mostly higher: they are kept so that the change can be seen, and they will not be scored. The final records are written on the day that is set as `FIXED` in `new_jobs.py` and `converge.py`, planned for 1 January 2027. After that, do not rerun these scripts over them with changed text or chances.
+`outlook-2026-12-26.csv` records the Outlook group and signals of all 712 US jobs, so that the dated predictions on the Jobs Outlook tab can be checked against later data. `outlook-2026-12-28.csv` is the record after robots were added (rule version 2); the two groups that the predictions of 26 December are about are identical in both. `new-jobs-2026-12-26.csv` and `converge-2026-12-26.csv` are the first drafts of the sixteen predictions. Their chances were judgement alone and mostly higher: they are kept so that the change can be seen, and they will not be scored. The final records are `new-jobs-2026-12-30.csv` and `converge-2026-12-30.csv`, named after the day they were set and stated as of 1 January 2027. Do not rerun `new_jobs.py` or `converge.py` over them with changed text or chances.
 
 Scores move only when a source publishes new data or the method changes, so each record also stores its sources and weights.
 

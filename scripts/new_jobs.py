@@ -1,7 +1,8 @@
 """Ten jobs not yet on the US job list: dated predictions, four earlier jobs that were once new, and early signs -> data/processed/new_jobs*.json
 
 THE PREDICTIONS COME FROM AN AI MODEL. They were first drafted on 26 December 2026. The chances come from chances.py: a measured start and a rule with
-judgement in it. FIXED holds the day on which they become final. While it is empty they are a draft, and no dated record is written. The first draft,
+judgement in it. FIXED holds the day on which they became final, and AS_OF the date they are stated for. They were set on 30 December 2026, two days
+before that date, after every search was run again on O*NET 31.1, the newest release. Do not change the text or the chances after that. The first draft,
 with higher chances that could not be defended, is kept in data/history/new-jobs-2026-12-26.csv.
 What each prediction says: by the end of 2030, the O*NET list of job titles holds a title with this meaning. `test` is the search used to
 look for one. On the day of the prediction every search had to find nothing, otherwise the prediction would be right from the start.
@@ -16,7 +17,7 @@ and data/raw/bls/oesm25nat.zip (bls.gov/oes). Run from the repository root:  pyt
 import csv, json, re, sys, zipfile
 import pandas as pd
 
-MADE, FIXED = '2026-12-26', ''  # first draft; the final day, such as '2027-01-01' (set it in converge.py too)
+MADE, FIXED, AS_OF = '2026-12-26', '2026-12-30', '2027-01-01'  # first draft; the day they were set; the date they are stated for (same in converge.py)
 NOT_COUNTED = {'AI agent supervisor': 'people who build AI agents, such as an Agentic AI Engineer', 'Clinical AI safety officer': 'engineers who build AI for hospitals', 'AI learning coach in schools': 'people who label data to train AI, often called AI trainers', 'Language and culture tester for AI': 'engineers of language models'}
 CH = {r['name']: r['chance'] for r in json.load(open('data/processed/chances.json'))['rows']}  # run chances.py first
 AI = r'(\bAI\b|Artificial Intelligence)'
@@ -48,7 +49,7 @@ if any(hits.values()):
 rows = []
 for name, what, why, par, sign, wrong, test in P:
     par = [O[c] for c in par]
-    rows.append({'name': name, 'chance': CH[name], 'what': what, 'why': why, 'parents': '|'.join(f"{r['job']}~{r['pay']}~{r['ii_build']}~{r['ii_assure']}~{r['band']}" for r in par), 'sign': sign, 'wrong': wrong, 'test': test, 'not_counted': NOT_COUNTED.get(name, ''), 'titles_today': 0, 'made': FIXED or MADE, 'due': '2030-12-31', 'made_by': 'AI model'})
+    rows.append({'name': name, 'chance': CH[name], 'what': what, 'why': why, 'parents': '|'.join(f"{r['job']}~{r['pay']}~{r['ii_build']}~{r['ii_assure']}~{r['band']}" for r in par), 'sign': sign, 'wrong': wrong, 'test': test, 'not_counted': NOT_COUNTED.get(name, ''), 'titles_today': 0, 'made': FIXED or MADE, 'as_of': AS_OF, 'due': '2030-12-31', 'made_by': 'AI model'})
 
 b = pd.read_excel('data/raw/bls/ai-exposure-categories.xlsx', header=1).iloc[:, [0, 1, 2, 3, 5]]; b.columns = ['title', 'soc', 'e25', 'e35', 'pct']; b['soc'] = b.soc.astype(str).str.strip(); b = b.drop_duplicates('soc').set_index('soc')
 z = zipfile.ZipFile('data/raw/bls/oesm25nat.zip'); w = pd.read_excel(z.open('oesm25nat/national_M2025_dl.xlsx'), dtype=str); w.columns = [c.upper() for c in w.columns]
@@ -58,7 +59,7 @@ born.sort(key=lambda r: -r['times']); tiny = sum(r['n1'] for r in born if r['n0'
 ai = T[T['Job Title'].str.contains(rf'{AI}|Machine Learning', regex=True) & ~T['Job Title'].str.contains('Insemination')]
 total = float(pd.to_numeric(b.e25[b.index.str.match(r'\d\d-\d{4}$')], errors='coerce').sum())  # thousand US jobs in 2025
 low, high = 500, 2000  # thousand jobs in occupations that do not exist yet or are too small to measure, by 2035: McKinsey Global Institute, 2026
-facts = [{'ai_titles': int(ai['Job Title'].nunique()), 'ai_title_jobs': int(ai['O*NET-SOC Code'].nunique()), 'titles': len(T), 'drone_jobs': int(E[E.Task.str.contains(r'\bdrones?\b', case=False)].Title.nunique()), 'jobs_m': round(total / 1000, 1), 'new_lo': low / 1000, 'new_hi': high / 1000, 'open10_m': round(sum(r['open'] or 0 for r in O.values()) / 100), 'tiny_10k': round(tiny, 1), 'expected': round(sum(r['chance'] for r in rows) / 100, 1), 'n': len(rows), 'made': MADE, 'fixed': FIXED}]
+facts = [{'ai_titles': int(ai['Job Title'].nunique()), 'ai_title_jobs': int(ai['O*NET-SOC Code'].nunique()), 'titles': len(T), 'drone_jobs': int(E[E.Task.str.contains(r'\bdrones?\b', case=False)].Title.nunique()), 'jobs_m': round(total / 1000, 1), 'new_lo': low / 1000, 'new_hi': high / 1000, 'open10_m': round(sum(r['open'] or 0 for r in O.values()) / 100), 'tiny_10k': round(tiny, 1), 'expected': round(sum(r['chance'] for r in rows) / 100, 1), 'n': len(rows), 'made': MADE, 'fixed': FIXED, 'as_of': AS_OF}]
 for n, r in (('new_jobs', rows), ('new_jobs_born', born), ('new_jobs_facts', facts)):
     json.dump({'rows': r}, open(f'data/processed/{n}.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 if FIXED:

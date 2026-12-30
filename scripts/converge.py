@@ -15,7 +15,7 @@ Run from the repository root:  python scripts/converge.py
 import collections, itertools, json, re, sys, zipfile
 import numpy as np, pandas as pd
 
-MADE, FIXED, CUT = '2026-12-26', '', 0.3  # first draft; the final day; unlike when below
+MADE, FIXED, AS_OF, CUT = '2026-12-26', '2026-12-30', '2027-01-01', 0.3  # first draft; the day they were set; the date they are stated for; unlike when below
 NOT_COUNTED = {'Robot site manager': 'ordinary titles, such as Construction Manager or Site Operations Manager, even when the person also runs robots', 'Care robot coordinator': 'coordinators of robotic surgery', 'AI companion safety reviewer': 'general AI safety or trust jobs that do not review chatbots people confide in'}
 CH = {r['name']: r['chance'] for r in json.load(open('data/processed/chances.json'))['rows']}  # run chances.py first
 FAMILY = {'11': 'Management', '13': 'Business & finance', '15': 'Computing', '17': 'Engineering', '19': 'Science', '21': 'Social services', '23': 'Legal', '25': 'Education', '27': 'Arts & media', '29': 'Health', '31': 'Health support', '33': 'Protection',
@@ -77,9 +77,9 @@ if any(hits.values()):
 rows = []
 for name, what, why, par, sign, wrong, test in P:
     a, b = sorted(par); assert not pairs.get((a, b)) and S.loc[a, b] < CUT, (name, pairs.get((a, b)), S.loc[a, b])
-    rows.append({'name': name, 'chance': CH[name], 'what': what, 'why': why, 'parents': '|'.join(f"{O[c]['job']}~{O[c]['pay']}~{O[c]['ii_build']}~{O[c]['ii_assure']}~{O[c]['band']}" for c in par), 'sign': sign, 'wrong': wrong, 'test': test, 'like': round(float(S.loc[a, b]), 2), 'not_counted': NOT_COUNTED.get(name, ''), 'titles_today': 0, 'made': FIXED or MADE, 'due': '2030-12-31', 'made_by': 'AI model'})
+    rows.append({'name': name, 'chance': CH[name], 'what': what, 'why': why, 'parents': '|'.join(f"{O[c]['job']}~{O[c]['pay']}~{O[c]['ii_build']}~{O[c]['ii_assure']}~{O[c]['band']}" for c in par), 'sign': sign, 'wrong': wrong, 'test': test, 'like': round(float(S.loc[a, b]), 2), 'not_counted': NOT_COUNTED.get(name, ''), 'titles_today': 0, 'made': FIXED or MADE, 'as_of': AS_OF, 'due': '2030-12-31', 'made_by': 'AI model'})
 off = S.values[np.triu_indices(len(ix), 1)]
-facts = [{'jobs': len(ix), 'pairs': len(ix) * (len(ix) - 1) // 2, 'found': len(Q), 'titles': len({k for v in Q.values() for k in v}), 'families': len({f for l in links for f in (l['a'], l['b'])}), 'unlike_share': round(float(100 * (off < CUT).mean())), 'test_n': len(born), 'test': round(auc, 2), 'expected': round(sum(r['chance'] for r in rows) / 100, 1), 'made': MADE, 'fixed': FIXED}]
+facts = [{'jobs': len(ix), 'pairs': len(ix) * (len(ix) - 1) // 2, 'found': len(Q), 'titles': len({k for v in Q.values() for k in v}), 'families': len({f for l in links for f in (l['a'], l['b'])}), 'unlike_share': round(float(100 * (off < CUT).mean())), 'test_n': len(born), 'test': round(auc, 2), 'expected': round(sum(r['chance'] for r in rows) / 100, 1), 'made': MADE, 'fixed': FIXED, 'as_of': AS_OF}]
 for n, d in (('converge_links', links), ('converge_pairs', shown), ('converge_next', rows), ('converge_facts', facts)):
     json.dump({'rows': d}, open(f'data/processed/{n}.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 if FIXED:
