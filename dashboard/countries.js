@@ -4,7 +4,7 @@ const AJ = window.AJ;
 const L = (t, s) => AJ.line(t, s);
 AJ.state.country = AJ.state.country || 'MYS';
 const the = (r) => (/^(United |Netherlands|Philippines|Bahamas|Gambia|Maldives|Comoros|Solomon |Central African|Dominican Rep|Democratic Rep|Russian Fed|Syrian|Lao People|Channel |Occupied|Congo)/.test(r.name) ? 'the ' : '') + r.name.replace(' of America', ''); // country name inside a sentence
-const NATIONAL = { MYS: 'DOSM, TalentCorp and the Ministry of Higher Education', SGP: 'the Ministry of Manpower, the finance jobs map for generative AI and the joint graduate survey', CHN: 'the 2020 population census and the National Bureau of Statistics', USA: 'the Bureau of Labor Statistics and the Census Bureau' };
+const NATIONAL = { MYS: 'DOSM, TalentCorp and the Ministry of Higher Education', SGP: 'the Ministry of Manpower, the finance jobs map for generative AI and the joint graduate survey', CHN: 'the 2020 population census and the National Bureau of Statistics', USA: 'the Bureau of Labor Statistics and the Census Bureau', PAK: 'the Labour Force Survey 2024-25' };
 
 AJ.countryRows = () => (dash.data('country_exp').data || []).filter((r) => r.iso3 !== 'WLD');
 AJ.worldRow = () => (dash.data('country_exp').data || []).find((r) => r.iso3 === 'WLD');
@@ -215,15 +215,17 @@ const NATIONAL_POINTS = { // [data], [meaning], [action]: added when the country
   CHN: () => { const s = first('china_sum'), d = dash.data('china_age'), a = d.status === 'ok' && d.data.find((x) => x.age === '25-29'); return s && a && [[d3.format('.1f')(s.high_pct) + '% of workers were in highly exposed jobs in the 2020 census (range ' + d3.format('.1f')(s.lo) + '% to ' + d3.format('.1f')(s.hi) + '%). It uses finer groups than the map, and another year.', 'In the census, workers aged 25 to 29 were the most exposed, at ' + d3.format('.1f')(a.high_pct) + '%.'],
     ['Farming and factory work keep the national figure low. In Beijing and Shanghai the share is far higher.'], ['Compare provinces and regions as well as jobs. They differ more than the national figure suggests.']]; },
   USA: () => { const s = first('usa_sum'), f = first('usa_firms'), p = d3.format('.1f'); return s && f && [[p(s.high_pct) + '% of jobs are highly exposed, about ' + p(s.high_m) + ' million. National statistics count each occupation, so this is more precise than the map.', 'Office support holds ' + s.office_share + '% of those jobs.', p(f.down) + '% of firms that use AI say it lowered their number of staff, and ' + p(f.up) + '% say it raised it.'],
-    ['The official projection to 2035 is slow change: highly exposed jobs stand still while all others grow by about ' + d3.format('.0f')(s.growth_rest) + '%.'], ['Open the Jobs Outlook tab for the same US projections, job by job.']]; } };
+    ['The official projection to 2035 is slow change: highly exposed jobs stand still while all others grow by about ' + d3.format('.0f')(s.growth_rest) + '%.'], ['Open the Jobs Outlook tab for the same US projections, job by job.']]; },
+  PAK: () => { const s = first('pak_sum'), d = dash.data('pak_cuts'), a = d.status === 'ok' && ['Towns and cities', 'Countryside'].map((k) => d.data.find((x) => x.name === k)), p = d3.format('.1f'); return s && a && [[p(s.high_pct) + '% of workers are in highly exposed jobs in the national survey, about ' + p(s.high_m) + ' million people. It records each person\'s own job, so this is more precise than the map.', 'Clerks make up ' + s.clerk_share + '% of them.', 'The share is ' + p(a[0].high_pct) + '% in towns and cities and ' + p(a[1].high_pct) + '% in the countryside.'],
+    ['So far, jobs in Pakistan have not followed the US projection. Data entry work grew there.'], ['Be careful with lists of dying jobs made for another country.']]; } };
 dash.draw('tkc', (el) => {
   const r = AJ.countryRow(), w = AJ.worldRow();
   if (!r || !w || dash.data('isco_shares').status !== 'ok') return;
   const fp = (v) => d3.format('.1f')(v) + '%', n = AJ.countryRows().length, rank = AJ.cRank(r), people = (k) => k >= 1000 ? d3.format(',.1f')(k / 1000) + ' million' : k < 1 ? 'fewer than 1,000' : d3.format(',.0f')(k < 100 ? k : Math.round(k / 10) * 10) + ',000';
-  const g = AJ.groupHigh(r).sort((a, b) => b.vals[0] - a.vals[0]), tot = d3.sum(g, (x) => x.vals[0]), top = g[0], share = tot ? Math.round(top.vals[0] / tot * 100) : 0, lead = r.iso3 === 'SGP' ? '2' : String(top.group), by = BY_TOP[lead] || BY_TOP['4']; // Singapore's own table puts professionals first
+  const g = AJ.groupHigh(r).sort((a, b) => b.vals[0] - a.vals[0]), tot = d3.sum(g, (x) => x.vals[0]), top = g[0], share = tot ? Math.round(top.vals[0] / tot * 100) : 0, lead = r.iso3 === 'SGP' ? '2' : r.iso3 === 'PAK' ? '4' : String(top.group), by = BY_TOP[lead] || BY_TOP['4']; // the national tables put professionals first in Singapore and clerks first in Pakistan
   const phys = Math.round(['7', '8', '96'].reduce((a, k) => a + (+r['g' + k] || 0), 0) / r.emp_k * 100), ratio = +r.high_pct / +w.high_pct, side = ratio >= 1.05 ? 1 : ratio <= 0.95 ? -1 : 0;
   const near = [r, ...String(r.near || '').split(',').map((k) => AJ.countryRow(k)).filter(Boolean)].sort((a, b) => +b.high_pct - +a.high_pct), above = AJ.countryRows().filter((x) => +x.high_pct > +w.high_pct).length;
-  const nat = (NATIONAL_POINTS[r.iso3] && NATIONAL_POINTS[r.iso3]()) || [[], [], []], own = !!NATIONAL[r.iso3], lead1 = ['SGP', 'CHN', 'USA'].includes(r.iso3); // their heading uses the national figure, so it comes first
+  const nat = (NATIONAL_POINTS[r.iso3] && NATIONAL_POINTS[r.iso3]()) || [[], [], []], own = !!NATIONAL[r.iso3], lead1 = ['SGP', 'CHN', 'USA', 'PAK'].includes(r.iso3); // their heading uses the national figure, so it comes first
   const word = top.name.replace(/^./, (c) => c.toLowerCase()).replace('clerical support', 'clerical').replace(' & ', ' and ');
   const bold = (t) => { const li = document.createElement('li'), m = t.match(/\d[\d.,]*(%| of (the )?\d+)/); if (!m) { li.textContent = t; return li; } const b = L('b', m[0]); li.append(t.slice(0, m.index), b, t.slice(m.index + m[0].length)); return li; };
   const col = (cls, title, items) => { const d = document.createElement('div'), u = document.createElement('ul'); d.className = 'col ' + cls; u.append(...items.map((t) => cls === 'data' ? bold(t) : L('li', t))); d.append(L('h3', title), u); return d; };
@@ -249,11 +251,12 @@ dash.draw('tkc', (el) => {
       own ? 'Read the national data for ' + the(r) + ' further down before you decide anything.' : 'Look for a national study before you decide anything. None is included here for ' + the(r) + ' yet.', ...nat[2]]));
   // each heading leads with the country's own figure; the three with national data use that data where it is more detailed
   const oneIn = (p) => { const k = 100 / p; return p > 18 ? 'About ' + d3.format('.0f')(p) + '%' : 'About 1 in ' + (k > 30 ? Math.round(k / 5) * 5 : Math.round(k)); }, is = (p) => p > 18 ? ' are ' : ' is ';
-  const sg = first('sg_work'), cn = first('china_sum'), us = first('usa_sum');
+  const sg = first('sg_work'), cn = first('china_sum'), us = first('usa_sum'), pk = first('pak_sum');
   const who = share > 50 ? 'most of them are ' + word : 'the largest group is ' + word;
   const head = L('h2', r.iso3 === 'SGP' && sg ? 'About 1 in ' + Math.round(100 / sg.high_pct) + ' working residents of Singapore is in a highly exposed job, and more of them are professionals than clerks'
     : r.iso3 === 'CHN' && cn ? 'In the 2020 census, about 1 in ' + Math.round(100 / cn.high_pct) + ' workers in China was in a highly exposed job, and the share was highest among people in their late twenties'
     : r.iso3 === 'USA' && us ? 'About 1 in ' + Math.round(100 / us.high_pct) + ' jobs in the United States is highly exposed to AI tools, and office support jobs make up most of them'
+    : r.iso3 === 'PAK' && pk ? 'About 1 in ' + Math.round(20 / pk.high_pct) * 5 + ' workers in Pakistan is in a highly exposed job, and most of them are clerks'
     : oneIn(+r.high_pct) + (+r.high_pct > 18 ? ' of' : '') + ' workers in ' + the(r) + is(+r.high_pct) + 'in ' + (+r.high_pct > 18 ? 'highly exposed jobs' : 'a highly exposed job') + ', and ' + who); head.className = 'headline';
   el.replaceChildren(head, cards);
 });

@@ -449,7 +449,7 @@
       <div class="chart" data-draw="aseang" data-source="asean_groups" role="img" aria-label="Detailed occupation groups with the most highly exposed workers in the selected country" style="min-height:40px"></div>
     </div>
 
-    <div class="block" id="wthere" data-country="MYS,SGP,CHN,USA"><div data-draw="wthere" data-source="work_there world_occ"></div></div>
+    <div class="block" id="wthere" data-country="MYS,SGP,CHN,USA,PAK"><div data-draw="wthere" data-source="work_there world_occ pak_jobs"></div></div>
 
     <div class="national" data-country="MYS">
       <h2 class="nat-h">Malaysia: national sources</h2>
@@ -519,6 +519,7 @@
       </div>
     <div class="national" data-country="CHN" hidden><div data-draw="cn" data-source="china_sum china_groups china_age china_prov china_pay"></div></div>
     <div class="national" data-country="USA" hidden><div data-draw="us" data-source="usa_sum usa_groups usa_edu usa_ahead usa_states usa_firms"></div></div>
+    <div class="national" data-country="PAK" hidden><div data-draw="pk" data-source="pak_sum pak_groups pak_cuts pak_pay pak_test"></div></div>
     <div class="national" data-country="SGP" hidden>
       <h2 class="nat-h">Singapore: national sources</h2>
 
@@ -1509,7 +1510,7 @@
           <tr><td>The <span data-draw="o-c2" data-source="out_tk" data-field="change_n" data-row="0">—</span> jobs called "changing, still growing" employ more people in total than in May 2025.</td><td>Same survey</td><td>Spring 2028</td><td>Not due yet</td></tr>
           <tr><td>Exposure alone still says little: across all jobs, its rank correlation with the change in employment stays between −0.3 and +0.3.</td><td>Same survey</td><td>Spring 2028</td><td>Not due yet</td></tr>
           <tr><td>At least 20 of the <span data-draw="o-b5" data-source="out_tk" data-field="burnt_n" data-row="0">—</span> are still on the list when the next ten-year projection is used.</td><td>Next official projection, same rules</td><td>Autumn 2027</td><td>Not due yet</td></tr>
-        </tbody><tbody data-draw="njscore" data-source="new_jobs_facts chance_rates"></tbody></table></div>
+        </tbody><tbody data-draw="njscore" data-source="new_jobs_facts chance_rates"></tbody><tbody data-draw="pkscore" data-source="pak_sum"></tbody></table></div>
       <p class="note">The full list behind these predictions is saved with its date in the public repository, so it cannot be changed afterwards without a trace. Robots were added to the groups on 28 December; the two groups that these predictions are about stayed the same. The US survey is not built to measure small changes from year to year, so a small miss will be called unclear, not right or wrong.</p>
     </div>
 
@@ -1536,6 +1537,7 @@
         <button data-place="singapore" aria-pressed="false">Singapore</button>
         <button data-place="china" aria-pressed="false">China</button>
         <button data-place="usa" aria-pressed="false">United States</button>
+        <button data-place="pakistan" aria-pressed="false">Pakistan</button>
       </div>
     </div>
     <p class="note">The first column is data. The other two are interpretation.</p>
@@ -1662,6 +1664,7 @@
     </div>
     <div class="block tkp" data-place-block="china" hidden><div data-draw="tkcn" data-source="china_sum china_age china_prov china_pay"></div></div>
     <div class="block tkp" data-place-block="usa" hidden><div data-draw="tkus" data-source="usa_sum usa_groups usa_edu usa_ahead usa_states usa_firms"></div></div>
+    <div class="block tkp" data-place-block="pakistan" hidden><div data-draw="tkpk" data-source="pak_sum pak_cuts pak_pay pak_test"></div></div>
   </section>
 
   <!-- ============ METHOD ============ -->
@@ -1798,7 +1801,7 @@
       <p class="note">All the processed data, scripts and the full AI readiness method are public at <a href="https://github.com/ishafizan/ai-jobs" target="_blank" rel="noopener">github.com/ishafizan/ai-jobs</a>, so every figure here can be checked and rerun. Corrections, and requests for other countries, are welcome as issues there.</p>
     </div>
     <div class="block" id="method-list">
-      <div data-draw="srcfirst"></div><div data-draw="srccn"></div><div data-draw="srcus"></div><div data-draw="srcnj"></div><div data-draw="srccv"></div><div data-draw="srcch"></div><div data-draw="srcom"></div><div data-draw="srclast"></div>
+      <div data-draw="srcfirst"></div><div data-draw="srccn"></div><div data-draw="srcus"></div><div data-draw="srcpk"></div><div data-draw="srcnj"></div><div data-draw="srccv"></div><div data-draw="srcch"></div><div data-draw="srcom"></div><div data-draw="srclast"></div>
     </div>
   </section>
 
@@ -1857,6 +1860,6 @@
 <script src="outlook.js"></script>
 <script src="taskform.js"></script>
 <script src="china.js"></script>
-<script src="usa.js"></script>
+<script src="usa.js"></script><script src="pakistan.js"></script>
 <script src="newjobs.js"></script>
 <script src="converge.js"></script><script src="chances.js"></script><script src="others.js"></script><script src="sources.js"></script>

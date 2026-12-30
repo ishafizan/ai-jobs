@@ -1,7 +1,7 @@
 # ai-jobs: which jobs is AI really coming for?
 It started at home. My daughter was thinking about her future, and most of what I could find about AI and jobs was a scary poster with no source. So I went and read the sources. Then I couldn't stop.
 
-- 712 US jobs, 175 countries, and a closer look at Malaysia, Singapore, China and the United States
+- 712 US jobs, 175 countries, and a closer look at Malaysia, Singapore, China, the United States and Pakistan
 - every figure has a source, and where the answer is "nobody knows", it says so
 - free and open, with no ads and no sign-up
 - made by a team of one. I am also the tea lady
@@ -25,7 +25,7 @@ Signed out, the Claude version shows only a sign-in message. The backup version 
 | For students and parents | School subjects and the jobs that rely on them (712 US occupations: salary, exposure, and a two-subject picker). How far to study: salary, exposure and outlook by study level. Plan A and plan B for 44 courses: the jobs each leads to and the closest other jobs. All three also show AI readiness (II-Build and II-Assure), worked out for the 712 occupations. Fields of study (ISCED-F 2013), the graduate jobs they lead to, and, where a national tracer study exists, graduate employment by field. |
 | Jobs Outlook | A prediction for 2035. One chart that answers four widely shared questions about losing a job to AI: 712 US jobs sorted into six groups by AI exposure, chatbot use, what robots can do, and the official job projection to 2035. Also cooler jobs for people whose job is burnt, openings and jobs growing fast now, courses, ten jobs not yet on the US job list (predictions from an AI model, each with a chance and a check), how the chances of all sixteen predictions were set, what eight other AI models said about them, where unlike jobs already share titles and six pairs that could converge next, and dated predictions that can be checked later. |
 | Countries | 175 countries on one map (ILO exposure levels applied to ILO modelled employment by occupation group, 2025), a searchable country picker, and takeaways for every country in three cards: what the data shows, what it means, and what to consider. ASEAN countries add a comparison from detailed occupation groups. Malaysia adds national sources: TalentCorp, DOSM and the Ministry of Higher Education. Singapore adds the Ministry of Manpower's detailed occupation table and its survey of firms using AI, the finance jobs map for generative AI, and the joint graduate survey. China adds the 2020 census (73 occupation groups, 31 provinces, age), pay by kind of job, and what studies of job adverts show. The United States adds 820 occupations counted one by one, all 50 states, entry education, the official projection to 2035 and the Census Bureau's survey of firms. For people looking for work, "Working in ..." shows any of 76 jobs in the selected country: pay, shortage list, work pass and, for China, the Chinese job title. |
-| Key takeaways | What the data shows, what it means and what to consider, for the world, Malaysia, Singapore, China and the United States. |
+| Key takeaways | What the data shows, what it means and what to consider, for the world, Malaysia, Singapore, China, the United States and Pakistan. |
 | Data sources | How the analysis works, four widely shared "AI will take your job" posters checked against the data, and every source. |
 
 ## A look inside
@@ -198,9 +198,11 @@ The skills they may need, on the two AI readiness scores. Circle size is the cha
 
 The projection covers the United States only and counts every cause, not only AI. No forecast is made for Malaysia or Singapore.
 
-**Working in Malaysia, Singapore, China or the United States**: look up any of 76 jobs in the selected country. Countries with national data are outlined in amber on the map.
+**Working in Malaysia, Singapore, China, the United States or Pakistan**: look up any of 76 jobs in the selected country (37 in Pakistan, where the survey is smaller). Countries with national data are outlined in amber on the map.
 
 ![Software developers in China: how common, pay, shortage list and work pass](docs/img/working-there.png)
+
+**Pakistan: a labour force survey of 99,555 workers.** About 2.4% are in highly exposed jobs (4.7% in towns and cities). The section also tests whether jobs in Pakistan follow the US projection. So far they do not: the rank correlation across 93 jobs is 0.02.
 
 **China: workers by occupation group and exposure**, from the 2020 census. About 8.9% of workers were in highly exposed jobs. The range is 6.3% to 12.5%, because the census does not say how many people do each job inside a group.
 
@@ -268,6 +270,7 @@ python3 scripts/other_models.py       # what eight other AI models answered (run
 python3 scripts/growing.py            # jobs growing fast now: Malaysia, United States, Singapore -> data/processed/growing*.json
 python3 scripts/new_jobs.py           # ten predicted jobs, four earlier jobs that were once new, early signs (run outlook.py, usa.py and chances.py first) -> data/processed/new_jobs*.json, data/history/
 python3 scripts/converge.py          # shared job titles between unlike jobs, six predicted convergences (run outlook.py and chances.py first) -> data/processed/converge*, data/history/
+python3 scripts/pakistan.py          # Pakistan: Labour Force Surveys 2024-25 and 2020-21 -> data/processed/pak_*.json (download the survey files first, see the script)
 python3 scripts/working_there.py     # "Working in ..." cards (run china.py first; reads usa.py) -> data/processed/work_there.json
 python3 scripts/poster4.py           # Poster 4's scores against the source data
 npm install && node scripts/map_paths.mjs   # world map shapes, map positions, nearest neighbours
@@ -368,6 +371,8 @@ The page in `dashboard/` was written for Claude's artifact runtime, whose `dash`
 | Ministry of Manpower, Singapore, Comprehensive Labour Force Survey, *Number of Employed Residents by Detailed Occupation and Sex* (stats.mom.gov.sg) | Singapore residents by occupation group, 2025 | Per the publisher's terms; cite MRSD, MOM |
 | Ministry of Manpower, Singapore, *Labour Market Report Third Quarter 2026* press release | Changes reported by firms using AI | Figures quoted with citation |
 | MAS and IBF, *Generative AI Jobs Transformation Map* for financial services (2025) | Finance job titles and impact groups | Titles quoted with citation; functions and occupation matches are this project's |
+| Pakistan Bureau of Statistics, *Labour Force Survey* 2024-25 and 2020-21 (survey records and tables 17 and 46) | Pakistan: workers by occupation, pay, test against the US projection | Totals worked out for this project; the survey records are not redistributed |
+| State Bank of Pakistan, read through Profit by Pakistan Today (21 July 2026) | Pakistan: freelance income | Figures quoted with citation |
 | National Bureau of Statistics of China, *China Population Census Yearbook 2020* (tables 4-6 and 4-7) and average pay 2025 (15 May 2026) | China: workers by occupation, pay | Figures quoted with citation |
 | PwC, Bloomberg News, ShanghaiTech University (job adverts), MyCOS (graduates), all 2026 | China: published findings | Findings quoted with citation |
 | US Census Bureau, *Business Trends and Outlook Survey*, 17 December 2026 (read through a published summary) | What US firms that use AI report | Figures quoted with citation |
