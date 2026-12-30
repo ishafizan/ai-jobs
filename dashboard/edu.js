@@ -170,11 +170,17 @@ dash.calc('subj_tk', {
  ['j-np', 'non_pay', num], ['j-de', 'deg_ex', f2], ['j-ne', 'non_ex', f2], ['j-mech', 'mech'], ['j-non', 'non'], ['j-mechp', 'mech_pay', num], ['j-all', 'n'], ['j-mc', 'mc', f0], ['j-mnc', 'mnc', f0], ['j-cnm', 'cnm', f0], ['j-phb', 'phys_b', f0], ['j-enb', 'eng_b', f0], ['j-lawa', 'law_a', f0], ['j-allb', 'all_b', f0], ['j-alla', 'all_a', f0]].forEach(([n, f, m]) => AJ.val(n, 'subj_tk', f, m));
 
 const picked = () => [AJ.state.s1, AJ.state.s2].filter(Boolean);
-AJ.selSubj = (a, b) => {
+// the takeaways and the job list change height above the chart, so keep the part being used where it is on the screen
+const inPlace = (fn) => {
+  const t = window.event && window.event.target, box = (t && t.closest && t.closest('#edu-pick, #edu-subjects')) || document.getElementById('edu-pick'), y0 = box ? box.getBoundingClientRect().top : 0;
+  fn(); if (box) window.scrollBy(0, box.getBoundingClientRect().top - y0);
+};
+AJ.selSubj = (a, b) => inPlace(() => {
   AJ.state.s1 = a || b || null; AJ.state.s2 = a && b && a !== b ? b : null; AJ.state.sall = false;
   document.querySelectorAll('[data-clear="subj"]').forEach((x) => { x.disabled = !AJ.state.s1; });
-  ['subjmap', 'subjpick', 'subjline', 'subjtab'].forEach((n) => dash.draw(n));
-};
+  document.querySelectorAll('[data-subjall]').forEach((d) => { const h = d.querySelector('summary'), on = !!AJ.state.s1; if (h && h.hidden === on) { h.hidden = !on; d.open = !on; } }); // fold the general takeaways while a subject is chosen
+  ['subjmap', 'subjpick', 'subjline', 'subjtab', 'subjtake', 'subjsay'].forEach((n) => dash.draw(n));
+});
 const both = () => dash.data('subjects').data.filter((r) => LV[AJ.state.slevel](r) && picked().every((s) => uses(r, s)));
 
 dash.draw('subjmap', (el) => {
@@ -242,7 +248,7 @@ dash.draw('subjline', (el) => {
   if (!picked().length) { el.textContent = 'Pick one or two subjects to list the jobs that rely on them, or try one of the examples.'; return; }
   const a = both(), all = s.data.find((r) => r.level === AJ.state.slevel && r.subject === 'All jobs'), p = picked();
   const who = p.join(' and ') + (p.length > 1 ? ', used together' : '');
-  if (!a.length) { el.textContent = who + ': no job on this list relies on both at this study level.'; return; }
+  if (!a.length) { el.textContent = who + ': no job on this list relies on ' + (p.length > 1 ? 'both' : 'it') + ' at this study level.'; return; }
   const n = a.length + (a.length === 1 ? ' job' : ' jobs');
   el.textContent = who + ': ' + n + ', median US salary ' + money(d3.median(a, (r) => +r.pay)) + ', average exposure ' + f2(d3.mean(a, (r) => +r.exposure)) + ', average II-Build ' + f0(d3.mean(a, (r) => +r.ii_build)) + ' and II-Assure ' + f0(d3.mean(a, (r) => +r.ii_assure)) + '. The typical job at this level: ' + money(all.pay) + ', ' + f2(all.exposure) + ', ' + f0(all.ii_build) + ' and ' + f0(all.ii_assure) + '.' + (a.length < MIN ? ' With so few jobs, treat the figures as examples.' : '');
 });
@@ -257,12 +263,65 @@ dash.draw('subjtab', (el) => {
   el.appendChild(t);
   if (a.length > 12) { const b = document.createElement('button'); b.className = 'btn'; b.textContent = AJ.state.sall ? 'Show the first 12' : 'Show all ' + a.length + ' jobs'; b.addEventListener('click', () => { AJ.state.sall = !AJ.state.sall; dash.draw('subjtab'); }); el.appendChild(b); }
 });
+// ---------- key takeaways for the chosen subject or pair, worked out from the data by rule ----------
+// Salaries within 5% of each other count as about the same, and so do average exposure scores within 0.03. Groups under MIN jobs get no median.
+const FIELD = { 11: 'management', 13: 'business and finance', 15: 'computing and maths', 17: 'engineering and architecture', 19: 'science and social science', 21: 'social services', 23: 'law', 25: 'education', 27: 'arts, design and media', 29: 'health care', 31: 'health care support', 33: 'protective services', 35: 'food service', 37: 'cleaning and grounds care', 39: 'personal care', 41: 'sales', 43: 'office support', 45: 'farming, fishing and forestry', 47: 'construction', 49: 'installation and repair', 51: 'production', 53: 'transport' };
+const payGap = (v, base) => v > base * 1.05 ? 1 : v < base * 0.95 ? -1 : 0, expGap = (v, base) => v - base > 0.03 ? 1 : v - base < -0.03 ? -1 : 0;
+const low = (s) => s === 'English' ? s : s === 'Mechanical' ? 'mechanical knowledge' : s.toLowerCase(), upper = (s) => s[0].toUpperCase() + s.slice(1);
+const takeFor = (jobs) => { // returns the headline and the five lists; *stars* mark bold
+  const deg = AJ.state.slevel === 'deg', every = jobs.filter(LV[AJ.state.slevel]), a = both(), n = a.length, p = picked(), pair = p.length > 1;
+  const on = (pair ? 'both ' : '') + p.map(low).join(' and '), it = pair ? 'this pair' : 'the subject', them = deg ? 'degree jobs' : 'jobs reached through a diploma or training', typical = deg ? 'the typical degree job' : 'the typical job at this level';
+  const med = (g) => d3.median(g, (r) => +r.pay), avg = (g, k) => d3.mean(g, (r) => +r[k]), alone = (s) => every.filter((r) => uses(r, s)).length, later = p.filter((s) => !SCHOOL.has(s));
+  const count = '*' + n + ' of ' + every.length + '* ' + them + (n === 1 ? ' relies on ' : ' rely on ') + on + '.';
+  const us = 'The salaries are from the US. Read them as a ranking of jobs, not as pay to expect at home.', cause = 'The figures show which jobs rely on ' + on + '. They do not show that ' + it + ' causes the pay.';
+  const wider = pair ? 'Compare with one subject at a time: ' + low(p[0]) + ' alone counts for ' + alone(p[0]) + ' jobs, ' + low(p[1]) + ' for ' + alone(p[1]) + '.' : 'Pick a second subject your child does well in, and see which jobs use both.';
+  const ask = 'Ask the school which subject combinations keep these courses open.', lead = later.map((s) => upper(low(s)) + ' is usually studied after school. Ask which school subjects lead to it.');
+  const there = jobs.filter((r) => !LV[AJ.state.slevel](r) && p.every((s) => uses(r, s))).length;
+  if (n < MIN) return { head: n ? 'Only ' + n + (n === 1 ? ' job' : ' jobs') + ' on this list ' + (n === 1 ? 'relies on ' : 'rely on ') + on : 'No job on this list relies on ' + on,
+    data: n ? [count, 'That is too few for a typical salary or exposure score, so read them as examples only.', 'By salary: ' + a.slice().sort((x, y) => y.pay - x.pay).map((r) => r.job + ' (' + money(r.pay) + ')').join('; ') + '.'] : ['None of the ' + every.length + ' ' + them + ' relies on ' + on + '.'],
+    stu: [(n ? 'A short' : 'An empty') + ' list does not make it a wrong choice. A job counts only if it rates ' + (pair ? 'each subject' : 'the subject') + ' 3.5 or more out of 5, so other jobs may still use it a little.'],
+    stuDo: [...(there >= MIN ? ['Try the other study level: ' + there + ' jobs there rely on ' + on + '.'] : []), pair ? 'Change one of the two subjects to see a longer list.' : n ? 'Look at the other subjects these jobs rely on, in the list below.' : 'Pick another subject to see its jobs.', ...lead],
+    par: [n ? us : 'The list covers US jobs. An empty result does not mean that ' + it + ' has no use at work.'], parDo: n || pair ? [wider, ask] : [ask] };
+  const z4 = a.filter((r) => +r.zone === 4), z5 = a.filter((r) => +r.zone === 5), has4 = deg && z4.length >= MIN, has5 = deg && z5.length >= MIN, long = z5.length > n / 2, usual = (z) => med(every.filter((r) => +r.zone === z));
+  const pay = med(a), payAll = med(every), P = payGap(pay, payAll), ex = avg(a, 'exposure'), exAll = avg(every, 'exposure'), X = expGap(ex, exAll), G4 = has4 ? payGap(med(z4), usual(4)) : null;
+  const paid = 'pay ' + (P > 0 ? 'more than ' : P < 0 ? 'less than ' : 'about the same as ') + typical, reach = X > 0 ? 'are more exposed to AI tools' : X < 0 ? 'are less exposed to AI tools' : 'are about as exposed to AI tools';
+  const head = 'Jobs that rely on ' + on + ' ' + (P > 0 && has5 && G4 !== null && G4 <= 0 ? 'pay more mainly where postgraduate study is needed' : long ? paid + ', and most need postgraduate study' : paid + (P && P === X ? ', but ' : ' and ') + reach);
+  const part = (g, z, what) => g.length >= MIN ? 'Where ' + what + ' is usual (' + g.length + ' jobs), the median is *' + money(med(g)) + '*, against ' + money(usual(z)) + ' for all such jobs.' : g.length ? 'Only ' + g.length + ' of them usually ' + (g.length === 1 ? 'asks' : 'ask') + ' for ' + what + ', too few for a typical salary.' : 'None of them usually asks for ' + what + '.';
+  const top = d3.greatest(d3.rollups(a, (g) => g.length, (r) => r.soc.slice(0, 2)), (g) => g[1]), band = (b) => a.filter((r) => r.band === b).length;
+  const beside = [...SCHOOL].filter((s) => s !== 'English' && !p.includes(s)).map((s) => [s, a.filter((r) => uses(r, s)).length]).filter((g) => g[1] >= n / 4).sort((x, y) => y[1] - x[1]).slice(0, 2);
+  const other = deg ? 'other first-degree jobs' : 'other jobs at this level', G = deg ? G4 : P, start = deg ? 'With a first degree alone, these jobs' : 'These jobs';
+  return { head,
+    data: [count, 'Their median salary is *' + money(pay) + '*, against ' + money(payAll) + ' for ' + typical + '.', ...(deg ? [part(z4, 4, 'a first degree'), part(z5, 5, 'postgraduate study')] : []),
+      'The largest group is ' + (FIELD[top[0]] || 'other work') + ': ' + top[1] + ' of the ' + n + '.',
+      'Their average AI exposure score is *' + f2(ex) + '*, against ' + f2(exAll) + '. By level: ' + band('Not exposed') + ' not exposed, ' + band('Minimal') + ' minimal, ' + band('Moderate') + ' moderate, ' + band('High') + ' high.',
+      'On the AI readiness index they average *' + f0(avg(a, 'ii_build')) + '* for AI engineering (II-Build; all ' + (deg ? 'degree jobs' : 'jobs at this level') + ': ' + f0(avg(every, 'ii_build')) + ') and *' + f0(avg(a, 'ii_assure')) + '* for compliance and regulatory work (II-Assure, experimental; all: ' + f0(avg(every, 'ii_assure')) + ').'],
+    stu: [...(G === null ? [] : [start + (G > 0 ? ' typically pay more than ' + other + '.' : G < 0 ? ' typically pay less than ' + other + '.' : ' pay about the same as ' + other + '.')]),
+      ...(has4 && has5 && payGap(med(z5), med(z4)) > 0 ? ['The higher salaries come with longer study.'] : deg && !has4 && long ? ['Most of these jobs ask for study beyond a first degree.'] : []),
+      X < 0 ? 'AI tools reach less of this work than of ' + typical + '. That lowers one risk; it does not promise a job.' : X > 0 ? 'AI tools reach more of this work than of ' + typical + '. That does not make it a wrong choice: it means AI skills and a second subject matter more.' : 'AI exposure is close to that of ' + typical + ', so it is not a reason to choose or drop ' + it + '.'],
+    stuDo: [...(beside.length ? ['Keep ' + beside.map((g) => low(g[0])).join(' and ') + ' in view: ' + beside.map((g) => g[1]).join(' and ') + ' of these ' + n + ' jobs rely on ' + (beside.length > 1 ? 'them' : 'it') + ' too.'] : []), 'Read the list of jobs below, and ask yourself which of them you would want to do.',
+      ...(deg && long ? ['Look up how long the jobs you like take to train for, and whether they need a licence.'] : []), ...lead],
+    par: [...(deg ? [long ? '*' + z5.length + ' of ' + n + '* usually ask for postgraduate study, which means more years of study before a full salary.' : '*' + z4.length + ' of ' + n + '* usually ask for a first degree and no more.'] : []), cause, us],
+    parDo: [wider, ask, ...(deg && long ? ['Weigh the length and cost of study as well as the salary.'] : [])] };
+};
+dash.draw('subjtake', (el) => {
+  el.replaceChildren(); const d = dash.data('subjects'); if (d.status !== 'ok' || !d.data.length || !picked().length) return;
+  const t = takeFor(d.data), make = (tag, cls, ...kids) => { const x = document.createElement(tag); if (cls) x.className = cls; x.append(...kids); return x; };
+  const list = (a) => make('ul', '', ...a.map((s) => make('li', '', ...s.split('*').map((w, i) => i % 2 ? make('b', '', w) : w))));
+  const col = (cls, title, a, b) => make('div', cls, make('h3', '', title), list(a), ...(b ? [make('h4', '', 'What to consider'), list(b)] : []));
+  el.append(make('h2', 'headline', t.head), make('div', 'three', col('col data', 'What the data shows', t.data), col('col', 'What it means for students', t.stu, t.stuDo), col('col', 'What it means for parents', t.par, t.parDo)));
+});
+let said = false; // one short line for everyone, read out by screen readers
+dash.draw('subjsay', (el) => {
+  const p = picked(); if (p.length) said = true; if (!said) { el.textContent = ''; return; }
+  const s = 'The key takeaways above now cover ' + (p.length ? p.map(low).join(' and ') + ', for jobs ' + (AJ.state.slevel === 'deg' ? 'that usually need a degree.' : 'reached through a diploma or training.') : 'all subjects again.');
+  if (el.textContent !== s) el.textContent = s;
+});
 document.querySelectorAll('[data-clear="subj"]').forEach((b) => b.addEventListener('click', () => AJ.selSubj(null, null)));
-document.querySelectorAll('.aj [data-slevel]').forEach((b) => b.addEventListener('click', () => {
+document.querySelectorAll('.aj [data-slevel]').forEach((b) => b.addEventListener('click', () => inPlace(() => {
   AJ.state.slevel = b.dataset.slevel; AJ.state.sall = false;
   document.querySelectorAll('.aj [data-slevel]').forEach((x) => x.setAttribute('aria-pressed', x.dataset.slevel === b.dataset.slevel ? 'true' : 'false'));
-  ['subjmap', 'subjwhy', 'subjfew', 'subjpick', 'subjline', 'subjtab'].forEach((n) => dash.draw(n));
-}));
+  ['subjmap', 'subjwhy', 'subjfew', 'subjpick', 'subjline', 'subjtab', 'subjtake', 'subjsay'].forEach((n) => dash.draw(n));
+})));
 document.querySelectorAll('.aj [data-sx]').forEach((b) => b.addEventListener('click', () => {
   AJ.state.sx = b.dataset.sx; document.querySelectorAll('.aj [data-sx]').forEach((x) => x.setAttribute('aria-pressed', x === b ? 'true' : 'false')); dash.draw('subjmap');
 }));
