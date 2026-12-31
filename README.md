@@ -204,6 +204,8 @@ The projection covers the United States only and counts every cause, not only AI
 
 **Pakistan: a labour force survey of 99,555 workers.** About 2.4% are in highly exposed jobs (4.7% in towns and cities). The section also tests whether jobs in Pakistan follow the US projection. So far they do not: the rank correlation across 93 jobs is 0.02.
 
+**Governments, their own jobs, and AI**: for ten countries, what happened to government jobs and how staff are being trained in AI, each with what is counted, the date and the source. The countries count different things, so they are not ranked. The sources do not say that AI caused the cuts.
+
 **China: workers by occupation group and exposure**, from the 2020 census. About 8.9% of workers were in highly exposed jobs. The range is 6.3% to 12.5%, because the census does not say how many people do each job inside a group.
 
 ![Chinese occupation groups by exposure level](docs/img/china-groups.png)
@@ -271,6 +273,7 @@ python3 scripts/growing.py            # jobs growing fast now: Malaysia, United 
 python3 scripts/new_jobs.py           # ten predicted jobs, four earlier jobs that were once new, early signs (run outlook.py, usa.py and chances.py first) -> data/processed/new_jobs*.json, data/history/
 python3 scripts/converge.py          # shared job titles between unlike jobs, six predicted convergences (run outlook.py and chances.py first) -> data/processed/converge*, data/history/
 python3 scripts/pakistan.py          # Pakistan: Labour Force Surveys 2024-25 and 2020-21 -> data/processed/pak_*.json (download the survey files first, see the script)
+python3 scripts/government.py        # government jobs and AI training of staff, ten countries, typed from the sources named in it -> data/processed/government_ai.json
 python3 scripts/working_there.py     # "Working in ..." cards (run china.py first; reads usa.py) -> data/processed/work_there.json
 python3 scripts/poster4.py           # Poster 4's scores against the source data
 npm install && node scripts/map_paths.mjs   # world map shapes, map positions, nearest neighbours
@@ -373,6 +376,7 @@ The page in `dashboard/` was written for Claude's artifact runtime, whose `dash`
 | MAS and IBF, *Generative AI Jobs Transformation Map* for financial services (2025) | Finance job titles and impact groups | Titles quoted with citation; functions and occupation matches are this project's |
 | Pakistan Bureau of Statistics, *Labour Force Survey* 2024-25 and 2020-21 (survey records and tables 17 and 46) | Pakistan: workers by occupation, pay, test against the US projection | Totals worked out for this project; the survey records are not redistributed |
 | State Bank of Pakistan, read through Profit by Pakistan Today (21 July 2026) | Pakistan: freelance income | Figures quoted with citation |
+| Official statistics, budgets and replies to parliament of ten governments, some read in the press (listed with links in `scripts/government.py`) | Government jobs and AI training of staff | Figures quoted with citation |
 | National Bureau of Statistics of China, *China Population Census Yearbook 2020* (tables 4-6 and 4-7) and average pay 2025 (15 May 2026) | China: workers by occupation, pay | Figures quoted with citation |
 | PwC, Bloomberg News, ShanghaiTech University (job adverts), MyCOS (graduates), all 2026 | China: published findings | Findings quoted with citation |
 | US Census Bureau, *Business Trends and Outlook Survey*, 17 December 2026 (read through a published summary) | What US firms that use AI report | Figures quoted with citation |

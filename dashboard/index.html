@@ -411,7 +411,7 @@
 
     <div class="block" id="c-takeaways">
       <details class="kt" open><summary><svg class="ico bulb" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1a4.5 4.5 0 0 0-2.6 8.2c.4.3.6.7.6 1.2V11h4v-.6c0-.5.2-.9.6-1.2A4.5 4.5 0 0 0 8 1zM6 12.5h4V13a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1z"/></svg>Key takeaways <span class="ktv" data-draw="tkc-h" data-source="country_exp">—</span></summary>
-      <div data-draw="tkc" data-source="country_exp isco_shares tk_my tk sg_work sg_firms china_sum china_age usa_sum usa_firms"></div>
+      <div data-draw="tkc" data-source="country_exp isco_shares tk_my tk sg_work sg_firms china_sum china_age usa_sum usa_firms gov_ai"></div>
       <p class="note">The first column is data. The other two are interpretation, not tested advice. Written by the same rules for every country. They describe exposure to AI tools that read, write and summarise, not a forecast of job losses.</p>
       </details>
     </div>
@@ -449,6 +449,7 @@
       <div class="chart" data-draw="aseang" data-source="asean_groups" role="img" aria-label="Detailed occupation groups with the most highly exposed workers in the selected country" style="min-height:40px"></div>
     </div>
 
+    <div class="block" id="c-gov" data-embeddable><div data-draw="gov" data-source="gov_ai gov_sum"></div></div>
     <div class="block" id="wthere" data-country="MYS,SGP,CHN,USA,PAK"><div data-draw="wthere" data-source="work_there world_occ pak_jobs"></div></div>
 
     <div class="national" data-country="MYS">
@@ -1805,7 +1806,7 @@
       <p class="note">All the processed data, scripts and the full AI readiness method are public at <a href="https://github.com/ishafizan/ai-jobs" target="_blank" rel="noopener">github.com/ishafizan/ai-jobs</a>, so every figure here can be checked and rerun. Corrections, and requests for other countries, are welcome as issues there.</p>
     </div>
     <div class="block" id="method-list">
-      <div data-draw="srcfirst"></div><div data-draw="srccn"></div><div data-draw="srcus"></div><div data-draw="srcpk"></div><div data-draw="srcnj"></div><div data-draw="srccv"></div><div data-draw="srcch"></div><div data-draw="srcom"></div><div data-draw="srclast"></div>
+      <div data-draw="srcfirst"></div><div data-draw="srccn"></div><div data-draw="srcus"></div><div data-draw="srcpk"></div><div data-draw="srcgov"></div><div data-draw="srcnj"></div><div data-draw="srccv"></div><div data-draw="srcch"></div><div data-draw="srcom"></div><div data-draw="srclast"></div>
     </div>
   </section>
 
@@ -1864,6 +1865,6 @@
 <script src="outlook.js"></script>
 <script src="taskform.js"></script>
 <script src="china.js"></script>
-<script src="usa.js"></script><script src="pakistan.js"></script>
+<script src="usa.js"></script><script src="pakistan.js"></script><script src="government.js"></script>
 <script src="newjobs.js"></script>
 <script src="converge.js"></script><script src="chances.js"></script><script src="others.js"></script><script src="sources.js"></script>

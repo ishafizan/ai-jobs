@@ -24,7 +24,7 @@ AJ.selCountry = (iso) => {
   if (!iso) return;
   AJ.state.country = iso; AJ.state.msel = null; AJ.state.gsel = null;
   AJ.applyCountry();
-  ['cmap', 'cnpick', 'cpick', 'clede', 'cgroups', 'crank', 'tkc', 'fieldstrip', 'tkc-h', 'cnat', 'csel', 'asean', 'asean-h', 'aseang', 'wthere'].forEach((n) => dash.draw(n));
+  ['cmap', 'cnpick', 'cpick', 'clede', 'cgroups', 'crank', 'tkc', 'fieldstrip', 'tkc-h', 'cnat', 'csel', 'asean', 'asean-h', 'aseang', 'gov', 'wthere'].forEach((n) => dash.draw(n));
   // charts in the country's own section were hidden until now: draw them at the right width
   [...new Set([...document.querySelectorAll('.national[data-country="' + iso + '"] [data-draw]')].map((e) => e.dataset.draw))].forEach((n) => dash.draw(n));
 };
@@ -258,7 +258,7 @@ dash.draw('tkc', (el) => {
     : r.iso3 === 'USA' && us ? 'About 1 in ' + Math.round(100 / us.high_pct) + ' jobs in the United States is highly exposed to AI tools, and office support jobs make up most of them'
     : r.iso3 === 'PAK' && pk ? 'About 1 in ' + Math.round(20 / pk.high_pct) * 5 + ' workers in Pakistan is in a highly exposed job, and most of them are clerks'
     : oneIn(+r.high_pct) + (+r.high_pct > 18 ? ' of' : '') + ' workers in ' + the(r) + is(+r.high_pct) + 'in ' + (+r.high_pct > 18 ? 'highly exposed jobs' : 'a highly exposed job') + ', and ' + who); head.className = 'headline';
-  el.replaceChildren(head, cards);
+  el.replaceChildren(head, cards, ...(AJ.govLink ? AJ.govLink() : [])); // the link comes from government.js, for countries with a card
 });
 
 AJ.applyCountry();
