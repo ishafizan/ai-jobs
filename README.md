@@ -8,7 +8,9 @@ It started at home. My daughter was thinking about her future, and most of what 
 
 An open, source-checked analysis of which occupations are most exposed to AI tools, what that means for each country's workforce, and how close each job's skills are to AI engineering and to compliance work, using **Ishafizan's Index of AI readiness (II)**. Everything here comes from public data, and every figure can be rerun from this repository.
 
-**Live dashboard: [main version on Claude](https://claude.ai/artifact/EdWjQQvNJ1tbs3mAFwDVte)** · **Backup, no account needed:** [ishafizan.github.io/ai-jobs](https://ishafizan.github.io/ai-jobs/) · **Run it locally:** see [View the dashboard on your computer](#view-the-dashboard-on-your-computer)
+**Live dashboard: [main version on Claude](https://claude.ai/artifact/EdWjQQvNJ1tbs3mAFwDVte)** · **Backup, no account needed:** [jobsandai.github.io](https://jobsandai.github.io/) · **Run it locally:** see [View the dashboard on your computer](#view-the-dashboard-on-your-computer)
+
+**Follow on Facebook:** [Jobs and AI](https://www.facebook.com/jobsandai), for short posts on what the data shows.
 
 **If you have a Claude account, you can also ask the dashboard about your own job:** https://claude.ai/artifact/EdWjQQvNJ1tbs3mAFwDVte
 
@@ -228,7 +230,7 @@ The projection covers the United States only and counts every cause, not only AI
 
 ## View the dashboard on your computer
 
-The [backup version](https://ishafizan.github.io/ai-jobs/) of the dashboard runs from this repository on GitHub Pages. You can run the same page and data on your own computer, with no build step and no internet connection needed.
+The [backup version](https://jobsandai.github.io/) of the dashboard runs from this repository on GitHub Pages. You can run the same page and data on your own computer, with no build step and no internet connection needed.
 
 1. Get the code:
    ```bash
@@ -408,7 +410,7 @@ What a contribution really buys is time, and time is how the next country gets a
 
 Contributions are voluntary and do not buy access, features or influence over the analysis.
 
-**From Malaysia:** a DuitNow QR code for Malaysian banks and e-wallets is in the [*Donate* tab](https://ishafizan.github.io/ai-jobs/#donate) of the dashboard. On a phone, take a screenshot of it and upload it from your gallery on the scan screen of your app.
+**From Malaysia:** a DuitNow QR code for Malaysian banks and e-wallets is in the [*Donate* tab](https://jobsandai.github.io/#donate) of the dashboard. On a phone, take a screenshot of it and upload it from your gallery on the scan screen of your app.
 
 **PayPal:** [open the PayPal page](https://www.paypal.com/qrcodes/p2pqrc/2HJV9V8899ZCJ). The payment goes to Ishafizan bin Ishak.
 
