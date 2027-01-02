@@ -4,6 +4,7 @@ const AJ = window.AJ;
 const L = (t, s) => AJ.line(t, s);
 AJ.state.country = AJ.state.country || 'MYS';
 const the = (r) => (/^(United |Netherlands|Philippines|Bahamas|Gambia|Maldives|Comoros|Solomon |Central African|Dominican Rep|Democratic Rep|Russian Fed|Syrian|Lao People|Channel |Occupied|Congo)/.test(r.name) ? 'the ' : '') + r.name.replace(' of America', ''); // country name inside a sentence
+AJ.the = the;
 const NATIONAL = { MYS: 'DOSM, TalentCorp and the Ministry of Higher Education', SGP: 'the Ministry of Manpower, the finance jobs map for generative AI and the joint graduate survey', CHN: 'the 2020 population census and the National Bureau of Statistics', USA: 'the Bureau of Labor Statistics and the Census Bureau', PAK: 'the Labour Force Survey 2024-25' };
 
 AJ.countryRows = () => (dash.data('country_exp').data || []).filter((r) => r.iso3 !== 'WLD');
@@ -24,7 +25,7 @@ AJ.selCountry = (iso) => {
   if (!iso) return;
   AJ.state.country = iso; AJ.state.msel = null; AJ.state.gsel = null;
   AJ.applyCountry();
-  ['cmap', 'cnpick', 'cpick', 'clede', 'cgroups', 'crank', 'tkc', 'fieldstrip', 'tkc-h', 'cnat', 'csel', 'asean', 'asean-h', 'aseang', 'gov', 'wthere'].forEach((n) => dash.draw(n));
+  ['cmap', 'cnpick', 'cpick', 'clede', 'cgroups', 'crank', 'tkc', 'fieldstrip', 'tkc-h', 'cnat', 'csel', 'asean', 'asean-h', 'aseang', 'gov', 'cdemand', 'wthere'].forEach((n) => dash.draw(n));
   // charts in the country's own section were hidden until now: draw them at the right width
   [...new Set([...document.querySelectorAll('.national[data-country="' + iso + '"] [data-draw]')].map((e) => e.dataset.draw))].forEach((n) => dash.draw(n));
 };
@@ -81,7 +82,7 @@ dash.draw('cnpick', (el) => {
 });
 dash.draw('cnat', (el) => {
   const r = AJ.countryRow();
-  el.textContent = r ? (NATIONAL[r.iso3] ? the(r).replace(/^t/, 'T') + ' also has national sources (' + NATIONAL[r.iso3] + '), shown below the core estimate.' : 'No national study is included for ' + the(r) + ' yet, so only the core estimate is shown. Suggestions for official national sources are welcome on the project\'s GitHub page.') : '';
+  el.textContent = r ? (NATIONAL[r.iso3] ? the(r).replace(/^t/, 'T') + ' also has national sources (' + NATIONAL[r.iso3] + '), shown below the core estimate.' : 'No national study is included for ' + the(r) + ' yet, so only the core estimate' + (AJ.hasDemand && AJ.hasDemand(r.iso3) ? ' and job adverts by field are' : ' is') + ' shown. Suggestions for official national sources are welcome on the project\'s GitHub page.') : '';
   if (r && NATIONAL[r.iso3]) { const b = document.createElement('button'); b.type = 'button'; b.className = 'lnk'; b.textContent = 'Go to the national data for ' + the(r); b.addEventListener('click', () => document.getElementById('wthere')?.scrollIntoView({ block: 'start' })); el.append(' ', b); }
 });
 

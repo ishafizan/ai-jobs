@@ -1,0 +1,280 @@
+iso3,field,yoy,end
+USA,ALL,4.8,2026-12-04
+USA,Accounting,-2.7,2026-12-04
+USA,Administrative Assistance,2.1,2026-12-04
+USA,Architecture,8.9,2026-12-04
+USA,Arts & Entertainment,13.4,2026-12-04
+USA,Aviation,14.9,2026-12-04
+USA,Personal Care & Home Health,9.0,2026-12-04
+USA,Childcare,-1.8,2026-12-04
+USA,Construction,10.3,2026-12-04
+USA,Customer Service,1.8,2026-12-04
+USA,Driving,-0.5,2026-12-04
+USA,Education & Instruction,-6.1,2026-12-04
+USA,Civil Engineering,5.8,2026-12-04
+USA,Electrical Engineering,33.1,2026-12-04
+USA,Industrial Engineering,39.4,2026-12-04
+USA,Mechanical Engineering,44.1,2026-12-04
+USA,Banking & Finance,12.8,2026-12-04
+USA,Food Preparation & Service,-1.0,2026-12-04
+USA,Hospitality & Tourism,-1.5,2026-12-04
+USA,Human Resources,17.0,2026-12-04
+USA,Installation & Maintenance,6.7,2026-12-04
+USA,Insurance,7.1,2026-12-04
+USA,Legal,6.4,2026-12-04
+USA,Management,8.1,2026-12-04
+USA,Production & Manufacturing,17.9,2026-12-04
+USA,Marketing,0.9,2026-12-04
+USA,Data & Analytics,5.5,2026-12-04
+USA,Dental,-4.9,2026-12-04
+USA,Physicians & Surgeons,7.6,2026-12-04
+USA,Media & Communications,9.9,2026-12-04
+USA,Medical Information,-4.4,2026-12-04
+USA,Nursing,-0.5,2026-12-04
+USA,Medical Technician,-1.7,2026-12-04
+USA,Pharmacy,7.2,2026-12-04
+USA,Project Management,19.1,2026-12-04
+USA,Security & Public Safety,5.3,2026-12-04
+USA,Retail,4.1,2026-12-04
+USA,Sales,3.3,2026-12-04
+USA,Cleaning & Sanitation,8.4,2026-12-04
+USA,Scientific Research & Development,21.3,2026-12-04
+USA,Community & Social Service,-2.6,2026-12-04
+USA,Social Science,-2.6,2026-12-04
+USA,"IT Infrastructure, Operations & Support",9.3,2026-12-04
+USA,IT Systems & Solutions,11.7,2026-12-04
+USA,Software Development,22.4,2026-12-04
+USA,Therapy,5.8,2026-12-04
+USA,Logistic Support,8.1,2026-12-04
+USA,Loading & Stocking,12.2,2026-12-04
+GBR,ALL,-3.0,2026-12-04
+GBR,Accounting,-15.8,2026-12-04
+GBR,Administrative Assistance,-7.5,2026-12-04
+GBR,Architecture,5.0,2026-12-04
+GBR,Arts & Entertainment,2.0,2026-12-04
+GBR,Personal Care & Home Health,-2.3,2026-12-04
+GBR,Childcare,-27.2,2026-12-04
+GBR,Construction,-7.7,2026-12-04
+GBR,Customer Service,-1.4,2026-12-04
+GBR,Driving,4.2,2026-12-04
+GBR,Education & Instruction,-17.3,2026-12-04
+GBR,Civil Engineering,35.3,2026-12-04
+GBR,Electrical Engineering,5.2,2026-12-04
+GBR,Industrial Engineering,10.2,2026-12-04
+GBR,Mechanical Engineering,5.7,2026-12-04
+GBR,Banking & Finance,-2.2,2026-12-04
+GBR,Food Preparation & Service,2.5,2026-12-04
+GBR,Hospitality & Tourism,-6.0,2026-12-04
+GBR,Human Resources,-3.1,2026-12-04
+GBR,Installation & Maintenance,-8.5,2026-12-04
+GBR,Insurance,-15.4,2026-12-04
+GBR,Legal,-0.7,2026-12-04
+GBR,Management,-0.1,2026-12-04
+GBR,Production & Manufacturing,2.7,2026-12-04
+GBR,Marketing,-9.1,2026-12-04
+GBR,Data & Analytics,-5.7,2026-12-04
+GBR,Dental,-6.6,2026-12-04
+GBR,Physicians & Surgeons,-34.0,2026-12-04
+GBR,Media & Communications,-5.6,2026-12-04
+GBR,Medical Information,-11.2,2026-12-04
+GBR,Nursing,-4.6,2026-12-04
+GBR,Medical Technician,-4.2,2026-12-04
+GBR,Pharmacy,-13.9,2026-12-04
+GBR,Project Management,-2.1,2026-12-04
+GBR,Security & Public Safety,22.8,2026-12-04
+GBR,Real Estate,-15.8,2026-12-04
+GBR,Retail,3.8,2026-12-04
+GBR,Sales,-8.8,2026-12-04
+GBR,Cleaning & Sanitation,-8.8,2026-12-04
+GBR,Scientific Research & Development,1.9,2026-12-04
+GBR,Community & Social Service,2.7,2026-12-04
+GBR,Social Science,-9.4,2026-12-04
+GBR,Sports,-21.1,2026-12-04
+GBR,"IT Infrastructure, Operations & Support",-13.4,2026-12-04
+GBR,IT Systems & Solutions,-2.3,2026-12-04
+GBR,Software Development,3.2,2026-12-04
+GBR,Therapy,0.4,2026-12-04
+GBR,Logistic Support,4.6,2026-12-04
+GBR,Veterinary,11.6,2026-12-04
+GBR,Loading & Stocking,26.6,2026-12-04
+CAN,ALL,10.1,2026-12-04
+CAN,Accounting,2.0,2026-12-04
+CAN,Administrative Assistance,8.7,2026-12-04
+CAN,Agriculture & Forestry,24.9,2026-12-04
+CAN,Architecture,14.9,2026-12-04
+CAN,Arts & Entertainment,7.6,2026-12-04
+CAN,Aviation,15.7,2026-12-04
+CAN,Personal Care & Home Health,3.5,2026-12-04
+CAN,Childcare,10.3,2026-12-04
+CAN,Construction,19.0,2026-12-04
+CAN,Customer Service,7.9,2026-12-04
+CAN,Education & Instruction,0.6,2026-12-04
+CAN,Civil Engineering,39.9,2026-12-04
+CAN,Electrical Engineering,27.4,2026-12-04
+CAN,Industrial Engineering,24.8,2026-12-04
+CAN,Mechanical Engineering,27.8,2026-12-04
+CAN,Banking & Finance,-11.3,2026-12-04
+CAN,Food Preparation & Service,17.2,2026-12-04
+CAN,Hospitality & Tourism,12.3,2026-12-04
+CAN,Human Resources,16.2,2026-12-04
+CAN,Installation & Maintenance,11.2,2026-12-04
+CAN,Insurance,-1.4,2026-12-04
+CAN,Legal,0.5,2026-12-04
+CAN,Management,12.2,2026-12-04
+CAN,Production & Manufacturing,24.6,2026-12-04
+CAN,Marketing,-0.0,2026-12-04
+CAN,Data & Analytics,-2.5,2026-12-04
+CAN,Dental,-11.4,2026-12-04
+CAN,Physicians & Surgeons,10.5,2026-12-04
+CAN,Media & Communications,-3.6,2026-12-04
+CAN,Medical Information,11.4,2026-12-04
+CAN,Nursing,-11.4,2026-12-04
+CAN,Medical Technician,1.0,2026-12-04
+CAN,Beauty & Wellness,3.5,2026-12-04
+CAN,Pharmacy,43.1,2026-12-04
+CAN,Project Management,18.5,2026-12-04
+CAN,Security & Public Safety,14.1,2026-12-04
+CAN,Retail,28.4,2026-12-04
+CAN,Sales,4.5,2026-12-04
+CAN,Cleaning & Sanitation,14.5,2026-12-04
+CAN,Scientific Research & Development,17.9,2026-12-04
+CAN,Community & Social Service,-4.2,2026-12-04
+CAN,Social Science,-1.7,2026-12-04
+CAN,"IT Infrastructure, Operations & Support",-0.9,2026-12-04
+CAN,IT Systems & Solutions,0.2,2026-12-04
+CAN,Software Development,-3.1,2026-12-04
+CAN,Therapy,-1.9,2026-12-04
+CAN,Logistic Support,22.2,2026-12-04
+AUS,ALL,8.2,2026-12-04
+AUS,Accounting,4.9,2026-12-04
+AUS,Administrative Assistance,-0.3,2026-12-04
+AUS,Agriculture & Forestry,9.8,2026-12-04
+AUS,Architecture,27.5,2026-12-04
+AUS,Arts & Entertainment,5.6,2026-12-04
+AUS,Personal Care & Home Health,-1.8,2026-12-04
+AUS,Childcare,-24.5,2026-12-04
+AUS,Construction,19.1,2026-12-04
+AUS,Customer Service,-1.0,2026-12-04
+AUS,Civil Engineering,36.0,2026-12-04
+AUS,Electrical Engineering,20.6,2026-12-04
+AUS,Industrial Engineering,22.1,2026-12-04
+AUS,Banking & Finance,-4.5,2026-12-04
+AUS,Food Preparation & Service,27.6,2026-12-04
+AUS,Hospitality & Tourism,8.0,2026-12-04
+AUS,Human Resources,9.8,2026-12-04
+AUS,Installation & Maintenance,6.5,2026-12-04
+AUS,Insurance,-4.4,2026-12-04
+AUS,Legal,2.6,2026-12-04
+AUS,Management,13.9,2026-12-04
+AUS,Production & Manufacturing,14.8,2026-12-04
+AUS,Marketing,4.0,2026-12-04
+AUS,Data & Analytics,-13.6,2026-12-04
+AUS,Dental,9.4,2026-12-04
+AUS,Physicians & Surgeons,-0.1,2026-12-04
+AUS,Media & Communications,-1.5,2026-12-04
+AUS,Medical Information,17.3,2026-12-04
+AUS,Nursing,4.3,2026-12-04
+AUS,Medical Technician,0.2,2026-12-04
+AUS,Pharmacy,-37.7,2026-12-04
+AUS,Project Management,13.7,2026-12-04
+AUS,Security & Public Safety,23.2,2026-12-04
+AUS,Real Estate,30.2,2026-12-04
+AUS,Retail,21.3,2026-12-04
+AUS,Sales,-6.3,2026-12-04
+AUS,Cleaning & Sanitation,46.7,2026-12-04
+AUS,Scientific Research & Development,2.6,2026-12-04
+AUS,Community & Social Service,-3.7,2026-12-04
+AUS,Social Science,4.7,2026-12-04
+AUS,Sports,8.0,2026-12-04
+AUS,"IT Infrastructure, Operations & Support",6.2,2026-12-04
+AUS,IT Systems & Solutions,0.7,2026-12-04
+AUS,Software Development,-4.2,2026-12-04
+AUS,Therapy,4.1,2026-12-04
+AUS,Logistic Support,21.0,2026-12-04
+AUS,Veterinary,-2.2,2026-12-04
+AUS,Loading & Stocking,17.4,2026-12-04
+DEU,ALL,-9.3,2026-12-04
+DEU,Accounting,-11.9,2026-12-04
+DEU,Administrative Assistance,-15.3,2026-12-04
+DEU,Agriculture & Forestry,14.7,2026-12-04
+DEU,Architecture,-4.6,2026-12-04
+DEU,Arts & Entertainment,-13.5,2026-12-04
+DEU,Childcare,-15.4,2026-12-04
+DEU,Construction,5.0,2026-12-04
+DEU,Customer Service,-23.6,2026-12-04
+DEU,Education & Instruction,-16.4,2026-12-04
+DEU,Chemical Engineering,-2.6,2026-12-04
+DEU,Civil Engineering,-2.6,2026-12-04
+DEU,Electrical Engineering,2.1,2026-12-04
+DEU,Industrial Engineering,-1.2,2026-12-04
+DEU,Mechanical Engineering,3.6,2026-12-04
+DEU,Banking & Finance,0.1,2026-12-04
+DEU,Hospitality & Tourism,-21.6,2026-12-04
+DEU,Human Resources,-5.0,2026-12-04
+DEU,Installation & Maintenance,-0.3,2026-12-04
+DEU,Insurance,-18.1,2026-12-04
+DEU,Legal,0.0,2026-12-04
+DEU,Management,-6.8,2026-12-04
+DEU,Production & Manufacturing,0.6,2026-12-04
+DEU,Marketing,-14.1,2026-12-04
+DEU,Data & Analytics,-15.1,2026-12-04
+DEU,Dental,51.9,2026-12-04
+DEU,Media & Communications,-10.1,2026-12-04
+DEU,Nursing,-13.7,2026-12-04
+DEU,Medical Technician,-10.5,2026-12-04
+DEU,Pharmacy,-4.9,2026-12-04
+DEU,Project Management,-7.7,2026-12-04
+DEU,Security & Public Safety,-13.3,2026-12-04
+DEU,Real Estate,-0.4,2026-12-04
+DEU,Retail,-23.8,2026-12-04
+DEU,Sales,-10.8,2026-12-04
+DEU,Cleaning & Sanitation,-15.3,2026-12-04
+DEU,Scientific Research & Development,-8.0,2026-12-04
+DEU,Community & Social Service,-5.1,2026-12-04
+DEU,Social Science,-16.0,2026-12-04
+DEU,Sports,-4.1,2026-12-04
+DEU,"IT Infrastructure, Operations & Support",-17.6,2026-12-04
+DEU,IT Systems & Solutions,-19.1,2026-12-04
+DEU,Software Development,-15.6,2026-12-04
+DEU,Therapy,10.2,2026-12-04
+DEU,Logistic Support,-0.7,2026-12-04
+DEU,Loading & Stocking,-12.2,2026-12-04
+FRA,ALL,-12.1,2026-12-04
+FRA,Accounting,-16.9,2026-12-04
+FRA,Administrative Assistance,-18.0,2026-12-04
+FRA,Agriculture & Forestry,-20.2,2026-12-04
+FRA,Arts & Entertainment,-22.7,2026-12-04
+FRA,Childcare,-15.2,2026-12-04
+FRA,Construction,-16.9,2026-12-04
+FRA,Customer Service,-17.9,2026-12-04
+FRA,Education & Instruction,-25.1,2026-12-04
+FRA,Industrial Engineering,-4.1,2026-12-04
+FRA,Banking & Finance,-5.9,2026-12-04
+FRA,Food Preparation & Service,-14.1,2026-12-04
+FRA,Human Resources,-17.3,2026-12-04
+FRA,Installation & Maintenance,-11.6,2026-12-04
+FRA,Insurance,-20.8,2026-12-04
+FRA,Legal,-21.3,2026-12-04
+FRA,Management,-7.3,2026-12-04
+FRA,Production & Manufacturing,-8.9,2026-12-04
+FRA,Marketing,-20.7,2026-12-04
+FRA,Physicians & Surgeons,-6.1,2026-12-04
+FRA,Media & Communications,-19.6,2026-12-04
+FRA,Nursing,-8.6,2026-12-04
+FRA,Beauty & Wellness,1.1,2026-12-04
+FRA,Pharmacy,-23.0,2026-12-04
+FRA,Project Management,-15.9,2026-12-04
+FRA,Security & Public Safety,-14.6,2026-12-04
+FRA,Real Estate,-6.5,2026-12-04
+FRA,Retail,-10.1,2026-12-04
+FRA,Sales,-19.8,2026-12-04
+FRA,Cleaning & Sanitation,-4.7,2026-12-04
+FRA,"IT Infrastructure, Operations & Support",-14.4,2026-12-04
+FRA,IT Systems & Solutions,-6.9,2026-12-04
+FRA,Software Development,-6.9,2026-12-04
+FRA,Logistic Support,-15.3,2026-12-04
+FRA,Loading & Stocking,-4.5,2026-12-04
+IRL,ALL,-0.4,2026-12-04
+NLD,ALL,-7.0,2026-12-04
+ESP,ALL,-0.3,2026-12-04
+ITA,ALL,-4.5,2026-12-04

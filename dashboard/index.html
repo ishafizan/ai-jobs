@@ -394,6 +394,7 @@
         </div>
       </details>
     </div>
+    <div class="block" id="world-hire" data-embeddable><div data-draw="hirew" data-source="demand_my demand_facts"></div></div>
   </section>
 
   <!-- ============ COUNTRIES ============ -->
@@ -449,6 +450,7 @@
       <div class="chart" data-draw="aseang" data-source="asean_groups" role="img" aria-label="Detailed occupation groups with the most highly exposed workers in the selected country" style="min-height:40px"></div>
     </div>
 
+    <div class="block" id="c-demand"><div data-draw="cdemand" data-source="demand_us demand_my demand_fields demand_cn growing growing_my pak_test"></div></div>
     <div class="block" id="c-gov" data-embeddable><div data-draw="gov" data-source="gov_ai gov_sum"></div></div>
     <div class="block" id="wthere" data-country="MYS,SGP,CHN,USA,PAK"><div data-draw="wthere" data-source="work_there world_occ pak_jobs"></div></div>
 
@@ -1003,6 +1005,7 @@
       <details class="howto"><summary>How to read this table</summary><p class="note">Each row is a job and each middle column one criterion of the selected track, with its weight out of 100 in brackets. A score of 0 means the job needs that skill no more than the average job; 10 means it already needs it as much as the target roles (computing researchers, computer systems engineers and data scientists for II-Build; compliance and regulatory jobs for II-Assure). The last column multiplies each score by its weight and adds them up, giving the II score out of 100, with a bar for scale. Read across a row to see what a job already has and what it lacks: a row that is green on the left and red on the right has some of the needed skills but not the others. Exposure to AI tools is there for comparison and does not change the score. The table lists the 15 highest-scoring jobs; tick Show all jobs or click the chart above to see others.</p></details>
     </div>
 
+    <div class="block" id="ii-hire"><div data-draw="hireii" data-source="demand_ii demand_facts"></div></div>
     <div class="block method-ii" id="ii-method">
       <details><summary>Methodology: how II is calculated</summary>
         <div data-read lang="en">
@@ -1382,6 +1385,7 @@
         <button data-oview="burnt" aria-pressed="true">How burnt is your job?</button>
         <button data-oview="ways" aria-pressed="false">If your job is burnt</button>
         <button data-oview="open" aria-pressed="false">Openings</button>
+        <button data-oview="demand" aria-pressed="false">Jobs in demand</button>
         <button data-oview="course" aria-pressed="false">Courses</button>
         <button data-oview="new" aria-pressed="false">Future jobs</button>
         <button data-oview="join" aria-pressed="false">Where jobs converge</button>
@@ -1391,7 +1395,7 @@
     <p class="lede" data-read lang="en" data-draw="ointro" data-source="out_tk"></p>
 
     <div class="block" id="out-means">
-      <details class="kt" open><summary><svg class="ico bulb" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1a4.5 4.5 0 0 0-2.6 8.2c.4.3.6.7.6 1.2V11h4v-.6c0-.5.2-.9.6-1.2A4.5 4.5 0 0 0 8 1zM6 12.5h4V13a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1z"/></svg>Key takeaways <span class="ktv" data-out-note="burnt">How burnt is your job?</span><span class="ktv" data-out-note="open" hidden>Openings</span><span class="ktv" data-out-note="course" hidden>Courses</span><span class="ktv" data-out-note="ways" hidden>If your job is burnt</span><span class="ktv" data-out-note="new" hidden>Future jobs</span><span class="ktv" data-out-note="join" hidden>Where jobs converge</span><span class="ktv" data-out-note="score" hidden>Scorecard</span></summary>
+      <details class="kt" open><summary><svg class="ico bulb" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1a4.5 4.5 0 0 0-2.6 8.2c.4.3.6.7.6 1.2V11h4v-.6c0-.5.2-.9.6-1.2A4.5 4.5 0 0 0 8 1zM6 12.5h4V13a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1z"/></svg>Key takeaways <span class="ktv" data-out-note="burnt">How burnt is your job?</span><span class="ktv" data-out-note="open" hidden>Openings</span><span class="ktv" data-out-note="demand" hidden>Jobs in demand</span><span class="ktv" data-out-note="course" hidden>Courses</span><span class="ktv" data-out-note="ways" hidden>If your job is burnt</span><span class="ktv" data-out-note="new" hidden>Future jobs</span><span class="ktv" data-out-note="join" hidden>Where jobs converge</span><span class="ktv" data-out-note="score" hidden>Scorecard</span></summary>
       <div data-out-note="burnt">
       <h2 class="headline">28 of 712 US jobs are most likely to get burnt. Being exposed to AI is not enough to be one of them</h2>
       <div class="three" data-read lang="en">
@@ -1403,9 +1407,9 @@
       <div data-out-note="open" hidden>
       <h2 class="headline">Jobs that are shrinking still hire, but most openings are in jobs that are not</h2>
       <div class="three" data-read lang="en">
-        <div class="col data"><h3>What the data shows</h3><ul><li>The <span data-draw="o-n" data-source="out_tk" data-field="n" data-row="0">—</span> jobs have about <b><span data-draw="o-open" data-source="out_tk" data-field="open" data-row="0">—</span></b> openings a year. <span data-draw="o-opensh" data-source="out_tk" data-field="open_sh" data-row="0">—</span> of them are in jobs that are shrinking, mostly to replace people who leave.</li><li>Jobs most likely to get burnt still have <b><span data-draw="o-bo" data-source="out_tk" data-field="burnt_o" data-row="0">—</span></b> openings a year.</li><li>Among jobs that usually need a first degree, <b><span data-draw="o-degc" data-source="out_tk" data-field="deg_change" data-row="0">—</span>%</b> of openings are in work that AI is changing but that still grows, and <span data-draw="o-degb" data-source="out_tk" data-field="deg_burnt" data-row="0">—</span>% in jobs most likely to get burnt.</li><li>Below a degree, the burnt share is higher: <span data-draw="o-dipb" data-source="out_tk" data-field="dip_burnt" data-row="0">—</span>% of openings at diploma level and <span data-draw="o-noneb" data-source="out_tk" data-field="none_burnt" data-row="0">—</span>% where no study after school is needed.</li><li>Among first-degree jobs that ask for no experience, registered nurses, accountants and software developers have some of the most openings.</li><li>In Malaysia, adverts for data centre jobs rose 145.9% in the two years to October 2026. AI engineer is the fastest-growing job in both the United States and Singapore.</li></ul></div>
+        <div class="col data"><h3>What the data shows</h3><ul><li>The <span data-draw="o-n" data-source="out_tk" data-field="n" data-row="0">—</span> jobs have about <b><span data-draw="o-open" data-source="out_tk" data-field="open" data-row="0">—</span></b> openings a year. <span data-draw="o-opensh" data-source="out_tk" data-field="open_sh" data-row="0">—</span> of them are in jobs that are shrinking, mostly to replace people who leave.</li><li>Jobs most likely to get burnt still have <b><span data-draw="o-bo" data-source="out_tk" data-field="burnt_o" data-row="0">—</span></b> openings a year.</li><li>Among jobs that usually need a first degree, <b><span data-draw="o-degc" data-source="out_tk" data-field="deg_change" data-row="0">—</span>%</b> of openings are in work that AI is changing but that still grows, and <span data-draw="o-degb" data-source="out_tk" data-field="deg_burnt" data-row="0">—</span>% in jobs most likely to get burnt.</li><li>Below a degree, the burnt share is higher: <span data-draw="o-dipb" data-source="out_tk" data-field="dip_burnt" data-row="0">—</span>% of openings at diploma level and <span data-draw="o-noneb" data-source="out_tk" data-field="none_burnt" data-row="0">—</span>% where no study after school is needed.</li><li>Among first-degree jobs that ask for no experience, registered nurses, accountants and software developers have some of the most openings.</li></ul></div>
         <div class="col"><h3>What it means for job seekers and graduates</h3><ul><li>A shrinking job is not a closed door. People leave and retire from every job.</li><li>A burnt job can be a first step. It is a weaker plan for a whole career.</li><li>Newcomers feel it first. In US payroll data, workers aged 22 to 25 in highly exposed jobs are about 19% behind those in less exposed jobs.</li><li>The same data shows no such gap for experienced workers, so early experience is worth a lot.</li><li>Openings say how many places there are, not how many people want them.</li><li>Many openings and fast growth are two different things. A job can grow very fast and still be small.</li></ul></div>
-        <div class="col act"><h3>What to consider</h3><ul><li>Keep "No experience needed" ticked if this is your first job.</li><li>Compare the bar with the figure beside it. Many openings and a growing job is the best mix.</li><li>Look at blue and purple bars as well as green ones. AI or robots could change those jobs, but they are not expected to shrink.</li><li>In interviews, ask which tasks new staff still do themselves and which tools the team uses.</li><li>If you take a burnt job, choose one that lets you learn something that leads out of it.</li><li>Use the fast-growing jobs as clues to a direction, then check how many openings there are near you.</li></ul></div>
+        <div class="col act"><h3>What to consider</h3><ul><li>Keep "No experience needed" ticked if this is your first job.</li><li>Compare the bar with the figure beside it. Many openings and a growing job is the best mix.</li><li>Look at blue and purple bars as well as green ones. AI or robots could change those jobs, but they are not expected to shrink.</li><li>In interviews, ask which tasks new staff still do themselves and which tools the team uses.</li><li>If you take a burnt job, choose one that lets you learn something that leads out of it.</li><li>Open "Jobs in demand" to see which jobs employers want more of.</li></ul></div>
       </div>
       </div>
       <div data-out-note="course" hidden>
@@ -1424,6 +1428,7 @@
         <div class="col act"><h3>What it means for employers</h3><ul><li>Look at tasks before roles. Most burnt jobs have parts that AI does badly.</li><li>People in these roles know your customers, records and exceptions. That is worth moving, not losing.</li><li>If AI takes the simple tasks, plan how new staff will learn the hard ones.</li><li>Use the lines below as a shortlist for retraining, then test it with the people concerned.</li><li>Say early what will change. It gives people time to move.</li></ul></div>
       </div>
       </div>
+      <div data-out-note="demand" hidden><div data-draw="dmtk" data-source="demand_facts"></div></div>
       <div data-out-note="new" hidden><div data-draw="njtk" data-source="new_jobs new_jobs_born new_jobs_facts"></div></div>
       <div data-out-note="join" hidden><div data-draw="cvtk" data-source="converge_links converge_facts"></div></div>
       <div data-out-note="score" hidden>
@@ -1480,7 +1485,7 @@
       <div class="chart" data-draw="oopen" data-source="outlook" role="img" aria-label="US jobs with the most openings a year, coloured by outlook"></div>
       <details class="howto"><summary>How to read this chart</summary><p class="note">A long green, blue or purple bar is a job with many openings that is not expected to shrink. A long red bar still hires, mostly to replace people who leave. Education is the level that the projection's authors list as typical for entry; many people in a job have more or less. "No experience needed" keeps the jobs where no earlier work in a related job is listed.</p></details>
     </div>
-    <div class="block" id="out-grow" data-out-note="open" hidden><div data-draw="grow" data-source="growing growing_my"></div></div>
+    <div class="block" id="out-demand" data-out-note="demand" hidden><div data-draw="hot" data-source="demand_us demand_fields demand_facts"></div></div>
 
     <div class="block" id="out-course" data-out-note="course" data-embeddable hidden>
       <h2>Courses: where their jobs are heading</h2>
@@ -1806,7 +1811,7 @@
       <p class="note">All the processed data, scripts and the full AI readiness method are public at <a href="https://github.com/ishafizan/ai-jobs" target="_blank" rel="noopener">github.com/ishafizan/ai-jobs</a>, so every figure here can be checked and rerun. Corrections, and requests for other countries, are welcome as issues there.</p>
     </div>
     <div class="block" id="method-list">
-      <div data-draw="srcfirst"></div><div data-draw="srccn"></div><div data-draw="srcus"></div><div data-draw="srcpk"></div><div data-draw="srcgov"></div><div data-draw="srcnj"></div><div data-draw="srccv"></div><div data-draw="srcch"></div><div data-draw="srcom"></div><div data-draw="srclast"></div>
+      <div data-draw="srcfirst"></div><div data-draw="srccn"></div><div data-draw="srcus"></div><div data-draw="srcpk"></div><div data-draw="srcgov"></div><div data-draw="srcnj"></div><div data-draw="srccv"></div><div data-draw="srcch"></div><div data-draw="srcdm"></div><div data-draw="srcom"></div><div data-draw="srclast"></div>
     </div>
   </section>
 
@@ -1867,4 +1872,4 @@
 <script src="china.js"></script>
 <script src="usa.js"></script><script src="pakistan.js"></script><script src="government.js"></script>
 <script src="newjobs.js"></script>
-<script src="converge.js"></script><script src="chances.js"></script><script src="others.js"></script><script src="sources.js"></script>
+<script src="converge.js"></script><script src="chances.js"></script><script src="demand.js"></script><script src="others.js"></script><script src="sources.js"></script>

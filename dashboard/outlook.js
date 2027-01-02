@@ -72,7 +72,8 @@ const INTRO = {
   ways: (t) => 'If your job is one of the ' + t.burnt_n + ' most likely to get burnt, moving on does not have to mean starting again. This view looks for *cooler jobs with close skills*, so that much of what you already know still counts.',
   new: () => 'New work starts small, and official lists notice it late. This view describes ten jobs that are not on the US job list yet, the jobs of today they would grow out of, how their chances were set, and what other AI models said. They are *predictions from an AI model*, each with a chance and a date to check it.',
   join: () => 'New jobs often start where two old ones meet. This view shows *where very different jobs already share a title*, which is measured, and six more pairs that could be next, which are predictions from an AI model.',
-  open: () => 'Even a shrinking job needs new people, because workers retire and move on. This view shows *where the openings are expected to be* each year and how much study it usually takes to get in, and then *which jobs are growing fast right now*.',
+  open: () => 'Even a shrinking job needs new people, because workers retire and move on. This view shows *where the openings are expected to be* each year and how much study it usually takes to get in. For jobs that employers want more of, see *Jobs in demand*.',
+  demand: () => 'Some jobs are not only open, they are wanted more than before. This view shows *which jobs pass several separate tests* in the United States and Malaysia, and *which fields are ahead in six countries*. The Countries tab has the details for each country.',
   course: (t, n) => 'Students choose a course, but they will live with the jobs behind it. This view follows ' + n + ' courses to the jobs they lead to, and shows *whether those jobs are expected to grow or shrink* by 2035.',
   score: () => 'Predictions are easy to make and rarely checked. This view shows where the sources disagree today. It also lists *predictions made on this tab*, with their date, how they will be checked and when.' };
 dash.draw('ointro', (el) => {
@@ -213,7 +214,7 @@ dash.draw('osurg', (el) => {
   if (!ok(el, ['outlook', 'out_courses'])) return;
   const c = dash.data('out_ctk').data[0], t = dash.data('out_tk').data[0], ul = document.createElement('ul'), mark = (s, src, f) => { const b = L('b', s); b.dataset.source = src; b.dataset.field = f; b.dataset.row = '0'; return b; };
   const li = (...p) => { const e = document.createElement('li'); e.append(...p); ul.appendChild(e); }; ul.className = 'note';
-  li(L('b', 'What has been shown. '), 'In a study published in 2025, a robot did one stage of a gallbladder operation by itself, on tissue from eight pigs. The same team has since operated on living pigs, but those results were not published by December 2026.');
+  li(L('b', 'What has been shown. '), 'In a study published in 2025, a robot did one stage of a gallbladder operation by itself, on tissue from eight pigs. Another project, which builds on that work, has since operated on living pigs, but those results were not published by December 2026.');
   li(L('b', 'What hospitals use. '), 'Of 49 surgical robots cleared in the United States from 2015 to 2023, 86% only assist a surgeon who stays in control. None was in the two most independent levels.');
   li(L('b', 'What the study\'s leader expects. '), 'Routine operations by robots alone within about ten years, and complex ones much later.');
   li(L('b', 'What the projection says. '), 'The ', mark(String(c.med_n), 'out_ctk', 'med_n'), ' jobs that medicine leads to here change by ', mark(pc(c.med), 'out_ctk', 'med'), ' together by 2035, against ', mark(pc(t.all_g), 'out_tk', 'all_g'), ' for all jobs. Surgeons are not among them: type "surgeon" in the job finder to see their card.');
@@ -258,7 +259,7 @@ dash.draw('odis', (el) => {
 
 // ---------- controls ----------
 document.querySelectorAll('.aj .sw[data-lv]').forEach((s) => { s.style.background = LV[s.dataset.lv].color; });
-const CH = { burnt: ['oburnt', 'orobot'], open: ['oopen', 'grow'], course: ['ocourse', 'osurg'], ways: ['oways'], new: ['njtk', 'nj', 'chance', 'others', 'nj2'], join: ['cvtk', 'cv'], score: ['odis', 'njscore'] };
+const CH = { burnt: ['oburnt', 'orobot'], open: ['oopen'], demand: ['dmtk', 'hot'], course: ['ocourse', 'osurg'], ways: ['oways'], new: ['njtk', 'nj', 'chance', 'others', 'nj2'], join: ['cvtk', 'cv'], score: ['odis', 'njscore'] };
 press('data-oview', 'oview', (v) => {
   const b = document.querySelector('.aj [data-oview="' + v + '"]'), y0 = b.getBoundingClientRect().top; S.oview = v;
   document.querySelectorAll('.aj [data-out-note]').forEach((n) => { n.hidden = n.dataset.outNote !== v; });
