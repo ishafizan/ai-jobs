@@ -11,6 +11,7 @@ const LV = {
   other: { name: 'Shrinking for other reasons', color: '#8a8578', say: 'The number of jobs is expected to fall, but neither AI tools nor robots stand out as the cause.' },
   cool: { name: 'Cooler for now', color: 'color-mix(in oklab, var(--color-ok) 45%, var(--color-bg))', say: 'No strong sign of pressure from AI tools or robots in this evidence.' }
 };
+AJ.LV = LV; // shared with newjobs.js
 const KEYS = Object.keys(LV), nm = (r) => { if (r.own) return r.own; const s = String(r.job).replace(/, (Except|Including).*$/, '').replace(/, All Other$/, ' (other)'); return s[0] + s.slice(1).toLowerCase(); }, S = AJ.state;
 Object.assign(S, { ojob: 'Customer Service Representatives', oxtra: '', oview: 'burnt', oedu: 'deg', oentry: true });
 const ok = (el, ids) => { for (const id of ids) { const d = dash.data(id); if (d.status !== 'ok' || !d.data.length) { AJ.fail(el, d, 'the data for this chart'); return false; } } return true; };
@@ -73,7 +74,7 @@ const INTRO = {
   new: () => 'New work starts small, and official lists notice it late. This view describes ten jobs that are not on the US job list yet, the jobs of today they would grow out of, how their chances were set, and what other AI models said. They are *predictions from an AI model*, each with a chance and a date to check it.',
   join: () => 'New jobs often start where two old ones meet. This view shows *where very different jobs already share a title*, which is measured, and six more pairs that could be next, which are predictions from an AI model.',
   open: () => 'Even a shrinking job needs new people, because workers retire and move on. This view shows *where the openings are expected to be* each year and how much study it usually takes to get in. For jobs that employers want more of, see *Jobs in demand*.',
-  demand: () => 'Some jobs are not only open, they are wanted more than before. This view shows *which jobs pass several separate tests* in the United States and Malaysia, and *which fields are ahead in six countries*. The Countries tab has the details for each country.',
+  demand: () => 'Some jobs are not only open, they are wanted more than before. This view starts with *the hottest jobs for 2027*: first all kinds of work, then work with AI. Below that it shows *which fields are ahead in six countries*.',
   course: (t, n) => 'Students choose a course, but they will live with the jobs behind it. This view follows ' + n + ' courses to the jobs they lead to, and shows *whether those jobs are expected to grow or shrink* by 2035.',
   score: () => 'Predictions are easy to make and rarely checked. This view shows where the sources disagree today. It also lists *predictions made on this tab*, with their date, how they will be checked and when.' };
 dash.draw('ointro', (el) => {

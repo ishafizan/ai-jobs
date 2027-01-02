@@ -1049,6 +1049,7 @@
   <!-- ============ STUDENTS AND PARENTS ============ -->
   <section id="edu" role="tabpanel" hidden>
     <p class="lede" data-read lang="en">Choosing a course after secondary school is a bet on jobs that will look different by the time today's school leavers graduate. This tab starts from what a student knows best, the subjects, and shows the jobs that use them. It then links fields of study to graduate jobs: how exposed those jobs are to AI tools, how close their skills are to the two AI readiness tracks, and whether employers expect them to grow.</p>
+    <div data-draw="spm"></div>
 
     <div class="controls">
       <div class="seg" role="group" aria-label="Choose a chart">
@@ -1485,7 +1486,7 @@
       <div class="chart" data-draw="oopen" data-source="outlook" role="img" aria-label="US jobs with the most openings a year, coloured by outlook"></div>
       <details class="howto"><summary>How to read this chart</summary><p class="note">A long green, blue or purple bar is a job with many openings that is not expected to shrink. A long red bar still hires, mostly to replace people who leave. Education is the level that the projection's authors list as typical for entry; many people in a job have more or less. "No experience needed" keeps the jobs where no earlier work in a related job is listed.</p></details>
     </div>
-    <div class="block" id="out-demand" data-out-note="demand" hidden><div data-draw="hot" data-source="demand_us demand_fields demand_facts"></div></div>
+    <div class="block" id="out-demand" data-out-note="demand" hidden><div data-draw="hot" data-source="demand_hot demand_ii demand_fields demand_facts"></div></div>
 
     <div class="block" id="out-course" data-out-note="course" data-embeddable hidden>
       <h2>Courses: where their jobs are heading</h2>
@@ -1504,7 +1505,7 @@
       <details class="howto"><summary>How to read this chart</summary><p class="note">Closeness compares 161 ratings of skills, knowledge, abilities and work activities, as in the Nearest jobs chart on the AI readiness tab. Jobs on the right need at most one more level of study. Management, supervisor and teaching jobs, and jobs with their own professional degree, are left out. A job on the left with no line has no cooler job that is close enough. On a small screen, only the closest match is drawn.</p></details>
     </div>
 
-    <div class="block" id="out-new" data-out-note="new" hidden><div data-draw="nj" data-source="new_jobs new_jobs_born new_jobs_facts"></div><div data-draw="chance" data-source="chances chance_rates new_jobs_facts"></div><div data-draw="others" data-source="others others_ideas others_facts"></div><div data-draw="nj2" data-source="new_jobs_facts"></div></div>
+    <div class="block" id="out-new" data-out-note="new" hidden><div data-draw="nj" data-source="new_jobs new_jobs_born new_jobs_facts"></div><div data-draw="chance" data-source="chances chance_rates new_jobs_facts"></div><div data-draw="others" data-source="others others_ideas others_facts"></div><div data-draw="nj2" data-source="new_jobs_facts outlook"></div></div>
     <div class="block" id="out-join" data-out-note="join" hidden><div data-draw="cv" data-source="converge_links converge_pairs converge_next converge_facts"></div></div>
 
     <div class="block" id="out-score" data-out-note="score" data-embeddable hidden>

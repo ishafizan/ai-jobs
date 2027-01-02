@@ -1,5 +1,5 @@
-"""Jobs in demand -> data/processed/demand_us.json, demand_my.json, demand_ii.json, demand_fields.json, demand_cn.json, demand_facts.json.
-Run from the repository root, after field_adverts.py.
+"""Jobs in demand -> data/processed/demand_us.json, demand_my.json, demand_ii.json, demand_fields.json, demand_cn.json, demand_hot.json,
+demand_facts.json. Run from the repository root, after field_adverts.py.
 
 United States: 41 jobs pass the forecast rule (growth to 2035 at least twice the average, yearly openings in the top third, pay at or above the
 middle worker's pay). chance: a model fitted on the official forecasts of 2010, 2012 and 2014 and checked against real 2025 jobs on jobs it had not seen.
@@ -12,6 +12,9 @@ Malaysia: adverts by job group (MASCO 2020, 4 digits), DOSM, Q3 2025 and Q3 2026
   The chart rounds to 100 adverts, so growth has a range. rising = the whole range is above the average, average = the range holds the average,
   slower = between zero and the average, falling = the whole range is below zero, flat = the range holds zero.
 Six countries by field: the same sector index for the US, the UK, Canada, Australia, Germany and France, each field against all adverts in its country.
+Hottest jobs for 2027 (demand_hot): the 41 US jobs against five tests, counted, not weighted. 1 US forecast (all 41 pass), 2 US adverts for the job,
+3 US adverts for its field, 4 Malaysia: on the critical list and adverts rising, 5 its field is ahead in at least four of the six countries and behind in none.
+An empty test means that no figure was found. Jobs with three or more passes are listed, by passes and then by chance.
 China: a reading of degree changes, the 2026-2030 plan and graduate results. No advert figures. The verdicts are this project's own.
 """
 import csv, json
@@ -65,6 +68,15 @@ wide = lambda a, b: [k for k, v in by.items() if len(v) >= 4 and sum(x['side'] =
 up, down = wide('ahead', 'behind'), wide('behind', 'ahead')
 for r in fields: r['wide'] = 'up' if r['field'] in up else 'down' if r['field'] in down else ''
 
+MYG = {'11-3031': '1211', '13-1111': '2421', '11-9021': '1323', '17-2112': '2141', '17-2141': '2144', '29-1123': '2264', '49-9041': '7233', '17-2071': '2151', '15-2051': '2524', '47-2111': '7411', '49-9021': '7127', '15-1252': '2512',
+       '15-1212': '2531', '11-2021': '1221', '29-1171': '2221', '15-1211': '2511', '17-2051': '2142', '11-3021': '1511', '19-5011': '2263', '13-1161': '2431', '11-3071': '1324', '35-1011': '3641', '49-3042': '7233'}  # US job -> Malaysian group of the same kind
+yn = lambda v: '' if v is None else 'yes' if v else 'no'; hot = []
+for r in us:
+    g = M.get(MYG.get(r['soc']))
+    t = dict(t1='yes', t2=yn(None if r['job_gap'] is None else r['job_gap'] >= 5), t3=yn(None if r['sector_gap'] is None else r['sector_gap'] >= 5), t4=yn(None if g is None else bool(g['critical'] and g['dir'] == 'rising')), t5=yn(nm(r['sector']) in up if r['sector'] else None))
+    hot.append(dict(job=r['job'], chance=r['chance'], level=r['level'], edu=r['edu'], passes=sum(v == 'yes' for v in t.values()), known=sum(v != '' for v in t.values()), my_growth=g['growth'] if g else None, **t))
+hot.sort(key=lambda r: (-r['passes'], -r['chance'], r['job'])); HOT = [r for r in hot if r['passes'] >= 3]
+
 cn = [dict(zip(('group', 'courses', 'plan', 'graduates', 'reading'), r)) for r in [
     ('Robots and automation: build, install, maintain', 'More', 'Yes', 'Good', 'All three agree'), ('Power and energy: grid, storage, hydrogen', 'More', 'Yes', 'Good', 'All three agree'), ('Chips: design and making', 'More', 'Yes', 'Good', 'All three agree'),
     ('Electric and smart vehicles', 'Not checked', 'Yes', 'Good', 'Likely'), ('AI engineers', 'Most new courses', 'Yes', 'Average, crowded', 'Mixed'), ('Drones, brain-computer links, making things with biology', 'New', 'Yes', 'No figures yet', 'Too early to say'),
@@ -75,7 +87,7 @@ def corr(x, y): x, y = rank(x), rank(y); a, b = sum(x) / len(x), sum(y) / len(y)
 big = [r for r in my if r['big']]; n = lambda R, k, v: len([r for r in R if r[k] == v])
 facts = dict(us_n=len(us), us_rising=n(us, 'verdict', 'rising'), us_two=len([r for r in us if r['verdict'] == 'rising' and r['sources'] == 2]), us_one=len([r for r in us if r['verdict'] == 'rising' and r['sources'] == 1]), us_falling=n(us, 'verdict', 'falling'), us_none=n(us, 'verdict', 'none'), us_exp=round(sum(r['chance'] for r in us) / 100),
              us_any=36, us_mean=round(sum(r['chance'] for r in us) / len(us)), both_n=n(us, 'both', 1), us_cool=len([r for r in us if r['verdict'] == 'rising' and r['level'] == 'cool']), my_hot=len([r for r in big if r['critical'] and r['dir'] == 'rising']), my_all=round(MY_ALL, 1), my_n=len(my), my_big=len(big), my_rho=round(corr([r['exposure'] for r in big], [r['growth'] for r in big]), 2),
-             us_rho=round(corr([r['exposure'] for r in O.values()], [r['pct'] for r in O.values()]), 2), us_jobs=len(O), ii_n=len(ii), ii_rising=n(ii, 'my_dir', 'rising'), ii_shrink=len([r for r in ii if r['forecast'] < 0]), wide_up=len(up), wide_down=len(down))
-for k, v in dict(demand_us=us, demand_my=my, demand_ii=ii, demand_fields=fields, demand_cn=cn, demand_facts=[facts]).items(): save(k, v)
+             us_rho=round(corr([r['exposure'] for r in O.values()], [r['pct'] for r in O.values()]), 2), us_jobs=len(O), ii_n=len(ii), ii_rising=n(ii, 'my_dir', 'rising'), ii_shrink=len([r for r in ii if r['forecast'] < 0]), wide_up=len(up), wide_down=len(down), hot_n=len(HOT), hot_all=sum(r['passes'] == 5 for r in hot), hot_four=sum(r['passes'] == 4 for r in hot))
+for k, v in dict(demand_us=us, demand_my=my, demand_ii=ii, demand_fields=fields, demand_cn=cn, demand_hot=HOT, demand_facts=[facts]).items(): save(k, v)
 if __name__ == '__main__':
-    print(facts); print(up, down); [print(r) for r in ii]; [print(r['growth'], r['dir'], r['q26'], r['exposure'], r['critical'], r['job']) for r in my]
+    print(facts); print(up, down); [print(r['passes'], r['known'], r['chance'], r['job'], r['t2'], r['t3'], r['t4'], r['t5'], r['level'], r['edu'], sep=' | ') for r in hot]; [print(r) for r in ii]; [print(r['growth'], r['dir'], r['q26'], r['exposure'], r['critical'], r['job']) for r in my]
